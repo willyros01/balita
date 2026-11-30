@@ -15,11 +15,27 @@
   "blocks": [
     {
       "type": "p",
-      "text": "<p>Meanwhile, Australian authorities issue heatwave warning with temperatures as high as 45C forecast </p><p>The powerful El Niño observed in the tropical Pacific Ocean this year has been a driving force behind drought conditions in northern and central parts of the Amazon in recent weeks, with drought conditions affecting much of Roraima, Brazil’s northernmost Amazonian state. Though not as severe as the record-breaking drought event in 2023-2024, the drier than normal conditions have resulted in several wildfires in recent weeks.</p><p>Last month, the city of Manaus in Amazonas, Brazil, saw fine particulate matter concentrations soar to nearly 30 times the World Health Organization’s safe daily limit because of wildfires, prompting recommendations for mask-wearing and the suspension of in-person classes in schools and universities. With El Niño expected to continue into 2027, drought conditions are expected to worsen into the new year.</p> <a href=\"https://www.theguardian.com/environment/2026/nov/30/el-nino-drought-amazon-europe-brace-minus-15-cold-snap\">Continue reading...</a>"
+      "text": "The powerful El Niño observed in the tropical Pacific Ocean this year has been a driving force behind dry conditions in northern and central parts of the Amazon in recent weeks, with drought affecting much of Roraima, Brazil’s northernmost Amazonian state. Though not as severe as the record-breaking drought event in 2023-24, the drier than normal conditions have resulted in several wildfires in recent weeks."
+    },
+    {
+      "type": "p",
+      "text": "Last month in the city of Manaus in Amazonas, Brazil, fine particulate matter concentrations soared to nearly 30 times the World Health Organization’s safe daily limit because of wildfires, prompting recommendations for mask-wearing and the suspension of in-person classes in schools and universities. With El Niño expected to continue into 2027, drought conditions are expected to worsen into the new year."
+    },
+    {
+      "type": "image",
+      "src": "https://i.guim.co.uk/img/media/912afa07c99ed6fdb04735a64a9f0d347e8f229d/0_0_4896_3264/master/4896.jpg?width=445&dpr=1&s=none&crop=none",
+      "caption": "Snowy conditions in Sofia. Heavy snowfall, strong winds and reduced visibility are disrupting travel across Bulgaria. Photograph: NurPhoto/Shutterstock"
+    },
+    {
+      "type": "p",
+      "text": "Across the Atlantic Ocean into Europe and West Asia, the story has been one of below normal temperatures, with temperatures falling well below 0C in much of central and eastern Europe, with parts of the Balkans and Turkey potentially having temperatures as low as -10C to -15C early this week, about 10-15C below normal for the time of year. The cold temperatures expected this week were preceded by heavy snowfall across the interior highlands of countries including Greece, Bulgaria and Romania on Sunday, with some mountainous areas having more than a foot of snow. Heavy snowfall is also expected on higher ground in Turkey later next week, with heavy rain expected at lower elevations bringing an additional risk of flooding in some places. Turkish authorities have issued several weather warnings across a range of provinces in anticipation of the extreme winter weather this week."
+    },
+    {
+      "type": "p",
+      "text": "Meanwhile, across Australia, the summer season is ramping up significantly, with several weather warnings issued across the country. Authorities released an extreme heatwave warning for northern and western parts of Western Australia, with temperatures potentially climbing as high as 45C early this week. The unusually high temperatures have helped enhance the bushfire risk across the region, exacerbating concerns for a significantly increased risk of disruptive bushfires across most territories in Australia, particularly across the Northern Territory, South Australia and New South Wales, this summer."
     }
   ],
-  "truncated": true,
+  "truncated": false,
   "fx": 6,
-  "source_of_text": "summary",
-  "why": "direct circuit open after repeated HTTP 403"
+  "source_of_text": "page"
 }
