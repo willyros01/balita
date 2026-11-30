@@ -15,11 +15,86 @@
   "blocks": [
     {
       "type": "p",
-      "text": "<p>PM says UK’s G20 presidency should be ‘a line in the sand’, as Anthropic delays its next model for security checks</p><ul><li><p><a href=\"https://www.theguardian.com/politics/live/2026/nov/30/andy-burnham-liaison-committee-electoral-reform-proportional-representation-lib-dems-greens-conservatives-uk-politics-latest-news-updates\">UK politics live – latest updates</a></p></li></ul><p>Andy Burnham has called for renewed international action to keep a check on AI, saying its capabilities were developing so rapidly that it “could tip into a technology that creates significant harm”.</p><p>The prime minister’s words to a parliamentary committee came as Anthropic, the company behind the Claude chatbot, said it was briefly delaying development of its next model to reduce any potential safety threats.</p> <a href=\"https://www.theguardian.com/politics/2026/nov/30/andy-burnham-global-action-ai-avoid-significant-harm\">Continue reading...</a>"
+      "text": "Andy Burnham has called for renewed international action to keep a check on AI, saying its capabilities were developing so rapidly that it “could tip into a technology that creates significant harm”."
+    },
+    {
+      "type": "p",
+      "text": "The prime minister’s words to a parliamentary committee came as Anthropic, the company behind the Claude chatbot, said it was briefly delaying development of its next model to reduce any potential safety threats."
+    },
+    {
+      "type": "p",
+      "text": "Speaking to the Commons liaison committee, Burnham said the UK’s presidency of the G20 group of nations, which begins in December, should mark “a line in the sand” in terms of protections to ensure humans remain in control of AI."
+    },
+    {
+      "type": "p",
+      "text": "Burnham said he had been prompted in part by receiving a letter from the UK’s AI Security Institute watchdog, which set out how the technology was improving at an ever-faster rate, including the use of AI itself to improve new models."
+    },
+    {
+      "type": "p",
+      "text": "If this in turn resulted in AI being able to build more powerful successor models without human involvement, known as recursive self-improvement, progress could compound at significantly faster rates still, causing potentially very serious risks, the letter to Burnham said."
+    },
+    {
+      "type": "p",
+      "text": "Reading out parts of the institute’s letter to the committee, Burnham said he was convinced of the need for more urgent and coherent action to prevent AI becoming a danger, saying this would be a centrepiece of the UK’s G20 presidency."
+    },
+    {
+      "type": "p",
+      "text": "Saying that a cyber-attack on the Department for Work and Pensions that has hampered payments of universal credit, pension and personal independence payments had involved AI, Burnham said more AI-assisted cyber-attacks were reported to the UK’s National Cyber Security Centre in November than in the previous six months combined."
+    },
+    {
+      "type": "p",
+      "text": "“We are drawing that line in the sand today, and saying very clearly that humans have to remain in control of this technology,” the prime minister said."
+    },
+    {
+      "type": "p",
+      "text": "“AI can be a major force for good. It truly can change so many things for the better, if the guardrails are there. And this is the moment [when] we’re at the tipping point where it could tip into a technology that creates significant harm. And I’m trying to find the right balance here.”"
+    },
+    {
+      "type": "p",
+      "text": "Saying he wanted to create a “Manchester compact” for AI when the UK hosts the annual G20 summit in the city next November, Burnham said protections should be based on four principles."
+    },
+    {
+      "type": "p",
+      "text": "These were, he said: that AI has to be under human control; that there is full transparency about any risks; that there is independent verification of the management of risks; and a principle of “AI for good”."
+    },
+    {
+      "type": "p",
+      "text": "Saying that when he formed his government in July he “had to be persuaded” to have a minister for AI sitting in the cabinet, in Kanishka Narayan, Burnham said he was now creating a dedicated cabinet committee on AI."
+    },
+    {
+      "type": "p",
+      "text": "“The conversation has changed within government,” he said of his warnings. “I’ve thought carefully about whether to say what I’ve said to you all today. I am, from many sources, advised that this is absolutely the right thing to do at the right moment in time.”"
+    },
+    {
+      "type": "p",
+      "text": "after newsletter promotion"
+    },
+    {
+      "type": "p",
+      "text": "Burnham’s comments came as Dario Amodei, Anthropic’s chief executive, said a six-week delay in the development of the company’s next model would be extended further if it was not satisfied with progress in safeguarding."
+    },
+    {
+      "type": "p",
+      "text": "There is speculation that the company has achieved a breakthrough in encryption, or how the world encodes information it wants to keep secret, in a process used by an array of services from banking to messaging apps and government communications."
+    },
+    {
+      "type": "p",
+      "text": "In a blogpost published on Monday, Amodei wrote that more progress was needed in alignment, the term for ensuring an AI adheres to human values and goals. “We recently decided that, to train the next generation of models, we would require a higher standard of alignment and security than we had at that time,” he said."
+    },
+    {
+      "type": "p",
+      "text": "The initial training phase of Anthropic’s next AI model – the technology that underpins tools such as chatbots – will be delayed as a result."
+    },
+    {
+      "type": "p",
+      "text": "Referring to the weights or numerical parameters that underlie AI systems and their responses, Amodei wrote: “We therefore delayed the pretraining of our next model by at least six weeks, from November to January, primarily in order to give us time to improve the security guarding its model weights and the quality of its alignment.”"
+    },
+    {
+      "type": "p",
+      "text": "The Anthropic boss said the self-imposed delay was “very substantial” in the context of a highly competitive industry."
     }
   ],
-  "truncated": true,
+  "truncated": false,
   "fx": 6,
-  "source_of_text": "summary",
-  "why": "direct circuit open after repeated HTTP 403"
+  "source_of_text": "page"
 }
