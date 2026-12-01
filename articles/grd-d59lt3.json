@@ -15,11 +15,70 @@
   "blocks": [
     {
       "type": "p",
-      "text": "<p>Expert taken aback by speed at which challenge, which took humans five months to compile, was overcome</p><p>OpenAI’s frontier model has cracked the most difficult cyber-challenge ever set by the UK’s AI Security Institute (AISI), taking just over five hours to solve a problem that took a team of human experts five months to set.</p><p>In the latest leap forward in AIs’ capacity to mount sophisticated attacks, GPT-6.2 Astra solved the problem by coming up with original and experimental hacking tactics in a way never seen before in the government body’s testing.</p> <a href=\"https://www.theguardian.com/technology/2026/dec/01/openai-frontier-model-cracks-uk-most-sophisticated-cyber-test-five-hours\">Continue reading...</a>"
+      "text": "OpenAI’s frontier model has cracked the most difficult cyber-challenge ever set by the UK’s AI Security Institute (AISI), taking just over five hours to solve a problem that took a team of human experts five months to set."
+    },
+    {
+      "type": "p",
+      "text": "In the latest leap forward in AIs’ capacity to mount sophisticated attacks, GPT-6.2 Astra solved the problem by coming up with original and experimental hacking tactics in a way never seen before in the government body’s testing."
+    },
+    {
+      "type": "p",
+      "text": "The AISI had hoped to use the test for several months and its experts were taken aback when the San Francisco company’s model cracked it in 5 hours and 18 minutes at a cost of just $50 (£38) in AI tokens."
+    },
+    {
+      "type": "p",
+      "text": "The findings, published on Tuesday, had already been shared with the prime minister before his statement on Monday that it was time to “draw a line in the sand” to ensure humans remain in control of AI."
+    },
+    {
+      "type": "p",
+      "text": "The AISI’s chief executive, Henry de Zoete, said: “The models blew through them the first time we tested. We expected this range to hold for a lot longer.”"
+    },
+    {
+      "type": "p",
+      "text": "The model’s low-cost and rapid performance comes after it was launched on to the open market two weeks ago, with OpenAI billing it as good for complex professional work and science."
+    },
+    {
+      "type": "p",
+      "text": "It is likely to fuel concerns about AI cyber-attacks before an AI safety summit convened by King Charles that is expected to take place at Buckingham Palace on Friday."
+    },
+    {
+      "type": "p",
+      "text": "Millions of UK benefits claimants faced a fifth day without access to several online welfare systems after a major AI-enabled hack on the Department for Work and Pensions (DWP) last week."
+    },
+    {
+      "type": "p",
+      "text": "The DWP said on Tuesday that it was “working to restore services as quickly and safely as possible, while continuing to protect customers and their information.” The government has yet to announce who was behind the crippling attack."
+    },
+    {
+      "type": "p",
+      "text": "The National Cyber Security Centre (NCSC) stressed that the OpenAI models it tested did not have the guardrails against cyber-attacks that public models have in place."
+    },
+    {
+      "type": "p",
+      "text": "It said, however, that the tests showed “a significant step up in cyber capability” and that a proportion of the UK’s business networks could now be compromised."
+    },
+    {
+      "type": "p",
+      "text": "after newsletter promotion"
+    },
+    {
+      "type": "p",
+      "text": "The NCSC’s deputy chief technology officer, Peter Haigh, called on organisations to “respond now and urgently reassess their resilience”."
+    },
+    {
+      "type": "p",
+      "text": "The agency, which is part of GCHQ, said a cyber risk analysis from 2025 or earlier is likely to be out of date and that any systems that do not need to be connected to the internet should be disconnected. It also said legacy systems should be taken offline and organisations should run incident response drills."
+    },
+    {
+      "type": "p",
+      "text": "“None of this is new advice,” said Haigh. “The tools, standards and frameworks that can protect the UK from conventional and AI-powered cyber-attacks already exist. What is new is the urgency with which these need to be implemented and assured.”"
+    },
+    {
+      "type": "p",
+      "text": "OpenAI has been approached for comment."
     }
   ],
-  "truncated": true,
+  "truncated": false,
   "fx": 6,
-  "source_of_text": "summary",
-  "why": "direct circuit open after repeated HTTP 403"
+  "source_of_text": "page"
 }
