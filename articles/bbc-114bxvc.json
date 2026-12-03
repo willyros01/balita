@@ -1,0 +1,100 @@
+{
+  "id": "bbc-114bxvc",
+  "source": "bbc",
+  "title": "Tech companies issue urgent call for advanced security over AI threat",
+  "summary": "OpenAI, Anthropic, Microsoft and Google are among a group of tech giants calling for organisations to strengthen encryption standards.",
+  "byline": "Gabriela Pomeroy, Laura Cress",
+  "section": "",
+  "published": "2026-12-03T10:52:23.000Z",
+  "firstSeen": "2026-12-03T11:01:00.841Z",
+  "url": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss",
+  "image": {
+    "src": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fa0e/live/f731d640-eef6-11f1-a5b4-fff2d6983830.jpg",
+    "caption": ""
+  },
+  "blocks": [
+    {
+      "type": "p",
+      "text": "A group of some of the world's biggest tech companies has urged organisations to update their security systems \"as soon as possible\"."
+    },
+    {
+      "type": "p",
+      "text": "OpenAI, Anthropic, Microsoft and Google are among eight major tech firms calling for stronger encryption standards - the technology used to keep data like bank transfers and WhatsApp conversations safe and private."
+    },
+    {
+      "type": "p",
+      "text": "The call comes after the US National Security Agency (NSA) warned, external recent, but undisclosed, discoveries by leading AI companies could pose \"a significant threat\" to encryption systems protecting sensitive information."
+    },
+    {
+      "type": "p",
+      "text": "The NSA said the findings do not pose an \"immediate and widespread threat\"."
+    },
+    {
+      "type": "p",
+      "text": "Other signatories to the joint statement include Cloudflare, Amazon, Oracle and Apple."
+    },
+    {
+      "type": "p",
+      "text": "The companies have not revealed exactly what has been discovered, or how it could be used to undermine existing encryption systems."
+    },
+    {
+      "type": "p",
+      "text": "It has been known for some time that future quantum computers - incredibly powerful machines - could break the systems currently protecting sensitive data."
+    },
+    {
+      "type": "p",
+      "text": "But there are concerns advances in AI could accelerate the discovery of weaknesses in existing encryption."
+    },
+    {
+      "type": "p",
+      "text": "\"Delaying modernisation exposes sensitive information, increases costs, and disrupts critical mission systems,\" the NSA said."
+    },
+    {
+      "type": "p",
+      "text": "The agency has been advising organisations to migrate to post-quantum cryptography - new encryption methods designed to withstand attacks from quantum computers - over a period of several years."
+    },
+    {
+      "type": "p",
+      "text": "The latest intervention appears to have been prompted by new discoveries by AI companies, although the NSA has not revealed what they are."
+    },
+    {
+      "type": "p",
+      "text": "The UK's National Cyber Security Centre (NCSC) said the NSA warning reflected the importance of its own advice that \"organisations with high-value data, running critical systems\" must migrate to the new security methods."
+    },
+    {
+      "type": "p",
+      "text": "Matthew Prince, the chief executive of Cloudflare, a cybersecurity company, posted that organisations should \"not ignore\" or underestimate the warnings."
+    },
+    {
+      "type": "p",
+      "text": "\"Yes, we were briefed on something. Yes, it's a big deal. No, we can't give you all the details yet. But it is urgent to move encrypted systems to post-quantum (maybe more appropriately called post-AI) standards.\""
+    },
+    {
+      "type": "p",
+      "text": "In a post on X, Elon Musk said: \"Very important to upgrade your cryptography. Older protocols are no longer secure.\""
+    },
+    {
+      "type": "p",
+      "text": "Speaking to the BBC's Today programme, Ciaran Martin, former chief executive of the National Cyber Security Centre, called Prince's initial post on social media \"grotesquely irresponsible\"."
+    },
+    {
+      "type": "p",
+      "text": "He pointed out that the NCSC's existing and unchanged guidance gives organisations until 2031 to complete the most urgent steps towards upgrading their encryption systems."
+    },
+    {
+      "type": "p",
+      "text": "\"Keeping to these deadlines will significantly increase the likelihood that your systems will be protected from any potential threats,\" he said."
+    },
+    {
+      "type": "p",
+      "text": "\"However, there are activities you can do now to build in protection. Those are the important points.\""
+    },
+    {
+      "type": "p",
+      "text": "Prince later qualified on X, external: \"We're not doomed, the researchers have been responsible and we have time before any potential techniques are released, but this is no longer a drill\"."
+    }
+  ],
+  "truncated": false,
+  "fx": 6,
+  "source_of_text": "page"
+}
