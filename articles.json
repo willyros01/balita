@@ -1,6 +1,6 @@
 {
   "version": "0.17.20",
-  "updated": "2026-12-03T18:01:29.942Z",
+  "updated": "2026-12-03T18:31:25.802Z",
   "sources": [
     {
       "id": "inq",
@@ -53,13 +53,38 @@
   ],
   "articles": [
     {
+      "id": "inqn-pol1n8",
+      "source": "inqn",
+      "title": "LCP welcomes former VP Robredo as new exec board member",
+      "summary": "MANILA, Philippines —San Juan City Mayor Francis Zamora, national president of the League of Cities of the Philippines (LCP), administered the oath of office to former Vice President Leni Robredo,…",
+      "byline": "Alexander Magno",
+      "section": "Latest News Stories",
+      "published": "2026-12-03T18:31:14.887Z",
+      "firstSeen": "2026-12-03T11:31:04.634Z",
+      "url": "https://newsinfo.inquirer.net/2351462/lcp-welcomes-former-vp-robredo-as-new-exec-board-member",
+      "image": {
+        "src": "https://newsinfo.inquirer.net/files/2026/12/LeniRobredo-FrancisZamora-LCP-03Dec2026.jpg",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "MANILA, Philippines —San Juan City Mayor Francis Zamora, national president of the League of Cities of the Philippines (LCP), administered the oath of office to former Vice President Leni Robredo, who is now Naga City mayor, as a new member of the National Executive Board, serving as focal mayor for intergovernmental affairs. Zamora welcomed Robredo’s"
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
+    },
+    {
       "id": "inqn-3yun0s",
       "source": "inqn",
       "title": "PCSO GM Robles gets 2026 GCG Leadership Award as top gov’t exec",
       "summary": "MANILA, Philippines — Philippine Charity Sweepstakes Office (PCSO) General Manager Melquiades A. Robles has clinched the 2026 Leadership Award during Thursday’s Governance Commission for GOCCs (GCG)…",
       "byline": "Alexander Magno",
       "section": "Latest News Stories",
-      "published": "2026-12-03T18:01:15.536Z",
+      "published": "2026-12-03T18:31:14.887Z",
       "firstSeen": "2026-12-03T11:31:06.576Z",
       "url": "https://newsinfo.inquirer.net/2351454/pcso-gm-robles-gets-2026-gcg-leadership-award-as-top-govt-exec",
       "image": {
@@ -84,7 +109,7 @@
       "summary": "IPIL, Zamboanga Sibugay –Various sectors backed the measure establishing a Department of Health (DOH)-run tertiary hospital in Zamboanga Sibugay, which is only awaiting the signature of President…",
       "byline": "ggaviola",
       "section": "Latest News Stories",
-      "published": "2026-12-03T18:01:15.536Z",
+      "published": "2026-12-03T18:31:14.887Z",
       "firstSeen": "2026-12-03T11:01:00.759Z",
       "url": "https://newsinfo.inquirer.net/2351429/marcos-urged-to-sign-bill-on-zamboanga-sibugay-tertiary-hospital",
       "image": {
@@ -103,38 +128,13 @@
       "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
     },
     {
-      "id": "inqn-pol1n8",
-      "source": "inqn",
-      "title": "LCP welcomes former VP Robredo as new exec board member",
-      "summary": "MANILA, Philippines —San Juan City Mayor Francis Zamora, national president of the League of Cities of the Philippines (LCP), administered the oath of office to former Vice President Leni Robredo,…",
-      "byline": "Alexander Magno",
-      "section": "Latest News Stories",
-      "published": "2026-12-03T18:01:15.535Z",
-      "firstSeen": "2026-12-03T11:31:04.634Z",
-      "url": "https://newsinfo.inquirer.net/2351462/lcp-welcomes-former-vp-robredo-as-new-exec-board-member",
-      "image": {
-        "src": "https://newsinfo.inquirer.net/files/2026/12/LeniRobredo-FrancisZamora-LCP-03Dec2026.jpg",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "MANILA, Philippines —San Juan City Mayor Francis Zamora, national president of the League of Cities of the Philippines (LCP), administered the oath of office to former Vice President Leni Robredo, who is now Naga City mayor, as a new member of the National Executive Board, serving as focal mayor for intergovernmental affairs. Zamora welcomed Robredo’s"
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
-    },
-    {
       "id": "inqn-13n8rq5",
       "source": "inqn",
       "title": "Legarda, Leviste decry ‘political persecution’ over planned Sandiganbayan cases",
       "summary": "MANILA, Philippines — The camp of Senator Loren Legarda and her son, Batangas 1st District Representative Leandro Leviste, on Thursday, Dec. 3, questioned the decision of the Ombudsman to file cases…",
       "byline": "postie",
       "section": "Latest News Stories",
-      "published": "2026-12-03T18:01:13.794Z",
+      "published": "2026-12-03T18:31:14.886Z",
       "firstSeen": "2026-12-03T12:31:08.163Z",
       "url": "https://newsinfo.inquirer.net/2351474/legarda-leviste-decry-political-persecution-over-planned-sandiganbayan-cases",
       "image": {
@@ -159,7 +159,7 @@
       "summary": "MANILA, Philippines — The Department of Justice (DOJ) has emphasized the need to take further action beyond raising awareness to address cases of violence against women. “Let us turn awareness into…",
       "byline": "ggaviola",
       "section": "Latest News Stories",
-      "published": "2026-12-03T18:01:13.794Z",
+      "published": "2026-12-03T18:31:14.886Z",
       "firstSeen": "2026-12-03T11:31:04.595Z",
       "url": "https://newsinfo.inquirer.net/2351447/beyond-awareness-doj-says-more-action-needed-vs-violence-against-women",
       "image": {
@@ -184,7 +184,7 @@
       "summary": "MANILA, Philippines — Manila Water and the Metropolitan Waterworks and Sewerage System (MWSS) today inaugurated the Kaysakat Water Treatment Plant (WTP), marking a major milestone in the company’s…",
       "byline": "Alexander Magno",
       "section": "Latest News Stories",
-      "published": "2026-12-03T18:01:13.791Z",
+      "published": "2026-12-03T18:31:14.882Z",
       "firstSeen": "2026-12-03T12:01:07.513Z",
       "url": "https://newsinfo.inquirer.net/2351472/marcos-leads-manila-waters-kaysakat-water-treatment-plant-inauguration",
       "image": {
@@ -209,7 +209,7 @@
       "summary": "MANILA, Philippines—The Office of the Ombudsman on Thursday said it will initiate a preliminary investigation against Commission on Human Rights (CHR) Chair Richard Palpal-latoc and three other CHR…",
       "byline": "postie",
       "section": "Latest News Stories",
-      "published": "2026-12-03T18:01:13.785Z",
+      "published": "2026-12-03T18:31:13.355Z",
       "firstSeen": "2026-12-03T13:01:10.629Z",
       "url": "https://newsinfo.inquirer.net/2351476/ombudsman-to-probe-chr-chair-3-others-for-alleged-graft",
       "image": {
@@ -234,7 +234,7 @@
       "summary": "SAN FRANCISCO, Agusan del Sur — Agusan del Sur residents are facing steeper electricity bills this month after the Agusan del Sur Electric Cooperative (Aselco) implemented a P2.06 per kilowatt-hour…",
       "byline": "ggaviola",
       "section": "Latest News Stories",
-      "published": "2026-12-03T18:01:13.782Z",
+      "published": "2026-12-03T18:31:13.190Z",
       "firstSeen": "2026-12-03T12:30:59.632Z",
       "url": "https://newsinfo.inquirer.net/2351456/agusan-del-sur-folk-face-higher-power-rates",
       "image": {
@@ -259,7 +259,7 @@
       "summary": "MANILA, Philippines — Rep. Brian Poe is pushing for the passage of the proposed National Defense Drone Act (House Bill No. 4185), a measure seeking to strengthen the country’s defense capabilities…",
       "byline": "Alexander Magno",
       "section": "Latest News Stories",
-      "published": "2026-12-03T18:01:13.779Z",
+      "published": "2026-12-03T18:31:13.186Z",
       "firstSeen": "2026-12-03T12:30:57.439Z",
       "url": "https://newsinfo.inquirer.net/2351482/poe-pushes-drone-act-to-boost-local-manufacturing-defense-capabilities",
       "image": {
@@ -284,7 +284,7 @@
       "summary": "CALAPAN CITY, Oriental Mindoro — Oriental Mindoro Rep. Arnan C. Panaligan has pushed for the removal of the decades-old borrowing ceiling for defense equipment acquisitions, saying the government…",
       "byline": "ggaviola",
       "section": "Latest News Stories",
-      "published": "2026-12-03T18:01:13.777Z",
+      "published": "2026-12-03T18:31:13.183Z",
       "firstSeen": "2026-12-03T12:30:57.340Z",
       "url": "https://newsinfo.inquirer.net/2351460/removal-of-loan-cap-to-boost-afp-modernization-program-pushed",
       "image": {
@@ -309,7 +309,7 @@
       "summary": "MANILA, Philippines – Lanao del Sur Rep. Zia Alonto Adiong said on Thursday he was confident Congress could promptly resolve differences between the two chambers’ budget bills through a bicameral…",
       "byline": "jvicente",
       "section": "Latest News Stories",
-      "published": "2026-12-03T18:01:13.774Z",
+      "published": "2026-12-03T18:31:13.179Z",
       "firstSeen": "2026-12-03T13:01:01.585Z",
       "url": "https://newsinfo.inquirer.net/2351484/adiong-confident-congress-can-resolve-budget-row-avert-reenactment",
       "image": {
@@ -334,7 +334,7 @@
       "summary": "MANILA, Philippines — A light moment ended the testimony of Dr. Lourdes Lebosada, a defense witness in the impeachment trial of Vice President Sara Duterte on Thursday when she asked for a photo with…",
       "byline": "ggaviola",
       "section": "Latest News Stories",
-      "published": "2026-12-03T18:01:13.772Z",
+      "published": "2026-12-03T18:31:13.173Z",
       "firstSeen": "2026-12-03T13:30:56.476Z",
       "url": "https://newsinfo.inquirer.net/2351513/defense-witness-wraps-up-testimony-with-escudero-photo-request",
       "image": {
@@ -359,7 +359,7 @@
       "summary": "MANILA, Philippines — Bukidnon Rep. Jonathan Keith Flores has assured the public that Vice President Sara Duterte cannot simply just skip the prosecution’s cross-examination for her impeachment trial…",
       "byline": "cbuban",
       "section": "Latest News Stories",
-      "published": "2026-12-03T18:01:11.935Z",
+      "published": "2026-12-03T18:31:13.170Z",
       "firstSeen": "2026-12-03T14:31:13.387Z",
       "url": "https://newsinfo.inquirer.net/2351530/vp-evading-cross-not-an-option-once-her-lawyers-quiz-her",
       "image": {
@@ -384,7 +384,7 @@
       "summary": "MANILA, Philippines—No bettor won the Super Lotto 6/49 or Lotto 6/42 jackpot on Thursday, December 3, according to the Philippine Charity Sweepstakes Office. Super Lotto 6/49 draw result:…",
       "byline": "ggaviola",
       "section": "Latest News Stories",
-      "published": "2026-12-03T18:01:10.141Z",
+      "published": "2026-12-03T18:31:13.166Z",
       "firstSeen": "2026-12-03T14:01:04.480Z",
       "url": "https://newsinfo.inquirer.net/2351531/super-lotto-6-49-lotto-6-42-draw-results-on-thursday-dec-3",
       "image": {
@@ -409,7 +409,7 @@
       "summary": "MANILA, Philippines — The web address of Cale88 Foods Corp., a banana chip exporter formerly owned by Vice President Sara Duterte’s spouse, Atty. Manases Carpio, redirects to the webpage of the…",
       "byline": "cbuban",
       "section": "Latest News Stories",
-      "published": "2026-12-03T18:01:08.372Z",
+      "published": "2026-12-03T18:31:13.162Z",
       "firstSeen": "2026-12-03T15:01:10.535Z",
       "url": "https://newsinfo.inquirer.net/2351544/cale88-website-in-packaging-redirects-to-chinese-embassy",
       "image": {
@@ -434,7 +434,7 @@
       "summary": "MANILA, Philippines — Day 48 of Vice President Sara Duterte&#8217;s impeachment trial on Thursday, Dec. 3, continued the cross-examination of former Cale88 Foods Corp. co-owner Dr. Lourdes Lebosada,…",
       "byline": "Dona Policar",
       "section": "Latest News Stories",
-      "published": "2026-12-03T18:01:06.755Z",
+      "published": "2026-12-03T18:31:13.137Z",
       "firstSeen": "2026-12-03T14:31:12.453Z",
       "url": "https://newsinfo.inquirer.net/2351534/highlights-day-48-of-sara-duterte-impeachment-trial-dec-3-2026",
       "image": {
@@ -459,7 +459,7 @@
       "summary": "MANILA, Philippines — Nobel Prize laureate and Rappler chief executive officer Maria Ressa told the International Criminal Court (ICC) chamber on Thursday that the “kill” remarks of former president…",
       "byline": "ggaviola",
       "section": "Latest Global Nation Stories",
-      "published": "2026-12-03T18:01:04.757Z",
+      "published": "2026-12-03T18:31:11.334Z",
       "firstSeen": "2026-12-03T12:01:07.513Z",
       "url": "https://globalnation.inquirer.net/351235/rodrigo-dutertes-kill-remarks-not-rhetoric-ressa",
       "image": {
@@ -484,7 +484,7 @@
       "summary": "MANILA, Philippines — Department of Social Welfare and Development (DSWD) Secretary Rex Gatchalian has urged child-caring agencies to comply with the requirements and secure their accreditation by…",
       "byline": "cbuban",
       "section": "Latest News Stories",
-      "published": "2026-12-03T18:01:03.189Z",
+      "published": "2026-12-03T18:31:09.703Z",
       "firstSeen": "2026-12-03T15:01:09.663Z",
       "url": "https://newsinfo.inquirer.net/2351525/dswd-urges-child-caring-agencies-to-secure-nacc-certification-by-2027",
       "image": {
@@ -509,7 +509,7 @@
       "summary": "MANILA, Philippines — Supporters of former President Rodrigo Duterte in the public viewing gallery of the International Criminal Court (ICC) chamber “jeered” at Maria Ressa as she choked up during…",
       "byline": "jvicente",
       "section": "Latest Global Nation Stories",
-      "published": "2026-12-03T18:01:02.891Z",
+      "published": "2026-12-03T18:31:07.735Z",
       "firstSeen": "2026-12-03T12:30:57.340Z",
       "url": "https://globalnation.inquirer.net/351238/duterte-supporters-jeer-as-ressa-chokes-up-during-testimony-at-icc",
       "image": {
@@ -534,7 +534,7 @@
       "summary": "MANILA, Philippines — The Department of Budget and Management (DBM) said Thursday the agency would act on the Department of Agriculture’s (DA) proposal for about P14 billion in additional El Niño…",
       "byline": "cbuban",
       "section": "Latest News Stories",
-      "published": "2026-12-03T18:01:02.582Z",
+      "published": "2026-12-03T18:31:06.378Z",
       "firstSeen": "2026-12-03T15:31:31.134Z",
       "url": "https://newsinfo.inquirer.net/2351566/dbm-ready-to-act-on-das-proposed-p14-b-el-nino-funding",
       "image": {
@@ -559,7 +559,7 @@
       "summary": "BACOLOD CITY, NEGROS OCCIDENTAL, Philippines — The Department of Labor and Employment (Dole) is calling on employers across the Negros Island Region (NIR) to comply with the new P40 to P45 daily…",
       "byline": "cbuban",
       "section": "Latest News Stories",
-      "published": "2026-12-03T18:01:01.225Z",
+      "published": "2026-12-03T18:31:05.925Z",
       "firstSeen": "2026-12-03T17:30:55.591Z",
       "url": "https://newsinfo.inquirer.net/2351567/dole-reminds-employers-in-negros-to-comply-with-new-wage-hike",
       "image": {
@@ -584,7 +584,7 @@
       "summary": "KYIV, Ukraine (AP) — A third straight day of daytime Russian aerial attacks on Ukraine killed four people in a direct hit on a Kyiv shopping mall on Thursday, authorities said, after strikes the…",
       "byline": "ggaviola",
       "section": "Latest Global Nation Stories",
-      "published": "2026-12-03T18:01:01.225Z",
+      "published": "2026-12-03T18:31:05.925Z",
       "firstSeen": "2026-12-03T13:30:56.476Z",
       "url": "https://globalnation.inquirer.net/351243/4-killed-as-kyiv-mall-takes-a-direct-russian-hit",
       "image": {
@@ -609,7 +609,7 @@
       "summary": "BACOLOD CITY, NEGROS OCCIDENTAL, Philippines — A total of 1,171 job applicants participated in the “Tara, Trabaho G! Mega Job Fair” at SM City Bacolod here on Wednesday, Dec. 2. Of the total, 775…",
       "byline": "cbuban",
       "section": "Latest News Stories",
-      "published": "2026-12-03T18:01:01.134Z",
+      "published": "2026-12-03T18:31:05.882Z",
       "firstSeen": "2026-12-03T17:30:55.561Z",
       "url": "https://newsinfo.inquirer.net/2351564/bacolod-city-job-fair-draws-1171-applicants",
       "image": {
@@ -625,7 +625,7 @@
       "truncated": true,
       "fx": 6,
       "source_of_text": "summary",
-      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
+      "why": "doorway HTTP 403; direct HTTP 403"
     },
     {
       "id": "inqg-tdvbuu",
@@ -634,7 +634,7 @@
       "summary": "MANILA, Philippines — The trial of former President Rodrigo Duterte at the International Criminal Court (ICC) Trial Chamber III will end on Dec. 14 (Monday) at the latest before the break, according…",
       "byline": "cbuban",
       "section": "Latest Global Nation Stories",
-      "published": "2026-12-03T18:01:01.134Z",
+      "published": "2026-12-03T18:31:05.882Z",
       "firstSeen": "2026-12-03T17:01:19.205Z",
       "url": "https://globalnation.inquirer.net/351249/icc-duterte-trial-to-end-on-dec-14-at-latest-before-break",
       "image": {
@@ -651,6 +651,727 @@
       "fx": 6,
       "source_of_text": "summary",
       "why": "doorway HTTP 403; direct HTTP 403"
+    },
+    {
+      "id": "inq-1z0n5zj",
+      "source": "inq",
+      "title": "IMF also cuts PH growth estimates as economy loses steam",
+      "summary": "MANILA, Philippines — The International Monetary Fund (IMF) has cut its growth forecast for the Philippines, joining other multilateral institutions in downgrading their outlook as weak consumer…",
+      "byline": "",
+      "section": "",
+      "published": "2026-12-03T18:28:00.000Z",
+      "firstSeen": "2026-12-03T18:31:05.882Z",
+      "url": "https://business.inquirer.net/623948/imf-also-cuts-ph-growth-estimates-as-economy-loses-steam",
+      "image": {
+        "src": "https://business.inquirer.net/files/2024/10/AFP__20240412__34PC2WQ__v1__HighRes__UsImfWbEconomyMeetings-620x413.jpg",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "MANILA, Philippines — The International Monetary Fund (IMF) has cut its growth forecast for the Philippines, joining other multilateral institutions in downgrading their outlook as weak consumer spending and sluggish government expenditure weigh on the economy. In a statement, the Washington-based institution said the country’s gross domestic product (GDP)—the broadest measure of economic output—could grow by [&hellip;]... Keep on reading: IMF also cuts PH growth estimates as economy loses steam"
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
+    },
+    {
+      "id": "inq-xbgz9g",
+      "source": "inq",
+      "title": "PH credit downgrade risk looms",
+      "summary": "MANILA, Philippines — The Philippines’ credit rating is at greater risk of a downgrade if the economy’s downward trajectory persists, an analyst warned, as the Department of Finance (DOF) conceded…",
+      "byline": "",
+      "section": "",
+      "published": "2026-12-03T18:26:00.000Z",
+      "firstSeen": "2026-12-03T18:31:05.925Z",
+      "url": "https://business.inquirer.net/623945/ph-credit-downgrade-risk-looms",
+      "image": {
+        "src": "https://business.inquirer.net/files/2024/09/DOF-1-620x349.png",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "MANILA, Philippines — The Philippines’ credit rating is at greater risk of a downgrade if the economy’s downward trajectory persists, an analyst warned, as the Department of Finance (DOF) conceded that growth in 2026 is unlikely to reach even the lower end of the Marcos administration’s target. “If the government doesn’t do anything about what we [&hellip;]... Keep on reading: PH credit downgrade risk looms"
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
+    },
+    {
+      "id": "inq-1fk1rfz",
+      "source": "inq",
+      "title": "Plushie maker Tanika investing $70 million in new factory",
+      "summary": "MANILA, Philippines — Plush toy manufacturer Tanika Philippines Corp. is investing $70 million (approximately P4.47 billion) to build a new manufacturing plant in the Clark Freeport Zone in Pampanga…",
+      "byline": "",
+      "section": "",
+      "published": "2026-12-03T18:24:00.000Z",
+      "firstSeen": "2026-12-03T18:31:05.947Z",
+      "url": "https://business.inquirer.net/623980/plushie-maker-tanika-investing-70-million-in-new-factory",
+      "image": {
+        "src": "https://business.inquirer.net/files/2026/08/Frederick-Go-17aug2026_8-620x349.jpg",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "MANILA, Philippines — Plush toy manufacturer Tanika Philippines Corp. is investing $70 million (approximately P4.47 billion) to build a new manufacturing plant in the Clark Freeport Zone in Pampanga province, according to the Department of Finance. Finance Secretary Frederick Go said Tanika Philippines, a subsidiary of Japan’s Tanika Group, will construct the facility on a 10-hectare site [&hellip;]... Keep on reading: Plushie maker Tanika investing $70 million in new factory"
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
+    },
+    {
+      "id": "inq-1g4gef4",
+      "source": "inq",
+      "title": "Bargain hunting drives ‘hot money’ return to PH",
+      "summary": "MANILA, Philippines — Flighty foreign funds returned to the Philippines in October, as net selling of government securities eased while bargain hunters helped lift local equities. Inflow of foreign…",
+      "byline": "",
+      "section": "",
+      "published": "2026-12-03T18:22:00.000Z",
+      "firstSeen": "2026-12-03T18:31:09.537Z",
+      "url": "https://business.inquirer.net/623981/bargain-hunting-drives-hot-money-return-to-ph",
+      "image": {
+        "src": "https://business.inquirer.net/files/2025/03/bsp-03082025-620x413.jpeg",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "MANILA, Philippines — Flighty foreign funds returned to the Philippines in October, as net selling of government securities eased while bargain hunters helped lift local equities. Inflow of foreign portfolio investments (FPI) has beaten outflows by $130 million during the month, data from the Bangko Sentral ng Pilipinas (BSP) showed. READ: ‘Hot money’ outflows worsen as [&hellip;]... Keep on reading: Bargain hunting drives ‘hot money’ return to PH"
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
+    },
+    {
+      "id": "inq-1g96ryj",
+      "source": "inq",
+      "title": "REDC unit bags P1.9-B loan for hydropower plants",
+      "summary": "MANILA, Philippines — A subsidiary of Repower Energy Development Corp. (REDC) has secured a P1.9-billion loan from Philippine Veterans Bank to finance three run-of-river hydropower projects in…",
+      "byline": "",
+      "section": "",
+      "published": "2026-12-03T18:20:00.000Z",
+      "firstSeen": "2026-12-03T18:31:13.137Z",
+      "url": "https://business.inquirer.net/623978/redc-unit-bags-p1-9-b-loan-for-hydropower-plants",
+      "image": {
+        "src": "https://business.inquirer.net/files/2023/06/Repower-Energy-Development-Corp-hydropower-filephoto-060823-300x169.jpg",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "MANILA, Philippines — A subsidiary of Repower Energy Development Corp. (REDC) has secured a P1.9-billion loan from Philippine Veterans Bank to finance three run-of-river hydropower projects in Benguet. On Thursday, the Tiu family-led REDC said wholly owned Baguio Asin Hydropower Corp. had signed an omnibus loan and security agreement with the bank. READ: REDC acquires P6.3-B [&hellip;]... Keep on reading: REDC unit bags P1.9-B loan for hydropower plants"
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
+    },
+    {
+      "id": "inq-1dlkbbu",
+      "source": "inq",
+      "title": "MAP urges PhilHealth on timely payouts",
+      "summary": "MANILA, Philippines — The Management Association of the Philippines (MAP) has called on state-run insurer Philippine Health Insurance Corp. (PhilHealth) to ensure the timely disbursement of benefit…",
+      "byline": "",
+      "section": "",
+      "published": "2026-12-03T18:18:00.000Z",
+      "firstSeen": "2026-12-03T18:31:13.162Z",
+      "url": "https://business.inquirer.net/623979/map-urges-philhealth-on-timely-payouts",
+      "image": {
+        "src": "https://business.inquirer.net/files/2025/04/management-association-of-the-philippines-75-years-e1784807984919-620x372.png",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "MANILA, Philippines — The Management Association of the Philippines (MAP) has called on state-run insurer Philippine Health Insurance Corp. (PhilHealth) to ensure the timely disbursement of benefit claims to hospitals and healthcare providers following the announcement of a new incentive scheme. PhilHealth announced that under its Tapat program, eligible members and their dependents will receive [&hellip;]... Keep on reading: MAP urges PhilHealth on timely payouts"
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
+    },
+    {
+      "id": "inq-otycli",
+      "source": "inq",
+      "title": "Ayala readies P7-B fundraise after Mitsubishi deal",
+      "summary": "MANILA, Philippines — Ayala Corp. is preparing a floating-rate private placement of up to P7 billion as the Philippine conglomerate advances a P44.5-billion investment deal with Japan’s Mitsubishi…",
+      "byline": "",
+      "section": "",
+      "published": "2026-12-03T18:16:00.000Z",
+      "firstSeen": "2026-12-03T18:31:13.166Z",
+      "url": "https://business.inquirer.net/623947/ayala-readies-p7-b-fundraise-after-mitsubishi-deal",
+      "image": {
+        "src": "https://business.inquirer.net/files/2025/03/Ayala-Corp.-logo-file-620x349.png",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "MANILA, Philippines — Ayala Corp. is preparing a floating-rate private placement of up to P7 billion as the Philippine conglomerate advances a P44.5-billion investment deal with Japan’s Mitsubishi Corp. In a regulatory disclosure Thursday, Ayala said its board ratified the debt issuance under terms endorsed by its executive committee. READ:Mitsubishi to raise Ayala stake through [&hellip;]... Keep on reading: Ayala readies P7-B fundraise after Mitsubishi deal"
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
+    },
+    {
+      "id": "grd-1yv94ba",
+      "source": "grd",
+      "title": "Only Fools and Horses actor David Jason denies sexual misconduct claims",
+      "summary": "<p>Jason, 86, says he is ‘not a sexual predator’ and that online ‘gossip’ has left his career ‘in tatters’</p><p>The Only Fools and Horses actor David Jason has responded to online claims against…",
+      "byline": "Caroline Davies",
+      "section": "David Jason",
+      "published": "2026-12-03T18:15:08.000Z",
+      "firstSeen": "2026-12-03T18:31:13.170Z",
+      "url": "https://www.theguardian.com/tv-and-radio/2026/dec/03/only-fools-and-horses-actor-david-jason-denies-claims",
+      "image": {
+        "src": "https://i.guim.co.uk/img/media/6170696e59eefd8f460aa7d87ab1aad5cf1e3d43/0_76_2487_1987/master/2487.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=c3c666d971884809966f7ce2180856a3",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "<p>Jason, 86, says he is ‘not a sexual predator’ and that online ‘gossip’ has left his career ‘in tatters’</p><p>The Only Fools and Horses actor David Jason has responded to online claims against him, saying: “I am not a sexual predator and I’ve never been a danger to women. But I have been put on trial by internet.”</p><p>The 86-year-old said he was powerless to stop gossipmongers who had dogged him for over 35 years, and was speaking out publicly for the first time to clear his name.</p> <a href=\"https://www.theguardian.com/tv-and-radio/2026/dec/03/only-fools-and-horses-actor-david-jason-denies-claims\">Continue reading...</a>"
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "direct circuit open after repeated HTTP 403"
+    },
+    {
+      "id": "inq-am832i",
+      "source": "inq",
+      "title": "PetroEnergy unit gets ERC nod for Capiz battery grid link",
+      "summary": "MANILA, Philippines — EcoSolar Energy Corp. of the Yuchengco group has secured regulatory approval from the Energy Regulatory Commission (ERC) to build and own dedicated point-to-point transmission…",
+      "byline": "",
+      "section": "",
+      "published": "2026-12-03T18:14:00.000Z",
+      "firstSeen": "2026-12-03T18:31:13.170Z",
+      "url": "https://business.inquirer.net/623946/petroenergy-unit-gets-erc-nod-for-capiz-battery-grid-link",
+      "image": {
+        "src": "https://business.inquirer.net/files/2025/04/PetroEnergy-Resources-Corp-PERC-22April2025-620x349.png",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "MANILA, Philippines — EcoSolar Energy Corp. of the Yuchengco group has secured regulatory approval from the Energy Regulatory Commission (ERC) to build and own dedicated point-to-point transmission facilities for its battery energy storage project in Capiz. In a disclosure Thursday, parent firm PetroEnergy Resources Corp. said the ERC approved the transmission assets connecting the Panitan Energy [&hellip;]... Keep on reading: PetroEnergy unit gets ERC nod for Capiz battery grid link"
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
+    },
+    {
+      "id": "inq-1icpqfv",
+      "source": "inq",
+      "title": "Why having more stores doesn’t always boost business",
+      "summary": "MANILA, Philippines — Growing a business is exciting. But growing a business profitably is an entirely different challenge. In retail, rising revenue, increasing market share and opening more stores…",
+      "byline": "",
+      "section": "",
+      "published": "2026-12-03T18:12:00.000Z",
+      "firstSeen": "2026-12-03T18:31:13.173Z",
+      "url": "https://business.inquirer.net/623950/why-having-more-stores-doesnt-always-boost-business",
+      "image": {
+        "src": "https://business.inquirer.net/files/2026/12/Aselco-presscon-620x267.jpeg",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "MANILA, Philippines — Growing a business is exciting. But growing a business profitably is an entirely different challenge. In retail, rising revenue, increasing market share and opening more stores are often interpreted as signs of success. Yet none of these, by themselves, guarantees a sustainable business. A retailer can attract millions of shoppers without earning [&hellip;]... Keep on reading: Why having more stores doesn’t always boost business"
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
+    },
+    {
+      "id": "grd-f8vahj",
+      "source": "grd",
+      "title": "Browns restaurateur and sister cleared of attempting to murder their mother",
+      "summary": "<p>Jeremy Mogford and Sarah Pickering acquitted after being accused of trying to ‘speed up’ mother’s death with dose of morphine</p><p>The founder of the Browns Brasserie chain and his sister have…",
+      "byline": "Kevin Rawlinson and agency",
+      "section": "Oxford",
+      "published": "2026-12-03T18:10:09.000Z",
+      "firstSeen": "2026-12-03T18:31:13.173Z",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/03/browns-restaurateur-jeremy-mogford-and-sister-cleared-of-attempting-to-murder-their-mother",
+      "image": {
+        "src": "https://i.guim.co.uk/img/media/cbd8e24b442c365b1e4aa1960596e224036c40d7/309_71_4026_3222/master/4026.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=82480d3e8f20dfbcaaf9a720d42f75e8",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "<p>Jeremy Mogford and Sarah Pickering acquitted after being accused of trying to ‘speed up’ mother’s death with dose of morphine</p><p>The founder of the Browns Brasserie chain and his sister have paid tribute to the “best mother anyone could ever wish for” after they were acquitted of attempting to murder her.</p><p>Restaurateur Jeremy Mogford, 79, and Sarah Pickering, 72, were on trial accused of trying to kill Pamela Mogford at her home in Bledlow Ridge, Buckinghamshire, on 15 February 2022.</p> <a href=\"https://www.theguardian.com/uk-news/2026/dec/03/browns-restaurateur-jeremy-mogford-and-sister-cleared-of-attempting-to-murder-their-mother\">Continue reading...</a>"
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "direct circuit open after repeated HTTP 403"
+    },
+    {
+      "id": "inq-57zzmp",
+      "source": "inq",
+      "title": "Tech firm sees opening for Filipino talent in AI race",
+      "summary": "MANILA, Philippines — The race to dominate the artificial intelligence (AI) industry is well under way. But while not every country can build the chips and infrastructure behind the technology, each…",
+      "byline": "",
+      "section": "",
+      "published": "2026-12-03T18:10:00.000Z",
+      "firstSeen": "2026-12-03T18:31:13.179Z",
+      "url": "https://business.inquirer.net/623954/tech-firm-sees-opening-for-filipino-talent-in-ai-race",
+      "image": {
+        "src": "https://business.inquirer.net/files/2026/12/Marketing-Pulse1335350-620x346.jpg",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "MANILA, Philippines — The race to dominate the artificial intelligence (AI) industry is well under way. But while not every country can build the chips and infrastructure behind the technology, each can compete for a role in putting it to work. Makati-based technology firm Amihan Global Strategies is betting that Filipino forward-deployed engineers (FDE) can stand [&hellip;]... Keep on reading: Tech firm sees opening for Filipino talent in AI race"
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
+    },
+    {
+      "id": "inq-1lxxn5l",
+      "source": "inq",
+      "title": "PH mulls 85,000-MT sugar import to secure buffer stock",
+      "summary": "MANILA, Philippines — The Philippines may import 85,000 metric tons (MT) of premium refined sugar this crop year to maintain a two-month buffer stock, the Sugar Regulatory Administration (SRA) said.…",
+      "byline": "",
+      "section": "",
+      "published": "2026-12-03T18:08:00.000Z",
+      "firstSeen": "2026-12-03T18:31:13.183Z",
+      "url": "https://business.inquirer.net/623924/ph-mulls-85000-mt-sugar-import-to-secure-buffer-stock",
+      "image": {
+        "src": "https://business.inquirer.net/files/2025/01/Sugar-Regulatory-Administration-09-05-2022-620x349.png",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "MANILA, Philippines — The Philippines may import 85,000 metric tons (MT) of premium refined sugar this crop year to maintain a two-month buffer stock, the Sugar Regulatory Administration (SRA) said. On Thursday, SRA Administrator Pablo Luis Azcona said the planned importation, subject to further consultations, is equivalent to one month&#8217;s worth of consumption. READ: UA&P: Sugar [&hellip;]... Keep on reading: PH mulls 85,000-MT sugar import to secure buffer stock"
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
+    },
+    {
+      "id": "cbc-1xrhwty",
+      "source": "cbc",
+      "title": "Poilievre talks carbon taxes, avoids criticizing Carney at conservative forum in D.C.",
+      "summary": "Conservative Leader Pierre Poilievre kept his commitment not to directly criticize Prime Minister Mark Carney on American soil during a fireside chat in Washington on Thursday.",
+      "byline": "Kelly Geraldine Malone",
+      "section": "News/Politics",
+      "published": "2026-12-03T18:06:59.000Z",
+      "firstSeen": "2026-12-03T18:31:13.131Z",
+      "url": "https://www.cbc.ca/news/politics/poilievre-washington-dc-trip-9.7446663?cmp=rss",
+      "image": {
+        "src": "https://i.cbc.ca/ais/3db23a49-054c-4ea8-a195-d4888d7221c9,1796319613832/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C319%2C5927%2C3333%29%3BResize%3D620",
+        "caption": "Conservative Leader Pierre Poilievre, seen here in Ottawa last week, is in Washington, D.C., where he is promoting tariff-free trade with the U.S. and increased energy production. (Justin Tang/The Canadian Press)"
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Politics·New"
+        },
+        {
+          "type": "p",
+          "text": "Conservative Leader Pierre Poilievre kept his commitment not to directly criticize Prime Minister Mark Carney on American soil during a fireside chat in Washington on Thursday."
+        },
+        {
+          "type": "h",
+          "text": "Conservative leader making first visit to U.S. capital since Trump instituted tariffs"
+        },
+        {
+          "type": "p",
+          "text": "· CBC News"
+        },
+        {
+          "type": "p",
+          "text": "· Posted: Dec 03, 2026 1:06 PM EST | Last Updated: 2 minutes ago"
+        },
+        {
+          "type": "p",
+          "text": "\"I've made a practice of not criticizing my prime minister on foreign soil but as [Winston] Churchill said, I make up for lost times when I get back home,\" Poilievre said at the International Democracy Union forum."
+        },
+        {
+          "type": "p",
+          "text": "It marks Poilievre's first trip to the United States capital since the bilateral relationship was upended by U.S. President Donald Trump's tariffs and threats of annexation."
+        },
+        {
+          "type": "p",
+          "text": "During a wide-ranging chat with former Australian Prime Minister Tony Abbott at the forum for centre-right political parties, Poilievre said Canada needs to get rid of \"all carbon taxes\" and pushed for further energy production."
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "Poilievre heading to Washington next week in push for tariff-free trade with U.S."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Abbott also asked Poilievre about Canada's environmental policies and electric vehicles. The Conservative leader said a \"patriotic economic agenda\" would \"allow our automakers to produce the vehicles people actually want to drive.\""
+        },
+        {
+          "type": "p",
+          "text": "\"To this day in Canada that's still internal combustion engines,\" he said. \"We do not compete globally in electric vehicle-making. And it is not in our interest to try and do so.\""
+        },
+        {
+          "type": "p",
+          "text": "He added that Chinese electric vehicles should not be allowed in Canada or any Western country."
+        },
+        {
+          "type": "p",
+          "text": "Carney's recent deals with China, including an agreement to allow a limited amount of Chinese EVs in under a reduced tariff rate, have been criticized by members of the Trump administration."
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "Carney says Canada could turn to Chinese automakers if Trump trade talks fail"
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Poilievre said Canada's goal should be to have free trade with free nations, but added it should have \"walls that we put up against risks to our country.\" He called for a return to the 1965 Canada-United States Automotive Products Agreement, known as the Auto Pact."
+        },
+        {
+          "type": "p",
+          "text": "Trump has been targeting the Canadian automobile industry with 25 per cent tariffs, which he has threatened to double in January. The president is also slamming other industries with import duties, including steel, aluminum and cabinetry."
+        },
+        {
+          "type": "p",
+          "text": "The Trump administration hit an array of Canadian goods with 50 per cent tariffs after trade negotiations fell apart in August. A few weeks later, the president banned the import of others."
+        },
+        {
+          "type": "p",
+          "text": "The president has also announced a 10 per cent duty the administration says is linked to forced labour in supply chains. That tariff doesn't apply to goods compliant under the Canada-U.S.-Mexico Agreement on trade, known as CUSMA."
+        },
+        {
+          "type": "p",
+          "text": "Poilievre said his mission has been to make the case to Americans that it's in their best interest to have tariff-free access to Canadian goods."
+        },
+        {
+          "type": "p",
+          "text": "The Conservative leader on Wednesday indicated he would not meet with members of the Trump administration, saying he would let the executive branches of both countries work together on the issue of tariffs."
+        },
+        {
+          "type": "p",
+          "text": "Ambassador 'quite optimistic' about interim Canada-U.S. trade deal"
+        },
+        {
+          "type": "p",
+          "text": "Canada's top negotiator, Janice Charette, is also in Washington as Ottawa looks for an interim agreement to reduce tariffs and tone down the trade war."
+        },
+        {
+          "type": "p",
+          "text": "Later Thursday, Poilievre is set to give a keynote address to the Canadian American Business Council and meet with lawmakers on Capitol Hill."
+        },
+        {
+          "type": "p",
+          "text": "Poilievre has said he will be joined by Conservative MPs Shuv Majumdar, Stephanie Kusie and Randy Hoback — but did not mention Jamil Jivani, a longtime friend of U.S. Vice-President JD Vance who made his own visits to D.C. earlier this year."
+        },
+        {
+          "type": "p",
+          "text": "When asked why it had taken so long to travel to Washington, Poilievre on Wednesday responded he has connected with American businesses and workers through multiple trips to other areas of the United States, including Houston, Detroit and New York."
+        },
+        {
+          "type": "h",
+          "text": "ABOUT THE AUTHOR"
+        },
+        {
+          "type": "p",
+          "text": "Kelly Geraldine Malone is a reporter for The Canadian Press."
+        },
+        {
+          "type": "p",
+          "text": "With files from CBC News"
+        }
+      ],
+      "truncated": false,
+      "fx": 6,
+      "source_of_text": "page"
+    },
+    {
+      "id": "grd-80m0d0",
+      "source": "grd",
+      "title": "Jewel thieves ‘likely’ released CS gas into crowd at Don Toliver Manchester gig",
+      "summary": "<p>Fans experienced burning eyes and chest tightness at US rapper’s concert prompting police to evacuate 12,000-strong crowd</p><p>Jewellery thieves who targeted Don Toliver fans at a concert in…",
+      "byline": "Josh Halliday North of England editor",
+      "section": "Manchester",
+      "published": "2026-12-03T18:05:56.000Z",
+      "firstSeen": "2026-12-03T18:31:13.179Z",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/03/jewel-thieves-likely-released-cs-gas-don-toliver-manchester-gig",
+      "image": {
+        "src": "https://i.guim.co.uk/img/media/f0416c3905c465eb2e95678c3d45cfdee132f2ef/0_0_4815_3852/master/4815.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=041778bfa9fe9cad1668bf46e4d13c73",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "<p>Fans experienced burning eyes and chest tightness at US rapper’s concert prompting police to evacuate 12,000-strong crowd</p><p>Jewellery thieves who targeted Don Toliver fans at a concert in Manchester are believed by police to have released CS gas into the crowd to help them flee.</p><p>Dozens of fans became suddenly unwell during <a href=\"https://www.theguardian.com/uk-news/2026/nov/27/police-believe-criminals-carried-out-robberies-during-don-toliver-manchester-gig-unknown-substance\">the US rapper’s gig at Co-op Live</a> last month, prompting emergency services to evacuate the 12,000-strong crowd as police declared a major incident.</p> <a href=\"https://www.theguardian.com/uk-news/2026/dec/03/jewel-thieves-likely-released-cs-gas-don-toliver-manchester-gig\">Continue reading...</a>"
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "direct circuit open after repeated HTTP 403"
+    },
+    {
+      "id": "cbc-1szffdq",
+      "source": "cbc",
+      "title": "Alberta government issues letter opposing Quebecor's potential takeover of Telus",
+      "summary": "The province is taking a stand against Quebecor Inc.'s proposed takeover of Telus Corp., urging the federal government to consider the effect that such a merger could have on Alberta's economy, local…",
+      "byline": "Sammy Hudes",
+      "section": "News/Canada/Edmonton",
+      "published": "2026-12-03T18:03:57.000Z",
+      "firstSeen": "2026-12-03T18:31:08.001Z",
+      "url": "https://www.cbc.ca/news/canada/edmonton/quebecor-telus-merger-alberta-govnernment-9.7446655?cmp=rss",
+      "image": {
+        "src": "https://i.cbc.ca/ais/55dc9c98-569d-4678-af1e-76e8e36ce2f2,1796318687789/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C246%2C3872%2C2178%29%3BResize%3D620",
+        "caption": "The Alberta government is urging the federal government to consider how Quebecor's proposed takeover of Telus could damage the province's economy. (Christopher Katsarov/The Canadian Press)"
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Edmonton·New"
+        },
+        {
+          "type": "p",
+          "text": "The province is taking a stand against Quebecor Inc.'s proposed takeover of Telus Corp., urging the federal government to consider the effect that such a merger could have on Alberta's economy, local jobs and competition in the telecom sector."
+        },
+        {
+          "type": "h",
+          "text": "$31-billion bid would mark the largest transaction in Canada's telecom sector since Rogers-Shaw deal in 2023"
+        },
+        {
+          "type": "p",
+          "text": "· The Canadian Press"
+        },
+        {
+          "type": "p",
+          "text": "· Posted: Dec 03, 2026 1:03 PM EST | Last Updated: 27 minutes ago"
+        },
+        {
+          "type": "p",
+          "text": "The Alberta government is taking a stand against Quebecor Inc.'s proposed takeover of Telus Corp., urging the federal government to consider the effect such a merger could have on the province's economy, local jobs and competition in the telecom sector."
+        },
+        {
+          "type": "p",
+          "text": "In a letter addressed to federal Industry Minister Melanie Joly on Wednesday, Alberta Jobs Minister Joseph Schow and Technology and Innovation Minister Nate Glubish said a potential deal between the two telecommunications companies \"risks eliminating an independent competitor, while exposing Albertans to higher prices, reduced investment and further losses of well-paid employment.\""
+        },
+        {
+          "type": "p",
+          "text": "Sharing the letter to social media, Schow added that it \"would be deeply unfortunate to see a Quebec-based company absorb a major western Canadian success story.\""
+        },
+        {
+          "type": "p",
+          "text": "Last month, Quebecor revealed it has proposed a $31-billion takeover of Vancouver-based Telus."
+        },
+        {
+          "type": "p",
+          "text": "Quebecor's $31B bid to buy Telus: What it means for your phone bill"
+        },
+        {
+          "type": "p",
+          "text": "While the offer is still under review, it would mark the largest transaction in Canada's telecom sector since Rogers Communications Inc. purchased Calgary-based Shaw Communications in 2023 — a deal that sparked questions for Alberta jobs during the regulatory process that ensued, and led to commitments from Rogers to maintain a significant presence in the province."
+        },
+        {
+          "type": "p",
+          "text": "\"To date, Quebecor has offered no binding public commitments that adequately protect Alberta consumers, workers, communities or critical telecommunications infrastructure as a result of the potential acquisition,\" the pair of Alberta ministers said in their letter."
+        },
+        {
+          "type": "p",
+          "text": "Telus has expressed \"serious concerns\" with Quebecor's bid, including whether it could survive regulatory scrutiny, and has said that the offer is below value."
+        },
+        {
+          "type": "p",
+          "text": "Telus' board has formed a special committee of independent directors to review and evaluate the Quebecor proposal and explore other strategic alternatives."
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "The threat of Starlink looms over Quebecor's Telus bid. But are Canadian telecoms actually vulnerable?"
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Any potential transaction would likely lead to independent reviews by the Competition Bureau, the CRTC and Innovation, Science and Economic Development Canada. While the federal government has said it won't predetermine the outcome of those reviews, it has highlighted the importance of both preserving affordable telecom prices for consumers and promoting Canadian sovereignty."
+        },
+        {
+          "type": "p",
+          "text": "Asked about the proposal, Prime Minister Mark Carney has previously said that under certain circumstances and depending on the market structure, an oligopoly situation can lead to more competition with fewer players."
+        },
+        {
+          "type": "p",
+          "text": "The Alberta ministers, however, said they fear allowing Quebecor to acquire Telus would risk \"reversing\" progress made toward Ottawa's longstanding goal of sustaining a fourth national wireless competitor to bolster consumer choice. They noted that objective was central to federal approval of the 2023 Rogers-Shaw merger."
+        },
+        {
+          "type": "p",
+          "text": "That $26-billion takeover was conditional upon Shaw selling off Freedom Mobile. Quebecor's Videotron subsidiary bought the carrier for $2.85 billion and was required by the federal government to offer plans at least 20 per cent lower than those of its competitors, plus spend $150 million over two years to upgrade Freedom Mobile's network."
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "Quebecor CEO defends Telus bid, cites falling wireless prices and Canada's sovereignty"
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Data from Statistics Canada shows Canadian telecom prices have been in decline in the years since."
+        },
+        {
+          "type": "p",
+          "text": "\"Freedom Mobile is today an independent challenger to Canada's three largest carriers. Were it brought under common control with Telus, Quebecor would have little incentive to use Freedom Mobile to win customers from major carriers with lower prices, better service or more innovative offerings,\" said Schow and Glubish."
+        },
+        {
+          "type": "p",
+          "text": "\"Claims that the transaction would create a stronger national competitor must therefore be approached with caution. Scale is not a substitute for competition.\""
+        },
+        {
+          "type": "p",
+          "text": "The ministers said they are also concerned that potential efficiencies touted by Quebecor may come at the expense of jobs and network investment in Alberta."
+        },
+        {
+          "type": "p",
+          "text": "They requested that before the federal government makes any decisions on the proposed transaction, it provides Alberta an opportunity to submit evidence and recommendations. The Alberta government said a review must consider the proposal's specific effects on the province's consumers, workers, and connectivity for rural and Indigenous communities."
+        },
+        {
+          "type": "p",
+          "text": "The letter also urged Ottawa to preserve Freedom Mobile as a \"genuinely independent competitive force.\""
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "Quebecor makes $31B offer to acquire Telus"
+          ]
+        },
+        {
+          "type": "p",
+          "text": "\"If the proposed transaction results in reduced capital spending, postponed fibre deployment or slower improvements to rural and remote connectivity, the harm will extend well beyond telecommunications customers. It will affect agricultural producers, Indigenous communities, resource development, health care, education, emergency response and Alberta's ability to attract investment in data-intensive industries,\" it said."
+        },
+        {
+          "type": "p",
+          "text": "Last week, survey results published by the Angus Reid Institute showed most Canadians, especially Telus customers, don't want to see the carrier be absorbed by a competitor, amid worries that scenario would lead to higher phone and internet bills."
+        }
+      ],
+      "truncated": false,
+      "fx": 6,
+      "source_of_text": "page"
+    },
+    {
+      "id": "grd-1bipy4o",
+      "source": "grd",
+      "title": "Three men charged over alleged breach of MoD-owned steelworks",
+      "summary": "<p>British nationals accused of attempting to enter Forgemasters site in Sheffield, which produces artillery barrels for Ukraine</p><p>Three men have been charged under the National Security Act with…",
+      "byline": "Kevin Rawlinson",
+      "section": "UK news",
+      "published": "2026-12-03T18:00:36.000Z",
+      "firstSeen": "2026-12-03T18:31:13.183Z",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/03/three-men-charged-mod-steelworks",
+      "image": {
+        "src": "https://i.guim.co.uk/img/media/e1bae152879f57ed26a8d1ce1c0d34580de87af4/228_0_5350_4280/master/5350.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=d56199620620e95800cf9559d9e224de",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "<p>British nationals accused of attempting to enter Forgemasters site in Sheffield, which produces artillery barrels for Ukraine</p><p>Three men have been charged under the National Security Act with trying to gain entry to a Ministry of Defence-owned steelworks that forges artillery barrels for Ukraine.</p><p>Counter Terrorism Policing (CTP) said Callum Cromwell, Joshua Barter and Joshua Cornock, all British nationals, are accused of attempting to enter Forgemasters in Sheffield on 6 June.</p> <a href=\"https://www.theguardian.com/uk-news/2026/dec/03/three-men-charged-mod-steelworks\">Continue reading...</a>"
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "direct circuit open after repeated HTTP 403"
+    },
+    {
+      "id": "cbc-1x4ac49",
+      "source": "cbc",
+      "title": "Globe and Mail says some customer data was taken in a recent breach",
+      "summary": "Personal contact information including phone numbers, email addresses and postal codes were accessed, but not credit card information and passwords.",
+      "byline": "CBC",
+      "section": "News/Business",
+      "published": "2026-12-03T17:59:54.000Z",
+      "firstSeen": "2026-12-03T18:31:05.882Z",
+      "url": "https://www.cbc.ca/news/business/globeandmail-hack-reader-9.7446604?cmp=rss",
+      "image": {
+        "src": "https://i.cbc.ca/ais/56f94114-56b2-465e-b97d-4c0232706a3a,1796318260105/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C301%2C5594%2C3146%29%3BResize%3D620",
+        "caption": "A phone displays the Globe and Mail app in August 2023. The national newspaper is warning customers of a security breach in which user information was accessed by a third party. (Daniel Thomas/CBC)"
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Business·New"
+        },
+        {
+          "type": "p",
+          "text": "Personal contact information including phone numbers, email addresses and postal codes were accessed, but not credit card information and passwords."
+        },
+        {
+          "type": "h",
+          "text": "Email addresses, postal codes and phone numbers accessed, news outlet says"
+        },
+        {
+          "type": "p",
+          "text": "The Globe and Mail says an unauthorized third party recently accessed some sensitive reader information, including phone numbers, email addresses and postal codes."
+        },
+        {
+          "type": "p",
+          "text": "In an email to affected customers viewed by CBC News, the Globe said a third party breached one of its internal systems on Nov. 22. The company also confirmed the breach to CBC News in an email."
+        },
+        {
+          "type": "p",
+          "text": "While personal contact information was exposed, more sensitive details like credit card information and passwords were not compromised."
+        },
+        {
+          "type": "p",
+          "text": "\"The Globe and Mail takes your privacy very seriously and deeply regrets that this incident occurred,\" the national news outlet said in a statement shared on their customer support page."
+        },
+        {
+          "type": "p",
+          "text": "The news outlet says its still investigating and is taking steps to enhance security in light of it."
+        },
+        {
+          "type": "p",
+          "text": "The company also encouraged affected users to follow cybersecurity best practices, like watching out for phishing attempts and using strong, unique passwords."
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "So, your personal info was hacked in a breach. Here's how scammers use it against you"
+          ]
+        }
+      ],
+      "truncated": false,
+      "fx": 6,
+      "source_of_text": "page"
     },
     {
       "id": "inqg-sqtcyd",
@@ -678,6 +1399,162 @@
       "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
     },
     {
+      "id": "cbc-r7spfz",
+      "source": "cbc",
+      "title": "Is Russia deliberately targeting foreign embassies in Ukraine?",
+      "summary": "German Defence Minister Boris Pistorius condemned Russian President Vladimir Putin over a deadly drone strike on Thursday that hit just metres from the German embassy in Kyiv, saying what happened…",
+      "byline": "Briar Stewart",
+      "section": "News/World",
+      "published": "2026-12-03T17:41:06.000Z",
+      "firstSeen": "2026-12-03T18:31:05.925Z",
+      "url": "https://www.cbc.ca/news/world/is-russia-deliberately-targeting-foreign-embassies-in-ukraine-9.7446468?cmp=rss",
+      "image": {
+        "src": "https://i.cbc.ca/ais/4daafa67-3be1-4f7c-89a0-79c29d9e1784,1796318775056/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C29%2C2000%2C1125%29%3BResize%3D620",
+        "caption": "This photograph shows burnt-out cars in front of the German embassy building in Kyiv, Ukraine, following a Russian air attack on the Ukrainian capital on Dec. 2, 2026. (Gleb Garanich/Reuters)"
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "World·Analysis"
+        },
+        {
+          "type": "p",
+          "text": "German Defence Minister Boris Pistorius condemned Russian President Vladimir Putin over a deadly drone strike on Thursday that hit just metres from the German embassy in Kyiv, saying what happened \"is dangerous, it is provocative, it is completely unacceptable.\""
+        },
+        {
+          "type": "h",
+          "text": "German, U.K., Dutch embassies in Kyiv have seen damage in recent weeks"
+        },
+        {
+          "type": "p",
+          "text": "When German Defence Minister Boris Pistorius condemned Russian President Vladimir Putin on Thursday over a deadly drone strike that hit just metres from the German embassy in Kyiv, he delivered part of his message in Russian."
+        },
+        {
+          "type": "p",
+          "text": "\"What happened in Kyiv is dangerous, it is provocative, it is completely unacceptable,\" Pistorius said at a news conference in Berlin."
+        },
+        {
+          "type": "p",
+          "text": "The strike on Wednesday landed just outside Kyiv's 125-year-old opera house, shattering windows on the building's first floor and setting several cars ablaze. The weapon was reportedly a jet-powered Geran-5 drone, a newer Russian model with a design resembling a cruise missile."
+        },
+        {
+          "type": "p",
+          "text": "Windows shattered at the German embassy across the street, and parts of its colourful facade were damaged."
+        },
+        {
+          "type": "p",
+          "text": "Germany responded by summoning Russia's ambassador in Berlin, marking the latest diplomatic protest by a European country as governments grow increasingly concerned about Russian attacks near diplomatic missions and the risk of foreign diplomats being injured or killed."
+        },
+        {
+          "type": "h",
+          "text": "Russia accepts risk of hitting embassies: expert"
+        },
+        {
+          "type": "p",
+          "text": "At least four diplomatic buildings in Ukraine have sustained damage from nearby strikes over the past two weeks."
+        },
+        {
+          "type": "p",
+          "text": "On Tuesday, British officials said the residence of the British ambassador in Kyiv had suffered minor damage from shrapnel. A day later, Russian Foreign Ministry spokesperson Maria Zakharova suggested the damage may have been caused by Ukrainian air defence systems."
+        },
+        {
+          "type": "p",
+          "text": "On Nov. 19, the Dutch and Austrian embassies also sustained minor damage when a projectile landed nearby."
+        },
+        {
+          "type": "p",
+          "text": "A member of the Ukrainian National Guard stands next to the building of the Netherlands embassy damaged during a Russian drone strike in Kyiv, Ukraine, on Nov. 19, 2026. (Valentyn Ogirenko/Reuters)"
+        },
+        {
+          "type": "p",
+          "text": "Kyrylo Budanov, the head of the Office of the President of Ukraine, said on social media on Thursday that \"The enemy is now openly targeting the diplomatic missions of our partner countries.\""
+        },
+        {
+          "type": "p",
+          "text": "Pistorius said it didn't matter whether the strike near the German embassy was intentional. Rather, he argued that it should be viewed as part of what he described as Putin's strategic warfare."
+        },
+        {
+          "type": "p",
+          "text": "In its daily assessment, the Washington-based Institute for the Study of War said the attacks show the Kremlin \"has publicly accepted the risk of Russia's long-range strike campaign against Ukraine endangering foreign diplomatic missions and has signalled its indifference to Russian strikes damaging\" those missions."
+        },
+        {
+          "type": "p",
+          "text": "Oleksandr Merezhko, chair of the Ukrainian parliament's foreign affairs committee, told CBC News he believes Russia's perception of risk has changed."
+        },
+        {
+          "type": "p",
+          "text": "He said that shift is being driven in part by Moscow's failure to capture more Ukrainian territory on the battlefield, combined with what he described as encouraging signals from Washington in recent weeks."
+        },
+        {
+          "type": "p",
+          "text": "Ukraine's Zelenskyy likens Trump's friendship with Putin to friendship with Hitler"
+        },
+        {
+          "type": "p",
+          "text": "When U.S. President Donald Trump met Putin at the APEC summit in Shenzhen, China, on Nov. 19, Trump grinned broadly and referred to the Russian leader as his \"friend.\""
+        },
+        {
+          "type": "p",
+          "text": "\"Putin doesn't care anymore at all about the consequences of his atrocities,\" Merezhko said. \"[Russia's] goal is to scare diplomats and to cause panic. They want foreign embassies and foreign diplomats to leave Kyiv.\""
+        },
+        {
+          "type": "h",
+          "text": "Jet-powered drones"
+        },
+        {
+          "type": "p",
+          "text": "Throughout its full-scale invasion, which has been grinding on for nearly five years, Russia has repeatedly called on foreign diplomats to leave the Ukrainian capital. Moscow echoed that message again this week."
+        },
+        {
+          "type": "p",
+          "text": "Since Tuesday, Russian strikes across Kyiv have killed at least 19 people, according to city officials. In one of the latest attacks, at least four people were killed on Thursday morning when a drone struck a shopping mall on the northern outskirts of the capital."
+        },
+        {
+          "type": "p",
+          "text": "Oleksandr Tyshchenko, 44, lives on the 24th floor of a building in the Obolonskyi district of Kyiv. He took shelter in a room in his apartment when missiles struck the area. (Angela Johnston/CBC)"
+        },
+        {
+          "type": "p",
+          "text": "Kyiv has declared Friday an official day of mourning for those killed in this week's drone attacks."
+        },
+        {
+          "type": "p",
+          "text": "Ukraine's air force said nearly 30 jet-powered drones targeted the capital on Wednesday afternoon."
+        },
+        {
+          "type": "p",
+          "text": "Serhii \"Flash\" Beskrestnov, an adviser to Ukrainian President Volodymyr Zelenskyy, wrote on social media that Ukraine's electronic warfare systems have been working to disrupt Russian drones. But he said Moscow is now deploying newer models equipped with optical navigation systems."
+        },
+        {
+          "type": "p",
+          "text": "Mykhailo Samus, director of the Kyiv-based New Geopolitics Research Network, said both Ukraine and Russia are increasingly using long-range attack drones equipped with cameras and autonomous navigation systems to help guide them toward their targets."
+        },
+        {
+          "type": "p",
+          "text": "Workers clean up debris from missile strikes in the Obolonskyi district of Kyiv. (Angela Johnston/CBC)"
+        },
+        {
+          "type": "p",
+          "text": "The technology uses artificial intelligence to compare images captured by a drone's cameras with a database of reference images, helping it navigate without relying entirely on satellite signals."
+        },
+        {
+          "type": "p",
+          "text": "In a call with CBC News, Samus said the navigation technology can be highly effective and accurate. But he added that it is impossible to know exactly what Russia was trying to hit in Wednesday's attack."
+        },
+        {
+          "type": "h",
+          "text": "ABOUT THE AUTHOR"
+        },
+        {
+          "type": "p",
+          "text": "Briar Stewart is a CBC correspondent, based in London. During her nearly two decades with CBC, she has reported across Canada and internationally. She can be reached at briar.stewart@cbc.ca or on X @briarstewart."
+        }
+      ],
+      "truncated": false,
+      "fx": 6,
+      "source_of_text": "page"
+    },
+    {
       "id": "grd-13q0l07",
       "source": "grd",
       "title": "Russia strikes shopping centre as it bombs Kyiv for third consecutive day",
@@ -695,31 +1572,6 @@
         {
           "type": "p",
           "text": "<p>Five killed and 19 hospitalised in Thursday’s strikes on mall in Obolon district and elsewhere in Ukraine’s capital</p><p>Russia has bombed Kyiv for the third day in a row, striking a shopping centre in the north of the Ukrainian capital and elsewhere in attacks that killed five and led to 19 being taken to hospital for treatment.</p><p>The roof of the Oasis mall above a central lobby in the Obolon district was hit before 9am, killing four and injuring 26, according to the city’s police, in a Russian strike that was not preceded by an air-raid warning.</p> <a href=\"https://www.theguardian.com/world/2026/dec/03/russia-strikes-shopping-centre-attacks-kyiv-ukraine\">Continue reading...</a>"
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "direct circuit open after repeated HTTP 403"
-    },
-    {
-      "id": "grd-1ekf16o",
-      "source": "grd",
-      "title": "Leeds tram system could cost up to £5.1bn, double previous estimates",
-      "summary": "<p>Independent review warns ‘risk of nugatory spend is high’ as West Yorkshire mayor defends mass transit plan</p><p>The Leeds tram could cost up to £5.1bn, double previous estimates, according to…",
-      "byline": "Gwyn Topham Transport correspondent",
-      "section": "Leeds",
-      "published": "2026-12-03T17:38:54.000Z",
-      "firstSeen": "2026-12-03T18:01:13.768Z",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/03/leeds-tram-system-could-cost-up-to-51bn-double-previous-estimates-report-finds",
-      "image": {
-        "src": "https://i.guim.co.uk/img/media/c83a6b9fa3b657788b5594a5a22af91445e58065/84_0_5552_4444/master/5552.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=b21e97db0c27baa238f5b7a9742f4e02",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "<p>Independent review warns ‘risk of nugatory spend is high’ as West Yorkshire mayor defends mass transit plan</p><p>The Leeds tram could cost up to £5.1bn, double previous estimates, according to figures laid out in a full business case drawn up by the West Yorkshire combined authority.</p><p>The proposal, to be submitted to the Treasury if approved by the authority’s board next week, will show that the tram would probably cost about £1bn more than using buses for the planned West Yorkshire mass transit scheme.</p> <a href=\"https://www.theguardian.com/uk-news/2026/dec/03/leeds-tram-system-could-cost-up-to-51bn-double-previous-estimates-report-finds\">Continue reading...</a>"
         }
       ],
       "truncated": true,
@@ -1126,7 +1978,7 @@
       "id": "grd-1wlb5lv",
       "source": "grd",
       "title": "Trump’s CDC director blames lawsuit for faulty tool to look up vaccines in the US",
-      "summary": "<p>The agency’s leader faces questions on the widening measles outbreak and loss of US measles elimination status</p><p>An online tool to look up <a…",
+      "summary": "<p>The agency’s leader faced questions on the widening measles outbreak and loss of US measles elimination status</p><p>An online tool to look up <a…",
       "byline": "Melody Schreiber",
       "section": "Trump administration",
       "published": "2026-12-03T17:23:24.000Z",
@@ -1139,7 +1991,7 @@
       "blocks": [
         {
           "type": "p",
-          "text": "<p>The agency’s leader faces questions on the widening measles outbreak and loss of US measles elimination status</p><p>An online tool to look up <a href=\"https://www.theguardian.com/society/vaccines\">vaccines</a> hasn’t worked since mid-2025 – but Erica Schwartz, director of the US Centers for Disease Control and Prevention (CDC), this week blamed a lawsuit alleging improper changes to US vaccine recommendations for the malfunction.</p><p>“We were in the middle of revamping vaccines.gov, and so I’m hoping that once this legal case is done, we should be able to push out <a href=\"https://vaccines.gov/\">vaccines.gov</a> in a different way – because we wanted to use it in a different way,” said Schwartz, who was confirmed as director in August, at an event with the Center for Strategic and International Studies on Wednesday.</p> <a href=\"https://www.theguardian.com/us-news/2026/dec/03/cdc-vaccines-tool\">Continue reading...</a>"
+          "text": "<p>The agency’s leader faced questions on the widening measles outbreak and loss of US measles elimination status</p><p>An online tool to look up <a href=\"https://www.theguardian.com/society/vaccines\">vaccines</a> hasn’t worked since mid-2025 – but Erica Schwartz, director of the US Centers for Disease Control and Prevention (CDC), this week blamed a lawsuit alleging improper changes to US vaccine recommendations for the malfunction.</p><p>“We were in the middle of revamping vaccines.gov, and so I’m hoping that once this legal case is done, we should be able to push out <a href=\"https://vaccines.gov/\">vaccines.gov</a> in a different way – because we wanted to use it in a different way,” said Schwartz, who was confirmed as director in August, at an event with the Center for Strategic and International Studies on Wednesday.</p> <a href=\"https://www.theguardian.com/us-news/2026/dec/03/cdc-vaccines-tool\">Continue reading...</a>"
         }
       ],
       "truncated": true,
@@ -1170,7 +2022,7 @@
       "truncated": true,
       "fx": 6,
       "source_of_text": "summary",
-      "why": "doorway HTTP 403; direct HTTP 403"
+      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
     },
     {
       "id": "grd-1avjr5e",
@@ -1189,7 +2041,7 @@
       "blocks": [
         {
           "type": "p",
-          "text": "<p>Labour politicians decline to nominate Jørgen Watne Frydnes for customary second term, prompting Donald Trump to claim decision ‘proves’ political bias</p><p>The head of the Nobel peace prize committee has been ousted by politicians from Norway’s governing Labour party in an unprecedented move that was leapt upon by Donald Trump as “proof” the award was “politically controlled”.</p><p>The politicians declined to nominate Jørgen Watne Frydnes for a second term after his appointment expires on 31 December, instead putting forward the theologian Sturla Stålsett. The usual practice has been that members who wished to serve a second ‌term could do so.</p> <a href=\"https://www.theguardian.com/world/2026/dec/03/norway-ousts-nobel-peace-prize-head-jrgen-watne-frydnes-handing-donald-trump-politcal-bias-ammunition\">Continue reading...</a>"
+          "text": "<p>Labour politicians decline to nominate Jørgen Watne Frydnes for customary second term, prompting Donald Trump to claim decision ‘proves’ political bias</p><p>The head of the Nobel peace prize committee has been ousted by politicians from Norway’s governing Labour party in an unprecedented move that was leapt upon by Donald Trump as “proof” that the award was “politically controlled”.</p><p>The politicians declined to nominate Jørgen Watne Frydnes for a second term after his appointment expires on 31 December, instead putting forward the theologian Sturla Stålsett. The usual practice has been that members who wished to serve a second ‌term could do so.</p> <a href=\"https://www.theguardian.com/world/2026/dec/03/norway-ousts-nobel-peace-prize-head-jrgen-watne-frydnes-handing-donald-trump-politcal-bias-ammunition\">Continue reading...</a>"
         }
       ],
       "truncated": true,
@@ -1452,31 +2304,6 @@
       "source_of_text": "page"
     },
     {
-      "id": "grd-ijs67g",
-      "source": "grd",
-      "title": "Man sexually assaulted and murdered woman, 81, at her Cornish bungalow",
-      "summary": "<p>Edward Holden, 37, had taken cocaine that he compared to ‘rocket fuel’ before killing Jenny Firth, who had Alzheimer’s</p><p>A man sexually assaulted and murdered an 81-year-old woman at her…",
-      "byline": "Steven Morris",
-      "section": "Cornwall",
-      "published": "2026-12-03T17:03:52.000Z",
-      "firstSeen": "2026-12-03T17:31:04.981Z",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/03/uk-man-sexually-assaulted-murdered-81-year-old-cocaine-cornwall",
-      "image": {
-        "src": "https://i.guim.co.uk/img/media/00468960b2c9700f11b7be1770517b85784d4e72/0_126_411_329/master/411.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=458218a70af046617b01a5266db27fcc",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "<p>Edward Holden, 37, had taken cocaine that he compared to ‘rocket fuel’ before killing Jenny Firth, who had Alzheimer’s</p><p>A man sexually assaulted and murdered an 81-year-old woman at her bungalow in a Cornish village after taking cocaine, a jury has found.</p><p>Edward Holden, 37, attacked retired postal worker Jenny Firth, who had Alzheimer’s, at her home near Helston, south Cornwall.</p> <a href=\"https://www.theguardian.com/uk-news/2026/dec/03/uk-man-sexually-assaulted-murdered-81-year-old-cocaine-cornwall\">Continue reading...</a>"
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "direct circuit open after repeated HTTP 403"
-    },
-    {
       "id": "inq-1y1b97k",
       "source": "inq",
       "title": "Miss Tourism International pageant pulls out of Manila hosting",
@@ -1502,31 +2329,6 @@
       "why": "doorway HTTP 403; direct HTTP 403"
     },
     {
-      "id": "grd-pd9kg8",
-      "source": "grd",
-      "title": "BBC licence fee could be cut by £30 under plans to make streaming viewers pay",
-      "summary": "<p>Possible reduction discussed amid growing unease in cabinet over plans to charge Netflix viewers</p><p>Ministers have discussed cutting the BBC’s licence fee by as much as £30 as part of a…",
-      "byline": "Michael Savage Media editor",
-      "section": "BBC licence fee",
-      "published": "2026-12-03T16:51:03.000Z",
-      "firstSeen": "2026-12-03T17:01:26.744Z",
-      "url": "https://www.theguardian.com/media/2026/dec/03/bbc-licence-fee-cut-streaming-viewers-pay",
-      "image": {
-        "src": "https://i.guim.co.uk/img/media/01da8a36e15c04737c31a57dfc72e564d5b46b2d/847_0_6827_5464/master/6827.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=9939f65608509a57fd1015051c5ec588",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "<p>Possible reduction discussed amid growing unease in cabinet over plans to charge Netflix viewers</p><p>Ministers have discussed cutting the BBC’s licence fee by as much as £30 as part of a proposal to ask anyone who watches Netflix and other streaming services to pay it, after growing nervousness in the cabinet over the plan.</p><p>Lisa Nandy, the culture secretary, is preparing plans for the future funding of the BBC, which could be published as soon as next week. The broadcaster is <a href=\"https://www.theguardian.com/media/2026/sep/18/bbc-cash-reserves-drop-lowest-level-decade\">facing a financial crisis</a> as more people opt out of paying its licence fee and the costs of making programmes increase.</p> <a href=\"https://www.theguardian.com/media/2026/dec/03/bbc-licence-fee-cut-streaming-viewers-pay\">Continue reading...</a>"
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "direct circuit open after repeated HTTP 403"
-    },
-    {
       "id": "inqg-b66pyr",
       "source": "inqg",
       "title": "WATCH: Day 4 of Rodrigo Duterte’s ICC trial &#124; Dec. 3, 2026",
@@ -1550,31 +2352,6 @@
       "fx": 6,
       "source_of_text": "summary",
       "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
-    },
-    {
-      "id": "grd-wlxg58",
-      "source": "grd",
-      "title": "Burnham revives idea of levy on all households to replace BBC licence fee",
-      "summary": "<p>Exclusive: PM believed to have shown fresh interest in funding model previously rejected over concerns it would be seen as new tax</p><p>A new household levy to fund the BBC is back on the table,…",
-      "byline": "Michael Savage and Pippa Crerar",
-      "section": "BBC licence fee",
-      "published": "2026-12-03T16:43:16.000Z",
-      "firstSeen": "2026-12-03T17:01:26.748Z",
-      "url": "https://www.theguardian.com/media/2026/dec/03/household-levy-back-on-table-in-bbc-funding-talks",
-      "image": {
-        "src": "https://i.guim.co.uk/img/media/9d56cacb036bddf0351234d35725473f9ef35d5a/538_0_4428_3542/master/4428.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=0f7e1865c0ee380f7344e773d558692b",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "<p>Exclusive: PM believed to have shown fresh interest in funding model previously rejected over concerns it would be seen as new tax</p><p>A new household levy to fund the BBC is back on the table, after a mounting political and grassroots backlash against a plan to force users of Netflix and other streamers to pay the corporation’s licence fee.</p><p>The Guardian understands Andy Burnham has expressed renewed interest in the idea of a levy paid by all households, as it could be set at a lower price than the current £180 annual fee and secure the BBC’s long-term finances.</p> <a href=\"https://www.theguardian.com/media/2026/dec/03/household-levy-back-on-table-in-bbc-funding-talks\">Continue reading...</a>"
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "direct circuit open after repeated HTTP 403"
     },
     {
       "id": "inqg-2rad9s",
@@ -5114,31 +5891,6 @@
       "why": "headline only by design — this outlet blocks article pages"
     },
     {
-      "id": "inq-1thx83g",
-      "source": "inq",
-      "title": "Highlights: Day 48 of Sara Duterte impeachment trial | Dec. 3, 2026",
-      "summary": "MANILA, Philippines — Day 48 of Vice President Sara Duterte&#8217;s impeachment trial on Thursday, Dec. 3, continued the cross-examination of former Cale88 Foods Corp. co-owner Dr. Lourdes Lebosada,…",
-      "byline": "",
-      "section": "",
-      "published": "2026-12-03T14:10:01.000Z",
-      "firstSeen": "2026-12-03T14:31:12.453Z",
-      "url": "https://newsinfo.inquirer.net/2351534/highlights-day-48-of-sara-duterte-impeachment-trial-dec-3-2026",
-      "image": {
-        "src": "https://newsinfo.inquirer.net/files/2026/12/Sara-Impeachment-Trial-03dec2026-620x349.jpg",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "MANILA, Philippines — Day 48 of Vice President Sara Duterte&#8217;s impeachment trial on Thursday, Dec. 3, continued the cross-examination of former Cale88 Foods Corp. co-owner Dr. Lourdes Lebosada, with prosecution counsel James Bryan Ibrahim Alih pressing her on remittances from Central Asian senders. Senator-judge Robinhood Padilla chided the prosecution for dragging Islam into the proceedings after Alih raised the possibility that a certain Usmonov Akhliddin, who forwarded $78,000 from Tajikistan to Cale88, shared a name with an ISIL member. Alih clarified that the question about Akhliddin&#8217;s identity was not meant to equate Islam with the transactions, but Padilla&#8217;s objection drew sharp [&hellip;]... Keep on reading: Highlights: Day 48 of Sara Duterte impeachment trial | Dec. 3, 2026"
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
-    },
-    {
       "id": "abs-92w9uu",
       "source": "abs",
       "title": "ABS-CBN Studios’ ‘It’s Okay to Not Be Okay’ wins at Asian Academy Creative Awards 2026",
@@ -5621,31 +6373,6 @@
       "source_of_text": "page"
     },
     {
-      "id": "inq-1l65jid",
-      "source": "inq",
-      "title": "Cale88 website in packaging redirects to Chinese embassy",
-      "summary": "MANILA, Philippines — The web address of Cale88 Foods Corp., a banana chip exporter formerly owned by Vice President Sara Duterte’s spouse, Atty. Manases Carpio, redirects to the webpage of the…",
-      "byline": "",
-      "section": "",
-      "published": "2026-12-03T14:06:10.000Z",
-      "firstSeen": "2026-12-03T15:01:10.308Z",
-      "url": "https://newsinfo.inquirer.net/2351544/cale88-website-in-packaging-redirects-to-chinese-embassy",
-      "image": {
-        "src": "https://newsinfo.inquirer.net/files/2026/12/witness-brings-dec226-620x335.png",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "MANILA, Philippines — The web address of Cale88 Foods Corp., a banana chip exporter formerly owned by Vice President Sara Duterte’s spouse, Atty. Manases Carpio, redirects to the webpage of the Chinese Embassy in the Philippines. Dr. Lourdes Lebosada, the company’s former co-owner with Carpio, stood as a defense witness in Duterte’s impeachment trial on Wednesday, when she presented to the court a pack of Cale88’s banana chips, which was obtained from the new owners of the corporation. READ: LOOK: Witness shows samples of Cale88’s banana chips at VP impeach trial Printed at the back of the packaging appears to be [&hellip;]... Keep on reading: Cale88 website in packaging redirects to Chinese embassy"
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
-    },
-    {
       "id": "abs-ucwmwx",
       "source": "abs",
       "title": "Senator-judges question P538-M discrepancy, company sale in Cale88 transactions",
@@ -5843,204 +6570,6 @@
         {
           "type": "p",
           "text": "The residence for the UK envoy in Kyiv was damaged by Russian shrapnel earlier this week, while Austria and the Netherlands have also reported damage to their embassies recently. Sweden made a complaint following an explosion close to its embassy in the Ukrainian capital."
-        }
-      ],
-      "truncated": false,
-      "fx": 6,
-      "source_of_text": "page"
-    },
-    {
-      "id": "inq-1ua3rxu",
-      "source": "inq",
-      "title": "Who is responsible for keeping Filipino children safe online?",
-      "summary": "As online threats spread across gaming communities, messaging apps, and social media platforms, PLDT and Smart call for stronger collaboration among technology providers, government agencies,…",
-      "byline": "Jayvee Fernandez",
-      "section": "",
-      "published": "2026-12-03T14:02:41.000Z",
-      "firstSeen": "2026-12-03T14:31:12.491Z",
-      "url": "https://technology.inquirer.net/150861/who-is-responsible-for-keeping-filipino-children-safe-online",
-      "image": {
-        "src": "https://technology.inquirer.net/files/2026/11/PLDT-Smart-Safe-Online-Spaces-Butch-Jimenez-470x313.jpg",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "As online threats spread across gaming communities, messaging apps, and social media platforms, PLDT and Smart call for stronger collaboration among technology providers, government agencies, schools, and families to protect children online. Parents can limit screen time, enable parental controls, and monitor the apps their children use. But what happens when harmful interactions extend beyond these safeguards?"
-        },
-        {
-          "type": "p",
-          "text": "A child may encounter disturbing content on social media, receive threatening messages through a private group chat, or be approached by someone pretending to be a friend in an online game. These interactions can unfold across multiple platforms, often beyond parental supervision."
-        },
-        {
-          "type": "p",
-          "text": "This raises a bigger question: When a child encounters a serious online threat, who is responsible for stepping in?"
-        },
-        {
-          "type": "p",
-          "text": "For PLDT and Smart, protecting children online is a shared responsibility."
-        },
-        {
-          "type": "p",
-          "text": "At the Safe Online Space Forum organized by PLDT & Smart on September 29, 2026, telecommunications providers, technology platforms, government agencies, law enforcement agencies, educators, and child-protection advocates came together to examine their respective roles in protecting Filipino children online."
-        },
-        {
-          "type": "p",
-          "text": "Butch Jimenez, PLDT Chief Operating Officer and Chief Technology Officer, called on various sectors to work together to protect children online and eradicate threats that are targeting them."
-        },
-        {
-          "type": "image",
-          "src": "https://technology.inquirer.net/9fe08706-ebc1-49a0-b539-69da8f7cb936",
-          "caption": ""
-        },
-        {
-          "type": "p",
-          "text": "“This problem is not solved by just telcos playing god or even the DICT. It’s solved by every sector in this room working together to understand the problem and develop a solution. We are not bystanders in this. We are actually people that can help,” said Butch Jimenez, PLDT Chief Operating Officer and Chief Technology Officer."
-        },
-        {
-          "type": "p",
-          "text": "His statement captured the forum’s central messages: protecting children online requires coordinated safeguards, clearer defined responsibilities, and stronger cooperation across the digital ecosystem."
-        },
-        {
-          "type": "h",
-          "text": "When online threats cross platforms"
-        },
-        {
-          "type": "p",
-          "text": "As more Filipino kids become digital natives, they’re at risk from cyberbullying and exposure to manipulation and grooming."
-        },
-        {
-          "type": "image",
-          "src": "https://technology.inquirer.net/2c9f305c-658d-4f8a-9a5e-b6a5018e0328",
-          "caption": ""
-        },
-        {
-          "type": "p",
-          "text": "Children’s online interactions often span multiple platforms. An interaction may begin in an online game, continue through a messaging application, and eventually move to a private social media account. As these interactions move between platforms, potentially harmful behavior can become harder for parents to detect."
-        },
-        {
-          "type": "p",
-          "text": "Online risks can also take different forms, from cyberbullying and exposure to violent content to manipulation, grooming, and threats."
-        },
-        {
-          "type": "p",
-          "text": "Parental controls, privacy settings, and content filters can help limit exposure to certain risks. However, these tools have limitations, especially when harmful interactions occur in private conversations or move across platforms."
-        },
-        {
-          "type": "p",
-          "text": "These limitations challenge both parents and organizations responsible for safeguarding online services."
-        },
-        {
-          "type": "h",
-          "text": "Who should act when something goes wrong?"
-        },
-        {
-          "type": "p",
-          "text": "When children encounter harmful content or behavior online, determining who should intervene is not always straightforward."
-        },
-        {
-          "type": "p",
-          "text": "Digital platforms generally oversee content moderation, user reporting, and enforcement of community guidelines. Telecommunications providers can implement network-level safeguards, while government and law enforcement agencies have distinct responsibilities when online activities may violate the law."
-        },
-        {
-          "type": "p",
-          "text": "Schools and families, meanwhile, are often among the first to recognize changes in a child’s behavior or receive reports of threatening interactions."
-        },
-        {
-          "type": "p",
-          "text": "For instance, a parent may report a threatening account to a platform, while the same incident may also require intervention from school authorities or law enforcement. Without clear reporting and escalation processes, families may struggle to determine whom to approach and what steps to take."
-        },
-        {
-          "type": "p",
-          "text": "The forum identified areas for closer collaboration, including better-defined responsibilities, more effective reporting mechanisms, and practical interventions to support affected children."
-        },
-        {
-          "type": "p",
-          "text": "These discussions represent potential areas for continued collaboration rather than a single solution that any organization can implement independently."
-        },
-        {
-          "type": "h",
-          "text": "What can telecommunications providers do?"
-        },
-        {
-          "type": "p",
-          "text": "For PLDT and Smart, protecting children online is part of their commitment to responsible connectivity. Their approach to digital safety focuses on three complementary areas: Shield, Guide, and Collaborate."
-        },
-        {
-          "type": "p",
-          "text": "Shield focuses on network-level safeguards, including blocking websites verified to contain harmful content and identifying potential risks that can be addressed through network-level interventions. Such measures can help reduce access to certain harmful online resources, but they cannot replace the responsibilities of digital platforms or address every risk arising from private online interactions."
-        },
-        {
-          "type": "p",
-          "text": "Guide focuses on equipping families with the knowledge to recognize online threats and practice responsible internet use. Through initiatives such as PLDT Home’s Online Alerto and Smart’s #BeCyberSmart advocacy, the companies equip parents and children with practical knowledge and tools to develop safer online habits."
-        },
-        {
-          "type": "p",
-          "text": "Collaborate brings together telecommunications companies, technology platforms, government agencies, schools, parents, and child-protection experts to address shared digital safety challenges."
-        },
-        {
-          "type": "p",
-          "text": "This principle guided the Safe Online Space Forum, which facilitated discussions on defining safeguards, addressing harmful content, and identifying opportunities for collective action to protect and empower children."
-        },
-        {
-          "type": "p",
-          "text": "The objective is to move beyond isolated efforts and better understand how different sectors can work together to reduce digital risks."
-        },
-        {
-          "type": "h",
-          "text": "What does this mean for Filipino parents?"
-        },
-        {
-          "type": "p",
-          "text": "Parents play a vital role in protecting children online. Knowing what they can realistically control and when to seek support is essential."
-        },
-        {
-          "type": "p",
-          "text": "Parents can begin by understanding the platforms their children use, including their privacy settings, blocking features, and reporting mechanisms."
-        },
-        {
-          "type": "p",
-          "text": "They can also teach children to recognize suspicious interactions, protect personal information, avoid sharing harmful content, and seek help when something online makes them feel unsafe."
-        },
-        {
-          "type": "p",
-          "text": "Beyond monitoring their children’s online activities, parents should prioritize building trust, especially when children encounter situations they may find embarrassing, frightening, or hard to explain. Parents should encourage regular conversations about online experiences and reassure children that reporting a problem will not automatically result in punishment or the loss of their devices."
-        },
-        {
-          "type": "p",
-          "text": "When incidents involve credible threats, suspected exploitation, or other potentially criminal activity, families may need assistance from appropriate authorities, including the Philippine National Police Anti-Cybercrime Group."
-        },
-        {
-          "type": "p",
-          "text": "Schools, guidance counselors, and child-protection professionals can also provide support depending on the circumstances."
-        },
-        {
-          "type": "p",
-          "text": "For Filipino families, knowing where to seek help is as important as knowing how to use online safety tools."
-        },
-        {
-          "type": "h",
-          "text": "Beyond connectivity: Building safer digital spaces"
-        },
-        {
-          "type": "p",
-          "text": "As children’s online and offline lives become increasingly interconnected, their safety depends on how effectively families, technology providers, and other institutions recognize risks, respond to harmful behavior, and work together to protect children."
-        },
-        {
-          "type": "p",
-          "text": "For PLDT Home, this reinforces Online Alerto’s role in empowering Filipino families with the knowledge and confidence to navigate the digital world safely and responsibly."
-        },
-        {
-          "type": "p",
-          "text": "Ultimately, the goal is to create a digital environment where children can learn, play, communicate, and explore with the appropriate safeguards and support."
-        },
-        {
-          "type": "p",
-          "text": "Keeping Filipino children safe online is a shared responsibility. Everyone who helps build, operate, and shape the digital world has a role to play."
-        },
-        {
-          "type": "p",
-          "text": "Join PLDT Home’s Online Alerto community for practical tips and resources on responsible internet use and digital safety."
         }
       ],
       "truncated": false,
@@ -6459,31 +6988,6 @@
       "source_of_text": "page"
     },
     {
-      "id": "inq-1elfcyx",
-      "source": "inq",
-      "title": "Super Lotto 6/49, Lotto 6/42 draw results on Thursday, Dec. 3",
-      "summary": "MANILA, Philippines—No bettor won the Super Lotto 6/49 or Lotto 6/42 jackpot on Thursday, December 3, according to the Philippine Charity Sweepstakes Office. Super Lotto 6/49 draw result:…",
-      "byline": "",
-      "section": "",
-      "published": "2026-12-03T13:58:00.000Z",
-      "firstSeen": "2026-12-03T14:31:13.240Z",
-      "url": "https://newsinfo.inquirer.net/2351531/super-lotto-6-49-lotto-6-42-draw-results-on-thursday-dec-3",
-      "image": {
-        "src": "https://newsinfo.inquirer.net/files/2025/05/lotto-pcso-620x382.jpeg",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "MANILA, Philippines—No bettor won the Super Lotto 6/49 or Lotto 6/42 jackpot on Thursday, December 3, according to the Philippine Charity Sweepstakes Office. Super Lotto 6/49 draw result: 01-39-09-35-44-28 Jackpot prize: 160.94 million Lotto 6/42 draw result:37-30-05-31-03-33. Jackpot prize: P21.5 million Minor games Winning tickets in the 3D Lotto and 2D Lotto draws carried prizes of ₱4,500 and ₱4,000 each, respectively. Draw schedule Super Lotto 6/49 draws are held every Tuesday, Thursday and Sunday, while Lotto 6/42 draws take place every Tuesday, Thursday and Saturday. /gsg... Keep on reading: Super Lotto 6/49, Lotto 6/42 draw results on Thursday, Dec. 3"
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
-    },
-    {
       "id": "bbc-29g8k",
       "source": "bbc",
       "title": "Race to form new Israeli governing coalition hit by ultimatum",
@@ -6606,157 +7110,6 @@
       "truncated": false,
       "fx": 6,
       "source_of_text": "page"
-    },
-    {
-      "id": "inq-1ascamf",
-      "source": "inq",
-      "title": "Sandara Park draws MOA crowd in LG xboom audio experience",
-      "summary": "From weekend karaoke sessions and family reunions to celebrations with friends, music has always been at the heart of how Filipinos come together. Now, LG Electronics Philippines is bringing a new…",
-      "byline": "Tech.INQ Editorial Team",
-      "section": "",
-      "published": "2026-12-03T13:49:03.000Z",
-      "firstSeen": "2026-12-03T14:01:04.480Z",
-      "url": "https://technology.inquirer.net/150857/sandara-park-draws-moa-crowd-in-lg-xboom-audio-experience",
-      "image": {
-        "src": "https://technology.inquirer.net/files/2026/12/lg-xboom-ai-470x353.jpg",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "From weekend karaoke sessions and family reunions to celebrations with friends, music has always been at the heart of how Filipinos come together. Now, LG Electronics Philippines is bringing a new level of sound and entertainment to these familiar moments with its latest LG xboom AI Power Series, designed to make powerful audio and interactive music experiences more accessible to different kinds of gatherings."
-        },
-        {
-          "type": "image",
-          "src": "https://technology.inquirer.net/files/2026/12/lg-xboom-ai-1200x740.jpg",
-          "caption": "LG xBoom at MOA"
-        },
-        {
-          "type": "p",
-          "text": "Taking center stage at LG xboom AI: The Future Sounds Powerful, held on November 7, 2026, at the SM Mall of Asia Music Hall, were the LG xboom Power 9000, Power 7000, and Power 5000. The three speakers combine high-output audio with intelligent sound optimization, AI-powered karaoke, and dynamic lighting features, giving music lovers new ways to enjoy their favorite songs and share the experience with others."
-        },
-        {
-          "type": "image",
-          "src": "https://technology.inquirer.net/files/2026/12/sandara-park-for-lg-xboom-scaled.jpg",
-          "caption": "Sandara Park explores some of the booths at the LG xboom event at the Mall of Asia"
-        },
-        {
-          "type": "p",
-          "text": "Developed with global music artist will.i.am, the lineup features xboom Signature Sound, refined to deliver impactful bass while maintaining balanced, clear audio. The collaboration brings together LG’s audio technology and will.i.am’s musical expertise to create sound experiences suited for everything from an intimate gathering to a large celebration."
-        },
-        {
-          "type": "h",
-          "text": "Powerful sound for gatherings big and small"
-        },
-        {
-          "type": "p",
-          "text": "Leading the lineup is the LG xboom Power 9000, the flagship model delivering 440W RMS of continuous output power. Equipped with dual 10-inch woofers and dual 1-inch horn tweeters, it is designed for large parties and outdoor celebrations where expansive, powerful sound is essential. Its built-in gliding wheels and handle also make it easier to move and position the speaker."
-        },
-        {
-          "type": "p",
-          "text": "For gatherings that call for a balance of powerful performance and versatility, the LG xboom Power 7000 offers 340W RMS of continuous output power. Featuring a 10-inch woofer and dual 1-inch horn tweeters, it is suited for large family celebrations, parties, and outdoor entertainment. Built-in side handles provide added convenience when moving the speaker between different settings."
-        },
-        {
-          "type": "p",
-          "text": "Meanwhile, the LG xboom Power 5000 delivers 260W RMS of continuous output power in a more compact design. With an 8-inch high-excursion woofer and dual 2-inch tweeters, it provides an option for smaller gatherings, casual celebrations, and karaoke nights at home while retaining the lineup’s intelligent audio and entertainment features."
-        },
-        {
-          "type": "h",
-          "text": "Making every gathering a karaoke session"
-        },
-        {
-          "type": "p",
-          "text": "Recognizing Filipinos’ love for singing, one of the standout innovations across the lineup is AI Karaoke Master, a built-in feature that makes it easier to turn familiar songs into karaoke performances."
-        },
-        {
-          "type": "p",
-          "text": "Through AI Vocal Remover, users can reduce the original vocals in a song to create a backing track, while the Key Changer feature allows them to adjust the pitch to better suit their vocal range. With one-touch activation, users can start a karaoke session without needing a separate karaoke application or dedicated karaoke tracks."
-        },
-        {
-          "type": "p",
-          "text": "Each model also features dual microphone inputs, allowing friends and family members to sing duets or share the spotlight. A built-in Smart Stand provides a convenient place to position a smartphone or tablet for viewing song lyrics, helping make spontaneous sing-alongs easier to enjoy."
-        },
-        {
-          "type": "h",
-          "text": "Intelligent audio that adapts to the music and the moment"
-        },
-        {
-          "type": "p",
-          "text": "Beyond delivering powerful sound, the LG xboom AI Power Series incorporates intelligent audio technologies designed to enhance the listening experience."
-        },
-        {
-          "type": "p",
-          "text": "Its AI Sound technology analyzes audio content and automatically adjusts sound settings according to the music being played, helping deliver impactful bass, clear vocals, and balanced playback across different genres."
-        },
-        {
-          "type": "p",
-          "text": "Complementing this is Space Calibration Pro, which analyzes the surrounding listening environment and adjusts sound output accordingly. Whether the speaker is positioned inside a living room or in a larger outdoor setting, the technology helps optimize the audio experience for the space."
-        },
-        {
-          "type": "h",
-          "text": "AI immersion for audio and visuals"
-        },
-        {
-          "type": "p",
-          "text": "The lineup also features Sound Field Enhance, which creates a wider, more immersive soundstage to make music feel fuller and more engaging."
-        },
-        {
-          "type": "p",
-          "text": "Adding a visual dimension to the experience is Multicolor AI Lighting, which synchronizes dynamic lighting effects with the music. Together with DJ Performance Effects, the feature helps create a livelier atmosphere for parties, celebrations, and other social gatherings."
-        },
-        {
-          "type": "p",
-          "text": "For users looking to expand their setup, Auracast technology enables multiple compatible speakers to receive the same audio broadcast, helping extend synchronized sound across a wider area. This provides additional flexibility for larger events and gatherings where a single speaker may not be enough."
-        },
-        {
-          "type": "p",
-          "text": "“One thing I admire about the Philippines is how naturally music brings people together. Whether it’s families singing at home, friends celebrating, or young artists sharing their talent, there’s a genuine love for music here that’s inspiring to see. With LG xboom AI, we want to be part of those moments by bringing powerful sound experiences to more people while supporting the creativity and passion that make the Filipino music scene so special,” said Mr. Yongwoo Park, Product Director, LG Electronics Philippines."
-        },
-        {
-          "type": "h",
-          "text": "Sandara Park energy!"
-        },
-        {
-          "type": "p",
-          "text": "During the showcase, guests experienced the speakers through interactive product demonstrations and activities featuring karaoke, dancing, gaming, and other forms of entertainment. Adding star power to the occasion, internationally recognized K-pop artist Sandara Park joined the celebration, bringing an added highlight to an evening centered on music and performance. The event also marked the culmination of the inaugural LG xboom IDOL competition, where Jericho Roces was named its first winner and earned the title “The Best xboom Pop Performer.”"
-        },
-        {
-          "type": "p",
-          "text": "LG also extended its support for young creative talent through a donation of LG xboom AI products to Tuloy Foundation, represented at the event by Mr. Jose Perez."
-        },
-        {
-          "type": "p",
-          "text": "With its combination of powerful sound, AI-driven features, and interactive entertainment, the LG xboom AI Power Series brings fresh possibilities to how Filipinos experience music, giving families, friends, and music enthusiasts more ways to turn everyday gatherings into shared celebrations."
-        }
-      ],
-      "truncated": false,
-      "fx": 6,
-      "source_of_text": "page"
-    },
-    {
-      "id": "inq-13peqn0",
-      "source": "inq",
-      "title": "VP evading cross not an option once her lawyers quiz her",
-      "summary": "MANILA, Philippines — Bukidnon Rep. Jonathan Keith Flores has assured the public that Vice President Sara Duterte cannot simply just skip the prosecution’s cross-examination for her impeachment trial…",
-      "byline": "",
-      "section": "",
-      "published": "2026-12-03T13:48:10.000Z",
-      "firstSeen": "2026-12-03T14:31:16.101Z",
-      "url": "https://newsinfo.inquirer.net/2351530/vp-evading-cross-not-an-option-once-her-lawyers-quiz-her",
-      "image": {
-        "src": "https://newsinfo.inquirer.net/files/2026/11/Sara-Duterte-1December2026-620x382.jpg",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "MANILA, Philippines — Bukidnon Rep. Jonathan Keith Flores has assured the public that Vice President Sara Duterte cannot simply just skip the prosecution’s cross-examination for her impeachment trial once her lawyers have started questioning her, as it is an essential part of due process. Besides, Flores during a press briefing on Thursday believes that Duterte—known for her supposedly tough stance on things—and her legal team would not allow such a thing to happen. Duterte, the respondent in the case before the Senate Impeachment Court, is expected to take the witness stand on Friday. If she attends, she will be the twelfth [&hellip;]... Keep on reading: VP evading cross not an option once her lawyers quiz her"
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
     },
     {
       "id": "rap-fdygb1",
@@ -6999,31 +7352,6 @@
       "why": "headline only by design — this outlet blocks article pages"
     },
     {
-      "id": "inq-ww25sr",
-      "source": "inq",
-      "title": "A table for two: Morton’s The Steakhouse indulgent five-course holiday menu",
-      "summary": "This December, Morton’s The Steakhouse marks its second anniversary with an exclusive holiday offering that adds a touch of indulgence to the festive season. It is an invitation to enjoy unhurried…",
-      "byline": "",
-      "section": "",
-      "published": "2026-12-03T13:39:58.000Z",
-      "firstSeen": "2026-12-03T14:01:04.571Z",
-      "url": "https://entertainment.inquirer.net/692755/a-table-for-two-mortons-the-steakhouse-indulgent-five-course-holiday-menu-2",
-      "image": {
-        "src": "https://entertainment.inquirer.net/files/2026/12/a_20261203_173424_0000-700x382.png",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "This December, Morton’s The Steakhouse marks its second anniversary with an exclusive holiday offering that adds a touch of indulgence to the festive season. It is an invitation to enjoy unhurried conversations and exceptional food amidst the restaurant classy and luxurious ambiance. While the holidays often call for grand gatherings, some of the season’s finest celebrations belong to a table for two—made special by Morton’s five-course Holiday Special, priced at ₱6,975 per person. The experience begins with a choice of Ahi Tuna Poke or Bacon Steak, followed by a Classic Caesar Salad and Baked French Onion Soup. At the centerpiece of [&hellip;]... Keep on reading: A table for two: Morton’s The Steakhouse indulgent five-course holiday menu"
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
-    },
-    {
       "id": "abs-9i977t",
       "source": "abs",
       "title": "TV PATROL: Maria Ressa ginisa ng depensa sa drug war ni Duterte",
@@ -7063,31 +7391,6 @@
         {
           "type": "p",
           "text": "MANILA, Philippines – The crimes against humanity trial of former President Rodrigo Duterte will go on its fourth day Thursday with a truncated morning schedule before the International Criminal Court (ICC). Schedule updates from the ICC&#8217;s Public Affairs Unit state that the trial will start as scheduled at 10 a.m. (The Hague Time) or 5"
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
-    },
-    {
-      "id": "inq-cryoai",
-      "source": "inq",
-      "title": "Modern Shanghai ushers in a new era of contemporary Chinese comfort",
-      "summary": "Familiar Chinese flavors take on a fresh new expression as Modern Shanghai, The Bistro Group&#8217;s Chinese restaurant, enters an exciting new chapter with the launch of its refreshed brand…",
-      "byline": "",
-      "section": "",
-      "published": "2026-12-03T13:30:33.000Z",
-      "firstSeen": "2026-12-03T14:01:05.658Z",
-      "url": "https://entertainment.inquirer.net/692746/modern-shanghai-ushers-in-a-new-era-of-contemporary-chinese-comfort-2",
-      "image": {
-        "src": "https://entertainment.inquirer.net/files/2026/12/9770-700x466.jpg",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "Familiar Chinese flavors take on a fresh new expression as Modern Shanghai, The Bistro Group&#8217;s Chinese restaurant, enters an exciting new chapter with the launch of its refreshed brand identity. Rooted in the belief that good food brings people together, Modern Shanghai continues to celebrate the essence of Chinese cuisine through hearty, comforting dishes for everyone to enjoy. Its new direction embraces the concept of Modern Chinese Comfort, where familiar tastes meet contemporary dining, creating an experience that is welcoming, satisfying, and worth every visit. More than just a new look, this brand evolution is not a departure from its roots. [&hellip;]... Keep on reading: Modern Shanghai ushers in a new era of contemporary Chinese comfort"
         }
       ],
       "truncated": true,
@@ -7138,81 +7441,6 @@
       "fx": 6,
       "source_of_text": "summary",
       "why": "headline only by design — this outlet blocks article pages"
-    },
-    {
-      "id": "inq-aydrhp",
-      "source": "inq",
-      "title": "4 killed as Kyiv mall takes a direct Russian hit",
-      "summary": "KYIV, Ukraine (AP) — A third straight day of daytime Russian aerial attacks on Ukraine killed four people in a direct hit on a Kyiv shopping mall on Thursday, authorities said, after strikes the…",
-      "byline": "",
-      "section": "",
-      "published": "2026-12-03T13:23:28.000Z",
-      "firstSeen": "2026-12-03T13:30:56.476Z",
-      "url": "https://globalnation.inquirer.net/351243/4-killed-as-kyiv-mall-takes-a-direct-russian-hit",
-      "image": {
-        "src": "https://globalnation.inquirer.net/files/2026/12/AP26337379325567-620x413.jpg",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "KYIV, Ukraine (AP) — A third straight day of daytime Russian aerial attacks on Ukraine killed four people in a direct hit on a Kyiv shopping mall on Thursday, authorities said, after strikes the previous day killed 24 civilians. Russia has stepped up its drone and missile attacks on Ukraine almost five years after invading its neighbor, aiming to torment civilians and wear down the country’s resistance even as Moscow says it remains engaged in U.S.-led talks on how to end the fighting. Those talks have delivered no breakthrough. Meanwhile, Russia&#8217;s bigger army is struggling to breach Ukrainian defenses on the [&hellip;]... Keep on reading: 4 killed as Kyiv mall takes a direct Russian hit"
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
-    },
-    {
-      "id": "inq-1r0fqmd",
-      "source": "inq",
-      "title": "Texas Roadhouse opens its new home in Robinsons Mall Antipolo, its 26th branch",
-      "summary": "Hold on to your cowboy hats, Antipolo! Texas Roadhouse has finally arrived at Robinsons Mall bringing its legendary food and fun closer to Rizaleños. Whether you’re a steak-loving cowboy, a…",
-      "byline": "",
-      "section": "",
-      "published": "2026-12-03T13:17:50.000Z",
-      "firstSeen": "2026-12-03T13:30:56.533Z",
-      "url": "https://entertainment.inquirer.net/692739/texas-roadhouse-opens-its-new-home-in-robinsons-mall-antipolo-its-26th-branch",
-      "image": {
-        "src": "https://entertainment.inquirer.net/files/2026/12/Texas-Roadhouse_20261203_164137_0000-700x382.png",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "Hold on to your cowboy hats, Antipolo! Texas Roadhouse has finally arrived at Robinsons Mall bringing its legendary food and fun closer to Rizaleños. Whether you’re a steak-loving cowboy, a rib-raving cowgirl, or simply someone who believes that good food makes for good company, this dining destination promises to be a welcome addition to the city’s growing food scene. One of the winning concepts of The Bistro Group, Texas Roadhouse is much loved for its hand-cut steaks, grilled to order; award-winning, fall-off-the-bone ribs; made-from-scratch sides; and hearty American steakhouse flavors. But the celebration goes beyond these. From the extremely popular, freshly [&hellip;]... Keep on reading: Texas Roadhouse opens its new home in Robinsons Mall Antipolo, its 26th branch"
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
-    },
-    {
-      "id": "inq-6pi31z",
-      "source": "inq",
-      "title": "For Governor's Cup win, Mandaue's basketball team gets an extra ₱200K",
-      "summary": "MANDAUE CITY, Cebu – The Mandaue City Under-18 basketball team received an additional ₱200,000 in cash incentives in recognition of its historic championship in the Governor’s Cup basketball…",
-      "byline": "",
-      "section": "",
-      "published": "2026-12-03T13:16:49.000Z",
-      "firstSeen": "2026-12-03T13:30:58.430Z",
-      "url": "https://cebudailynews.inquirer.net/790723/for-governors-cup-win-mandaues-basketball-team-gets-an-extra-%e2%82%b1200k",
-      "image": {
-        "src": "https://cebudailynews.inquirer.net/files/2026/12/Mandaue-Citys-winning-team-in-the-Governors-Cup-basketball-tournament-620x465.jpg",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "MANDAUE CITY, Cebu – The Mandaue City Under-18 basketball team received an additional ₱200,000 in cash incentives in recognition of its historic championship in the Governor’s Cup basketball tournament. Mayor Thadeo Jovito “Jonkie” Ouano and Rep. Emmarie “Lolypop” Ouano-Dizon handed over the incentives during the team&#8217;s courtesy visit following their 67-64 victory over Talisay City in the championship game. The additional ₱200,000 came from Ouano and Ouano-Dizon&#8217;s personal funds. It was on top of the ₱500,000 championship prize from the tournament. Governor’s Cup U18: Mandaue City captures first title, avenges 2019 loss During the courtesy visit, the players and coaching staff [&hellip;]... Keep on reading: For Governor's Cup win, Mandaue's basketball team gets an extra ₱200K"
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "doorway HTTP 403; direct HTTP 403"
     },
     {
       "id": "rap-nkc2px",
@@ -11946,168 +12174,6 @@
       "source_of_text": "page"
     },
     {
-      "id": "cbc-16fb3vz",
-      "source": "cbc",
-      "title": "The singles tax is forcing more Canadians to live with their ex post-breakup, divorce",
-      "summary": "The higher cost of everything from mortgages and rent to food and utilities is forcing more exes to continue living together after they've officially separated or divorced, professionals who work…",
-      "byline": "Kate Dubinski",
-      "section": "News/Canada/London",
-      "published": "2026-12-03T10:00:00.000Z",
-      "firstSeen": "2026-12-03T15:31:32.145Z",
-      "url": "https://www.cbc.ca/news/canada/london/higher-cost-of-everything-forcing-exes-to-live-together-post-breakup-and-divorce-9.7445260?cmp=rss",
-      "image": {
-        "src": "https://i.cbc.ca/ais/1.5431088,1715285129000/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C4032%2C2268%29%3BResize%3D620",
-        "caption": "Separated or divorced couples are living together because of the rising cost of living apart. (Adam Killick)"
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "The higher cost of everything from mortgages and rent to food and utilities is forcing more exes to continue living together after they've officially separated or divorced, those who work with couples say."
-        },
-        {
-          "type": "p",
-          "text": "There's no Statistics Canada data to back this phenomenon, but family law lawyers, legal aid workers, financial planners and sociologists say they've been noticing this more."
-        },
-        {
-          "type": "p",
-          "text": "\"People may decide to end a relationship, but that doesn’t always mean they can afford to live apart,\" said Kassandra Churcher, executive director of the Vanier Institute of the Family, an Ottawa-based think tank."
-        },
-        {
-          "type": "p",
-          "text": "\"Through our work with researchers across Canada, we’re looking at how housing, affordability and family transitions intersect. A family lens helps make those connections visible, and shows how the resources, options and supports available to people can shape their choices and well-being.”"
-        },
-        {
-          "type": "p",
-          "text": "The Canadian census uses households, rather than relationships, as the unit of analysis, so the data on how much the phenomenon has increased is anecdotal, said Kate Choi, a sociologist and demographer with Western University in London, Ont."
-        },
-        {
-          "type": "list",
-          "ordered": false,
-          "items": [
-            "Who gets the bigger bedroom? High housing costs have turned some divorced couples into roommates"
-          ]
-        },
-        {
-          "type": "p",
-          "text": "\"There should be more empirical studies that actually collect data and study these particular topics, especially important in an era where we are seeing growth in economic uncertainty,\" she said."
-        },
-        {
-          "type": "p",
-          "text": "\"It goes back to the affordability issues related to housing as well as cost of living increases. Those things all put pressure on both existing relationships, but also in terms of the exit plan and what happens after the romantic relationship has ended.\""
-        },
-        {
-          "type": "p",
-          "text": "According to an Ipsos survey of 2,503 Canadian adults that was released in June, more than one-third of divorced or separated couples reported the financial cost of breaking up kept them in the relationships longer than they wanted and influenced when they broke up."
-        },
-        {
-          "type": "h",
-          "text": "Rent, mortgage payments out of reach"
-        },
-        {
-          "type": "p",
-          "text": "More often, the person leaving the family home can't afford to buy a new house or rent a place until spousal support details are worked out, said Wendy Trieu, a family law lawyer in London."
-        },
-        {
-          "type": "p",
-          "text": "\"I do see more couples that are choosing to continue to live together under the same roof while still separated, so they're still financially and physically tied to one another because the cost of establishing two households is too expensive,\" Trieu said."
-        },
-        {
-          "type": "p",
-          "text": "LISTEN | Cost of Living:"
-        },
-        {
-          "type": "p",
-          "text": "Cost of Living26:05Split up? In this economy?!"
-        },
-        {
-          "type": "p",
-          "text": "\"A decade ago, if one spouse was a teacher and the other spouse a police officer, they could afford to separate and have separate households. Now, 10 years later, the exact couple with the same level of income can't afford to maintain two separate households.\""
-        },
-        {
-          "type": "p",
-          "text": "Younger couples who bought homes five or six years ago are finding they're worth less than the purchase price, and seniors who live in rent-controlled apartments can't afford to leave because similar apartments are now double the price, she said."
-        },
-        {
-          "type": "list",
-          "ordered": false,
-          "items": [
-            "Why some women are saying 'I don't' to unequal marriages"
-          ]
-        },
-        {
-          "type": "p",
-          "text": "It can also be difficult to figure out separate household expenses if exes are living together, Trieu added."
-        },
-        {
-          "type": "p",
-          "text": "\"Right now, I have situations where the parties have agreed to list the house for sale but the house is not moving, so everyone is stuck living together because of the market."
-        },
-        {
-          "type": "p",
-          "text": "\"Some couples might wait until the next mortgage renewal but they might need to cut their losses as opposed to continue to stay together thinking that somehow markets are going to pick up,\" Trieu said."
-        },
-        {
-          "type": "p",
-          "text": "Some of her clients have been forced to ask their parents for help with paying rent on a new place, a down payment on a new home or co-signing a mortgage, she added."
-        },
-        {
-          "type": "p",
-          "text": "It's something Dina Simone, a certified divorce financial analyst based in Oakville, Ont., has also seen."
-        },
-        {
-          "type": "p",
-          "text": "\"It's really, really tricky. The legal system is not set up for clients to be living in the same home, and it's possible to find creative solutions, but it gets really tricky.\""
-        },
-        {
-          "type": "p",
-          "text": "Simone works with both parties to make the financials work, and the requirements change depending on how the economy is doing, she said."
-        },
-        {
-          "type": "p",
-          "text": "\"It's very complicated, and nobody wins in the divorce, but there are compromises that can be made.\""
-        },
-        {
-          "type": "p",
-          "text": "She has had clients who have renovated basement apartments within the family home, because that worked better financially than moving out."
-        },
-        {
-          "type": "p",
-          "text": "LISTEN | Questions (and answers) about divorce:"
-        },
-        {
-          "type": "p",
-          "text": "Just Asking51:08Help: What to Know about Getting Divorced"
-        },
-        {
-          "type": "p",
-          "text": "Low-income couples have always had to make such compromises, said Kristie Pagniello, executive director of Neighbourhood Legal Services of London and Middlesex. \"We've always seen that with our clients, but there's definitely an upward trend.\""
-        },
-        {
-          "type": "h",
-          "text": "The fallout of struggling over finances"
-        },
-        {
-          "type": "p",
-          "text": "Jessie Rodger, executive director of Anova, which helps people affected by gender-based violence, said the situation gets even more complicated in volatile households."
-        },
-        {
-          "type": "p",
-          "text": "\"People know how difficult it is to find housing, and affordable housing, and since things are becoming more and more expensive, it's a conversation we're having more and more — people who are calling and saying they can't leave because of finances.\""
-        },
-        {
-          "type": "p",
-          "text": "Sometimes, financial stresses can exacerbate violence in a relationship, Rodger added."
-        },
-        {
-          "type": "p",
-          "text": "\"We try to make sure that people understand what their options are, and the reality is that the options are crummy. Sometimes staying is the most attractive option when the other option is entering into homelessness.\""
-        }
-      ],
-      "truncated": false,
-      "fx": 6,
-      "source_of_text": "page"
-    },
-    {
       "id": "abs-1dfll40",
       "source": "abs",
       "title": "Duterte's words were 'trigger' for drug war 'machine', Ressa tells ICC",
@@ -13299,395 +13365,6 @@
         {
           "type": "p",
           "text": "Natale, who is still living in Jafari's client's $1.8-million Orwell Drive home, has now escalated her appeal to divisional court, where Jafari says, “there is no end in sight.”"
-        }
-      ],
-      "truncated": false,
-      "fx": 6,
-      "source_of_text": "page"
-    },
-    {
-      "id": "cbc-1l8ehom",
-      "source": "cbc",
-      "title": "She won Drag Race and she's headed to Heated Rivalry — but first, Priyanka's releasing a documentary",
-      "summary": "Priyanka! What's My Name? is now on CBC Gem. The short doc follows the titular drag queen (real name Mark Suknanan), outlining all the drag and drama — and trips to Guyana — she's faced along with…",
-      "byline": "Jackson Weaver",
-      "section": "News/Entertainment",
-      "published": "2026-12-03T09:00:00.000Z",
-      "firstSeen": "2026-12-03T13:31:00.364Z",
-      "url": "https://www.cbc.ca/news/entertainment/priyanka-documentary-9.7445921?cmp=rss",
-      "image": {
-        "src": "https://i.cbc.ca/ais/359297af-72f2-4bad-98e7-bc3716a1bcc0,1796260262049/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3BResize%3D620",
-        "caption": "Canadian drag queen Priyanka, who won the inaugural season of Canada's Drag Race, has a new documentary, Priyanka! What's My Name? that examines her life, friendships, family and work ethic. (CBC/86 Media House)"
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "The inaugural winner of Canada's Drag Race. Co-host of the Emmy and Peabody Award-winning HBO series We're Here — and of the iconic YTV kids' show The Zone. Pop star, Heated Rivalry season two guest star — and now subject of her own documentary."
-        },
-        {
-          "type": "p",
-          "text": "What's her name?"
-        },
-        {
-          "type": "p",
-          "text": "No, that's the documentary: Priyanka! What's My Name? now on CBC Gem. The short doc follows the titular drag queen (real name Mark Suknanan), outlining all the drag and drama — and trips to Guyana — she's experienced along with the way."
-        },
-        {
-          "type": "p",
-          "text": "CBC sat down with her to find out where it all came from."
-        },
-        {
-          "type": "p",
-          "text": "This interview has been edited for length and clarity."
-        },
-        {
-          "type": "p",
-          "text": "Priyanka on her new documentary — and 'hot' Heated Rivalry co-stars"
-        },
-        {
-          "type": "p",
-          "text": "This documentary shows your successes built out of hard work. It also shows some difficult relationships in your life: with your parents, with an old friend at The Zone. What was the motivation behind that vulnerability?"
-        },
-        {
-          "type": "p",
-          "text": "When this documentary came up in 2022, I got an email from the production company, like: \"We want to do a documentary; we've done Shawn Mendes' documentary and the Tragically Hip's documentary.\" And I was like \"Wow, and I'm next. What a lineup.\" [Laughs]."
-        },
-        {
-          "type": "p",
-          "text": "I just assumed it was gonna be about that hard work thing. And then also about going to [my parents' home country] Guyana."
-        },
-        {
-          "type": "list",
-          "ordered": false,
-          "items": [
-            "Priyanka on the trip to Guyana that finally got her dad to see her in drag"
-          ]
-        },
-        {
-          "type": "p",
-          "text": "I thought it was just gonna be about that — kind of like this discovery doc, you know? But then when Simon [Paluck], the director, came on board — who I've known since I was 18 — I was like, \"What do you think this documentary's about?\""
-        },
-        {
-          "type": "p",
-          "text": "So we talked about that, it became very obvious that parental relationships, whether or not it's queer-focused or not, that is something that we all have in common. Like, we wish our parents would say that they're proud of us. The loss of friendships and how religion can really split up communities is something we talk about in the doc. I think it was: \"Let's not try to overproduce this. Let's just see what's happening in my life, actually.\""
-        },
-        {
-          "type": "p",
-          "text": "That includes a section about your prior friend and YTV co-host, Meisha Watson — who you share declined your wedding invitation over her religious beliefs. It later includes a voice message from her to you. How did that come about?"
-        },
-        {
-          "type": "p",
-          "text": "I'm team transparency, so I called Meisha and was like, \"Do you wanna be a part of it?\" I think that was really important to offer her a chance because although we are currently not talking, we love each other so much. It's this wild, forbidden love that I have with my sister. It's really, really odd."
-        },
-        {
-          "type": "p",
-          "text": "And that's when the voice note is from. Where she signs off. She says, \"I didn't think I'd be the villain in your story. But if it inspires people, please.\" And I was like, that's — it's whiplash. It's like being put in a hamster, gerbil ball and just being shook. I'm like, \"Oh my God!\" [Mimics distraught hamster.]"
-        },
-        {
-          "type": "p",
-          "text": "You've spoken about the necessity to work incredibly hard to find success. What's your relationship with that level of work and stress now?"
-        },
-        {
-          "type": "p",
-          "text": "When I was more in TV production mode as a YTV kids host, it was easy to work hard all the time. But now as an artist who creates, I'm noticing that it's important to recharge — work hard, but also give yourself some space to go experience life, which is tough for me."
-        },
-        {
-          "type": "p",
-          "text": "I'm like, well, I've got this career because I work so hard, so what do you mean I have to go journal? But I think working hard can also co-exist with loving yourself and letting yourself rest as well. The last couple of years I've been trying to practise that, and it's been working."
-        },
-        {
-          "type": "p",
-          "text": "I also feel like I'm able to be nicer to my friends, and I remember people's birthdays now. Before it was just head down — go out of fear of being irrelevant and the fear of it all slipping away. But now it's like at some point you have to trust yourself, right?"
-        },
-        {
-          "type": "p",
-          "text": "It's kind of like a new era. The niceness era."
-        },
-        {
-          "type": "p",
-          "text": "The \"I'm Nice Now — I'm Nice Now, Finally\" era. I feel like it's my era of community. I missed — I lost a lot of friends in the whirlwind of winning Drag Race. My fault, their fault. And that was a hard pill to swallow because I think that I just thought — I don't know, someone said once, it's so lonely at the top. And I was like, \"What does that mean? Where does everyone go when you get to the top?\""
-        },
-        {
-          "type": "p",
-          "text": "And I slowly realized, oh, people around you get crazy because they thought they would ride a coattail with you. Or you start to think that people are out to get you, or you lose trust in somebody easily. I think we're a little bit all crazy, you know?"
-        },
-        {
-          "type": "p",
-          "text": "When it comes to community, what is your view of the future — are you hopeful for queer representation in media?"
-        },
-        {
-          "type": "p",
-          "text": "Right now it's not good. It's actually the worst it's ever been. Like for the first time ever in the last year, I've never had zero brand deals. Zero. And my performances are down. In terms of the industry, it was great. And then now I'm watching everyone struggle with just getting that little extra to help push along their careers."
-        },
-        {
-          "type": "list",
-          "ordered": false,
-          "items": [
-            "Drag Race royalty Priyanka will never stop fighting for her community"
-          ]
-        },
-        {
-          "type": "p",
-          "text": "So I'm assuming that we're experiencing a time where it's just a little bit harder. But it's tough, because sometimes it's not what the networks are looking for at the time — until it becomes hot again. But with that said, there is so much queer content out there that is on all of our major streaming platforms that people could still watch."
-        },
-        {
-          "type": "p",
-          "text": "Speaking of queer content, you're starring in season two of Heated Rivalry. How did that come about?"
-        },
-        {
-          "type": "p",
-          "text": "I can't believe that I'm on that show. Like, that's insane. All my friends are like, \"Yeah, of course you are.\" Like of course they're also all saying \"Oh my God.\" We were all screaming and like jumping out the window; we can't believe it. But then there's this level of just like, \"Oh no, we see that for you.\""
-        },
-        {
-          "type": "p",
-          "text": "This is what I'm talking about with community, is that it's cool to be around people that just wholeheartedly believe in it. Because something like Heated Rivalry makes sense to them."
-        },
-        {
-          "type": "p",
-          "text": "But to me — because don't forget, I'm still this young child in my bedroom dancing to the Pussycat Dolls. But when I saw that the auditions were coming up, I said like, \"I'm gonna ask to audition.\" Because I'm somebody who believes that you should ask at least once, and I auditioned. And then [showrunner] Jacob Tierney DM'd me and said, \"I have a role if you want it.\""
-        },
-        {
-          "type": "list",
-          "ordered": false,
-          "items": [
-            "Heated Rivalry announces 4 Canadians joining the cast of season 2"
-          ]
-        },
-        {
-          "type": "p",
-          "text": "If you want it? [Scoffs]. I don't know, maybe I'm busy. But really, how cool that in my life I get to say I won Canada's Drag Race and I get to be in Heated Rivalry? Like, what the hell? All because I asked. All because I bet on myself."
-        },
-        {
-          "type": "p",
-          "text": "So it's wild. And I love everyone. Emily Hampshire [also joining for Season 2] is like one of my friends now. I love her. And I love Connor [Storrie] and Hudson [Williams]. Like they're hot. And I know they love me, so [shrugs]."
-        }
-      ],
-      "truncated": false,
-      "fx": 6,
-      "source_of_text": "page"
-    },
-    {
-      "id": "cbc-nszgep",
-      "source": "cbc",
-      "title": "How the Jensen Huang Nvidia scandal revives an outdated spy trope",
-      "summary": "The Nvidia scandal that saw tech billionaire Jensen Huang ousted and then reinstated as CEO has revived an old spy trope that some say is causing harm and obscuring the reality of foreign espionage.…",
-      "byline": "Kevin Maimann",
-      "section": "News/Canada",
-      "published": "2026-12-03T09:00:00.000Z",
-      "firstSeen": "2026-12-03T09:30:56.544Z",
-      "url": "https://www.cbc.ca/news/canada/jensen-huang-alice-huang-chinese-espionage-tropes-9.7444140?cmp=rss",
-      "image": {
-        "src": "https://i.cbc.ca/ais/8f10ff17-bd74-451a-900f-4523382515a3,1796168815511/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C211%2C2483%2C1396%29%3BResize%3D620",
-        "caption": "Nvidia CEO Jensen Huang, right, greets Chinese businesswoman Alice Huang in Taipei, Taiwan, in 2024. Advocates are expressing concerns about the portrayal of the alleged affair between the two. (Ann Wang/Reuters)"
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "Canada"
-        },
-        {
-          "type": "p",
-          "text": "The Nvidia scandal that saw tech billionaire Jensen Huang ousted and then reinstated as CEO has revived an old spy trope that some say is causing harm and obscuring the reality of foreign espionage. Reporting about Huang's alleged affair with Alice Huang, who previously led Singapore-based cloud computing company Megaspeed, has revolved around unproven allegations that the businesswoman was acting as a spy for the Chinese government."
-        },
-        {
-          "type": "h",
-          "text": "Experts, advocates worry framing, online discourse could fuel prejudice"
-        },
-        {
-          "type": "p",
-          "text": "The Nvidia scandal that saw tech billionaire Jensen Huang ousted and then reinstated as CEO has revived an old spy trope that some say is causing harm and obscuring the reality of foreign espionage."
-        },
-        {
-          "type": "p",
-          "text": "Reporting about Huang's alleged affair with Alice Huang, who previously led Singapore-based cloud computing company Megaspeed, has revolved around unproven allegations that the businesswoman was acting as a spy for the Chinese government."
-        },
-        {
-          "type": "p",
-          "text": "As the story dominated headlines last month, some media outlets and online commentators were quick to turn the allegations into jokes about Alice Huang's looks and ethnicity."
-        },
-        {
-          "type": "p",
-          "text": "\"I certainly know that there's concern from the internet memes and jokes about Chinese women being honeypots and spies,\" Ryan Chan, director with the Chinese Canadian National Council for Social Justice, told CBC News."
-        },
-        {
-          "type": "p",
-          "text": "Chan said this type of discourse is grounded in \"perpetual foreigner\" stereotypes and fuels suspicion that has a trickle-down effect on Chinese Canadians, creating a false view that they \"are ultimately loyal to another country.\""
-        },
-        {
-          "type": "p",
-          "text": "Among the viral social media posts was a collage of photos showing Jensen Huang, Meta CEO Mark Zuckerberg, Oracle CEO Larry Ellison and Coinbase CEO Brian Armstrong with Asian female partners, with the caption, \"I'm seeing a pattern here.\""
-        },
-        {
-          "type": "p",
-          "text": "Lynette Ong, distinguished professor in Chinese politics and director of the University of Toronto's China Governance Lab, has been troubled by social media discourse about Alice Huang. (Riley Stewart Photography)"
-        },
-        {
-          "type": "p",
-          "text": "Lynette Ong, distinguished professor in Chinese politics and director of the University of Toronto's China Governance Lab, told CBC News that some of the discourse on social media has been \"very disparaging towards women,\" and Asian women in particular."
-        },
-        {
-          "type": "p",
-          "text": "\"Any Asian woman who works in the tech industry that is trying to negotiate a deal might be seen in a criminal light because of this case,\" she said. \"You can imagine that kind of shadow over all the ethnic women out there working in the tech industry.\""
-        },
-        {
-          "type": "list",
-          "ordered": false,
-          "items": [
-            "Nvidia's Huang was evasive, denied he shared secrets, say U.S. lawmakers who grilled him",
-            "Nvidia scandal has put Singapore in U.S. sights. What's at stake for the city-state"
-          ]
-        },
-        {
-          "type": "p",
-          "text": "The Asian American Journalists Association called on news outlets to exercise caution in their framing of the scandal to avoid fueling \"anti-Asian xenophobia and racism,\" noting some major publications turned the Huang name into a punchline."
-        },
-        {
-          "type": "h",
-          "text": "'Classic trope' outdated: security expert"
-        },
-        {
-          "type": "p",
-          "text": "Stephanie Carvin, associate professor of international affairs at Carleton University in Ottawa and a former national security analyst, said she understands why the sensational details of the story have caused such a media frenzy."
-        },
-        {
-          "type": "p",
-          "text": "But while espionage is a real problem, she said the \"classic trope\" of the \"beautiful exotic woman\" stealing secrets provides a very dated view of what it typically looks like today."
-        },
-        {
-          "type": "p",
-          "text": "Carvin said the reality of espionage is much more mundane — and pervasive."
-        },
-        {
-          "type": "list",
-          "ordered": false,
-          "items": [
-            "Why did Trump back Jensen Huang's return?",
-            "Why Trump's move to get Jensen Huang reinstated as Nvidia CEO won't end the questions"
-          ]
-        },
-        {
-          "type": "p",
-          "text": "\"I think the problem with the Jensen Huang story is that it really disguises the variety of ways that modern nation states are using to gather information,\" Carvin told CBC News."
-        },
-        {
-          "type": "p",
-          "text": "She said a spy could be a \"golf buddy\" or \"someone at your pickleball league\" making seemingly casual conversation about business deals, or even a bot presenting online as \"a guy with wrap-around shades, a backwards baseball hat, sitting in a pickup truck.\""
-        },
-        {
-          "type": "p",
-          "text": "Carvin said online job platforms like LinkedIn have also emerged as major conduits for foreign espionage."
-        },
-        {
-          "type": "p",
-          "text": "Jensen Huang to U.S. Congress: 'I am a proud American' | About That"
-        },
-        {
-          "type": "p",
-          "text": "The Canadian Security Intelligence Service (CSIS) and its Five Eyes intelligence partners issued a joint advisory in June warning that China's military intelligence services are using the platforms to target people with access to sensitive information, often by posing as HR recruiters."
-        },
-        {
-          "type": "p",
-          "text": "And the spying goes both ways, as U.S. President Donald Trump acknowledged in the wake of the Huang scandal."
-        },
-        {
-          "type": "p",
-          "text": "\"We spy on China. They spy on us,\" Trump told Fox News. \"I think we spy better than they do.\""
-        },
-        {
-          "type": "h",
-          "text": "'Much broader' issue"
-        },
-        {
-          "type": "p",
-          "text": "Carvin said the espionage threat in Canada comes from many countries, not just China."
-        },
-        {
-          "type": "p",
-          "text": "Intelligence reports and media investigations have named foreign interference threats from countries including Russia, India, Iran, Israel and Saudi Arabia."
-        },
-        {
-          "type": "p",
-          "text": "\"We need to think much broader about what espionage is, the range of actors that are trying to do it and who they are and what they're trying to get,\" Carvin said."
-        },
-        {
-          "type": "p",
-          "text": "U.S. President Donald Trump, right, presents the National Medal of Science to Jensen Huang, left, in October. Trump, who intervened to get Huang reinstated as CEO, has acknowledged that the U.S. spies on China. (Evan Vucci/Reuters)"
-        },
-        {
-          "type": "p",
-          "text": "And spies are not just looking for CEOs or high-ranking government officials."
-        },
-        {
-          "type": "p",
-          "text": "Carvin said they will seek out anyone who can get them information — workers in a company's IT, finance or legal departments, for example, or even a custodian who can provide physical access to a building."
-        },
-        {
-          "type": "p",
-          "text": "In 2022, British security guard David Smith admitted to spying for Russia while working at the British Embassy in Berlin, after he was accused of collecting intelligence and leaking secret documents."
-        },
-        {
-          "type": "list",
-          "ordered": false,
-          "items": [
-            "Ontario university student pleads not guilty in U.S. court amid Chinese 'espionage' probe",
-            "Big tech getting glimpse at espionage threats, which extend beyond sector"
-          ]
-        },
-        {
-          "type": "p",
-          "text": "\"Anyone can sell information, anyone can become an insider threat, anyone could be blackmailed,\" Carvin said."
-        },
-        {
-          "type": "p",
-          "text": "She points to CSIS's travel security guide, which gives extensive advice on how to protect sensitive information while visiting other countries, as an acknowledgement that just about anyone, anywhere, can try to dupe Canadians into giving up sensitive information."
-        },
-        {
-          "type": "p",
-          "text": "\"The threat you face as a Canadian traveller is real,\" the guide states."
-        },
-        {
-          "type": "h",
-          "text": "Political backlash concerns"
-        },
-        {
-          "type": "p",
-          "text": "Diana Fu, director of the Levinson Program in China and Asia-Pacific Studies at Cornell University in Ithaca, N.Y., says espionage between competing great powers is always sensationalized in popular discourse."
-        },
-        {
-          "type": "p",
-          "text": "She said a single incident, \"even if unsubstantiated, can have an outsized social impact\" and cast suspicion on an entire diaspora population."
-        },
-        {
-          "type": "p",
-          "text": "Apart from the immediate effect, Fu said politicians exploit such incidents to advance their own \"xenophobic\" agendas."
-        },
-        {
-          "type": "p",
-          "text": "Diana Fu, director of the Levinson Program in China and Asia-Pacific Studies at Cornell University in Ithaca, N.Y., says espionage between competing great powers is always sensationalized in popular discourse. (Alexis MacDonald)"
-        },
-        {
-          "type": "p",
-          "text": "She said the 2023 takedown of a suspected Chinese spy balloon that entered North American airspace, for example, was the catalyst for a spate of land ownership laws across the U.S. preventing Chinese nationals from buying property."
-        },
-        {
-          "type": "p",
-          "text": "Critics say the first Trump administration's \"China Initiative,\" which aimed to crack down on espionage by profiling Chinese professors, contributed to the 2024 suicide of Jane Ying Wu. The 60-year-old neuroscientist, who had lived in the U.S. for 40 years, came under federal investigation in 2019 and was never charged."
-        },
-        {
-          "type": "p",
-          "text": "\"Today, the Jensen Huang affair puts a face onto the spy balloon: that of the female Chinese seductress,\" Fu told CBC News in an email. \"Substantiated or not, the lore of Alice Huang has already penetrated into social psyches, to the detriment of Chinese abroad self-identifying as female.\""
-        },
-        {
-          "type": "h",
-          "text": "ABOUT THE AUTHOR"
-        },
-        {
-          "type": "p",
-          "text": "Kevin Maimann is a senior writer for CBC News based in Edmonton. He has covered a wide range of topics for publications including VICE, the Toronto Star, Xtra Magazine and the Edmonton Journal. You can reach Kevin by email at kevin.maimann@cbc.ca."
-        },
-        {
-          "type": "p",
-          "text": "With files from The Associated Press"
         }
       ],
       "truncated": false,
