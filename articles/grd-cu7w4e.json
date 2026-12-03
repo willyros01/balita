@@ -15,11 +15,46 @@
   "blocks": [
     {
       "type": "p",
-      "text": "<p>Google and Cloudflare also among tech companies urging quick adoption of post-quantum cryptography in wake of AI threat</p><p>A coalition of US tech companies has issued an extraordinary ⁠late-night call for organisations ⁠to “accelerate ​the migration” to advanced encryption “as soon as possible”, with one executive saying online: “Do ⁠not ignore this. Do not underestimate it.”</p><p>In messages posted online on Wednesday, OpenAI, Anthropic and Cloudflare ⁠said they were among a group of big ​tech firms that were “urging ‌organizations” to adopt ‌post-quantum cryptography – a standard meant to resist potential efforts ‌to decode data by advanced quantum computers – “and to accelerate the migration as soon as possible”.</p> <a href=\"https://www.theguardian.com/technology/2026/dec/03/microsoft-google-apple-anthropic-open-ai-joint-statement-urge-to-switch-to-advanced-encryption\">Continue reading...</a>"
+      "text": "A coalition of US tech companies has issued an extraordinary ⁠late-night call for organisations ⁠to “accelerate ​the migration” to advanced encryption “as soon as possible”, with one executive saying online: “Do ⁠not ignore this. Do not underestimate it.”"
+    },
+    {
+      "type": "p",
+      "text": "In messages posted online on Wednesday, OpenAI, Anthropic and Cloudflare ⁠said they were among a group of big ​tech firms that were “urging ‌organizations” to adopt ‌post-quantum cryptography – a standard meant to resist potential efforts ‌to decode data by advanced quantum computers – “and to accelerate the migration as soon as possible”."
+    },
+    {
+      "type": "p",
+      "text": "The unusual joint statement follows ​a statement from the National Security Agency (NSA) saying that unspecified discoveries by leading AI companies pose “a significant threat to cryptographic systems protecting sensitive information”."
+    },
+    {
+      "type": "p",
+      "text": "Cryptographic systems do everything from authenticating websites so a ‌customer can know they are transacting ‌with the right company, to scrambling data in transit so that it cannot be read by hackers or spies. A serious ‌weakness in one or more of the systems could have serious consequences."
+    },
+    {
+      "type": "p",
+      "text": "Cloudflare’s chief ⁠executive, Matthew Prince, said on X: “Yes, we were briefed on ​something. Yes, ​it’s a big ​deal. No, we can’t give you all the ​details yet. ‌But it ​is ​urgent to move encrypted systems to post-quantum (maybe more appropriately called post-AI) standards.”"
+    },
+    {
+      "type": "p",
+      "text": "Other ‌signatories to the joint statement include Microsoft and Apple, the companies confirmed."
+    },
+    {
+      "type": "p",
+      "text": "The flurry of ominous announcements around encryption follows days of media speculation that AI-driven research had uncovered one or more flaws in commonly used cryptographic algorithms, as well as conflicting statements from US government officials."
+    },
+    {
+      "type": "p",
+      "text": "On Monday, Anthropic announced it had made a discovery that could have long-term impact on the security of a ⁠form of encryption known as post-quantum cryptography."
+    },
+    {
+      "type": "p",
+      "text": "The discovery was described both by Anthropic and outside cryptographers ​as having little practical impact, so the ​NSA’s announcement on Wednesday was seen by some ​cryptographers as a sign there were one or more undisclosed cryptographic discoveries that had officials worried."
+    },
+    {
+      "type": "p",
+      "text": "But ​a second statement – also ‌released by the NSA, ​and cosigned by the White House’s ​Office of the National Cyber Director and the Cybersecurity and Infrastructure Security Agency (Cisa) – said the government’s “current assessment” was that recent advances “do not present an immediate and widespread threat”."
     }
   ],
-  "truncated": true,
+  "truncated": false,
   "fx": 6,
-  "source_of_text": "summary",
-  "why": "direct circuit open after repeated HTTP 403"
+  "source_of_text": "page"
 }
