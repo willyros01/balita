@@ -1,0 +1,151 @@
+{
+  "id": "inq-1tkigr9",
+  "source": "inq",
+  "title": "Can AI really turn a photo into a 3D Model? Here's what to expect",
+  "summary": "Disclaimer: This paid article is intended for international audiences. Snap a photo of your kid&#8217;s clay dinosaur, upload it to an image-to-3D tool, and a few minutes later you could have a…",
+  "byline": "INQUIRER.net",
+  "section": "",
+  "published": "2026-12-03T06:15:05.000Z",
+  "firstSeen": "2026-12-03T06:31:01.004Z",
+  "url": "https://technology.inquirer.net/150836/can-ai-really-turn-a-photo-into-a-3d-model-heres-what-to-expect",
+  "image": {
+    "src": "https://www.inquirer.net/wp-content/uploads/2016/08/inquirer_def_img.jpg",
+    "caption": ""
+  },
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Disclaimer: This paid article is intended for international audiences."
+    },
+    {
+      "type": "p",
+      "text": "Snap a photo of your kid’s clay dinosaur, upload it to an image-to-3D tool, and a few minutes later you could have a digital version to play around with. With a little preparation, you might even be able to print it."
+    },
+    {
+      "type": "image",
+      "src": "https://technology.inquirer.net/files/2026/12/AI-3D-model-1-1200x740.png",
+      "caption": "Can AI Really Turn a Photo Into a 3D Model"
+    },
+    {
+      "type": "p",
+      "text": "Until recently, creating a 3D model meant spending time learning specialized software or hiring someone with modeling experience. Now, AI can do much of that early work from a single image. But what actually happens between uploading a photo and getting a model, and how useful are the results?"
+    },
+    {
+      "type": "h",
+      "text": "How Does AI Turn a Flat Photo Into 3D?"
+    },
+    {
+      "type": "p",
+      "text": "A regular photo only captures one side of an object. It doesn’t record depth or show what’s around the back, so the AI has to estimate the parts that aren’t visible."
+    },
+    {
+      "type": "p",
+      "text": "Many of these tools are trained on large collections of images paired with 3D shapes. If the AI sees the front of a sneaker, for example, it can use what it has learned about similar objects to estimate the shape of the sides and heel. The result is a full 3D form built from incomplete visual information."
+    },
+    {
+      "type": "p",
+      "text": "This is different from 3D scanning, which captures information about a real object from multiple angles. An AI tool has far less information to work with, so the process is faster but generally less reliable when it comes to reproducing exact shapes."
+    },
+    {
+      "type": "p",
+      "text": "The finished model has a 3D shape, or geometry, with a texture applied to its surface. The texture adds the colors and patterns that make it look like the original object. The unseen parts are still educated guesses. A model may look good from the front but distorted from another angle."
+    },
+    {
+      "type": "h",
+      "text": "What People Are Using It For"
+    },
+    {
+      "type": "h",
+      "text": "Turning Keepsakes and Drawings Into 3D Prints"
+    },
+    {
+      "type": "p",
+      "text": "Have a 3D printer at home? You could turn a child’s drawing, a craft project, or a favorite figurine into a 3D model. It may need some fixing before you can print it, though. Most 3D printing software uses STL files, which describe an object’s geometry. Before printing, you’ll need to open the model in slicing software. This prepares the file for your printer and can flag certain problems with its geometry."
+    },
+    {
+      "type": "h",
+      "text": "Showing Products in 3D for Online Shoppers"
+    },
+    {
+      "type": "p",
+      "text": "A small online shop could use 3D models to give customers a better look at its products. Instead of relying on a few photos, shoppers can rotate an item on the product page and see it from different angles. Creating models with AI could also save sellers some of the time spent on manual modeling, particularly if they have a large catalog."
+    },
+    {
+      "type": "p",
+      "text": "Some platforms also let shoppers view products in their own space using augmented reality (AR). They can point their phone at a table or shelf and see how an item might look there. GLB files are commonly used for 3D models on websites, while USDZ is used for AR on Apple devices."
+    },
+    {
+      "type": "h",
+      "text": "Making Lessons More Hands-On"
+    },
+    {
+      "type": "p",
+      "text": "A photo of a fossil, museum artifact, or science model can become something students can rotate and examine on a screen. That gives them a closer look at objects they might never get to handle in person. Students can also try turning their own drawings into 3D models, which makes for an easy step into 3D design. Just remember that an AI-generated fossil isn’t a scientific reconstruction."
+    },
+    {
+      "type": "h",
+      "text": "How to Try It"
+    },
+    {
+      "type": "p",
+      "text": "There are several image-to-3D tools available. One browser-based option is Meshy, whose image to 3D model tool lets you upload a photo, drawing, or concept image and get a textured model back in about a minute. You don’t need to install anything."
+    },
+    {
+      "type": "p",
+      "text": "The basic process looks like this:"
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Pick a good photo. Use a clear image, ideally at least 512 by 512 pixels, showing one object against a simple background. Good lighting helps too, since harsh shadows can affect the result.",
+        "Upload and generate. If the object’s back or sides look different from the front, Meshy’s Multi-view feature lets you add up to three more photos taken from other angles. This needs a paid plan, though free accounts get a limited number of tries.",
+        "Check the model from every side. Rotate it and look closely at the parts your photo didn’t show, along with thin details like handles or legs. If something looks off, you can try another image or make adjustments to the model.",
+        "Download the right file. Choose STL for 3D printing, GLB for displaying models on websites, or USDZ for AR on Apple devices. If you want to continue editing the model or use it in a game, OBJ and FBX are also available."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "If you’re working with a whole product catalog, Meshy’s batch generation feature can turn up to ten different images into ten separate models in one go. That is also a paid-plan feature."
+    },
+    {
+      "type": "h",
+      "text": "A Few Things to Keep in Mind"
+    },
+    {
+      "type": "p",
+      "text": "Not every photo will give you a good result. Fine details and overlapping parts can confuse the AI, while simpler objects usually come out better. If you want to print or sell what you’ve made, take a closer look before using it. You may find that some parts need fixing in other 3D software."
+    },
+    {
+      "type": "p",
+      "text": "There’s also the question of who owns the model and what you can do with it. Meshy’s free plan uses a Creative Commons Attribution (CC BY 4.0) license, so you can use generated models, including commercially, as long as you credit Meshy."
+    },
+    {
+      "type": "p",
+      "text": "With a paid plan, you retain private ownership of your models and can use them commercially, provided you don’t publish them to Meshy’s Community or create them using images or other materials that infringe on anyone else’s rights."
+    },
+    {
+      "type": "p",
+      "text": "And don’t assume you can turn any image you find online into something you can sell. A branded toy or someone else’s artwork may be protected by copyright, and generating a 3D version doesn’t give you permission to reproduce it. Meshy’s terms prohibit using the platform to infringe on someone else’s intellectual property."
+    },
+    {
+      "type": "h",
+      "text": "What to Expect From Your First Model"
+    },
+    {
+      "type": "p",
+      "text": "Your first try might come out a little lopsided, and detailed projects will usually take more work. Still, being able to turn a single image into a model you can experiment with is pretty remarkable. You don’t have to become a 3D artist just to give an idea a shape. Sometimes, that first version is enough to get you started."
+    },
+    {
+      "type": "p",
+      "text": "ADVT."
+    },
+    {
+      "type": "p",
+      "text": "This article is brought to you by Ascend Agency."
+    }
+  ],
+  "truncated": false,
+  "fx": 6,
+  "source_of_text": "page"
+}
