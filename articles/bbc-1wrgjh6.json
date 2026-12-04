@@ -3,9 +3,9 @@
   "source": "bbc",
   "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
   "summary": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected.",
-  "byline": "",
+  "byline": "Brandon Drenon",
   "section": "",
-  "published": "2026-12-04T14:12:33.000Z",
+  "published": "2026-12-04T14:36:12.000Z",
   "firstSeen": "2026-12-04T14:31:11.778Z",
   "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
   "image": {
@@ -15,11 +15,34 @@
   "blocks": [
     {
       "type": "p",
-      "text": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected."
+      "text": "Huang's appearance in Congress on Thursday was his second congressional hearing this week, after a private closed-door meeting in the House of Representatives on Tuesday."
+    },
+    {
+      "type": "p",
+      "text": "He was summoned by lawmakers to answer questions about his affair with Alice Huang, a suspected Chinese spy, and what role their relationship might have played in China receiving Nvidia's most advanced chips, despite export controls."
+    },
+    {
+      "type": "p",
+      "text": "Huang said on Thursday that he did \"believe computers are being smuggled with our chips in it\", but argued it was a result of the complexity of the supply chain."
+    },
+    {
+      "type": "p",
+      "text": "Trump, who intervened to help Huang return to the helm of Nvidia after he resigned over the scandal, continued his defence of Huang, saying: \"We have to protect our brilliant people because we don't have too many of them.\""
+    },
+    {
+      "type": "p",
+      "text": "\"I would say that I'd like to see the hearings end so he can get back to work,\" Trump continued, calling Nvidia \"one of the most powerful and important companies of the world\"."
+    },
+    {
+      "type": "p",
+      "text": "He said that without the right leader, Nvidia could cease to exist \"in a short period of time\"."
+    },
+    {
+      "type": "p",
+      "text": "He reiterated his belief that whoever wins the AI race, which Trump refers to as \"super intelligence\", wins global dominance, and bragged that the US remains ahead of China."
     }
   ],
-  "truncated": true,
+  "truncated": false,
   "fx": 6,
-  "source_of_text": "summary",
-  "why": "direct returned no extractable article text"
+  "source_of_text": "page"
 }
