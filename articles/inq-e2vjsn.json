@@ -1,0 +1,166 @@
+{
+  "id": "inq-e2vjsn",
+  "source": "inq",
+  "title": "Riemann hypothesis proven, claims Anthropic mathematician",
+  "summary": "MANILA, Philippines – “I believe I have, working with Claude, discovered a proof of the Riemann Hypothesis,” wrote Turkish-American mathematician Levent Alpöge on November 20. Alpöge is also an…",
+  "byline": "Eugene Alvin Villar",
+  "section": "",
+  "published": "2026-12-05T07:22:12.000Z",
+  "firstSeen": "2026-12-05T07:30:58.522Z",
+  "url": "https://technology.inquirer.net/150897/riemann-hypothesis-proven-claims-anthropic-mathematician",
+  "image": {
+    "src": "https://technology.inquirer.net/files/2026/12/Cover-image-claude-anthropic-dec5-470x353.jpg",
+    "caption": ""
+  },
+  "blocks": [
+    {
+      "type": "p",
+      "text": "MANILA, Philippines – “I believe I have, working with Claude, discovered a proof of the Riemann Hypothesis,” wrote Turkish-American mathematician Levent Alpöge on November 20. Alpöge is also an employee of AI company Anthropic, whose chatbot Claude is one of the most popular among software developers."
+    },
+    {
+      "type": "p",
+      "text": "If verified, this proof would be historic in the field of both mathematics and AI, comparable to the 1997 defeat of then–chess world champion Garry Kasparov by IBM’s Deep Blue supercomputer, or the 2016 Go match between Google’s AlphaGo and Korean champion Lee Sedol in which the computer defeated the human 4–1."
+    },
+    {
+      "type": "p",
+      "text": "RELATED STORY: AI math breakthroughs raise fears of cracking encryption"
+    },
+    {
+      "type": "h",
+      "text": "Bernhard Riemann, Zeta function, and the Millennium Prize"
+    },
+    {
+      "type": "p",
+      "text": "The Riemann hypothesis (RH) is one of the most famous unsolved problems in number theory and probably in all of mathematics. The RH was first postulated by German mathematician Bernhard Riemann in 1859, and it is concerned with how there is a surprising order to the seemingly random distribution of prime numbers on the real number line. (Coincidentally, 2026 marks the 200th anniversary of Riemann’s birth.)"
+    },
+    {
+      "type": "p",
+      "text": "Central to the RH is the zeta function, ζ(s), which was invented by famous Swiss polymath Leonhard Euler in the 18th century. This function is actually simple to comprehend if you’ve taken basic algebra. And if you know the Taylor series, you can easily compute some values. For example, ζ(2) = π²/6, or approximately 1.6449."
+    },
+    {
+      "type": "image",
+      "src": "https://technology.inquirer.net/files/2026/12/Zeta-function-anthropic-dec5.png",
+      "caption": "The zeta function is pretty simple if you know basic algebra but gets pretty complicated when applied to complex numbers."
+    },
+    {
+      "type": "p",
+      "text": "Among recreational mathematicians, the zeta function is particularly notable for producing the seemingly absurd result that the sum of all natural numbers, ζ(−1) = 1 + 2 + 3 + 4 + …, is equal to −1/12 instead of the expected infinity. You may laugh at this, but people once laughed at the absurdity of defining the square root of −1, yet imaginary numbers have proven extremely useful in electronics engineering, computer graphics, and Wi-Fi, to name a few practical applications. To be clear, the sum of the natural numbers does diverge to infinity, but the bizarre “sum”, ζ(−1) = −1/12, has found applications in theoretical physics."
+    },
+    {
+      "type": "p",
+      "text": "Bernhard Riemann built upon Euler’s earlier work, gave the zeta function its Greek symbol, and extended it to the complex numbers. He also claimed that the nontrivial zeros of the zeta function (where the function returns 0) only occur when the input is one-half plus an imaginary number. This is the Riemann hypothesis, and these zeros are directly tied to how frequently the prime numbers pop up."
+    },
+    {
+      "type": "p",
+      "text": "Since then, countless mathematicians have attempted proving this conjecture and many others have proven a lot of related things. For instance, over twelve trillion nontrivial zeros have already been found and all of them match the RH with no counterexamples seen. However, verifying an enormous number of cases is still not proof of the RH, and thus it remains unsolved."
+    },
+    {
+      "type": "p",
+      "text": "In 1900, German mathematician David Hilbert included the RH among his list of 23 unsolved problems. British mathematician Alan Turing, one of the leading figures in the effort to break Nazi Germany’s Enigma encryption machine during World War II, was one of the pioneers in computational number theory. In 1950, he used the Manchester Mark 1 computer to investigate the zeta function’s nontrivial zeros."
+    },
+    {
+      "type": "p",
+      "text": "Then in 2000, the Clay Mathematics Institute (CMI) included the Riemann hypothesis in its list of seven Millennium Prize Problems. For anybody who can first publish a peer-reviewed proof of or a counterexample to any of the problems and survive any challenges for two years, CMI will award them a cash prize of $1,000,000."
+    },
+    {
+      "type": "h",
+      "text": "Enter Alpöge and Claude"
+    },
+    {
+      "type": "p",
+      "text": "2026 has been a banner year in the world of AI and mathematics when AI models were tasked with solving various math problems. In past years, these AI systems had already been used to solve International Math Olympiad problems."
+    },
+    {
+      "type": "p",
+      "text": "On September 8, OpenAI claimed to have used one of their internal frontier large language models to solve one of the seven Millennium Prize Problems: the existence and smoothness problem for the Navier–Stokes equations, which describe how fluids like water or air behave in 3D space."
+    },
+    {
+      "type": "p",
+      "text": "Levent Alpöge actually had a very public dispute with OpenAI over Navier–Stokes when Alpöge and his collaborator, Tristan Buckmaster, wondered whether OpenAI had access to their related unpublished research and raised issues of attribution and credit for OpenAI’s solution."
+    },
+    {
+      "type": "p",
+      "text": "In early October, Alpöge began working with an internal model of Anthropic’s Claude LLM to tackle the Riemann hypothesis and its generalized version (GRH). Then on November 20, he published a four-page announcement of the solution to both the RH and the GRH on his website. In it he refers to Claude as a collaborator:"
+    },
+    {
+      "type": "p",
+      "text": "“Claude and I have had a great time together with such breadth in recent months, but this time Claude far outpaced me near the finish line. No, Claude flew, and danced, and sparkled near that finish line.”"
+    },
+    {
+      "type": "p",
+      "text": "The proof is monstrous! It consists of around 17 million lines of Claude-generated code in a programming language called Lean, which is used to write math statements in a machine-readable way. A Lean compiler can then run this code and if any of the steps is mathematically illogical, then the code verification fails."
+    },
+    {
+      "type": "p",
+      "text": "There were questions on whether the proof is correct and if it was even proving the correct problem, but the Lean community checked that the Lean code correctly describes the RH and checked the millions of lines of code in numerous independent implementations of Lean and found the proof to be logically valid. While there were also concerns about bugs in Lean itself, several Lean checker tools confirmed that this was very probably not the case. In a statement released on November 21, the Lean community said, “We have full confidence that Alpöge’s proof of the Riemann Hypothesis is correct.”"
+    },
+    {
+      "type": "p",
+      "text": "Nevertheless, it would take the math community weeks if not months of close inspection to actually understand the proof and how its findings could be used and applied elsewhere."
+    },
+    {
+      "type": "p",
+      "text": "Since the announcement, Anthropic researcher Luke Sernau managed to reduce the 17 million lines of Lean down to a more manageable 300,000 lines."
+    },
+    {
+      "type": "h",
+      "text": "Should we really care?"
+    },
+    {
+      "type": "p",
+      "text": "Ever since computers were invented, they’ve been used to advance mathematics and prove theorems. Famously, the four color theorem, which says that only four colors are needed to color a planar map of areas such that no neighbors share the same color, was proven using a computer brute force search in the 1970s and 80s."
+    },
+    {
+      "type": "p",
+      "text": "This was controversial at that time because for many people then, math proofs were supposed to be simple and elegant. The final proof in book form, published by Kenneth Appel and Wolfgang Haken in 1989, included a microfiche appendix with over 400 pages!"
+    },
+    {
+      "type": "p",
+      "text": "For the Riemann hypothesis, the reactions among mathematicians and the general public varied from surprise and elation to claims that “math is dead”. In an interview with Numberphile, Terence Tao, a winner of the Fields Medal (widely considered to be the Nobel Prize of mathematics), said in the wake of OpenAI recently solving many hard math problems that “something beyond current AI is needed” to prove the RH and that it could probably be solved around 2050. He was off by a quarter of a century."
+    },
+    {
+      "type": "p",
+      "text": "If the RH proof is accepted by the math community, would anything change? Not as much as you would expect, given the “holy grail” nature of the problem. Most mathematicians already believe that the RH is true. Indeed, huge swathes of existing number theory already suppose that the RH is true and then derive further findings based on that assumption. A proof would cement those findings as definitively true instead of just conditional."
+    },
+    {
+      "type": "p",
+      "text": "On the other hand, those 17 million lines will certainly hold new mathematical techniques that can be applied to other math fields and unrelated problems. The challenge would be sifting through the mess and understanding exactly what Claude did."
+    },
+    {
+      "type": "h",
+      "text": "Humans vs. AI companies"
+    },
+    {
+      "type": "p",
+      "text": "Some in the AI field are cynical about AI companies’ appetite in solving famous math problems, viewing it as merely another way to hype the AI bubble. There’s also the matter that these math discoveries were made using internal LLMs not available to the public. When OpenAI solved Navier–Stokes, it used as many as 10,000 AI agents and spent around 130 billion output tokens. At current commercial rates, that proof would’ve cost millions of dollars, putting such capability out of reach of almost every academic."
+    },
+    {
+      "type": "p",
+      "text": "The Association for Human Mathematics (AHM), founded in September 2026 as an anti-AI group, was very pessimistic in a statement reacting to the RH announcement: “This corporate model of proof production seems designed to excuse humans from responsibility for scientific work. Instead, this model asks scientists to entrust their research to machines that AI corporations control.”"
+    },
+    {
+      "type": "p",
+      "text": "Regardless of how people feel about the biggest pillar of number theory falling, it seems that AI-assisted math research is here to stay. When algorithms and machine learning solved chess and Go, they didn’t dampen the enthusiasm for playing these board games. On the contrary, chess engines like Stockfish are already mainstays in teaching chess and analyzing games. Perhaps something similar can eventually be seen in mathematics, where LLMs can occupy a valuable seat in research."
+    },
+    {
+      "type": "image",
+      "src": "https://technology.inquirer.net/files/2026/12/Avengers-Endgame-frame-anthropic-dec5.jpg",
+      "caption": "Tony Stark (Robert Downey Jr.) and AI assistant F.R.I.D.A.Y. solving time travel in Avengers: Endgame / Marvel Studios"
+    },
+    {
+      "type": "p",
+      "text": "When I first read about Alpöge collaborating with Claude, I was reminded of that scene in Avengers: Endgame where Tony Stark directed his AI assistant F.R.I.D.A.Y. to figure out quantum time travel. The comparison is especially apt because Stark is an arrogant billionaire tech bro—a metonym for the Big Tech companies that the anti-AI crowd loves to hate."
+    },
+    {
+      "type": "p",
+      "text": "For mathematics, it seems that this fiction might be closer to reality, for better or worse."
+    },
+    {
+      "type": "p",
+      "text": "RELATED STORY: Facebook to limit reach on undisclosed AI content"
+    }
+  ],
+  "truncated": false,
+  "fx": 6,
+  "source_of_text": "page"
+}
