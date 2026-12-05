@@ -1,0 +1,156 @@
+{
+  "id": "rap-hpkdoy",
+  "source": "rap",
+  "title": "Anthropic’s AI has poked new holes in global cyber security. How worried should we be?",
+  "summary": "Anthropic research raises concerns AI could expose weaknesses in quantum-resistant encryption standards, just as governments and tech firms roll them out",
+  "byline": "The Conversation, Mahmoud Elkhodr",
+  "section": "Tech Features",
+  "published": "2026-12-05T03:30:00.000Z",
+  "firstSeen": "2026-12-05T03:30:59.400Z",
+  "url": "https://www.rappler.com/technology/features/anthropic-ai-post-quantum-cyber-security-how-worried-should-we-be/",
+  "image": {
+    "src": "https://www.rappler.com/tachyon/2026/12/cybersecurity-dec2026-scaled.jpg",
+    "caption": ""
+  },
+  "blocks": [
+    {
+      "type": "p",
+      "text": "CYBERSECURITY. Hacker code is seen in this illustration taken October 30, 2026."
+    },
+    {
+      "type": "p",
+      "text": "Dado Ruvic/Reuters"
+    },
+    {
+      "type": "p",
+      "text": "Anthropic research raises concerns AI could expose weaknesses in quantum-resistant encryption standards, just as governments and tech firms roll them out"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Elon Musk amplified a rumor about a cybersecurity standard called RSA-2048 being cracked, but there is no public evidence supporting this claim, and it would be extremely difficult to achieve.",
+        "New research from Anthropic suggests that AI could potentially exploit vulnerabilities in advanced cyber security standards like ML-KEM and ML-DSA, which are currently thought to be secure against quantum attacks."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "This is AI-generated. Read the article for full context. Report any errors."
+    },
+    {
+      "type": "p",
+      "text": "Over the weekend, Elon Musk amplified an online rumor, saying on X he’d heard that an artificial intelligence (AI) lab had cracked RSA-2048, a technology that helps protect online banking, government services and software updates."
+    },
+    {
+      "type": "p",
+      "text": "There’s no public evidence that RSA-2048 has been cracked. It would be extremely hard to do, although not impossible with the right computing power."
+    },
+    {
+      "type": "p",
+      "text": "New research from Anthropic released a day later has raised a more unsettling question. Could AI help break the next generation of digital safeguards before we’ve even finished rolling them out?"
+    },
+    {
+      "type": "p",
+      "text": "Much of internet security relies on scrambling information with maths that’s easy to do in one direction and extremely hard to reverse, so that only the intended recipient can read that information because they have the correct key."
+    },
+    {
+      "type": "p",
+      "text": "In RSA, for example, the key is an enormous number made by multiplying two large primes. Finding those primes from the resulting number alone is beyond the practical reach of today’s computers. But a sufficiently powerful quantum computer could do it efficiently."
+    },
+    {
+      "type": "p",
+      "text": "That’s why countries around the world have been moving to security standards designed to withstand attacks made with quantum computers. This is known as post-quantum encryption."
+    },
+    {
+      "type": "p",
+      "text": "But nations have taken different approaches to preparing for this threat, and those differences may now matter more than ever."
+    },
+    {
+      "type": "p",
+      "text": "In one of four new papers published this week, Anthropic described how a quantum computer could, in theory, attack two advanced cyber security standards using a method discovered by unreleased versions of its flagship AI tool, Claude."
+    },
+    {
+      "type": "p",
+      "text": "The two standards were thought to be secure against quantum attacks, and have already been rolled out on a wide scale."
+    },
+    {
+      "type": "p",
+      "text": "One standard, ML-KEM, helps set up secure connections. The other, ML-DSA, helps verify that messages and software are authentic."
+    },
+    {
+      "type": "p",
+      "text": "Importantly, Anthropic says it couldn’t turn the method into a practical attack and there are no active risks right now. However, the results lowered its “long-term confidence” in the kind of maths both standards rely on."
+    },
+    {
+      "type": "p",
+      "text": "So what’s at stake? A break in ML-KEM could expose confidential data as it travels online, from patient records sent between a doctor and a hospital, to banking sessions and government communications. An attacker who recorded those exchanges could read them years later if the protections they relied on were broken."
+    },
+    {
+      "type": "p",
+      "text": "A break in ML-DSA would undermine the checks that tell us whether software and websites are genuine. Attackers could impersonate banks or government services, and phones could accept tampered app updates as genuine."
+    },
+    {
+      "type": "p",
+      "text": "The scale of their rollout is substantial. Cloudflare, one of the biggest pillars of the global internet, says 73% of human traffic to its network uses post-quantum encryption. Its web deployment combines ML-KEM with an older method, so those connections stay protected as long as either method holds."
+    },
+    {
+      "type": "p",
+      "text": "The risks quantum computers would pose to our existing cyber security have been known for a while. Governments around the world have been replacing standards such as RSA-2048 with ones that are, theoretically, quantum safe."
+    },
+    {
+      "type": "p",
+      "text": "Australia recommends completing the transition by 2030, while the United States and the United Kingdom are working towards 2035."
+    },
+    {
+      "type": "p",
+      "text": "However, the breakthrough from Anthropic now shows AI could poke holes in these new security standards just as everyone is upgrading to them."
+    },
+    {
+      "type": "p",
+      "text": "Currently, Australia’s cyber security agency generally advises against combining old and new protections. The UK recommends using them together as an interim measure for secure web connections."
+    },
+    {
+      "type": "p",
+      "text": "France and Germany favor combining them more widely and have backed an alternative standard to ML-KEM. The US has chosen HQC, yet another alternative based on different maths, for standardization."
+    },
+    {
+      "type": "p",
+      "text": "If AI helps find a practical way to break one of these new standards, Australia, the UK and the US could all have to urgently revise their guidance."
+    },
+    {
+      "type": "p",
+      "text": "Independent cryptographers who reviewed Anthropic’s research say the attack is far from practical and recommend continuing the transition to the new standards."
+    },
+    {
+      "type": "p",
+      "text": "In my view, governments should revisit advice against combining protections and approve alternatives based on different maths. Organizations need more than one way to keep sensitive information private and verify that records are genuine, especially when those records need to remain secure for decades."
+    },
+    {
+      "type": "p",
+      "text": "By the end of 2028, Australia recommends that organisations have started upgrading critical systems, and the UK wants them to have mapped their systems and drawn up migration plans."
+    },
+    {
+      "type": "p",
+      "text": "Both governments should use those milestones to answer one question: which essential systems can change standards through a software update, and which would have to be replaced?"
+    },
+    {
+      "type": "p",
+      "text": "Knowing that now lets governments plan the replacement of hard-to-upgrade systems over years, rather than scrambling in a crisis."
+    },
+    {
+      "type": "p",
+      "text": "An AI model released in 2030 could discover a weakness in a security standard governments are recommending today. We need to build systems that allow us to change the locks without rebuilding the house. – Rappler.com"
+    },
+    {
+      "type": "p",
+      "text": "This story originally appeared on The Conversation."
+    },
+    {
+      "type": "p",
+      "text": "Mahmoud Elkhodr, Senior Lecturer in Information and Communication Technologies, CQUniversity Australia"
+    }
+  ],
+  "truncated": false,
+  "fx": 6,
+  "source_of_text": "page"
+}
