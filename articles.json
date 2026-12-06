@@ -1,6 +1,6 @@
 {
   "version": "0.17.20",
-  "updated": "2026-12-06T16:31:18.055Z",
+  "updated": "2026-12-06T17:01:15.962Z",
   "sources": [
     {
       "id": "inq",
@@ -59,7 +59,7 @@
       "summary": "WASHINGTON — President Donald Trump has granted a posthumous pardon to celebrated singer Billie Holiday for a federal drug conviction in Pennsylvania nearly 80 years ago, the Justice Department…",
       "byline": "besguerra",
       "section": "Americas",
-      "published": "2026-12-06T16:30:58.220Z",
+      "published": "2026-12-06T17:00:58.926Z",
       "firstSeen": "2026-12-06T11:30:56.686Z",
       "url": "https://globalnation.inquirer.net/351537/trump-grants-posthumous-pardon-to-billie-holiday",
       "image": {
@@ -78,13 +78,38 @@
       "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
     },
     {
+      "id": "inqg-1wdu731",
+      "source": "inqg",
+      "title": "ICYMI: Rodrigo Duterte&#8217;s ICC trial Week 1 (Nov. 30 &#8211; Dec. 4, 2026)",
+      "summary": "MANILA, Philippines — Former President Rodrigo Duterte, 81, pleaded not guilty on Nov. 30 to three counts of crimes against humanity before International Criminal Court (ICC) Trial Chamber III in The…",
+      "byline": "Dona Policar",
+      "section": "Latest Global Nation Stories",
+      "published": "2026-12-06T17:00:57.954Z",
+      "firstSeen": "2026-12-06T13:00:57.648Z",
+      "url": "https://globalnation.inquirer.net/351541/icymi-rodrigo-dutertes-icc-trial-week-1",
+      "image": {
+        "src": "https://globalnation.inquirer.net/files/2026/12/Duterte-ICC-defense-1December2026_3.jpg",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "MANILA, Philippines — Former President Rodrigo Duterte, 81, pleaded not guilty on Nov. 30 to three counts of crimes against humanity before International Criminal Court (ICC) Trial Chamber III in The Hague, becoming the first Asian leader to stand trial before the international tribunal. Presiding Judge Joanna Korner opened proceedings before judges Keebong Paek and"
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "doorway HTTP 403; direct HTTP 403"
+    },
+    {
       "id": "inqg-19yjb73",
       "source": "inqg",
       "title": "ICC filing: Duterte camp tried to block Ressa as expert witness",
       "summary": "THE HAGUE, The Netherlands — The defense team of former President Rodrigo Duterte tried to block Nobel Peace Prize laureate and Rappler cofounder and CEO Maria Ressa from testifying as an expert…",
       "byline": "cbuban",
       "section": "Latest Global Nation Stories",
-      "published": "2026-12-06T16:30:58.216Z",
+      "published": "2026-12-06T17:00:57.954Z",
       "firstSeen": "2026-12-06T16:01:06.250Z",
       "url": "https://globalnation.inquirer.net/351542/icc-filing-duterte-camp-tried-to-block-maria-ressa-as-expert-witness",
       "image": {
@@ -103,29 +128,48 @@
       "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
     },
     {
-      "id": "inqg-1wdu731",
-      "source": "inqg",
-      "title": "ICYMI: Rodrigo Duterte&#8217;s ICC trial Week 1 (Nov. 30 &#8211; Dec. 4, 2026)",
-      "summary": "MANILA, Philippines — Former President Rodrigo Duterte, 81, pleaded not guilty on Nov. 30 to three counts of crimes against humanity before International Criminal Court (ICC) Trial Chamber III in The…",
-      "byline": "Dona Policar",
-      "section": "Latest Global Nation Stories",
-      "published": "2026-12-06T16:30:58.215Z",
-      "firstSeen": "2026-12-06T13:00:57.648Z",
-      "url": "https://globalnation.inquirer.net/351541/icymi-rodrigo-dutertes-icc-trial-week-1",
-      "image": {
-        "src": "https://globalnation.inquirer.net/files/2026/12/Duterte-ICC-defense-1December2026_3.jpg",
-        "caption": ""
-      },
+      "id": "abs-wdl82t",
+      "source": "abs",
+      "title": "Pope condemns recent attacks in Ukraine, urges humanitarian response to flooding in Gaza",
+      "summary": "Pope Leo on Sunday (December 6) condemned recent attacks on civilians in Ukraine and renewed his call for an end to the war with Russia, while urging an urgent humanitarian response to flooding in…",
+      "byline": "",
+      "section": "",
+      "published": "2026-12-06T16:52:29.000Z",
+      "firstSeen": "2026-12-06T17:00:57.954Z",
+      "url": "https://www.abs-cbn.com/news/world/2026/12/7/pope-condemns-recent-attacks-in-ukraine-urges-humanitarian-response-to-flooding-in-gaza-0052",
+      "image": null,
       "blocks": [
         {
           "type": "p",
-          "text": "MANILA, Philippines — Former President Rodrigo Duterte, 81, pleaded not guilty on Nov. 30 to three counts of crimes against humanity before International Criminal Court (ICC) Trial Chamber III in The Hague, becoming the first Asian leader to stand trial before the international tribunal. Presiding Judge Joanna Korner opened proceedings before judges Keebong Paek and"
+          "text": "Pope Leo on Sunday (December 6) condemned recent attacks on civilians in Ukraine and renewed his call for an end to the war with Russia, while urging an urgent humanitarian response to flooding in the Gaza Strip."
         }
       ],
       "truncated": true,
       "fx": 6,
       "source_of_text": "summary",
-      "why": "doorway HTTP 403; direct HTTP 403"
+      "why": "headline only by design — this outlet blocks article pages"
+    },
+    {
+      "id": "abs-1lmhj51",
+      "source": "abs",
+      "title": "Gary V, Jericho Rosales, Carlos Yulo, others honored at GQ Men of the Year",
+      "summary": "Gary Valenciano and bowling icon Paeng Nepomuceno received the \"Greatest of All Time\" honors at the inaugural GQ Men of the Year Philippines for their contributions to entertainment and sports,…",
+      "byline": "",
+      "section": "",
+      "published": "2026-12-06T16:39:22.000Z",
+      "firstSeen": "2026-12-06T17:00:57.955Z",
+      "url": "https://www.abs-cbn.com/entertainment/showbiz/celebrities/2026/12/7/gary-v-jericho-rosales-carlos-yulo-others-honored-at-gq-men-of-the-year-0039",
+      "image": null,
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Gary Valenciano and bowling icon Paeng Nepomuceno received the \"Greatest of All Time\" honors at the inaugural GQ Men of the Year Philippines for their contributions to entertainment and sports, respectively."
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "headline only by design — this outlet blocks article pages"
     },
     {
       "id": "inqn-cr5ocn",
@@ -165,6 +209,63 @@
         {
           "type": "p",
           "text": "Because the areas where the two trekkers were injured are inaccessible to emergency vehicles, both were carried along Mt. Pulag’s narrow, mountainous terrain using the community’s “ambulansyang de paa,” (human-assisted transport), which is a carrier hammock paired with a bamboo stem. /cb"
+        }
+      ],
+      "truncated": false,
+      "fx": 6,
+      "source_of_text": "page"
+    },
+    {
+      "id": "dw-1rfrocx",
+      "source": "dw",
+      "title": "Ukraine: Volodymyr Zelenskyy in UK to strengthen cooperation",
+      "summary": "Ukraine's president is making a surprise visit to boost ties with London. Meanwhile, Ukrainian emergency services said 24 people were injured in Russian strikes in Zaporizhzhia. DW has more",
+      "byline": "Saim Dušan Inayatullah, Roshni Majumdar",
+      "section": "",
+      "published": "2026-12-06T16:28:00.000Z",
+      "firstSeen": "2026-12-06T17:00:57.954Z",
+      "url": "https://www.dw.com/en/ukraine-volodymyr-zelenskyy-in-uk-to-strengthen-cooperation/live-80149246?maca=en-rss-en-all-1573-rdf",
+      "image": {
+        "src": "https://static.dw.com/image/79664002_6.jpg",
+        "caption": "On Zelenskyy's previous UK trip, he met with PM Andy Burnham [FILE: October 2026]Image: Henry Nicholls/REUTERS/AP Photo/picture alliance"
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "December 6, 2026"
+        },
+        {
+          "type": "h",
+          "text": "At least 24 wounded in Russian strikes"
+        },
+        {
+          "type": "p",
+          "text": "Saim Dušan Inayatullah"
+        },
+        {
+          "type": "image",
+          "src": "https://static.dw.com/image/80152297_$%7BformatId%7D.jpg",
+          "caption": "Ukrainian officials said Russian strikes damaged residential buildings Image: REUTERS"
+        },
+        {
+          "type": "p",
+          "text": "Russian airstrikes on the city of Zaporizhzhia in southeastern Ukraine wounded at least 24 people, Ukrainian authorities said Sunday."
+        },
+        {
+          "type": "p",
+          "text": "The attacks damaged several residential buildings and completely destroyed one apartment block, Ukraine's State Emergency Service said."
+        },
+        {
+          "type": "p",
+          "text": "Houses and a multistorey building were also damaged."
+        },
+        {
+          "type": "p",
+          "text": "Meanwhile, Moscow-installed authorities in the eastern Ukrainian region of Luhansk said that a strike on energy infrastructure left at least 80,000 people without power."
+        },
+        {
+          "type": "p",
+          "text": "Most of the region is under Russian occupation, and alongside neighboring Donetsk forms the industrial Donetsk region."
         }
       ],
       "truncated": false,
@@ -216,7 +317,7 @@
       "truncated": true,
       "fx": 6,
       "source_of_text": "summary",
-      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
+      "why": "doorway HTTP 403; direct HTTP 403"
     },
     {
       "id": "inq-1w2sqo9",
@@ -285,7 +386,75 @@
       "truncated": true,
       "fx": 6,
       "source_of_text": "summary",
-      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
+      "why": "doorway HTTP 403; direct HTTP 403"
+    },
+    {
+      "id": "bbc-etuob5",
+      "source": "bbc",
+      "title": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
+      "summary": "Schumer first won election to public office in 1974, and will serve as the Senate's majority leader for his final two years in Congress.",
+      "byline": "Harriet Whitehead",
+      "section": "",
+      "published": "2026-12-06T16:08:49.000Z",
+      "firstSeen": "2026-12-06T17:00:57.954Z",
+      "url": "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss",
+      "image": {
+        "src": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4233/live/053047a0-f194-11f1-a094-5fdc692f3e33.jpg",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Democratic Senator Chuck Schumer says he will not seek re-election in 2028 and that the \"journey of a lifetime\" in public service is drawing to close."
+        },
+        {
+          "type": "p",
+          "text": "The decision means he will spend his final two years in Congress as the Senate's majority leader, a position he was re-elected to last Tuesday."
+        },
+        {
+          "type": "p",
+          "text": "He has served as the Democrat's leader in the US Senate for almost a decade and held off a challenge to his role after the midterm elections last month."
+        },
+        {
+          "type": "p",
+          "text": "Schumer has faced questions about whether he could win another term in his home state of New York, as some Democrats demand a change in top leadership."
+        },
+        {
+          "type": "p",
+          "text": "His departure will spark both a contest for his open seat in New York and a competition for who will next serve as the Senate's top Democrat."
+        },
+        {
+          "type": "p",
+          "text": "In an interview with The New York Times, which first reported his decision, Schumer said he wanted to make the decision on his own terms. \"I wanted to show that my colleagues supported me, period - and they did, overwhelmingly.\""
+        },
+        {
+          "type": "p",
+          "text": "Schumer fended off a challenge for the role of majority leader from Maryland Senator Chris Van Hollen, who argued that Americans want new leadership since they elected dozens of new members to Congress. Schumer was elected by Senate Democrats in a secret ballot and won the vote 38-12."
+        },
+        {
+          "type": "p",
+          "text": "\"It's time to pass the torch,\" Schumer told the New York Times, \"But you don't pass the torch by just throwing it and saying, 'Here it is. You take over.' I've had a lot of experience. Hopefully, I've gained a lot of wisdom. And I want to share that with my colleagues — the new ones particularly, but the older ones too.\""
+        },
+        {
+          "type": "p",
+          "text": "Schumer described a plan to lay the foundation for a \"trifecta\" - a Democratic-controlled Congress with a Democrat as president in the White House."
+        },
+        {
+          "type": "p",
+          "text": "\"America really needs lots of change,\" he told the newspaper. \"And when I push it, I don't want anyone to think I'm doing it for my re-election, whether as leader here or in New York.\""
+        },
+        {
+          "type": "p",
+          "text": "The 76-year-old has served in Congress since 1981. In 2017, he won a race for Senate minority leader and became the first New Yorker to lead the Senate Democrats since the 1930s."
+        },
+        {
+          "type": "p",
+          "text": "The Democrats won a sweeping majority - the party's largest in 17 years - during the midterm elections in November."
+        }
+      ],
+      "truncated": false,
+      "fx": 6,
+      "source_of_text": "page"
     },
     {
       "id": "inq-1xoo31i",
@@ -2329,6 +2498,66 @@
       "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
     },
     {
+      "id": "bbc-1ezj26k",
+      "source": "bbc",
+      "title": "Violence in DR Congo is worsening Ebola outbreak, warns WHO chief",
+      "summary": "The Director-General of the World Health Organization has said armed conflict is \"derailing\" the Ebola response in the outbreak's epicentre.",
+      "byline": "Jacob Phillips",
+      "section": "",
+      "published": "2026-12-06T14:08:35.000Z",
+      "firstSeen": "2026-12-06T17:00:57.955Z",
+      "url": "https://www.bbc.co.uk/news/articles/c69vw0vj8v13o?at_medium=RSS&at_campaign=rss",
+      "image": {
+        "src": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8f86/live/d6036060-f171-11f1-99a1-253766e7ad8b.jpg",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "An unprecedented outbreak of Ebola is at risk of spiralling out of control due to \"relentless fighting\" in the Democratic Republic of the Congo, the head of the World Health Organization (WHO) has warned."
+        },
+        {
+          "type": "p",
+          "text": "WHO Director-General Dr Tedros Adhanom Ghebreyesus said fighting in three regions in the east of the country is \"actively derailing\" the response to the disease. More than 95% of cases have been reported in that region."
+        },
+        {
+          "type": "p",
+          "text": "In a social media post on Sunday Dr Tedros warned that if the violence does not stop, containing the outbreak will become \"nearly impossible\"."
+        },
+        {
+          "type": "p",
+          "text": "\"Escalating armed conflict, brutal violence against civilians, and targeted attacks on health workers are accelerating transmission and threatening to push this unprecedented outbreak out of control,\" Dr Tedros wrote."
+        },
+        {
+          "type": "p",
+          "text": "He added that five Ebola patients and more than 1,000 high-risk contacts were among 34,000 people forced to flee their homes last month following attacks in Cantine, a village in DR Congo's north-east."
+        },
+        {
+          "type": "p",
+          "text": "The majority of residents have since returned home and health teams have been \"fighting to resume life-saving care\", the WHO chief added."
+        },
+        {
+          "type": "p",
+          "text": "Tens of thousands of people have been uprooted almost daily in DR Congo's North Kivu and Ituri provinces following fresh clashes between armed groups, Dr Tedros said."
+        },
+        {
+          "type": "p",
+          "text": "That has caused significant pressure for healthcare workers, as \"critical contact tracing, patient care, decontamination, and safe, dignified burials are being severed at the worst possible moment,\" he added."
+        },
+        {
+          "type": "p",
+          "text": "\"If this violence does not stop now, containing the Ebola Bundibugyo virus will become nearly impossible. Peace is a prerequisite for health. Peace is the best medicine,\" he said."
+        },
+        {
+          "type": "p",
+          "text": "The health chief's comments come after two drivers who had been transporting medical supplies in affected areas were killed on Saturday."
+        }
+      ],
+      "truncated": false,
+      "fx": 6,
+      "source_of_text": "page"
+    },
+    {
       "id": "abs-2rgjr9",
       "source": "abs",
       "title": "Volleyball: Adamson slips past FEU, nears Unity Cup crown",
@@ -3135,6 +3364,148 @@
         {
           "type": "p",
           "text": "“It’s going to have a very limited impact other than generating more revenue.”"
+        }
+      ],
+      "truncated": false,
+      "fx": 6,
+      "source_of_text": "page"
+    },
+    {
+      "id": "cbc-1h46soj",
+      "source": "cbc",
+      "title": "Surprise marmot colony discovered on Vancouver Island",
+      "summary": "Researchers were delighted to find an unexpected marmot colony, consisting of nine marmots, in the Strathcona region of Vancouver Island.",
+      "byline": "Michelle Gomez",
+      "section": "News/Canada/British Columbia",
+      "published": "2026-12-06T14:00:00.000Z",
+      "firstSeen": "2026-12-06T17:01:00.028Z",
+      "url": "https://www.cbc.ca/news/canada/british-columbia/marmot-vancouver-island-colony-9.7448407?cmp=rss",
+      "image": {
+        "src": "https://i.cbc.ca/ais/7b995e70-293f-4be7-b9dc-fa41cc45cb3a,1796430159142/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C432%2C4608%2C2592%29%3BResize%3D620",
+        "caption": "Two of the nine marmots belonging to a newly discovered colony in the Strathcona region on Vancouver Island are pictured. (Wilder Institute)"
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "British Columbia"
+        },
+        {
+          "type": "p",
+          "text": "Researchers were delighted to find an unexpected marmot colony, consisting of nine marmots, in the Strathcona region of Vancouver Island."
+        },
+        {
+          "type": "h",
+          "text": "New colony consists of five babies, four adults, researchers say"
+        },
+        {
+          "type": "p",
+          "text": "The Wilder Institute has been conducting a study to better understand the habitat that Vancouver Island marmots, an endemic species, need to thrive."
+        },
+        {
+          "type": "p",
+          "text": "As a part of this, researchers compare areas where marmots are known to live to areas that are believed to be unsuitable to them."
+        },
+        {
+          "type": "p",
+          "text": "This summer, two field technicians were out exploring a site that was presumed to be uninhabited by marmots when they found the colony, consisting of five pups and four adults."
+        },
+        {
+          "type": "p",
+          "text": "“There are clearly things the marmots know that we don’t,” said Brenna Stanford, conservation program manager with the Wilder Institute."
+        },
+        {
+          "type": "p",
+          "text": "“They turn up in places we wouldn’t expect and they leave places that look ideal to us.”"
+        },
+        {
+          "type": "p",
+          "text": "A new colony of nine marmots was discovered in the Strathcona region on Vancouver Island. An adult and pup from the new colony are pictured here. (Wilder Institute)"
+        },
+        {
+          "type": "p",
+          "text": "The critically endangered species has about 427 members spread across 37 colonies, according to the Marmot Recovery Foundation."
+        },
+        {
+          "type": "p",
+          "text": "Stanford said she was “ecstatic” when she found out about the new colony, noting it indicates there could be more unknown marmots burrowing around."
+        },
+        {
+          "type": "p",
+          "text": "And she said the rodent's plump figures, captured in photos, are a sign the marmots in the new colony are doing well."
+        },
+        {
+          "type": "p",
+          "text": "She said while nine marmots may not seem like a lot, it is a big deal for a species that almost went extinct, when only 30 marmots were recorded in the wild in 2003."
+        },
+        {
+          "type": "p",
+          "text": "“To be able to go from a place where we can only find 30 individuals, to now finding marmots in locations that we didn’t know they were, feels like a pretty remarkable win for the recovery of the species,” she said."
+        },
+        {
+          "type": "p",
+          "text": "Three marmot pups from the new colony are pictured through binoculars. (Wilder Institute)"
+        },
+        {
+          "type": "p",
+          "text": "Stanford said while marmot recovery work is nowhere near done, this discovery shows that efforts are working."
+        },
+        {
+          "type": "p",
+          "text": "“It has been a long process to bring this species back from the brink of extinction, but it is an example that dedicated concentrated conservation efforts can start to recover a species.”"
+        },
+        {
+          "type": "p",
+          "text": "The main organization responsible for bringing this population back is the Marmot Recovery Foundation."
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "'It's pretty common': Mountain marmot hitches ride to Calgary-area home"
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Kevin Gourlay, a biologist with the foundation, agrees the discovery of a new marmot population in an unexpected location is great news for the species."
+        },
+        {
+          "type": "p",
+          "text": "“It’s all part of what we’re hoping to see in a healthy wild population,” he said."
+        },
+        {
+          "type": "p",
+          "text": "He said with such a small — albeit growing — population, the discovery of nine new marmots is still a big deal."
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "The 1st Fat Marmot Week winner is a 'special boy who likes to eat rocks'"
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Gourlay said the success of marmot recovery efforts has wider reaching implications beyond the rodents themselves."
+        },
+        {
+          "type": "p",
+          "text": "He said Vancouver Island marmots have become a flagship species for conservation in B.C. and Canada."
+        },
+        {
+          "type": "p",
+          "text": "“We’ve kind of proved that conservation can in fact bring species back from the brink of extinction and that it works,” he said."
+        },
+        {
+          "type": "p",
+          "text": "“And I think that’s a really important story for the world today.”"
+        },
+        {
+          "type": "h",
+          "text": "ABOUT THE AUTHOR"
+        },
+        {
+          "type": "p",
+          "text": "Michelle Gomez is a writer and reporter at CBC Vancouver. You can contact her at michelle.gomez@cbc.ca."
         }
       ],
       "truncated": false,
@@ -6440,6 +6811,361 @@
       "why": "headline only by design — this outlet blocks article pages"
     },
     {
+      "id": "cbc-ze3yt5",
+      "source": "cbc",
+      "title": "More concerns raised about Alberta Crown corp. study used to justify closing supervised consumption sites",
+      "summary": "Researchers from multiple provinces are again raising concerns about the accuracy and integrity of a study published by the Canadian Centre of Recovery Excellence, which was used to justify closing…",
+      "byline": "Bradley van Paridon",
+      "section": "News/Canada/Calgary",
+      "published": "2026-12-06T11:00:00.000Z",
+      "firstSeen": "2026-12-06T17:00:57.954Z",
+      "url": "https://www.cbc.ca/news/canada/calgary/alberta-addictions-safe-consumption-sites-9.7447302?cmp=rss",
+      "image": {
+        "src": "https://i.cbc.ca/ais/9b75d3eb-d644-49ef-87f4-b1bccc79fe43,1775691126641/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C941%2C5712%2C3213%29%3BResize%3D620",
+        "caption": "Calgary's lone supervised consumption site, pictured here at the Sheldon M. Chumir Health Centre, was closed in June 2026. Since 2019, similar sites have closed in Lethbridge, Red Deer, Medicine Hat and Edmonton. There are now only three sites remaining in Alberta: two in Edmonton and one Grand Prai"
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Researchers from multiple provinces are again raising concerns about the accuracy and integrity of a study published by the Canadian Centre of Recovery Excellence (CoRE), which was used to justify closing supervised consumption sites (SCS) in Alberta and Ontario."
+        },
+        {
+          "type": "p",
+          "text": "The study assessed the impact of closing a SCS in Red Deer and tracked outcomes like deaths, emergency department visits, EMS calls and prescriptions for addictions treatments like methadone, known as opioid agonist treatment, leading up to and after the closure."
+        },
+        {
+          "type": "p",
+          "text": "When it was released in March it faced criticism from addictions researchers and politicians for methodological flaws and limitations which they said significantly limited the strength of any conclusions made from the data."
+        },
+        {
+          "type": "p",
+          "text": "Concerns about conflicts of interest and the relationship between CoRE and the government of Alberta were also raised."
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "Red Deer firefighters see more opioid-related calls after overdose consumption site closes"
+          ]
+        },
+        {
+          "type": "p",
+          "text": "At the time, Minister of Mental Health and Addiction Rick Wilson said the evidence was clear that no harm came from closing the site."
+        },
+        {
+          "type": "p",
+          "text": "In a statement, he praised CoRE’s work for producing, “rigorous, high-quality research.”"
+        },
+        {
+          "type": "p",
+          "text": "“The findings are clear. The closure of the Red Deer site did not lead to an increase in mortality, emergency department visits, or EMS (ambulance) calls for site users. Additionally, more people who had previously used the closed Red Deer site started opioid agonist treatment, which is proven to save lives and support recovery.”"
+        },
+        {
+          "type": "p",
+          "text": "A release from CoRE similarly praised their own work."
+        },
+        {
+          "type": "p",
+          "text": "“Landmark evidence shows closing Alberta Overdose Prevention Site led to no increase in overdose deaths and an increase in life-saving treatment,” the release stated."
+        },
+        {
+          "type": "p",
+          "text": "According to more than 14 public health and addictions researchers who have now put their concerns about this work on the record in two papers published independently of each other, the results are far from conclusive and questions of transparency remain. To these critics, what they lay out in their papers casts doubt on or weakens the minister's and study authors' claims that closing the site did not lead to an increase in deaths and resulted in more people seeking treatment."
+        },
+        {
+          "type": "p",
+          "text": "Calgary’s lone supervised consumption site closes at downtown location"
+        },
+        {
+          "type": "h",
+          "text": "Question of transparency"
+        },
+        {
+          "type": "p",
+          "text": "Thomas Kerr, a professor at the University of British Columbia, says he was motivated to write one of these critiques because of the lack of response from Addiction, the journal which published the work, regarding the concerns from the research community."
+        },
+        {
+          "type": "p",
+          "text": "Kerr says several letters, one signed by 25 university-affiliated researchers — whose work covers aspects like harm reduction and abstinence-based treatment — were sent to the editors of Addiction asking for the paper to be retracted for its flawed methods, conflict of interest concerns, a lack of appropriate disclosure by the authors, and the lack of adherence to the journal's guidelines."
+        },
+        {
+          "type": "p",
+          "text": "“Those requests were very curtly rejected,” said Kerr."
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "Calgary Fire Department sees surge in overdose calls"
+          ]
+        },
+        {
+          "type": "p",
+          "text": "He says more letters were written by researchers concerned with the methods used in the paper and that common practice is to publish those concerns."
+        },
+        {
+          "type": "p",
+          "text": "The journal chose to publish only one critical letter, says Kerr, because it claimed that letter covered all the concerns expressed."
+        },
+        {
+          "type": "p",
+          "text": "“However, if you read the long list of methodological issues cited in our paper, and you compare that against the one letter that was published, you can see that that's simply not true,” he said."
+        },
+        {
+          "type": "p",
+          "text": "Kerr says he was surprised the study was published in Addiction because it is known in the field for its “methodological rigour and its high ethical standards” and that these standards were not met."
+        },
+        {
+          "type": "p",
+          "text": "“There were concerns around potential conflict of interest, which extended beyond the authors of the articles to some of the editors at Addiction, who have been heavily involved in work in Alberta,” said Kerr."
+        },
+        {
+          "type": "p",
+          "text": "Prior to the submission of the paper, deputy editor-in-chief Keith Humphreys served on an expert advisory panel for Recovery Alberta, which provided advice on building the new model for addictions treatment in the province, and had previously praised the government's recovery-based approach on social media."
+        },
+        {
+          "type": "p",
+          "text": "LISTEN | Was closing Calgary's SCS the right call? 2 front-line workers weigh in:"
+        },
+        {
+          "type": "p",
+          "text": "This is Calgary28:59Was closing Calgary's SCS the right call? Two frontline workers weigh in."
+        },
+        {
+          "type": "p",
+          "text": "Since publication, editor-in-chief John Marsden was announced as a member of CoRE’s Compassionate Intervention Expert Group."
+        },
+        {
+          "type": "p",
+          "text": "Both Humphreys and Marsden did not respond to requests for comment by publication deadline."
+        },
+        {
+          "type": "p",
+          "text": "Dan Werb, chair of mental health and substance use disorders at St. Michael's Hospital in Toronto and a co-author with Kerr, told CBC News he has lodged a complaint with the publishers of the journal Addiction."
+        },
+        {
+          "type": "p",
+          "text": "Kerr says it isn’t uncommon for these types of conflicts to occur in public health research and that mistakes can be made with disclosure statements, but that this is an “extreme example.”"
+        },
+        {
+          "type": "p",
+          "text": "“It would have been pretty obvious, I think, to a lot of people to disclose some of the things that weren't disclosed in this case,” he said."
+        },
+        {
+          "type": "p",
+          "text": "For example, Kerr says, lead author and CoRE’s chief science officer Nathaniel Day previously gave expert testimony offering a negative view of supervised consumption sites and during the study period he was Recovery Alberta’s provincial medical director for addiction, a position with oversight of the services being studied."
+        },
+        {
+          "type": "p",
+          "text": "That's a role Kerr says directly conflicts with aspects of the study's design."
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "Alberta government faces another legal fight to keep supervised consumption sites open"
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Tara Gomes, a scientist with Unity Health Toronto and co-author with Kerr, felt more transparency could have assuaged some of these concerns, especially given the way the authors and government spoke about the study."
+        },
+        {
+          "type": "p",
+          "text": "“It felt like there was so much co-ordination happening, likely behind the scenes, that there should have been more transparency there,” she said."
+        },
+        {
+          "type": "p",
+          "text": "There is a range of issues brought up in the two papers, one by Kerr and Gomes, and another by Kevin Fung and colleagues at the British Columbia Centre for Excellence in HIV/AIDS."
+        },
+        {
+          "type": "p",
+          "text": "Fung was not involved in any of the letters sent to Addiction, and says his group wanted to provide a “balancing view” given the limitations of the work and the way it was being discussed."
+        },
+        {
+          "type": "h",
+          "text": "Questions about the model"
+        },
+        {
+          "type": "p",
+          "text": "“The first point is the use of Lethbridge as a comparator site,” said Gomes. While it is good practice to have a control in any experiment, for that comparison to provide good evidence certain criteria need to be met, she said."
+        },
+        {
+          "type": "p",
+          "text": "In this study the Lethbridge SCS was chosen and deemed “a provincially-regulated site of similar scale and structure.”"
+        },
+        {
+          "type": "p",
+          "text": "But Gomes says it fails as a comparator because the trends in the outcomes being measured, such as EMS calls, are different leading up to the closure. That means any differences observed after the Red Deer site closed cannot be attributed to the closure itself, she says, and may simply be existing differences between the sites."
+        },
+        {
+          "type": "p",
+          "text": "Lacking a suitable control, Gomes says the appropriate thing to do is find a different study design or don’t do the study at all."
+        },
+        {
+          "type": "p",
+          "text": "“I would never publish a study that used a method where the core assumption of that method was flawed,” she said."
+        },
+        {
+          "type": "h",
+          "text": "Confounders and conflicts"
+        },
+        {
+          "type": "p",
+          "text": "A second issue was the deployment of two additional interventions at the Red Deer site — but not in Lethbridge — that have direct impact on the study outcomes."
+        },
+        {
+          "type": "p",
+          "text": "A 24/7 Dynamic Overdose Response Team (DORT) was launched in Red Deer the day after the site closed and a Mobile Rapid Access to Addiction Medicine (M-RAAM) clinic was in place in the same parking lot as the SCS months before its closure."
+        },
+        {
+          "type": "p",
+          "text": "DORTs attend to medical emergencies like overdoses, meaning their presence would directly impact the number of incidents captured in the study."
+        },
+        {
+          "type": "p",
+          "text": "“I'm glad they implemented an overdose response team,” said Gomes. “But the reality is that it can mask an effect because you're actually not just taking away a supervised consumption site and leaving nothing in its place.”"
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "Province plans to cut Calgary's downtown outreach team as supervised consumption site closes"
+          ]
+        },
+        {
+          "type": "p",
+          "text": "The same is true for the M-RAAM team, whose goal is to connect people with treatment, says Gomes."
+        },
+        {
+          "type": "p",
+          "text": "“There would be a clear connection, then, and an expectation that you might see more people accessing treatment because a new service that was designed to improve access to treatment was put in place,” said Gomes."
+        },
+        {
+          "type": "p",
+          "text": "Kerr says that while the authors make brief mention of the services, it’s a question of the extent to which they affect the results."
+        },
+        {
+          "type": "p",
+          "text": "“We found it a little bit disingenuous to not discuss the potential impact of these new programs at greater length,” said Kerr."
+        },
+        {
+          "type": "p",
+          "text": "Fung also took issue with the way in which the treatment numbers were handled."
+        },
+        {
+          "type": "p",
+          "text": "First, he says, given that they only measured weekly numbers of people receiving opioid agonist treatment, and not whether they followed up or continued treatment, the policy relevance of this data is limited."
+        },
+        {
+          "type": "p",
+          "text": "Second, there is a clear jump in people receiving treatment prior to the closure, which coincides with the announcement of the site's closure and arrival of the M-RAAM clinic. But that trend starts to flatten after the closure."
+        },
+        {
+          "type": "quote",
+          "text": "These are people, not just numbers.Kevin Fung, researcher, BC Centre for Excellence in HIV/AIDS"
+        },
+        {
+          "type": "p",
+          "text": "Fung says any distinct variation in a dataset — like the one seen after the closure announcement and during the time the M-RAAM team was present — should be questioned because that one period of increase could be pulling the whole average up."
+        },
+        {
+          "type": "p",
+          "text": "According to Fung, checks for this could have been done."
+        },
+        {
+          "type": "p",
+          "text": "“These are things that an analyst, statistician or economist would run,” he said."
+        },
+        {
+          "type": "p",
+          "text": "This is not the first case of Alberta government-associated research on supervised consumption sites being called into question. A 2020 government report on the socio-economic impact of the sites drew criticism and two published papers from researchers questioning the report's methods and emphasizing a \"high risk of biases.\""
+        },
+        {
+          "type": "h",
+          "text": "Lack of integrity"
+        },
+        {
+          "type": "p",
+          "text": "Kerr says this amounts to an issue of academic integrity, as statements in the most recent paper seemingly contradict what was said publicly."
+        },
+        {
+          "type": "p",
+          "text": "In the study itself, the authors caution against interpreting the data on mortality and emergency room visits as conclusive."
+        },
+        {
+          "type": "p",
+          "text": "They wrote that the lack of statistically significant increases in outcomes like death or EMS calls after the sites closed should be viewed as \"inconclusive rather than evidence of no effect,\" and that the lack of increases “should not be interpreted as clear evidence of safety, particularly given rising carfentanil prevalence and limited statistical power.”"
+        },
+        {
+          "type": "p",
+          "text": "In other words, the study’s own limitations prevent it from making conclusive statements regarding death and emergency room visits, Kerr said."
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "Closing drug consumption site will move overdoses onto Calgary streets, health experts fear"
+          ]
+        },
+        {
+          "type": "p",
+          "text": "On this discrepancy between what the study says and how the minister and authors are promoting it, Kerr says he thinks it's “very irresponsible and unethical, and should really raise concerns among people who oversee the individuals involved in this work.”"
+        },
+        {
+          "type": "p",
+          "text": "“It's misleading the public. It's misleading other people who are in a position to make decisions and we're talking about a life and death matter,” he said."
+        },
+        {
+          "type": "p",
+          "text": "Minister Wilson did not respond to requests for comment by publication deadline."
+        },
+        {
+          "type": "p",
+          "text": "In an email to CBC News, Day, CoRE’s chief science officer, said the data was not “selected, filtered, or modified to support a predetermined conclusion” and invited anyone interested in the research to read the paper online.\""
+        },
+        {
+          "type": "p",
+          "text": "“If the data had provided different results, the study would have reflected those outcomes,” said Day, adding that he agreed further research, “including longer follow-up and integration of additional data sources, is necessary.”"
+        },
+        {
+          "type": "h",
+          "text": "'This actually feels like policy-informed evidence'"
+        },
+        {
+          "type": "p",
+          "text": "Day did not address questions raised about the potential conflict of interest and lack of disclosure regarding his position as provincial medical director of addiction and prior testimony given about supervised consumption sites."
+        },
+        {
+          "type": "p",
+          "text": "Gomes says she considers it very important that evidence informs policy."
+        },
+        {
+          "type": "p",
+          "text": "“The concern that emerges is if that evidence is flawed and policymakers are not aware of that or are using the evidence anyway because it supports the position that they want to take.”"
+        },
+        {
+          "type": "p",
+          "text": "She says, in this case, the evidence led to decisions to close sites in Alberta and Ontario “in just the days after this paper came out, and that is unprecedented.”"
+        },
+        {
+          "type": "p",
+          "text": "Fung says scientists whose work influences policy should remember that lives are at risk."
+        },
+        {
+          "type": "p",
+          "text": "“These are people, not just numbers,” he said."
+        },
+        {
+          "type": "p",
+          "text": "“Where the challenge exists for me is this idea of evidence-informed policy and this actually feels like policy-informed evidence,\" Gomes said."
+        }
+      ],
+      "truncated": false,
+      "fx": 6,
+      "source_of_text": "page"
+    },
+    {
       "id": "abs-184x74y",
       "source": "abs",
       "title": "Pinay nurses finish second in Australia’s ‘My Kitchen Rules’",
@@ -6645,6 +7371,62 @@
         {
           "type": "p",
           "text": "Those comments earned a public rebuke from Farage this week, with the party leader telling a press conference: “They’re not barred from shaping any policy. I’m the boss, not him.”"
+        }
+      ],
+      "truncated": false,
+      "fx": 6,
+      "source_of_text": "page"
+    },
+    {
+      "id": "bbc-b3qbve",
+      "source": "bbc",
+      "title": "British runner 'stable' after Colombia crash",
+      "summary": "Humphreys' team say he is \"sedated and intubated\" and being \"well cared for in hospital\".",
+      "byline": "Emma Petrie",
+      "section": "",
+      "published": "2026-12-06T10:48:06.000Z",
+      "firstSeen": "2026-12-06T17:00:59.253Z",
+      "url": "https://www.bbc.co.uk/news/articles/cwlymvmk35r3o?at_medium=RSS&at_campaign=rss",
+      "image": {
+        "src": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f439/live/4fdc82a0-f15d-11f1-99a1-253766e7ad8b.jpg",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Humphreys was flown to Medellín on Thursday, where he underwent surgery on his stomach, pelvis and leg."
+        },
+        {
+          "type": "p",
+          "text": "\"Please do keep sending Mike your messages, prayers and positive energy,\" Barber wrote."
+        },
+        {
+          "type": "p",
+          "text": "\"We are overwhelmed by the amount of love and support for him."
+        },
+        {
+          "type": "p",
+          "text": "\"For now, know that Mike is still stable and being well looked after in Medellín."
+        },
+        {
+          "type": "p",
+          "text": "\"He is still sedated and intubated, so won't have seen any of your messages yet, but we know how much they'll mean to him.\""
+        },
+        {
+          "type": "p",
+          "text": "Humphreys' challenge was in support of My Chance, a charity which raises money to fund medical research."
+        },
+        {
+          "type": "p",
+          "text": "Since setting off in March, he has raised more than £76,000."
+        },
+        {
+          "type": "p",
+          "text": "Humphreys' family and support team urged people to continue to back his mission, adding: \"Let's make Mike proud when he wakes.\""
+        },
+        {
+          "type": "p",
+          "text": "Listen to highlights from Hull and East Yorkshire on BBC Sounds, watch the latest episode of Look North."
         }
       ],
       "truncated": false,
@@ -12589,70 +13371,6 @@
       "why": "headline only by design — this outlet blocks article pages"
     },
     {
-      "id": "cbc-1otvkgy",
-      "source": "cbc",
-      "title": "Canada beats Jamaica 3-1 to claim 3rd CONCACAF W Championship title, 1st since 2010",
-      "summary": "Canada has won its third CONCACAF W Championship with a 3-1 victory over Jamaica on Saturday in Houston.",
-      "byline": "CBC",
-      "section": "Sports/Soccer",
-      "published": "2026-12-06T01:51:14.000Z",
-      "firstSeen": "2026-12-06T02:01:05.673Z",
-      "url": "https://www.cbc.ca/sports/soccer/canada-jamaica-concacaf-w-championship-final-recap-9.7447764?cmp=rss",
-      "image": {
-        "src": "https://i.cbc.ca/ais/0d27ca9e-87b4-4aaf-bea7-5d9eb0510b73,1796519955131/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C6771%2C3808%29%3BResize%3D620",
-        "caption": "The Canadian women's soccer team celebrates a goal by Olivia Smith during the second half the CONCACAF Women's Championship final against Jamaica on Saturday in Houston. (Ashley Landis/The Associated Press)"
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "Soccer·Recap"
-        },
-        {
-          "type": "p",
-          "text": "Canada has won its third CONCACAF W Championship with a 3-1 victory over Jamaica on Saturday in Houston."
-        },
-        {
-          "type": "h",
-          "text": "Delaney Baie Pridham, Olivia Smith, Evelyne Viens score for Canada in Houston"
-        },
-        {
-          "type": "p",
-          "text": "Canada's Delaney Baie Pridham scored in the 31st minute, Olivia Smith doubled the lead in the 49th, and Evelyne Viens added insurance in the 86th minute at Shell Energy Stadium, where heavy rain and a slick pitch presented extra challenges for both sides."
-        },
-        {
-          "type": "p",
-          "text": "Khadija Shaw got Jamaica got on the board in the 87th minute to deny Canadian goalkeeper Kailen Sheridan from recording a clean sheet."
-        },
-        {
-          "type": "p",
-          "text": "It was the eighth appearance for Canada in the W Championship final, winning in 1998 and 2010. It was Jamaica's first appearance."
-        },
-        {
-          "type": "p",
-          "text": "Canada controlled possession for 56 per cent of the match, and took four of the game's eight corners. Jamaica outshot its opponents 10-8, but Canada led 6-2 in on-target shots."
-        },
-        {
-          "type": "p",
-          "text": "Canada committed seven of the game's 13 fouls. Each team received one yellow card."
-        },
-        {
-          "type": "p",
-          "text": "Canada advanced to Saturday's final with a 1-0 semifinal win over Mexico that also guaranteed a berth in the 2027 World Cup and the 2028 Los Angeles Olympics."
-        },
-        {
-          "type": "p",
-          "text": "Jamaica advanced to the final with a 1-0 semifinal upset over the heavily favoured United States. It was Jamaica's first win against the U.S., and the first time they've scored on the Americans."
-        },
-        {
-          "type": "p",
-          "text": "With files from CBC Sports"
-        }
-      ],
-      "truncated": false,
-      "fx": 6,
-      "source_of_text": "page"
-    },
-    {
       "id": "gma-ovz5ly",
       "source": "gma",
       "title": "EXPLAINER: When are classes suspended under the new EO?",
@@ -15662,100 +16380,6 @@
       "why": "headline only by design — this outlet blocks article pages"
     },
     {
-      "id": "dw-1pt1ew",
-      "source": "dw",
-      "title": "Ukraine: Recent attacks by Russia could amount to war crimes, EU says",
-      "summary": "Russia's attacks on Ukrainian civilian targets could amount to war crimes, the EU's top diplomat said. Meanwhile, Russia has seen 1.6 million troops killed or injured since invading Ukraine,…",
-      "byline": "Roshni Majumdar",
-      "section": "",
-      "published": "2026-12-05T12:46:00.000Z",
-      "firstSeen": "2026-12-05T13:01:01.665Z",
-      "url": "https://www.dw.com/en/ukraine-recent-attacks-by-russia-could-amount-to-war-crimes-eu-says/live-80149246?maca=en-rss-en-all-1573-rdf",
-      "image": {
-        "src": "https://static.dw.com/image/80149211_6.jpg",
-        "caption": "Russian missiles and drones struck Kyiv overnight into SaturdayImage: Volodymyr Zelenskyy/X"
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "Live"
-        },
-        {
-          "type": "p",
-          "text": "Russia's attacks on Ukrainian civilian targets could amount to war crimes, the EU's top diplomat said. Meanwhile, Russia has seen 1.6 million troops killed or injured since invading Ukraine, according to UK intelligence."
-        },
-        {
-          "type": "p",
-          "text": "Prefer DW on Google"
-        },
-        {
-          "type": "image",
-          "src": "https://static.dw.com/image/80149211_605.jpg",
-          "caption": "Russian missiles and drones struck Kyiv overnight into SaturdayImage: Volodymyr Zelenskyy/X"
-        },
-        {
-          "type": "h",
-          "text": "What you need to know"
-        },
-        {
-          "type": "list",
-          "ordered": false,
-          "items": [
-            "Russia's recent strikes on Ukraine could amount to war crimes, EU foreign affairs chief Kala Kallas said",
-            "Russia has suffered 600,000 deaths in the nearly five years since it launched its invasion of Ukraine, MI6 chief says",
-            "Kremlin spokesperson said European officials invited to Moscow to discuss Ukraine war"
-          ]
-        },
-        {
-          "type": "p",
-          "text": "Follow along for the latest news regarding Russia's invasion of Ukraine on the weekend of 5th and 6th December:"
-        },
-        {
-          "type": "p",
-          "text": "December 5, 2026"
-        },
-        {
-          "type": "h",
-          "text": "Russia has lost 600,000 troops since 2022 invasion, MI6 chief says"
-        },
-        {
-          "type": "p",
-          "text": "Blaise Metreweli, the head of Britain's espionage agency MI6, said 1.6 million Russian soldiers had been killed or injured since the full-scale invasion of Ukraine in February 2022."
-        },
-        {
-          "type": "p",
-          "text": "She was speaking at the Doha Forum on global security and said more than 600,000 Russian troops had been killed since the war began nearly five years ago."
-        },
-        {
-          "type": "p",
-          "text": "Russia has only captured 0.3% of Ukrainian territory this year, and in some months, Russian forces lost more ground than they gained, she added."
-        },
-        {
-          "type": "p",
-          "text": "\"Costs are being felt across Russia: nationwide fuel shortages, a ballooning budget deficit, a sovereign wealth fund bled dry,\" Metreweli said. \"Russia is destroying its economy in service of the war.\""
-        },
-        {
-          "type": "p",
-          "text": "She didn't talk about Ukrainian losses."
-        },
-        {
-          "type": "p",
-          "text": "Russian forces haven't been able to make big advances in eastern Ukraine like they had hoped to at the start of 2026."
-        },
-        {
-          "type": "p",
-          "text": "But Russia has expanded its arsenal of strike systems, leaving Ukrainian national critical infrastructure in a more vulnerable position."
-        },
-        {
-          "type": "h",
-          "text": "As Russia pounds Ukraine's infrastructure, Kyiv faces winter blackouts"
-        }
-      ],
-      "truncated": false,
-      "fx": 6,
-      "source_of_text": "page"
-    },
-    {
       "id": "abs-14hx3sx",
       "source": "abs",
       "title": "TV PATROL: Babae sugatan sa bumigay na bahagi ng tulay sa Guinobatan, Albay",
@@ -17106,180 +17730,155 @@
       "source_of_text": "page"
     },
     {
-      "id": "cbc-ztirbr",
+      "id": "cbc-1y8bexz",
       "source": "cbc",
-      "title": "Is C-39 a test of the trust Canadians have placed in Mark Carney?",
-      "summary": "A prime minister in Mark Carney's position has a great amount of leeway to act. The angst that emerged as Bill C-39 approached passage in the House this week might be a sign that Carney is testing…",
-      "byline": "Aaron Wherry",
-      "section": "News/Politics",
+      "title": "Canada's big banks say they're boosting cyber defences as AI hacking risk rises",
+      "summary": "Some of Canada's biggest banks are attempting to reassure clients amid a wave of hacking attacks on governments and companies by touting their strong cybersecurity defences.",
+      "byline": "Jeff Lagerquist",
+      "section": "News/Business",
       "published": "2026-12-05T09:00:00.000Z",
-      "firstSeen": "2026-12-05T09:00:59.645Z",
-      "url": "https://www.cbc.ca/news/politics/c39-major-projects-carney-parliament-senate-analysis-9.7448906?cmp=rss",
+      "firstSeen": "2026-12-06T17:00:57.956Z",
+      "url": "https://www.cbc.ca/news/business/banks-ai-hacking-9.7448487?cmp=rss",
       "image": {
-        "src": "https://i.cbc.ca/ais/c59c4534-96c0-4f8e-aff4-92c51ed73e4b,1796421846495/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C408%2C7843%2C4411%29%3BResize%3D620",
-        "caption": "Canadians have trusted Prime Minister Mark Carney enough to put him in a position to pass Bill C-39. Now it's down to what Carney does with that trust. (Justin Tang/The Canadian Press)"
+        "src": "https://i.cbc.ca/ais/b3ad18fa-ed65-4a3a-a184-c9ac900ebda1,1796407099217/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C4032%2C2268%29%3BResize%3D620",
+        "caption": "Canada's six biggest banks control over 93 per cent of total assets in banks and depository institutions are concentrated in six institutions, according to Statistics Canada. (Patrick Morrell/CBC News)"
       },
       "blocks": [
         {
           "type": "p",
-          "text": "Politics·Analysis"
+          "text": "Business"
         },
         {
           "type": "p",
-          "text": "A prime minister in Mark Carney's position has a great amount of leeway to act. The angst that emerged as Bill C-39 approached passage in the House this week might be a sign that Carney is testing the limits of that leeway."
+          "text": "Some of Canada's biggest banks are attempting to reassure clients amid a wave of hacking attacks on governments and companies by touting their strong cybersecurity defences."
         },
         {
           "type": "h",
-          "text": "'We will be held to account on how they use those powers that they are giving themselves,' says one Liberal MP"
+          "text": "Still, with increased cybersecurity threats, experts suggest keeping cash on hand"
         },
         {
           "type": "p",
-          "text": "A prime minister in Mark Carney's position — with a majority in the House of Commons, with a 13-point lead in the polls, with two-and-a-half years to go before the next election, with a struggling Official Opposition and with a country facing an urgent external threat — has a great amount of leeway to act."
+          "text": "\"AI is raising the stakes in cybersecurity, and we intend to be ahead of that curve,\" CIBC CEO Harry Culham said Thursday on the bank's quarterly conference call."
         },
         {
           "type": "p",
-          "text": "The angst that emerged as Bill C-39 approached passage in the House this week might be a sign that Carney is testing the limits of that leeway."
+          "text": "\"We are strengthening our defenses, modernizing our capabilities, and maintaining disciplined governance to protect the trust that underpins our franchise.\""
         },
         {
           "type": "p",
-          "text": "Even more than leeway, it could be argued that Carney has been granted a great degree of trust by a large plurality of Canadians to not just get a deal with the American president, but to deal with all of the ramifications of Donald Trump."
+          "text": "Royal Bank CEO Dave McKay had a similar message."
         },
         {
           "type": "p",
-          "text": "On that score, the most trenchant analysis this week might have been offered by Karina Gould, a Liberal MP and former cabinet minister in Justin Trudeau's government."
+          "text": "\"We have a multi-layered defence capability with multiple partners,\" he said on a conference call on Thursday."
+        },
+        {
+          "type": "p",
+          "text": "\"We're increasingly using … sophisticated frontier models to not only detect vulnerabilities, but to patch them quickly and to enhance our protection and our outer layers.\""
+        },
+        {
+          "type": "p",
+          "text": "Frontier AI models refer to the most cutting-edge versions of the technology."
+        },
+        {
+          "type": "p",
+          "text": "So far, Canada's big banks have not reported any serious breaches. However, the U.K. government's AI minister suggested earlier this week that Britons open a second bank account in case of a cyberattack or tech outage."
+        },
+        {
+          "type": "p",
+          "text": "Canada has seen a rash of high-profile hacking incidents recently."
+        },
+        {
+          "type": "p",
+          "text": "Prime Minister Mark Carney on Thursday said the federal government may use its cyber \"offensive capabilities\" after an unknown hacker accessed tens of thousands of sensitive military and commercial files. In the private sector, hacks and data breaches have recently hit companies including Loblaw, Bell, DoorDash, and the Globe and Mail newspaper."
+        },
+        {
+          "type": "p",
+          "text": "Meanwhile, as AI makes hacking cheaper, faster, and easier than ever, U.S. tech companies and the U.S. National Security Agency (NSA) are warning about an urgent need for organizations to adopt more advanced forms of encryption."
+        },
+        {
+          "type": "h",
+          "text": "Heavy investment in protection, industry says"
+        },
+        {
+          "type": "p",
+          "text": "Canadian banks have been prolific investors in AI for several years, using the technology to both improve security and make daily operations more efficient. On the security side, the banks use AI to block suspicious transactions. They also use the technology to check device details and user habits to thwart hackers and malicious bots."
+        },
+        {
+          "type": "p",
+          "text": "In Canada, over 93 per cent of total assets in banks and depository institutions are concentrated in six institutions, according to Statistics Canada. These include Royal Bank, TD Bank, Bank of Montreal, CIBC, Scotiabank, and National Bank."
+        },
+        {
+          "type": "p",
+          "text": "CBC News contacted these institutions for more information about how they are safeguarding client assets and information from new forms of AI-powered threats. Most deferred to the Canadian Bankers Association (CBA), an industry group representing more than 60 domestic and foreign banks operating in Canada."
+        },
+        {
+          "type": "p",
+          "text": "“Banks in Canada are leaders in cybersecurity and have invested heavily to protect the financial system and the personal information of their customers from cyberthreats,\" CBA spokesperson Ethan Teclu stated in an email."
         },
         {
           "type": "list",
           "ordered": false,
           "items": [
-            "Carney's key major projects bill passes House despite heavy criticism",
-            "Carney government showing 'degree of arrogance' in C-39: senator",
-            "How the U.S. major projects plan compares with Canada"
+            "BMO, CIBC, RBC, TD Bank block personal AI agents, citing safety and security",
+            "Canada's big banks embrace AI as workers face job uncertainty"
           ]
         },
         {
           "type": "p",
-          "text": "\"I hear the concerns from labour, from environment [groups], from Indigenous Peoples. I think ultimately we're going to have to see how the government uses or doesn't use this legislation,\" she told reporters before the Liberal caucus meeting on Wednesday."
+          "text": "\"As cyberthreats continue to evolve, customers can remain confident that protecting their money and maintaining the security and resilience of the banking system are among banks’ highest priorities.”"
         },
         {
           "type": "p",
-          "text": "\"We live in a very vibrant democracy and we will be held to account on how they use those powers that they are giving themselves.\""
-        },
-        {
-          "type": "p",
-          "text": "Gould said when she hears from her constituents, they tell her that they trust Carney."
-        },
-        {
-          "type": "p",
-          "text": "\"My colleague, Will Greaves, put it really well last week … in that this is ultimately about trust,\" she said. \"They are trusting [Carney] to do this responsibly. They are trusting him to make sure that while we build out our economy, we do it in a way that respects the environment.\""
-        },
-        {
-          "type": "p",
-          "text": "Framed that way, C-39 is a test of what Carney will do with that trust."
+          "text": "How hackers can use your data against you"
         },
         {
           "type": "h",
-          "text": "Whipped votes and net-zero"
+          "text": "Keep some cash on hand, experts say"
         },
         {
           "type": "p",
-          "text": "For all the attention paid this week to the prime minister's suggestion that a vote on C-39 would be whipped, it is unsurprising that Liberal whips would expect Liberal MPs to support significant legislation tabled by a Liberal government."
+          "text": "Matthew da Mota researches emerging technology and national security at the Canadian Shield Institute, a Toronto-based policy think tank. He sees general anxiety about cybersecurity spreading from those in government and the security industry, to everyday Canadians."
         },
         {
           "type": "p",
-          "text": "But it is perhaps notable that concerns about C-39 within the Liberal caucus were audible even as the bill neared a final vote in the House. Ideally, Carney might've hoped to get to third reading without any Liberals feeling a need to leak their concerns to reporters."
+          "text": "\"People who are not in this space are starting to realize what kind of risk there is,\" he told CBC News on Friday."
         },
         {
           "type": "p",
-          "text": "It's also not surprising that an attempt at major permitting reform has been met with significant disagreement."
+          "text": "\"It's just continuing to get worse. But also, as cyberattacks get more likely, cyber defence gets more sophisticated. So, it's this constant almost arms race in the cyberspace.\""
         },
         {
           "type": "p",
-          "text": "A little more than a decade ago, regulatory changes made by Stephen Harper's Conservative government inspired the nationwide Idle No More protests. Trudeau's Liberal government then came to office arguing that a more rigorous process would both restore public trust and actually get major projects built."
+          "text": "Da Mota said he is confident Canada's big banks are continuously working to keep client accounts and information safe. That said, he thinks it's wise to stock up on household essentials, and some physical currency."
         },
         {
           "type": "p",
-          "text": "Alberta politicians dubbed the resulting legislation the \"no more pipelines act\" and made it central to the province's grievances against the federal government."
+          "text": "\"Having some cash on hand, making sure that you have access to medications, if you have essential medications. People have been saying be able to have water and food for 72 hours. That's probably a good idea just in general,\" he said."
         },
         {
           "type": "p",
-          "text": "‘We actually have to build things’: Carney defends urgency of Bill C-39"
+          "text": "Ontario-based technology expert Carmi Levy also acknowledges a rising sense of public anxiety."
         },
         {
           "type": "p",
-          "text": "Carney's argument is that the regulatory process can be made to work faster and better without sacrificing high environmental standards or Indigenous consultation. But environmentalists have already dubbed C-39 the \"bulldoze nature bill.\""
+          "text": "\"There is a lot of nervousness out there,\" he said on Friday. \"Things are worse now than they ever have been.\""
         },
         {
           "type": "p",
-          "text": "After Carney chose Thursday to lay out his government's \"net-zero action agenda,\" NDP Leader Avi Lewis dismissed it as a \"cynical\" attempt to \"distract from C-39's generational attack on our system of environmental protection.\""
+          "text": "AI is making hacking cheaper, faster and easier than ever"
         },
         {
           "type": "p",
-          "text": "An alternative reading might be that Thursday's announcement suggests Carney still sees an important need to talk about climate policy. This is at least not yet a government that thinks it can get away with ignoring the issue."
+          "text": "Levy said U.K. AI Minister Kanishka Narayan's recent advice about opening a second bank account to guard against potential disruptions to banks is not a bad idea."
         },
         {
           "type": "p",
-          "text": "Much, as always, will depend on what happens next."
-        },
-        {
-          "type": "h",
-          "text": "How will Carney wield C-39?"
+          "text": "\"It's wise for us to consider the benefits of redundancy. And it's wise for the British government to be sharing that advice with citizens,\" he said."
         },
         {
           "type": "p",
-          "text": "While the bill has passed the House of Commons, it could yet return if the Senate insists on proposing amendments — one senator has already criticized the government's use of C-39 to remove a sunset clause that was included in last year's major projects legislation."
-        },
-        {
-          "type": "p",
-          "text": "\"I think it demonstrates some degree of arrogance in my view,\" Sen. Hassan Yussuff told CBC's Power & Politics."
-        },
-        {
-          "type": "p",
-          "text": "Bill C-39 'demonstrates some degree of arrogance' from Carney government: senator"
-        },
-        {
-          "type": "p",
-          "text": "The A-word might ring alarm bells in the Prime Minister's Office. Between environmental groups accusing the government of overreach on C-39 and now Conservatives criticizing the government's desire for new expropriation powers to build the Alto high-speed rail project, there is at least some risk to the Carney government that it will be branded as heavy-handed."
-        },
-        {
-          "type": "p",
-          "text": "In remarks to the House on Wednesday evening, Liberal MP Patrick Weiler said that, while he supported some of the changes made by a House committee to C-39, \"significant safeguards remain dependent on cabinet directives, policy guidance and ministerial discretion.\""
-        },
-        {
-          "type": "p",
-          "text": "\"Thousands of constituents have written to me about this legislation,\" Weiler said. \"They deserve a government willing to put its commitments into law, not simply asking Canadians to take it on trust.\""
-        },
-        {
-          "type": "p",
-          "text": "Weiler also cautioned that \"a faster process that loses public confidence may ultimately leave us further behind.\""
-        },
-        {
-          "type": "p",
-          "text": "The utility of a new process will be seriously undermined if permits granted by it end up bogged down in successful legal challenges. But the political viability of the new process may also simply depend on what gets built and at what, if any, cost."
-        },
-        {
-          "type": "p",
-          "text": "'It's a cynical day' after House passes Bill C-39, climate goal dropped: NDP"
-        },
-        {
-          "type": "p",
-          "text": "If C-39 facilitates the rapid build out of clean energy projects and doesn't result in the extinction of any whale species, it might yet be regarded at least somewhat fondly — even if there remain concerns about how it might be used in the future."
-        },
-        {
-          "type": "p",
-          "text": "\"This morning's net-zero action agenda sets out what we will build, the clean power that will make our life more affordable and our economy more competitive,\" Carney said on Thursday. \"This afternoon's legislation … helps us build it — faster, in partnership and to the highest standards.\""
-        },
-        {
-          "type": "p",
-          "text": "If there are difficult decisions to be taken, Carney will have to defend them. If there are trade-offs to be made, Carney will have to justify them."
-        },
-        {
-          "type": "p",
-          "text": "Canadians may accept that there is an urgent need to build things. Canadians — and Carney — may also want to see tangible evidence of things being built before the next election. But such things are always easier in theory than in practice."
-        },
-        {
-          "type": "p",
-          "text": "Canadians have trusted Carney enough to put him in a position to pass C-39. Now it's down to what Carney does with that trust."
+          "text": "\"That could mean having a second bank account. It could also mean carrying more cash in your wallet. And getting familiar with stores in your neighbourhood that still take cash.\""
         },
         {
           "type": "h",
@@ -17287,239 +17886,7 @@
         },
         {
           "type": "p",
-          "text": "Aaron Wherry has covered Parliament Hill since 2007 and has written for Maclean's, the National Post and the Globe and Mail. He is the author of Promise & Peril, a book about Justin Trudeau's years in power."
-        }
-      ],
-      "truncated": false,
-      "fx": 6,
-      "source_of_text": "page"
-    },
-    {
-      "id": "cbc-ktwn86",
-      "source": "cbc",
-      "title": "Hallmark holiday movie report card: Rating 2026's festive rom-coms",
-      "summary": "Cheesy, predictable.... and seasonally satisfying? The CBC News entertainment unit dives into Hallmark's latest Countdown to Christmas lineup and bestows some not-so-scientific ratings and…",
-      "byline": "CBC",
-      "section": "News/Entertainment",
-      "published": "2026-12-05T09:00:00.000Z",
-      "firstSeen": "2026-12-05T15:00:56.965Z",
-      "url": "https://www.cbc.ca/news/entertainment/hallmark-holiday-romance-rom-com-roundup-9.7446305?cmp=rss",
-      "image": {
-        "src": "https://i.cbc.ca/ais/5056a1a2-e6bb-41af-b41e-27ec8e99d808,1796325662439/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1600%2C900%29%3BResize%3D620",
-        "caption": "Cheesy, predictable.... and seasonally satisfying? The CBC News entertainment unit dives into Hallmark's 2026 Countdown to Christmas lineup and bestows some not-so-scientific ratings and recommendations. (Jaggi Entertainment/Courtney Julien/Bettina Strauss/Hallmark Media/Corus Entertainment)"
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "So many holiday rom-coms, so little time."
-        },
-        {
-          "type": "p",
-          "text": "As days get shorter and nights grow colder, there's something about watching people fall in love that just feels good — for some. For others, holiday movies inspire rage-bait drinking games."
-        },
-        {
-          "type": "p",
-          "text": "CBC News's entertainment unit dove into the latest seasonal offerings from Hallmark and bestowed our less-than-scientific ratings and recommendations. So, once you've had your fill of Love Actually, Hot Frosty or The Holiday, you can branch out with something new.... or just flip on the yule log."
-        },
-        {
-          "type": "p",
-          "text": "Already a lover of the genre? You don't have to take our word for it: Hallmark's entire Countdown to Christmas lineup can be streamed on STACKTV."
-        },
-        {
-          "type": "h",
-          "text": "Our rubric:"
-        },
-        {
-          "type": "p",
-          "text": "Maple rating (out of 🍁🍁🍁): Points for Canadian stars, sets or crew.Holiday spirit (out of 🎄🎄🎄): What's \"too festive\"?Romance (out of ♥️♥️♥️): Do you believe in love?Comedy (out of 😂😂😂): Tee-hee or ho-ho-ho?Cocoa count (☕): How often someone inexplicably has cocoa instead of coffee."
-        },
-        {
-          "type": "h",
-          "text": "The Nights Before Christmas"
-        },
-        {
-          "type": "p",
-          "text": "Thrilled to be caught in a Christmas Eve time loop, Marty (Tyler Hynes) actually wants to see Christmas Day after meeting down-on-her-luck Chloe (Laci J. Mailey). (Jeff Weddell/Hallmark Media)"
-        },
-        {
-          "type": "p",
-          "text": "Burnt-out movie theatre manager Marty is stuck repeating Christmas Eve over and over again after making a fateful wish for more time under some suspiciously glowing snow. But he actually loves it — until he meets and falls for Chloe, who's having the worst Christmas Eve of her life."
-        },
-        {
-          "type": "p",
-          "text": "Maple rating: 🍁🍁🍁 — Canadian leads and director; filmed in B.C.Holiday spirit: 🎄🎄🎄 — Jenga is a \"candy cane tower.\" Someone orders \"reindeer wings\" (a.k.a. Christmas-themed Buffalo wings).Romance: ♥️♥️ — Slow and steady.Comedy: 😂😂 — Gotta love the absurd number of time-loop montages.Cocoa count: ☕☕☕ — Three onscreen mentions, many more mugs implied."
-        },
-        {
-          "type": "p",
-          "text": "In 1993, Groundhog Day made us wonder if it was possible for two people to fall in love when one was trapped in a time loop. The Nights Before Christmas adds an even bolder question: What if it was also Christmas Eve? Somehow, this movie is a cheesy treat that works, a grab bag of tropes held together by a few strong choices (goodbye, oblivious female lead, hello, believer-in-time loops, who advises on future loops). Is it a little obvious sometimes? Sure. But it also might be the best Hallmark Christmas movie I've ever seen. — Alexandra Mae Jones"
-        },
-        {
-          "type": "h",
-          "text": "The Christmas Eve Feast"
-        },
-        {
-          "type": "p",
-          "text": "The Christmas Eve Feast sees top chef Silvy (Daniella Monet, left) return home to prepare her Italian family's holiday banquet, usually the domain of her ailing Nonna (Toni Ellwand). (Kam Sylvestre/Hallmark Media)"
-        },
-        {
-          "type": "p",
-          "text": "A New York City chef is called home to Boston after her beloved nonna injures her wrist and is unable to make the Feast of the Seven Fishes for their Italian family."
-        },
-        {
-          "type": "p",
-          "text": "Maple rating: 🍁🍁🍁 — Most of the cast (save Monet) is Canadian and it's shot in Dundas, Ont., Hamilton and Toronto. CanCon bonus: casting the dad from '90s series Ready or Not as Nonno.Holiday spirit: 🎄🎄🎄 — Of Italian or European descent? This one will speak to you.Romance: ♥️♥️ — While there's romance cooking here, it's more about appreciating family than finding love.Comedy: 😂 — A few chuckles, but more laughs elicited by the mispronunciation of Italian words.Cocoa count: ☕☕☕☕☕— +1! Some bombardino was served, which is basically the Italian winter drink."
-        },
-        {
-          "type": "p",
-          "text": "Watching this with an Italian provided the ultimate fact-checking and, despite the cheesiness, the movie managed to earnestly capture the vibe of an Italian Christmas. There is chaos, there is arguing, there are disagreements on how to prepare certain foods. Italian stereotypes abound! As for the main love story, it was pretty paint-by-numbers, but ultimately ended up sweet (pun intended). — Chris Jancelewicz"
-        },
-        {
-          "type": "h",
-          "text": "Mistletoe and Mimosas"
-        },
-        {
-          "type": "p",
-          "text": "A festive season rivalry has Claire (Tamera Mowry-Housley) and Zach (Kristoffer Polaha) competing — and potentially connecting? — in Mistletoe and Mimosas. (Courtney Julien/Hallmark Media)"
-        },
-        {
-          "type": "p",
-          "text": "A Manhattan consultant inherits her late uncle's struggling Christmas bar and enters a festive holiday competition — and potential romance — with the manager of a rival nightclub next door."
-        },
-        {
-          "type": "p",
-          "text": "Maple rating: 🍁🍁— Filmed in Canada; U.S. leads, some Canadian cast; Canadian director.Holiday spirit : 🎄🎄🎄Romance: ♥️♥️ — Needs more spice.Comedy: 😂😂 — Lots of corny jokes but fortunately, I was born on the cob.Cocoa count: ☕☕☕☕☕☕☕☕ — Eight mentions of cocoa. Twice, we see a cup of most likely hot cocoa. Since the movie is about competing bars, the festive cocktail count is also super high."
-        },
-        {
-          "type": "p",
-          "text": "You have to go into a Hallmark movie ready for predictable, silly fun, and this Christmas rom-com about rival bar-owners Claire and Zach \"sleighs\" at bringing the holiday cheer: it's got enough fake snow to make every scene a winter wonderland. The city-girl-in-a-small-town trope and enemies-to-lovers meet-cute are familiar, but Claire still gets to have it all. A few genuinely funny quips keep things merry. Add some welcome representation plus two leads over 40 and I was grinning like I'd found the last \"Christmosa\" (Christmas mimosa). — Christine Pagulayan"
-        },
-        {
-          "type": "h",
-          "text": "Save the Date for Christmas"
-        },
-        {
-          "type": "p",
-          "text": "Save the Date for Christmas sees besties Susie (Italia Ricci, centre) and Alec (Jonathan Bennett, second from right) drawn into a last-minute holiday wedding as well as maternal matchmaking machinations. (Allen Fraser/Hallmark Media)"
-        },
-        {
-          "type": "p",
-          "text": "Single besties Susie and Alec swear off men in the big city, only to get roped into planning her sister's last-minute hometown Christmas wedding. Naturally, her mom sees this as a two-for-one matchmaking special."
-        },
-        {
-          "type": "p",
-          "text": "Maple rating: 🍁🍁🍁 — Filmed in Canada; mostly Canadian cast; Canadian director.Holiday spirit: 🎄🎄🎄 — A holiday-themed wedding: enough said.Romance:♥️♥️Comedy:😂 — More rom than com.Cocoa count: ☕☕☕☕— Far more chablis and chardonnay."
-        },
-        {
-          "type": "p",
-          "text": "Let's be so for real: Planning a wedding in a matter of days is a logistical nightmare. Nobody's hair looks that good and there would be far more crash-outs. This movie checks off every cliché on the bingo card: big-city-to-small-town trope, jingly backtracks, even a dingy barn-turned-dream-wedding-venue in a shockingly unrealistic amount of time. The writing? Not great. Still, the movie's frequent bestie gossip sessions add fun relatability, and I'll admit I blushed once or twice. It's very predictable. It's full of cheese. But I'm not lactose intolerant. — Griffin Jaeger"
-        },
-        {
-          "type": "h",
-          "text": "My Christmas Cowboy"
-        },
-        {
-          "type": "p",
-          "text": "Years after college, Billy (Luke Macfarlane) and Meg (Amy Acker) reconnect to save a small-town celebration in My Christmas Cowboy. (Bettina Strauss/Hallmark Media)"
-        },
-        {
-          "type": "p",
-          "text": "Former journalism school rivals Billy and Meg get a chance to right past wrongs when the hunky Hollywood hotshot is banished to small-town Texas. He must become a real-life cowboy to help the serious local news producer raise funds for her family's equine therapy ranch."
-        },
-        {
-          "type": "p",
-          "text": "Maple rating: 🍁🍁🍁— Filmed in Kelowna; mostly Canadian cast; Canadian director.Holiday spirit: 🎄🎄🎄— There's a whole fruitcake subplot.Romance: ♥️♥️ — Those rope burns could be spicier.Comedy: 😂Cocoa count: ☕☕ — Two, both consumed with marshmallows in a bar."
-        },
-        {
-          "type": "p",
-          "text": "A Texan Christmas may lack snow, but makes up for it with cute fringed jackets. I can get behind queso and tamales as holiday staples, and I'm cool with horses pretending to be reindeer, but I cannot sign off on our leading lady calling double denim a \"Texas tuxedo.\" This is an enemies-to-lovers, big-city-fish-in-small-pond story — but with the gender roles reversed. And honestly? It's nice to see a man be the one to decide whether he'll give up his high-powered career for love. — Helen Surgenor"
-        },
-        {
-          "type": "h",
-          "text": "Pining for Douglas"
-        },
-        {
-          "type": "p",
-          "text": "Social media maven Holly (Brittany Bristow) heads home to save her town's imperiled 150-year-old Douglas fir, falling for a man (Luke Macfarlane) tied to the plot. (Corus Entertainment)"
-        },
-        {
-          "type": "p",
-          "text": "An adept social media manager ends up working — and falling — for the son of a man aiming to demolish her small town's beloved Douglas fir."
-        },
-        {
-          "type": "p",
-          "text": "Maple rating: 🍁🍁🍁 — Filmed in Stratford, Ont.; Canadian director, writers and virtually all actors (including Andrea Martin). Holiday spirit: 🎄 — Snow aside, this is only lightly about Christmas and is sorta anti-capitalist.Romance: ♥️♥️ — Wall-to-wall meet-cutes and date nights, with genuinely likeable leads showing their chemistry. But there's almost no strife, so it's hard to even pretend to doubt a happy ending (the love interest's name is literally Mr. Wright).Comedy: 😂😂 — A pie-maker is named Sweeney Todd (incredible). Otherwise, just some Douglas fir-based puns.Cocoa count: ☕— One character is obsessed with coffee, so she never lets anyone drink anything but espresso. Still, there's a blink-and-you'll-miss it cocoa as a dinnertime dessert."
-        },
-        {
-          "type": "p",
-          "text": "What would you do if an evil developer and his cruel son were going to destroy your town's gigantic, iconic tree, thus breaking your family's hearts and destroying your livelihood? Well actually, the developer and his son aren't all that evil — the former is a gentle man too kind to understand when someone's rude to him and his son is incapable of providing anything but wholesome support."
-        },
-        {
-          "type": "p",
-          "text": "Your café-owner mother seems, at best, mildly annoyed by how much the new guy likes her coffee, while you've chosen to actually work for the developer (and crush on his son). And the tree? It's literally…. just a normal-sized tree. Pining for Douglas is all very comforting, cute and Canadian. But absent almost any conflict, it's also a little difficult to worry whether Christmas will arrive by morning. Or whatever. — Jackson Weaver"
-        },
-        {
-          "type": "h",
-          "text": "'Tis the Season for Setups"
-        },
-        {
-          "type": "p",
-          "text": "Perfectionist Lexi (Amanda Schull, right) and chill Ridge (Victor Webster, left) partner to encourage romance between their single parents (John B. Lowe and Barbara Niven) in 'Tis the Season for Setups. (Hallmark Media)"
-        },
-        {
-          "type": "p",
-          "text": "Reluctant opposites play matchmaker (her mom, his dad) at a ski and snowboard resort over the holidays."
-        },
-        {
-          "type": "p",
-          "text": "Maple rating: 🍁🍁 — Filmed in Canada; Canadian male lead and director.Holiday spirit: 🎄🎄🎄 — It gives Christmas on steroids.Romance: ♥️ — Less slow burn, more \"leisurely nuke in the microwave.\" Comedy:😂 — What comedy?Cocoa count: ☕☕☕☕☕☕☕☕ — Eight scenes involving or discussing cocoa, or more specifically a Merry Mountain Mocha, the resort's signature drink/the film's inane running gag."
-        },
-        {
-          "type": "p",
-          "text": "'Tis the Season for Setups has the right ingredients for a romantic confection: a buttoned-up protagonist, a breezy and misunderstood rascal, forced proximity and a tight timeframe to pull off a major feat. Sprinkle in enough distance from the everyday grind to inspire new life choices."
-        },
-        {
-          "type": "p",
-          "text": "Alas, despite decent performances, a liberal serving of Christmas decor and a taste of Tchaikovsky's The Nutcracker (a festive film must-have), this holiday tale ultimately lacks effervescence. Everyone is so self-aware, even-tempered and emotionally mature that it undercuts any tension, even when the film's premise is dealt an Uno reverse card. A delectable-looking treat, but ultimately a ho-hum concoction. — Jessica Wong"
-        },
-        {
-          "type": "h",
-          "text": "Holiday Unplugged"
-        },
-        {
-          "type": "p",
-          "text": "In Holiday Unplugged, Sally (Nikki DeLoach) loses years of precious family videos and enlists former colleague Damon (Juan Pablo Di Pace) in a recovery effort before Christmas. (Johann Wall/Hallmark Media)"
-        },
-        {
-          "type": "p",
-          "text": "Before Christmas with the kids, Sally faces technical woes trying to recover videos of her late husband, all while trying to find love online and IRL with her former colleague Damon."
-        },
-        {
-          "type": "p",
-          "text": "Maple rating: 🍁🍁 — Filmed in B.C.; Canadian director and supporting cast.Holiday spirit : 🎄🎄🎄— Carolling, lots of holiday decor and a Christmas miracle.Romance:♥️ — More sweet and slow than spicy.Comedy: 😂Cocoa count: ☕☕"
-        },
-        {
-          "type": "p",
-          "text": "This movie serves up a mother on a mission to honour a holiday tradition, while also seeking love, but technical mishaps get in the way. Put your phone down, this is about bonding with family the old-school way. Bring on the baking, board games and carolling around the block. What about romance? It's a slow, friendly burn and a long wait for those lips to lock. In the end, the couple has a sweet connection, but I can't help wondering: where's the spice? — Makda Ghebreslassie"
-        },
-        {
-          "type": "h",
-          "text": "The Most Wonderful Secret"
-        },
-        {
-          "type": "p",
-          "text": "The Most Wonderful Secret sends a woman visiting family (Tammin Sursok, centre) on a joyful scavenger hunt alongside a handsome neighbour (Peter Porte, second from right). (Jaggi Entertainment/Hallmark Media)"
-        },
-        {
-          "type": "p",
-          "text": "Art teacher Vanessa visits her widowed brother and niece in Vermont, where she's selected as the recipient of the \"Secret Norma\" gifts, a riddle-filled series of presents given in honour of the town's late, much-loved and Christmas-obsessed teacher. Norma's son happens to be the charming electrician next door."
-        },
-        {
-          "type": "p",
-          "text": "Maple rating: Half a leaf🍁Holiday spirit: 🎄🎄🎄 — The right kinda Christmas vibes.Romance: ♥️ — Fairly predictable romance.Comedy: 😂 — Smiles, but few laughs.Cocoa count: ☕☕☕☕☕☕☕☕☕"
-        },
-        {
-          "type": "p",
-          "text": "Where the film lacks laughs, it makes up for in true holiday spirit. Vanessa spends the movie helping people, but also learning how to rely on others in a town that's full of generosity. This movie isn't likely to surprise, and the romance isn't too deep, but it will almost certainly make you smile. Not one, but two holiday dance breaks and a bevy of hot cocoa will help get you in the mood for the season. It's not a bad way to kick off your Christmas movie watching. — Philip Drost"
+          "text": "Jeff Lagerquist is a senior writer with CBC News based in Toronto. Originally from Erin, Ont., he studied journalism at Toronto Metropolitan University. Jeff previously worked as a senior reporter for Yahoo Finance Canada. He was also a reporter and digital producer for CTV National News, BNN Bloomberg and The Financial Post. In 2025, he was a Columbia University energy journalism fellow."
         }
       ],
       "truncated": false,
@@ -17834,18 +18201,18 @@
       "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
     },
     {
-      "id": "dw-1qfblxy",
+      "id": "dw-1i97yby",
       "source": "dw",
-      "title": "Germany news: Steinmeier calls for Middle East dialogue on final trip",
-      "summary": "German President Frank-Walter Steinmeier has called for regional dialogue in a speech at the Doha Forum. German car manufacturers are seeing a decline as international competitors flourish, an…",
+      "title": "Germany news: Steinmeier urges Israel to pursue two-state solution",
+      "summary": "Frank-Walter Steinmeier has renewed his call for a two-state solution during a visit to Israel. German car manufacturers are seeing a decline as international competitors flourish, an analysis shows.…",
       "byline": "Timothy Jones",
       "section": "",
       "published": "2026-12-05T08:31:00.000Z",
-      "firstSeen": "2026-12-06T10:30:57.372Z",
-      "url": "https://www.dw.com/en/germany-news-steinmeier-calls-for-middle-east-dialogue-on-final-trip/live-80147897?maca=en-rss-en-all-1573-rdf",
+      "firstSeen": "2026-12-06T17:00:57.959Z",
+      "url": "https://www.dw.com/en/germany-news-steinmeier-urges-israel-to-pursue-two-state-solution/live-80147897?maca=en-rss-en-all-1573-rdf",
       "image": {
-        "src": "https://static.dw.com/image/80151961_6.jpg",
-        "caption": "Steinmeier is making what is likely his final official trip to the Middle EastImage: Mahmud Hams/AFP"
+        "src": "https://static.dw.com/image/80153376_6.jpg",
+        "caption": "Steinmeier visit Yad Vashem alongside Isaac HerzogImage: Bernd von Jutrczenka/dpa/picture alliance"
       },
       "blocks": [
         {
@@ -17854,72 +18221,40 @@
         },
         {
           "type": "h",
-          "text": "Growing number of school children treated for alcohol abuse — health insurer"
+          "text": "Steinmeier urges Israel to pursue two-state solution"
         },
         {
           "type": "image",
-          "src": "https://static.dw.com/image/69936703_$%7BformatId%7D.jpg",
-          "caption": "There has been a rise in young people being treated for alcohol poisoningImage: Silas Stein/dpa/picture alliance"
+          "src": "https://static.dw.com/image/80153410_$%7BformatId%7D.jpg",
+          "caption": "Steinmeier and Herzog (right) visited the Yad Vashem Holocaust memorialImage: Ronen Zvulun/REUTERS"
         },
         {
           "type": "p",
-          "text": "The number of school children in Germany who required medical treatment for excessive consumption of alcohol grew in 2025 after a long period of decline, a leading health insurer reports."
+          "text": "German President Frank-Walter Steinmeier has renewed his call for a two-state solution during a visit to Israel."
         },
         {
           "type": "p",
-          "text": "The insurer, DAK-Gesundheit, found that the number of children and teenagers who were treated for alcohol abuse rose 7.5%, citing figures from the Federal Statistical Office."
+          "text": "In a speech, the text of which was released in advance to German media, he was set to urge Israel to take Germany's advice seriously and allow more aid and medicine into Gaza."
         },
         {
           "type": "p",
-          "text": "It said altogether 9,438 people from the 10-19 age group received hospital treatment for alcohol poisoning."
+          "text": "Steinmeier was set to deliver the speech during a dinner hosted by Israeli President Isaac Herzog in Jerusalem. Israeli Prime Minister Benjamin Netanyahu opposes a two-state solution."
         },
         {
           "type": "p",
-          "text": "The biggest increase, 9.4%, was seen in the 10-15 age group, with the number of those treated rising to 1,553."
+          "text": "\"Israel, too, must have an interest in keeping a political solution possible for this neighborhood scarred by war and violence,\" Steinmeier said."
         },
         {
           "type": "p",
-          "text": "Boys made up 528, or more than 12%, of that number, while 1,025 were girls, a rise of 8%."
+          "text": "He argued that Israelis and Palestinians both needed security, dignity and self-determination to break the cycle of violence."
         },
         {
           "type": "p",
-          "text": "In the 15-20 age group, cases increased by around 7%."
+          "text": "Earlier in the visit, Steinmeier and Herzog paid tribute at Yad Vashem to the six million Jews murdered by Nazi Germany and its collaborators. Steinmeier laid a wreath in the Hall of Remembrance."
         },
         {
           "type": "p",
-          "text": "DAK-Gesundheit chief executive Andreas Storm said the numbers were a warning sign."
-        },
-        {
-          "type": "p",
-          "text": "\"This development makes it clear that prevention programmes are still urgently needed,\" Storm said. \"We must reach young people early and empower them to use alcohol responsibly. Education and support remain essential.\""
-        },
-        {
-          "type": "h",
-          "text": "German laws on youth drinking"
-        },
-        {
-          "type": "p",
-          "text": "Germany has relatively permissive laws on drinking alchhol for young people in comparison with many other countries."
-        },
-        {
-          "type": "p",
-          "text": "Children under 14 are not allowed to drink alcohol in public."
-        },
-        {
-          "type": "p",
-          "text": "But currently, children aged 14 and 15 are allowed to drink beer, wine and sparkling wine if accompanied by a parent or legal guardian who gives permission."
-        },
-        {
-          "type": "p",
-          "text": "A draft law approved by the Cabinet in August 2026 is likely to soon end this practice, however."
-        },
-        {
-          "type": "p",
-          "text": "At ages 16 and 17, people can drink beer, wine and sparkling wine, but spirits are banned."
-        },
-        {
-          "type": "p",
-          "text": "From 18, all alcoholic beverages are allowed."
+          "text": "Israel was the second stop on Steinmeier's farewell tour of the Middle East, after Qatar. He is due to speak in Jordan about humanity in wartime."
         }
       ],
       "truncated": false,
@@ -18332,50 +18667,6 @@
       "truncated": false,
       "fx": 6,
       "source_of_text": "page"
-    },
-    {
-      "id": "abs-i0n92z",
-      "source": "abs",
-      "title": "CALISTA launches comeback single ‘Vendetta’ under new management",
-      "summary": "P-pop girl group CALISTA marked its return to the music scene with the launch of its new single, “Vendetta,” on Friday at Lust Night Club in Quezon City.",
-      "byline": "",
-      "section": "",
-      "published": "2026-12-05T06:21:39.000Z",
-      "firstSeen": "2026-12-06T07:00:59.021Z",
-      "url": "https://www.abs-cbn.com/entertainment/showbiz/music/2026/12/5/calista-launches-comeback-single-vendetta-under-new-management-1421",
-      "image": null,
-      "blocks": [
-        {
-          "type": "p",
-          "text": "P-pop girl group CALISTA marked its return to the music scene with the launch of its new single, “Vendetta,” on Friday at Lust Night Club in Quezon City."
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "headline only by design — this outlet blocks article pages"
-    },
-    {
-      "id": "abs-1eombqi",
-      "source": "abs",
-      "title": "For prosecutors, VP Duterte 'strengthened' their case",
-      "summary": "Vice President Sara Duterte has \"strengthened\" the prosecution's case against her, House prosecutors said on Saturday.",
-      "byline": "",
-      "section": "",
-      "published": "2026-12-05T06:20:41.000Z",
-      "firstSeen": "2026-12-06T07:00:59.642Z",
-      "url": "https://www.abs-cbn.com/news/nation/2026/12/5/for-prosecutors-vp-duterte-strengthened-their-case-1420",
-      "image": null,
-      "blocks": [
-        {
-          "type": "p",
-          "text": "Vice President Sara Duterte has \"strengthened\" the prosecution's case against her, House prosecutors said on Saturday."
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "headline only by design — this outlet blocks article pages"
     },
     {
       "id": "bbc-a5n1gf",
