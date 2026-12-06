@@ -1,6 +1,6 @@
 {
   "version": "0.17.20",
-  "updated": "2026-12-06T09:01:26.229Z",
+  "updated": "2026-12-06T09:31:30.103Z",
   "sources": [
     {
       "id": "inq",
@@ -59,7 +59,7 @@
       "summary": "BEIJING, China — A truck caught fire in a tunnel in southeastern China, trapping vehicles and causing a blaze that killed 26 people, state media reported Saturday. The fire happened in a tunnel in…",
       "byline": "mmercado",
       "section": "Asia & Pacific",
-      "published": "2026-12-06T09:00:59.065Z",
+      "published": "2026-12-06T09:30:58.857Z",
       "firstSeen": "2026-12-06T02:01:05.672Z",
       "url": "https://globalnation.inquirer.net/351510/fire-breaks-out-in-chinese-traffic-tunnel-killing-26",
       "image": {
@@ -84,7 +84,7 @@
       "summary": "MALANG, Indonesia — A section of a two-story market building in Indonesia&#8217;s East Java province collapsed before dawn Sunday, killing at least three people and injuring another, as rescuers…",
       "byline": "mmercado",
       "section": "Asia",
-      "published": "2026-12-06T09:00:59.005Z",
+      "published": "2026-12-06T09:30:57.674Z",
       "firstSeen": "2026-12-06T05:30:56.214Z",
       "url": "https://globalnation.inquirer.net/351519/indonesias-market-building-collapses",
       "image": {
@@ -103,13 +103,85 @@
       "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
     },
     {
+      "id": "inqn-qjfwue",
+      "source": "inqn",
+      "title": "PNP steps up security preps for tentative Duterte trial verdict",
+      "summary": "MANILA, Philippines — The Philippine National Police (PNP) is preparing for heightened security operations ahead of the Senate impeachment court’s tentative schedule for the verdict on Vice President…",
+      "byline": "mesarangay",
+      "section": "Latest News Stories",
+      "published": "2026-12-06T09:30:57.672Z",
+      "firstSeen": "2026-12-06T09:30:57.672Z",
+      "url": "https://newsinfo.inquirer.net/2353022/pnp-steps-up-security-preps-for-tentative-duterte-trial-verdict",
+      "image": {
+        "src": "https://newsinfo.inquirer.net/files/2026/09/PNP-vows-to-rebuild-trust-after-Sara-Dutertes-___I-dont-feel-safe-remark.png",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "MANILA, Philippines — The Philippine National Police (PNP) is preparing for heightened security operations ahead of the Senate impeachment court’s tentative schedule for the verdict on Vice President Sara Duterte on Dec. 17."
+        },
+        {
+          "type": "p",
+          "text": "“The PNP stands ready to protect public safety and preserve peace and order as we await the decision of the impeachment court,” said PNP chief Gen. Jose Melencio Nartatez Jr. in a statement on Sunday."
+        },
+        {
+          "type": "p",
+          "text": "“We continue to heighten our operational readiness as we prepare for any eventuality,” Nartatez said."
+        },
+        {
+          "type": "p",
+          "text": "On the day of the verdict, each senator-judge will have 15 minutes to explain their vote to either convict or acquit the vice president."
+        },
+        {
+          "type": "p",
+          "text": "The prosecution and defense are scheduled to present their closing arguments on Dec. 16, when the Senate resumes session at 3 p.m., after the defense panel rested its case."
+        },
+        {
+          "type": "p",
+          "text": "Following Duterte’s Dec. 4 appearance, Nartatez said the deployment demonstrated the police force’s ability to secure politically sensitive events while remaining impartial."
+        },
+        {
+          "type": "p",
+          "text": "Police officers were stationed at the Senate complex and surrounding areas in Pasay City as Duterte took the witness stand."
+        },
+        {
+          "type": "p",
+          "text": "The PNP also worked with local government units and other law enforcement agencies to address potential security threats and prevent disruptions."
+        },
+        {
+          "type": "p",
+          "text": "Nartatez attributed the absence of untoward incidents to the police presence and inter-agency coordination."
+        },
+        {
+          "type": "p",
+          "text": "He also thanked demonstrators and other groups who gathered during the proceedings for conducting themselves peacefully despite the political tensions surrounding the impeachment trial."
+        },
+        {
+          "type": "p",
+          "text": "The PNP chief said the police would continue to uphold public safety while respecting citizens’ constitutional right to express their views."
+        },
+        {
+          "type": "p",
+          "text": "He had previously ordered police units to remain non-partisan and apolitical throughout the impeachment proceedings and to exercise maximum tolerance during rallies and demonstrations."
+        },
+        {
+          "type": "p",
+          "text": "The Metropolitan Manila Development Authority (MMDA) estimated that 15,000 to 18,000 people gathered outside the Senate on Friday as Duterte testified in her impeachment trial. /ms"
+        }
+      ],
+      "truncated": false,
+      "fx": 6,
+      "source_of_text": "page"
+    },
+    {
       "id": "inqg-wmjv5r",
       "source": "inqg",
       "title": "Mike Waltz vows to be a fighter for Trump as next press secretary",
       "summary": "SIMI VALLEY, United States — United Nations Ambassador Mike Waltz on Saturday said he will be a “blocker” and a “fighter” for President Donald Trump while serving as the next press secretary,…",
       "byline": "mmercado",
       "section": "Americas",
-      "published": "2026-12-06T09:00:58.912Z",
+      "published": "2026-12-06T09:30:57.631Z",
       "firstSeen": "2026-12-06T06:00:58.965Z",
       "url": "https://globalnation.inquirer.net/351528/mike-waltz-vows-to-be-a-fighter-for-trump-as-next-press-secretary",
       "image": {
@@ -126,6 +198,361 @@
       "fx": 6,
       "source_of_text": "summary",
       "why": "doorway HTTP 403; direct HTTP 403"
+    },
+    {
+      "id": "inqn-1m96w5x",
+      "source": "inqn",
+      "title": "UP student leaders demand impartial probe into alleged hazing death",
+      "summary": "MANILA, Philippines — Student leaders of the University of the Philippines (UP) on Sunday called for a thorough, impartial and transparent investigation into the death of 19-year-old Nico Sebastian…",
+      "byline": "mesarangay",
+      "section": "Latest News Stories",
+      "published": "2026-12-06T09:30:57.631Z",
+      "firstSeen": "2026-12-06T09:30:57.631Z",
+      "url": "https://newsinfo.inquirer.net/2353032/up-student-leaders-demand-impartial-probe-into-alleged-hazing-death",
+      "image": {
+        "src": "https://newsinfo.inquirer.net/files/2025/12/UP-Diliman-16december2025.jpg",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "MANILA, Philippines — Student leaders of the University of the Philippines (UP) on Sunday called for a thorough, impartial and transparent investigation into the death of 19-year-old Nico Sebastian “Basti” Roque amid suspicions that he may have been a victim of fraternity hazing."
+        },
+        {
+          "type": "p",
+          "text": "The calls came as both the UP Diliman administration and the UP System had yet to issue public statements on the alleged hazing incident as of Sunday, four days after Roque’s death."
+        },
+        {
+          "type": "p",
+          "text": "Rommer Publico, head of the UP Diliman University Student Council’s (USC) Committee on Organizations, Fraternities and Sororities (COFS), disclosed that Roque was also a member of the committee’s task force."
+        },
+        {
+          "type": "p",
+          "text": "“The recent reports surrounding his death, particularly the accounts of his mother regarding possible hazing, are deeply concerning and must not be taken lightly. We demand a thorough and impartial investigation into the circumstances surrounding his death, with full transparency and accountability,” Publico said in a statement."
+        },
+        {
+          "type": "p",
+          "text": "He vowed to assist Roque’s family and coordinate with concerned university offices in their pursuit of truth and justice."
+        },
+        {
+          "type": "p",
+          "text": "Roque, a student of the UP College of Business Administration and a member of the Upsilon Sigma Phi fraternity, died on Dec. 2."
+        },
+        {
+          "type": "p",
+          "text": "According to the university’s official student publication, Philippine Collegian, Roque’s parents suspect that hazing may have caused his death after bruises and hematomas were found on various parts of his body."
+        },
+        {
+          "type": "p",
+          "text": "His family has filed a report with the Valenzuela City Police Station and is awaiting the results of an autopsy."
+        },
+        {
+          "type": "p",
+          "text": "The Upsilon Sigma Phi Alumni Association earlier said it was coordinating with UP, which was conducting its own investigation, and pledged to cooperate fully with authorities. /ms"
+        }
+      ],
+      "truncated": false,
+      "fx": 6,
+      "source_of_text": "page"
+    },
+    {
+      "id": "bbc-1mvc3g0",
+      "source": "bbc",
+      "title": "Crowds gather on Bondi Beach to mark anniversary of mass shooting",
+      "summary": "Thousands are gathering in Sydney to commemorate a year since a deadly mass shooting at a Hanukkah celebration.",
+      "byline": "Katy Watson, Simon Atkinson, Ella Kipling",
+      "section": "",
+      "published": "2026-12-06T09:12:23.000Z",
+      "firstSeen": "2026-12-06T09:30:57.672Z",
+      "url": "https://www.bbc.co.uk/news/articles/cmy0e526n42jo?at_medium=RSS&at_campaign=rss",
+      "image": {
+        "src": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/faf1/live/bcfd03b0-f14d-11f1-9170-c12af563799c.jpg",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Australian Prime Minister Anthony Albanese attended the event and thanked the \"extraordinary community\" for having him."
+        },
+        {
+          "type": "p",
+          "text": "He said in a speech: \"Our great Jewish Australian community. Since the Bondi attack, you have known loss and grief, on a scale beyond measure. And yet somehow, you have shown the rest of our great country of Australia, how to be strong."
+        },
+        {
+          "type": "p",
+          "text": "\"You've shown us the meaning of community. You have shown us what it is truly to be courageous, to keep standing with pride and resilience and with every facet of your Jewishness. Never bending, never yielding.\""
+        },
+        {
+          "type": "p",
+          "text": "Hanukkah, also known as the Festival of Lights, is celebrated yearly by Jewish communities across the world."
+        },
+        {
+          "type": "p",
+          "text": "The festivities in Sydney took a tragic turn last year, when two gunmen started shooting at crowds of Jewish families gathered at a park to celebrate the first night of Hanukkah."
+        },
+        {
+          "type": "p",
+          "text": "Police later declared the attack a terrorist incident targeting the Jewish community. It prompted sweeping gun law reforms and a crackdown on hate speech."
+        },
+        {
+          "type": "p",
+          "text": "The gunmen, a father-son duo, were inspired by the jihadist group Islamic State, authorities say."
+        },
+        {
+          "type": "p",
+          "text": "Sajid Akram, the father, was killed at the scene, while his son Naveed Akram faces 78 charges, including 15 counts of murder, 40 counts of attempted murder and one count of committing a terrorist act."
+        },
+        {
+          "type": "p",
+          "text": "Rabbi Mendy Ulman, one of the event's organisers, told the BBC it was going to take more than a year to \"really come to terms with the trauma that happened\". However, he said it was important for this year's event to go ahead."
+        },
+        {
+          "type": "p",
+          "text": "\"The idea of doing the event this year didn't really become a question of if we're going to do it. The question was, how big do we want to make it? And we're going really big,\" he said. \"Because the answer to darkness has always been more light.\""
+        },
+        {
+          "type": "p",
+          "text": "The event will be a time to honour the victims of the attack, and to remember that Hanukkah is a time \"to remember that light will always come out stronger than ever\", Ulman said."
+        },
+        {
+          "type": "p",
+          "text": "Hours before the anniversary event, police said a 32-year-old man had been arrested and an exclusion zone had been established in the area."
+        },
+        {
+          "type": "p",
+          "text": "More than 30 events will be held during Hanukkah this year in Sydney and the wider New South Wales state, police said, adding that they have stepped up patrols across the region."
+        },
+        {
+          "type": "p",
+          "text": "Some 2,000 officers, including the riot squad and officers equipped with long-arm rifles, will be deployed throughout the festival, with the largest contingents expected at tonight's events and on 14 December."
+        },
+        {
+          "type": "p",
+          "text": "Authorities have not identified any specific threat at the events but are taking a \"posture of... deterrence\", Assistant Police Commissioner Peter McKenna said earlier in the week."
+        }
+      ],
+      "truncated": false,
+      "fx": 6,
+      "source_of_text": "page"
+    },
+    {
+      "id": "inq-wtbe9q",
+      "source": "inq",
+      "title": "Sinulog 2027: Proposed street vending rules seek to keep sidewalks clear",
+      "summary": "CEBU CITY, Philippines — Vendors operating during the Sinulog 2027 festivities may be barred from setting up stalls in restricted areas and blocking pedestrian passageways and emergency access routes…",
+      "byline": "",
+      "section": "",
+      "published": "2026-12-06T09:09:57.000Z",
+      "firstSeen": "2026-12-06T09:30:57.631Z",
+      "url": "https://cebudailynews.inquirer.net/791667/sinulog-2027-proposed-street-vending-rules-seek-to-keep-sidewalks-clear",
+      "image": {
+        "src": "https://cebudailynews.inquirer.net/files/2026/01/sinulog-2026-1-620x349.jpg",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "CEBU CITY, Philippines — Vendors operating during the Sinulog 2027 festivities may be barred from setting up stalls in restricted areas and blocking pedestrian passageways and emergency access routes under proposed rules that seek to keep festival streets accessible and orderly. The Office of the City Markets (OCM) has submitted a set of proposed policies to the 17th Sangguniang Panlungsod (SP). These outline how street vending would be regulated during the festival, including vending areas, permit requirements, stall restrictions, sanitation standards, and enforcement measures. In a Nov. 23, 2026 letter addressed to Vice Mayor and Presiding Officer Tommy R. Osmeña, Market [&hellip;]... Keep on reading: Sinulog 2027: Proposed street vending rules seek to keep sidewalks clear"
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
+    },
+    {
+      "id": "rap-uai2q8",
+      "source": "rap",
+      "title": "LIVE UPDATES: Rodrigo Duterte on trial at the ICC",
+      "summary": "Bookmark this page for the latest developments in former president Rodrigo Duterte’s landmark trial at the International Criminal Court",
+      "byline": "Rappler.com",
+      "section": "National News",
+      "published": "2026-12-06T09:09:33.000Z",
+      "firstSeen": "2026-12-06T09:30:57.631Z",
+      "url": "https://www.rappler.com/philippines/rodrigo-duterte-trial-international-criminal-court-hague-updates-videos/",
+      "image": {
+        "src": "https://www.youtube.com/embed/O_l-PdRzAiM",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "The historic trial of former Philippine president Rodrigo Duterte at the International Criminal Court (ICC) begins on Monday, November 30, as he faces charges of crimes against humanity."
+        },
+        {
+          "type": "p",
+          "text": "The charges against Duterte stem from killings linked to his so-called war on drugs during his time as mayor of Davao City and his presidency. He is the first former Asian leader to be tried at the court in The Hague, going on trial more than a year since his pivotal arrest in March 2025."
+        },
+        {
+          "type": "p",
+          "text": "On this page, we bring you the latest news, analyses, videos, and photos of Duterte’s trial at the ICC. For more updates and to share your own views, you can also join the Justice and Crime chat room in Rappler’s Muni app."
+        },
+        {
+          "type": "image",
+          "src": "https://img.youtube.com/vi/gYQu0quJOmU/sddefault.jpg",
+          "caption": "LIVE UPDATES: Rodrigo Duterte on trial at the ICC"
+        },
+        {
+          "type": "h",
+          "text": "LATEST UPDATES"
+        },
+        {
+          "type": "image",
+          "src": "https://www.rappler.com/tachyon/2026/12/WHY-PROTECT-ICC-DEC-5-2026.jpg?fit=449%2C449",
+          "caption": "[OPINION] Why protect the ICC? Because humanity must win"
+        },
+        {
+          "type": "image",
+          "src": "https://www.rappler.com/tachyon/2026/12/Duterte-detention-Hague-1.png?fit=449%2C449",
+          "caption": "Inside Duterte’s detention in The Hague: ‘Secure, safe, humane’"
+        },
+        {
+          "type": "p",
+          "text": "Dec 5, 2026 2:00 PM PHT"
+        },
+        {
+          "type": "h",
+          "text": "Royina Garma: Alleged DDS cop and her ties to Rodrigo Duterte"
+        },
+        {
+          "type": "p",
+          "text": "In a span of 12 hours at the House of Representatives, Royina Garma cried twice before lawmakers who ordered her detention over contempt. As the House wrapped its hearing near midnight on September 13, 2024, Garma burst into tears, and pleaded to be allowed to come home to her daughter “who’s waiting for me.”"
+        },
+        {
+          "type": "p",
+          "text": "Former mayor Tommy Osmeña, under whom Garma served as city police chief in Cebu, faced the same lawmakers a week after and told journalists present: “She is vicious. Don’t let Garma’s tears fool you.”"
+        },
+        {
+          "type": "p",
+          "text": "Read this story published in 2024."
+        },
+        {
+          "type": "image",
+          "src": "https://www.rappler.com/tachyon/2024/10/duterte-illegitimate-drug-war-effects-october-18-2024.jpg?fit=449%2C449",
+          "caption": "[Pinoy Criminology] Duterte’s illegitimate drug war and its effects on courts and jails"
+        },
+        {
+          "type": "image",
+          "src": "https://www.rappler.com/tachyon/2026/12/maria-ressa-icc-inside-the-newsroom-dec-4-2026.jpg?fit=449%2C449",
+          "caption": "[Inside the Newsroom] 5 questions and answers about Maria Ressa’s ICC testimony"
+        },
+        {
+          "type": "p",
+          "text": "Dec 5, 2026 7:57 AM PHT"
+        },
+        {
+          "type": "h",
+          "text": "Rappler Recap: Former UN expert explains Davao Death Squad to ICC"
+        },
+        {
+          "type": "p",
+          "text": "Philip Alston, a former United Nations expert who investigated the Davao Death Squad, takes the witness stand on Friday, December 4, the fifth day of former president Rodrigo Duterte’s trial at the International Criminal Court."
+        },
+        {
+          "type": "p",
+          "text": "What is the importance of his testimony in Duterte’s crimes against humanity case? Justice reporter Jairo Bolledo explains in this Rappler Recap."
+        },
+        {
+          "type": "image",
+          "src": "https://img.youtube.com/vi/TC9ncSYszik/sddefault.jpg",
+          "caption": "LIVE UPDATES: Rodrigo Duterte on trial at the ICC"
+        },
+        {
+          "type": "image",
+          "src": "https://www.rappler.com/tachyon/2026/12/philip-alston-duterte-icc-trial-december-4-2026-003-scaled.jpg?fit=449%2C449",
+          "caption": "Revisiting ICC witness Philip Alston’s Davao Death Squad findings"
+        },
+        {
+          "type": "image",
+          "src": "https://www.rappler.com/tachyon/2026/12/philip-alston-duterte-icc-trial-december-4-2026-010-scaled.jpg?fit=449%2C449",
+          "caption": "DDS killings share same patterns with drug war – ICC expert witness"
+        },
+        {
+          "type": "p",
+          "text": "Dec 5, 2026 12:30 AM PHT"
+        },
+        {
+          "type": "h",
+          "text": "What was it like for opposition figures to watch Duterte’s ICC trial?"
+        },
+        {
+          "type": "p",
+          "text": "With supporters of former president Rodrigo Duterte constantly present at the International Criminal Court throughout his trial, opposition lawmakers such as ACT Teachers Representative Antonio Tinio and Kabataan Representative Renee Co are prepared for heckling. They say that while some heckling occurred in person during the first week of the trial, many more attacks happened online."
+        },
+        {
+          "type": "image",
+          "src": "https://img.youtube.com/vi/ivQSaXvr1rA/sddefault.jpg",
+          "caption": "LIVE UPDATES: Rodrigo Duterte on trial at the ICC"
+        },
+        {
+          "type": "p",
+          "text": "Dec 5, 2026 12:25 AM PHT"
+        },
+        {
+          "type": "h",
+          "text": "Duterte’s war on drugs not a proper policy, says expert"
+        },
+        {
+          "type": "p",
+          "text": "Former president Rodrigo Duterte’s war on drugs was not a proper policy and was a “political strategy for power,” says Eric Gutierrez, a research fellow at University of Melbourne, whose scholarship focuses on illicit drugs."
+        },
+        {
+          "type": "p",
+          "text": "Gutierrez on Friday, December 4, also weighs in on the importance of the testimonies so far in Duterte’s International Criminal Court trial."
+        },
+        {
+          "type": "image",
+          "src": "https://img.youtube.com/vi/O_l-PdRzAiM/sddefault.jpg",
+          "caption": "LIVE UPDATES: Rodrigo Duterte on trial at the ICC"
+        }
+      ],
+      "truncated": false,
+      "fx": 6,
+      "source_of_text": "page"
+    },
+    {
+      "id": "abs-1g6ilfq",
+      "source": "abs",
+      "title": "Celtics rally to knock Pistons out of NBA Cup",
+      "summary": "Jayson Tatum top-scored with 27 points as the Boston Celtics dumped the injury-ravaged Detroit Pistons out of the NBA Cup with a 117-103 comeback win Saturday.",
+      "byline": "",
+      "section": "",
+      "published": "2026-12-06T09:06:00.000Z",
+      "firstSeen": "2026-12-06T09:30:57.631Z",
+      "url": "https://www.abs-cbn.com/sports/basketball/2026/12/6/celtics-rally-to-knock-pistons-out-of-nba-cup-1706",
+      "image": null,
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Jayson Tatum top-scored with 27 points as the Boston Celtics dumped the injury-ravaged Detroit Pistons out of the NBA Cup with a 117-103 comeback win Saturday."
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "headline only by design — this outlet blocks article pages"
+    },
+    {
+      "id": "abs-mixi24",
+      "source": "abs",
+      "title": "UAAP: Ateneo's Kacey dela Rosa heads to Korea after decorated collegiate career",
+      "summary": "Kacey Dela Rosa is taking her talents to South Korea after playing for Ateneo de Manila University for five seasons in the UAAP.",
+      "byline": "",
+      "section": "",
+      "published": "2026-12-06T09:04:38.000Z",
+      "firstSeen": "2026-12-06T09:30:57.780Z",
+      "url": "https://www.abs-cbn.com/sports/basketball/2026/12/6/uaap-ateneo-s-kacey-dela-rosa-heads-to-korea-after-decorated-collegiate-career-1704",
+      "image": null,
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Kacey Dela Rosa is taking her talents to South Korea after playing for Ateneo de Manila University for five seasons in the UAAP."
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "headline only by design — this outlet blocks article pages"
     },
     {
       "id": "inqn-9goq0k",
@@ -194,6 +621,31 @@
       "truncated": false,
       "fx": 6,
       "source_of_text": "page"
+    },
+    {
+      "id": "grd-1ibzhgz",
+      "source": "grd",
+      "title": "Madrid’s Palacio del Capricho opens to public for first time after rescue from ruin",
+      "summary": "Long-forgotten 18th-century palace was built for Duchess of Osuna, patron of Goya and ‘the biggest feminist of them all’ A long-forgotten 18th-century palace in Madrid whose walls once heaved with…",
+      "byline": "Sam Jones in Madrid",
+      "section": "Culture",
+      "published": "2026-12-06T09:00:50.000Z",
+      "firstSeen": "2026-12-06T09:30:58.126Z",
+      "url": "https://www.theguardian.com/world/2026/dec/06/palacio-del-capricho-madrid-opens-restoration-duchess-of-osuna",
+      "image": {
+        "src": "https://i.guim.co.uk/img/media/fb92ffa933fff21d8d283dafbd5ae524e52f474d/1333_0_6663_5331/master/6663.jpg?width=140&quality=85&auto=format&fit=max&s=5f237423fca3009f6b5a87a0d0e452b3",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Long-forgotten 18th-century palace was built for Duchess of Osuna, patron of Goya and ‘the biggest feminist of them all’ A long-forgotten 18th-century palace in Madrid whose walls once heaved with works by Francisco de Goya , and whose elegant salons fizzed with the ideas, debates and passions of the Spanish Enlightenment , has opened to the public for the first time after being painstakingly reclaimed from ruin. The neoclassical Palacio del Capricho, which was completed in 1798 and now sits in a quiet north-eastern suburb not far from Barajas airport, was the summer residence of the Duke and Duchess of Osuna. Continue reading..."
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "direct circuit open after repeated HTTP 403"
     },
     {
       "id": "rap-3jx025",
@@ -363,6 +815,675 @@
       "truncated": false,
       "fx": 6,
       "source_of_text": "feed"
+    },
+    {
+      "id": "cbc-1dyxb1t",
+      "source": "cbc",
+      "title": "Allowing SpaceX to put 1 million satellites in orbit threatens our environment and our safety, experts say",
+      "summary": "The U.S. Federal Communications Commission recently cleared the path for SpaceX to put up one million satellite data centres in orbit, in addition to its roughly 10,000 already around Earth. Many…",
+      "byline": "Nicole Mortillaro",
+      "section": "News/Science",
+      "published": "2026-12-06T09:00:00.000Z",
+      "firstSeen": "2026-12-06T09:30:57.672Z",
+      "url": "https://www.cbc.ca/news/science/spacex-million-satellites-data-centres-9.7446629?cmp=rss",
+      "image": {
+        "src": "https://i.cbc.ca/ais/1.7483645,1741975899000/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C252%2C3508%2C1973%29%3BResize%3D620",
+        "caption": "An artist's impression released by the European Space Agency illustrates thousands of objects in Earth orbit. To date, there are roughy 17,000 satellites in space, with roughly 10,000 belonging to SpaceX's Starlink. The company was recently approved to launch a further one million satellites as data"
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Imagine camping in the Canadian countryside, far from city lights. You gaze upward to admire the starry sky, but instead, a parade of moving lights crosses the darkness overhead. One after the other, as far as the eye can see."
+        },
+        {
+          "type": "p",
+          "text": "That could happen if SpaceX achieves its plan to send one million satellite data centres into orbit, collectively called Starmind. The U.S. Federal Communications Commission (FCC) recently granted its application, much to the concern of astronomical and environmental groups."
+        },
+        {
+          "type": "p",
+          "text": "The argument is that orbital data centres will reduce the strain on Earth's valuable resources, like water."
+        },
+        {
+          "type": "p",
+          "text": "Mind you, these are an additional million satellites on top of the roughly 10,000 SpaceX already has in orbit as part of its Starlink network. That's less than a third of the 42,000 it's been approved to launch."
+        },
+        {
+          "type": "p",
+          "text": "There are currently roughly 17,000 satellites in orbit."
+        },
+        {
+          "type": "p",
+          "text": "While not all satellites are visible to the unaided eye, larger ones tend to reflect sunlight, making them as visible as some of the brightest stars. Even from a city, you can see Starlink satellites cross the sky, specifically in the hour or so after dusk."
+        },
+        {
+          "type": "p",
+          "text": "Rolando Ligustri took this image of Comet C/2023 A3 (Tsuchinshan–ATLAS)in 2024 from Italy. The image shows dozens of satellites crossing the frame over a total of 20 minutes of exposure time. (Rolando Ligustri)"
+        },
+        {
+          "type": "p",
+          "text": "The sheer volume of one million satellites has experts concerned about the danger they pose to existing satellites and the environment, both on Earth and in space."
+        },
+        {
+          "type": "p",
+          "text": "Here are three reasons why some experts say launching this many satellites isn't feasible."
+        },
+        {
+          "type": "h",
+          "text": "Risk of collision"
+        },
+        {
+          "type": "p",
+          "text": "Space is vast. But the real estate in low-Earth orbit (LEO) is limited."
+        },
+        {
+          "type": "p",
+          "text": "LEO extends to an altitude of 2,000 kilometres. And it's already pretty packed with satellites (most of them SpaceX's own Starlinks) and debris left over from past collisions and missions. That increases the risk of collisions that could destroy entire satellites. The resulting debris risks hitting other satellites, a cascading process commonly known as the Kessler Syndrome."
+        },
+        {
+          "type": "p",
+          "text": "And it goes without saying that the bigger you are, the more area you put at risk for either of these things to happen."
+        },
+        {
+          "type": "p",
+          "text": "Starlink debris lights up night sky"
+        },
+        {
+          "type": "p",
+          "text": "And SpaceX's proposed Starmind satellite data centres are enormous."
+        },
+        {
+          "type": "p",
+          "text": "\"Each satellite has about 70 to 75 metres wingspan, so I think that's the same as a Boeing 747, maybe a bit bigger. And the area of the solar arrays is 1,500 square metres,\" said Hugh Lewis, a professor of astronautics at University of Birmingham in the UK. \"It's basically one million International Space Stations.\""
+        },
+        {
+          "type": "p",
+          "text": "For comparison, the International Space Station (ISS) is 108 metres end to end, or roughly the length of an American football field."
+        },
+        {
+          "type": "quote",
+          "text": "It's basically one million International Space Stations.Hugh Lewis, professor of astronautics at University of Birmingham"
+        },
+        {
+          "type": "p",
+          "text": "Lewis calculated the risk of collision for Starmind's one million satellites using SpaceX's own figures provided to the FCC. He found a 100 per cent chance of collision over their lifetime."
+        },
+        {
+          "type": "p",
+          "text": "One hundred per cent."
+        },
+        {
+          "type": "p",
+          "text": "Falling satellite debris also poses a risk to those on the ground if parts don't burn up entirely in the atmosphere."
+        },
+        {
+          "type": "h",
+          "text": "Environmental concerns"
+        },
+        {
+          "type": "p",
+          "text": "To get that many satellites into orbit, SpaceX is relying on its massive Starship rocket, which is still in development."
+        },
+        {
+          "type": "p",
+          "text": "Once operational, it would likely take multiple launches a day, carrying dozens of satellites at a time, to achieve SpaceX's goal. And there are concerns that rocket launches could be affecting our ozone layer."
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "How bad is rocket pollution? Depends on what part of the atmosphere you look at"
+          ]
+        },
+        {
+          "type": "p",
+          "text": "All these ersatz stars will not only detract from the natural night sky but pose significant challenges to ground-based observatories."
+        },
+        {
+          "type": "p",
+          "text": "\"It does put us in the regime now where, especially at that altitude and at that size, the naked-eye visible satellites will outnumber the stars. We will not be able to make out the constellations anymore,\" said Jonathan McDowell, an astrophysicist and honorary professor at the Durham University Space Research Centre in England."
+        },
+        {
+          "type": "p",
+          "text": "\"Bye-bye, ground-based astronomy.\""
+        },
+        {
+          "type": "p",
+          "text": "Not everyone is concerned about the launch of a million satellites."
+        },
+        {
+          "type": "p",
+          "text": "\"I am 100 per cent supportive,\" said space law expert Michelle Hanlon. \"If it can be done, it should be done.\""
+        },
+        {
+          "type": "p",
+          "text": "Asked about the threat to the night sky, she said that it's something we may have to live with."
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "Under attack: How humanity is losing the night sky",
+            "Launching hundreds of thousands of satellites will threaten space research, scientists warn"
+          ]
+        },
+        {
+          "type": "p",
+          "text": "\"If we are really going to have a launch a day, multiple launches a day, the night sky is going to look very different. And so, I think from a cultural heritage standpoint, that's very, very sad,\" she said."
+        },
+        {
+          "type": "p",
+          "text": "\"One of the reasons we go to the stars is to be able to restore Earth to its natural beauty and to preserve what we have left of it. And so does that mean that, in order to see that night sky, you're going to have to visit the moon and go to a hotel on the far side of the moon, have a research facility on the far side of the moon, where it's dark and quiet?\" she said. \"Yeah, I think that that is a trade-off.\""
+        },
+        {
+          "type": "p",
+          "text": "The proposed satellites' lifespan is unknown. Starlink satellites last roughly five years before they're deorbited, re-entering Earth's atmosphere, where they are supposed to burn up entirely."
+        },
+        {
+          "type": "p",
+          "text": "SpaceX's Starship successfully returns to launch tower for first time"
+        },
+        {
+          "type": "p",
+          "text": "Some studies have highlighted how the deposits of metals and aerosols from these re-entries could be affecting our atmosphere."
+        },
+        {
+          "type": "p",
+          "text": "\"We do know already, just from studying the aerosols, that the current launches and re-entries are altering the aerosols,\" said Aaron Boley, an astronomy professor at the University of British Columbia."
+        },
+        {
+          "type": "p",
+          "text": "\"I do think that the environmental impacts are going to be consequential. I can't say to what extent they will be.\""
+        },
+        {
+          "type": "p",
+          "text": "A 333 second-exposure seen here, from the Víctor M. Blanco 4-metre Telescope at the Cerro Tololo Inter-American Observatory in Chile, contained at least 19 streaks due to a batch of Starlink satellites. (CTIO/NOIRLab/NSF/AURA/DECam DELVE Survey)"
+        },
+        {
+          "type": "p",
+          "text": "Samantha Lawler, an associate professor of astronomy at the University of Regina who closely monitors satellites and their orbits, said she's frustrated with the FCC's decision."
+        },
+        {
+          "type": "p",
+          "text": "\"The FCC explicitly said, we don't think about the environment. We're not allowed to think about the environment,\" she said."
+        },
+        {
+          "type": "p",
+          "text": "She's also dismayed by how drastically the night sky will change."
+        },
+        {
+          "type": "p",
+          "text": "\"We would be living inside a cage of satellites.\""
+        },
+        {
+          "type": "h",
+          "text": "Is it even legal?"
+        },
+        {
+          "type": "p",
+          "text": "So who gives one country the right to dramatically alter the night sky for the world's eight billion people?"
+        },
+        {
+          "type": "p",
+          "text": "Well, no one."
+        },
+        {
+          "type": "p",
+          "text": "Article IX of the Outer Space Treaty states, in part, that countries should avoid \"harmful contamination\" and \"adverse changes in the environment of Earth\" from putting things into space."
+        },
+        {
+          "type": "p",
+          "text": "Countries could have legal recourse if they argue the satellites constitute harmful contamination, said Cassandra Steer, international space law expert and CEO of the Australasian Centre for Space Governance."
+        },
+        {
+          "type": "p",
+          "text": "\"The best thing to happen right now would be for states to raise this as a breach of Article IX. This can be done through diplomatic channels, or in the extreme, bringing a case before the International Court of Justice at the UN,\" Steer said."
+        },
+        {
+          "type": "p",
+          "text": "\"I would love to see a state raise Article IX, even just as a public statement.\""
+        }
+      ],
+      "truncated": false,
+      "fx": 6,
+      "source_of_text": "page"
+    },
+    {
+      "id": "cbc-1x57s89",
+      "source": "cbc",
+      "title": "Could tear gas be harming women's reproductive health?",
+      "summary": "French police use CS gas to disperse demonstrations, releasing an aerosol that can spread over large areas. Typical symptoms of exposure to CS gas include irritated eyes, nose and throat and often,…",
+      "byline": "Kyle G. Brown",
+      "section": "News/World",
+      "published": "2026-12-06T09:00:00.000Z",
+      "firstSeen": "2026-12-06T09:30:57.780Z",
+      "url": "https://www.cbc.ca/news/world/tear-gas-reproductive-health-issues-france-protests-9.7442630?cmp=rss",
+      "image": {
+        "src": "https://i.cbc.ca/ais/f613453d-31d4-47d4-898f-eba7fda8e67b,1796330644474/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C142%2C2736%2C1539%29%3BResize%3D620",
+        "caption": "Laura Langoureau, 38, reported reproductive issues after being tear-gassed at a protest in France. Though no causality has been firmly established, growing evidence is pointing to a potential link between contact with tear gas and reproductive health issues. (Kyle G. Brown/CBC)"
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "World·New"
+        },
+        {
+          "type": "p",
+          "text": "French police use CS gas to disperse demonstrations, releasing an aerosol that can spread over large areas. Typical symptoms of exposure to CS gas include irritated eyes, nose and throat and often, breathing difficulties. But as student protests that began in September gave way to nationwide cost-of-living protests, reports are arising of more serious reproductive symptoms, including menstrual cramps, heavy bleeding and miscarriages."
+        },
+        {
+          "type": "h",
+          "text": "Some French protesters report reproductive issues after being tear-gassed"
+        },
+        {
+          "type": "p",
+          "text": "At a recent Saturday afternoon protest in Paris against the high cost of living, Eva-Luna Tholance handed out face masks, eye drops and leaflets advising demonstrators how to protect themselves from tear gas."
+        },
+        {
+          "type": "p",
+          "text": "Friends had told the 29-year-old former journalist about unusual health problems they experienced after taking part in demonstrations, prompting her to investigate. In October, she created the feminist collective Lacrymos de sang, or Bloody Tear Gas, and set up a website to collect testimonies."
+        },
+        {
+          "type": "p",
+          "text": "\"I was already surprised when we had 100 testimonies, but when I saw 10,000 people report from all over France — people of all ages — it was scary,\" she said."
+        },
+        {
+          "type": "p",
+          "text": "French police regularly use CS gas to disperse demonstrations, releasing a chemical aerosol whose effects can be felt over hundreds of metres. Typical symptoms include irritated eyes, nose and throat and often, breathing difficulties."
+        },
+        {
+          "type": "p",
+          "text": "But as student demonstrations that began in September gave way to nationwide cost-of-living protests, Tholance was hearing reports of more serious, gynecological symptoms, including menstrual cramps, heavy bleeding and miscarriages."
+        },
+        {
+          "type": "p",
+          "text": "\"Some people were hospitalized because of blood loss and anemia,\" she said, \"and we had 54 people who were pregnant answer our form, and 15 of them lost their pregnancy after being exposed to tear gas.\""
+        },
+        {
+          "type": "p",
+          "text": "While dozens of scientific studies have investigated the health implications of exposure to CS gas, few have examined the impact on women’s health. And though no causality has been firmly established, growing evidence is pointing to a potential link between contact with the chemical and reproductive health issues."
+        },
+        {
+          "type": "p",
+          "text": "Eva-Luna Tholance, centre, at a press conference held by her Lacrymos de sang collective, which is raising awareness of the potential consequences of tear gas for gynecological health, at the National Assembly in Paris, on Nov. 17. (Hans Lucas/AFP/Getty Images)"
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "Largely peaceful marches across France as workers stage strike, some police clashes reported"
+          ]
+        },
+        {
+          "type": "h",
+          "text": "CS gas clouds over Paris"
+        },
+        {
+          "type": "p",
+          "text": "On Oct. 17, more than half a million people in France took to the streets and were met with major police operations. According to Interior Minister Laurent Nuñez, police threw or launched around 22,000 tear gas grenades nationwide."
+        },
+        {
+          "type": "p",
+          "text": "Thick grey clouds hung over central Paris that Saturday afternoon as police blocked exits from la Place de la République, one of the capital’s main squares, where the march began."
+        },
+        {
+          "type": "p",
+          "text": "\"We found ourselves boxed in with no way out, and tear-gassed for two hours,\" said Laura Langoureau, 38. \"As we were leaving and afterwards, I had pain in my ovaries, as if I were having period pains, even though I no longer have periods. I haven’t had period pains for years.\""
+        },
+        {
+          "type": "p",
+          "text": "In an emailed response to CBC News, France’s Interior Ministry described CS gas as a \"low-toxicity,” saying there are no scientific publications linking its effects to issues with women's health."
+        },
+        {
+          "type": "p",
+          "text": "Tens of thousands march in France protests before police respond with tear gas and water cannons"
+        },
+        {
+          "type": "p",
+          "text": "\"Some potential effects of the metabolites of CS gas broken down in the body have been suggested, but not proven.”"
+        },
+        {
+          "type": "p",
+          "text": "CS gas, which replaced more toxic and corrosive chemicals used in World War I, takes its name from the initials of Ben Corson and Roger Stoughton, the American chemists who developed it in 1928. Although banned in warfare, its use for domestic law enforcement, including \"domestic riot control,\" is permitted."
+        },
+        {
+          "type": "p",
+          "text": "Despite being commonly called a gas, CS is actually composed of tiny solid chemical particles that form a powder, which is dispersed once fired."
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "Youth-led protests sweep across France, Europe for a 3rd weekend",
+            "France shaken by fiery street protests uniting students, workers and 'yellow vests'"
+          ]
+        },
+        {
+          "type": "p",
+          "text": "\"[Those particles] will act with a molecule inside, which is called ortho-chlorobenzylidene malononitrile,\" said Alexander Samuel, a German biologist and co-author of a 2020 report on the long-term effects of CS gas."
+        },
+        {
+          "type": "p",
+          "text": "\"It triggers pain on the skin, in the eyes, of course, but also in the respiratory system. And the new thing we spotted is it also has health effects on the menstrual cycle,” he said."
+        },
+        {
+          "type": "p",
+          "text": "He recalls elderly women reporting that they had started getting their periods again, despite being menopausal, after being tear-gassed."
+        },
+        {
+          "type": "p",
+          "text": "Alexander Samuel is a German biologist and co-author of a 2020 report on the long-term effects of CS gas. (Submitted by Alexander Samuel)"
+        },
+        {
+          "type": "p",
+          "text": "The sample size of the study was modest, however, featuring fewer than 150 people."
+        },
+        {
+          "type": "p",
+          "text": "But the next year, scientists from the University of Minnesota and Northwest Permanente medical group in Oregon surveyed some 2,000 protesters exposed to chemical agents during the Black Lives Matter demonstrations. Of 1,650 women, close to 900 reported “menstrual health disruptions” such as increased menstrual cramping, bleeding or unusual spotting."
+        },
+        {
+          "type": "p",
+          "text": "Scientists reported similar findings in a 2023 study in which more than 80 per cent of the 1,276 participants exposed to chemical agents had adverse reproductive health outcomes."
+        },
+        {
+          "type": "h",
+          "text": "More research needed, advocates say"
+        },
+        {
+          "type": "p",
+          "text": "However, neither study establishes that tear gas actually caused those problems. Nor are anecdotal reports alone proof of a link, says Jennifer Hall, a reproductive health professor at University College London. Other factors like stress could play a role."
+        },
+        {
+          "type": "p",
+          "text": "Still, she added: \"We should listen to what these women are saying, not dismiss it, and we [should] research it to determine if there is a link with tear gas or not.\""
+        },
+        {
+          "type": "p",
+          "text": "Human rights groups have repeatedly criticized the French police's use of tear gas as disproportionate."
+        },
+        {
+          "type": "p",
+          "text": "\"Tear gas should only be used as a last resort when there is generalized violence,\" said Amnesty International researcher Patrick Wilcken."
+        },
+        {
+          "type": "p",
+          "text": "Protesters flee tear gas amidst the buildings, silhouetted against the light, during French protests on Nov. 21. (Hans Lucas/AFP/Getty Images)"
+        },
+        {
+          "type": "p",
+          "text": "\"And what we’ve seen in France again and again is a kind of pre-emptive use of tear gas on protests that are peaceful or maybe have some violent individuals that could be dealt with in other ways.\""
+        },
+        {
+          "type": "p",
+          "text": "Between 2020 and 2026, French police used tear gas to disperse crowds nearly 900 times, compared to 640 instances for the rest of Europe combined, according to Armed Conflict Location & Event Data."
+        },
+        {
+          "type": "p",
+          "text": "Yet research into its consequences for human health remains scarce."
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "Why more than 250,000 people have joined student-led protests in France"
+          ]
+        },
+        {
+          "type": "p",
+          "text": "On Nov. 10, France’s consumer association, CLCV, urged the national health authority to act."
+        },
+        {
+          "type": "p",
+          "text": "\"We call for an investigation into the possible effects of substances used in tear gas on the endocrine system, fertility, the course of pregnancies and child development,\" it said in a statement."
+        },
+        {
+          "type": "p",
+          "text": "\"Many questions remain unanswered regarding repeated exposure and its potential impacts on human health.\""
+        },
+        {
+          "type": "p",
+          "text": "Last Tuesday, the left-wing party France Unbowed tabled a bill that would prohibit police use of CS gas pending further scientific research. With the party in the minority in the National Assembly, however, its chances of becoming law appear slim."
+        },
+        {
+          "type": "h",
+          "text": "ABOUT THE AUTHOR"
+        },
+        {
+          "type": "p",
+          "text": "Kyle G. Brown is a freelance journalist based in Paris. Specializing in development and human rights issues, he has reported from Latin America, Europe and Africa for the CBC, BBC, the Guardian, the Toronto Star and other outlets."
+        }
+      ],
+      "truncated": false,
+      "fx": 6,
+      "source_of_text": "page"
+    },
+    {
+      "id": "cbc-1wkv9l0",
+      "source": "cbc",
+      "title": "How Jesse McKeown's love for Newfoundland turned Below into a monster success",
+      "summary": "CBC News talks to Below creator Jesse McKeown about how falling in love with a girl from Newfoundland and the province she grew up in led to creating one of the most successful Netflix series in…",
+      "byline": "Eli Glasner",
+      "section": "News/Entertainment",
+      "published": "2026-12-06T09:00:00.000Z",
+      "firstSeen": "2026-12-06T09:30:59.515Z",
+      "url": "https://www.cbc.ca/news/entertainment/jesse-mckeown-below-josh-hartnett-9.7447264?cmp=rss",
+      "image": {
+        "src": "https://i.cbc.ca/ais/69a1d2ac-d5fe-44ae-85d6-221788e08fb5,1796429807998/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C187%2C3600%2C2025%29%3BResize%3D620",
+        "caption": "Showrunner and executive producer Jesse McKeown, right, gives some notes to actor Josh Hartnett, who plays Calvin, in the first episode of Below. (Jan Thijs/Netflix)"
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "One of the biggest shows to come out of Canada in years, Below owes its success to many things: Josh Hartnett's star power, the slippery mystery plot and the cinematic visuals of Newfoundland."
+        },
+        {
+          "type": "p",
+          "text": "But none of that would have existed had creator and executive producer Jesse McKeown not fallen in love with the province 18 years ago."
+        },
+        {
+          "type": "p",
+          "text": "The journeyman Canadian filmmaker got his start on the west coast as a writer on Da Vinci's Inquest. But it was a drive around St. John's with Republic of Doyle's Allan Hawco that changed his life."
+        },
+        {
+          "type": "p",
+          "text": "McKeown tells CBC Hawco warned him, \"Don't fall in love with a Newfoundland girl,\" after which McKeown promptly met and fell in love with local actor Marthe Bernard."
+        },
+        {
+          "type": "p",
+          "text": "McKeown met his wife, Marthe Bernard, on his first trip to Newfoundland for work. Bernard appears in Below as the Old Hag and Maggie Budgell. (Marthe Bernard)"
+        },
+        {
+          "type": "p",
+          "text": "Flash forward nearly two decades when McKeown ran into two Netflix executives who themselves were besotted with Newfoundland after a visit. Hearing they'd love to do more work in the province, McKeown pitched them \"Jaws, but set it in Newfoundland,\" and Below was born."
+        },
+        {
+          "type": "p",
+          "text": "As 2026 winds to an end, Below ranks as one of the most Canadian series on Netflix in years. It's also one of the most-watched shows on Netflix internationally, holding the No. 1 spot on the Global English TV list for more than three weeks in October and racking up over 50 million views in total."
+        },
+        {
+          "type": "h",
+          "text": "A love letter to The Rock"
+        },
+        {
+          "type": "p",
+          "text": "For McKeown, Below was the perfect opportunity to use all the lore and bits of Newfoundland history he'd absorbed at countless family dinners and visits."
+        },
+        {
+          "type": "p",
+          "text": "The CBC met with McKeown in November in St. John's at Linda's Inn of Olde, the real-life inspiration for the pub featured in Below."
+        },
+        {
+          "type": "p",
+          "text": "McKeown used Linda's Inn of Olde in St. John's as inspiration for the pub featured in Below. (Sean Brocklehurst/CBC)"
+        },
+        {
+          "type": "p",
+          "text": "He described his relatives, who include Bernard's father, Andy Jones, and Andy's sister Cathy Jones (both actors who appear in Below), as \"the most Newfoundland people.\""
+        },
+        {
+          "type": "p",
+          "text": "\"They are experts in the history; experts in the folklore. They're pillars of the community,\" he said. \"So I was blessed that I got a real front row to what it means to be a Newfoundlander.\""
+        },
+        {
+          "type": "p",
+          "text": "From the mysterious creature lurking in the ocean depths, to the Come Home Year, to the arresting opening image of a home floating on the water, much of the show draws on local history McKeown absorbed over the years."
+        },
+        {
+          "type": "p",
+          "text": "Resettlement in Newfoundland: is it good for the people?"
+        },
+        {
+          "type": "h",
+          "text": "Cinematic landscape"
+        },
+        {
+          "type": "p",
+          "text": "Set in a fictional version of Snook's Arm, the show was filmed in the small outport of Brigus South. We visited the harbour located an hour outside of St. John's where the production team spent the summer of 2025 filming."
+        },
+        {
+          "type": "p",
+          "text": "Standing on the dock as a couple of seals frolicked in the near-freezing water, the Toronto-born McKeown talked about the cinematic potential of the environment."
+        },
+        {
+          "type": "p",
+          "text": "Hartnett stands on a boat in this behind-the-scenes look at Below. The show rose to become the most-watched series on Netflix globally for three weeks in a row after it premiered in October. (Jan Thijs/Netflix)"
+        },
+        {
+          "type": "p",
+          "text": "\"That's something that struck me, before I had any thought of making a TV show, was just the landscape of this place and how threatening it feels,\" he said."
+        },
+        {
+          "type": "p",
+          "text": "\"But then [you see] these picture postcard little houses painted in bright colours. So that told me something about the people right away. These people are defiant. It's almost like a middle finger to the elements.\""
+        },
+        {
+          "type": "p",
+          "text": "McKeown says the series always had to be filmed on location."
+        },
+        {
+          "type": "p",
+          "text": "\"It's the reality of the experience and the immersion, that magic that feeds into it.\""
+        },
+        {
+          "type": "h",
+          "text": "A special night in St. John's"
+        },
+        {
+          "type": "p",
+          "text": "There's no better example of how Newfoundland can cast a spell than one evening early that summer in St. John's as the cast and crew were preparing for production."
+        },
+        {
+          "type": "p",
+          "text": "The cast and crew of Below gather for the Newfoundland traditional meal Jiggs' dinner. (Jesse McKeown)"
+        },
+        {
+          "type": "p",
+          "text": "McKeown says the props master Emma Monaghan wanted to see an authentic example of a traditional Newfoundland meal, a Jiggs' dinner."
+        },
+        {
+          "type": "p",
+          "text": "\"So I called Marthe, my wife, and she called her mom, and they started preparing everything,\" McKeown said."
+        },
+        {
+          "type": "p",
+          "text": "But then they needed someone to eat it, so newly arrived actor Hartnett got an invite. Soon the invite list grew to include director Jamie Childs and actor Mackenzie Davis, who plays a marine scientist."
+        },
+        {
+          "type": "p",
+          "text": "McKeown remembers a moment after the dinner when everyone was hanging outside while Jones, McKeown's father-in-law, performed a recitation — a blend of poetry, song and storytelling — about Jiggs' dinner he had previously done on stage."
+        },
+        {
+          "type": "p",
+          "text": "Just then, the local haunted hike walked by and people started waving at Jones. As McKeown described it, Hartnett and Davis were looking at each other, saying, \"What is going on here?\" and he knew the magic of Newfoundland was taking over."
+        },
+        {
+          "type": "p",
+          "text": "Actor Andy Jones performs a recitation about Jiggs' dinner at a pre-production gathering for Below. (Jesse McKeown)"
+        },
+        {
+          "type": "h",
+          "text": "Prepping Hartnett for the role"
+        },
+        {
+          "type": "p",
+          "text": "Although resolutely set in Newfoundland, McKeown told CBC he knew the series needed big stars to reach audiences. The cast is a mixture of Canadians such as Cathy Jones and Davis, as well as England's Charlie Heaton and the American Hartnett."
+        },
+        {
+          "type": "p",
+          "text": "While Hartnett is known for his roles in films such as Pearl Harbor and Black Hawk Down, McKeown says it was his appearance as the father in director M. Night Shyamalan's Trap that caught his attention."
+        },
+        {
+          "type": "p",
+          "text": "\"He was aging into a role like this, a guy who's almost 50, a family man who's really lived a life, and so the idea of seeing Josh Hartnett play a grizzled older character was really exciting,\" McKeown said."
+        },
+        {
+          "type": "p",
+          "text": "Hartnett as Calvin in a scene from Below. McKeown says Hartnett rented a car and went on his own Newfoundland adventure to prepare for his role. (Netflix)"
+        },
+        {
+          "type": "p",
+          "text": "But then there was the Newfoundland accent to conquer. McKeown says Hartnett went all in."
+        },
+        {
+          "type": "p",
+          "text": "\"He is a dedicated, hard-working, serious actor and so he did the work that actors do: he prepared for the part,\" which included following McKeown's suggestion of listening to CBC's long-running Fisheries Broadcast."
+        },
+        {
+          "type": "p",
+          "text": "Hartnett also went off on his own, on what McKeown calls his \"Newfoundland adventure\" where he went on a drive up north, speaking with fishermen and studying the way they talk and move. McKeown says it paid off in the little things, noting some of Hartnett's mannerisms, including how he hopped on and off the boat and mended the nets."
+        },
+        {
+          "type": "p",
+          "text": "Do N.L. fishermen look like this? Times Square billboard lures tourists but real fishermen have mixed reviews"
+        },
+        {
+          "type": "h",
+          "text": "Surreal success"
+        },
+        {
+          "type": "p",
+          "text": "Finally, in October of 2026, Below was released and suddenly McKeown's friends were bombarding him with article links as the show rocketed up the streaming charts."
+        },
+        {
+          "type": "p",
+          "text": "\"There's these websites which track Netflix performance,\" McKeown said. \"I had never even heard of these websites a month ago. Now I'm looking at them all the time.\""
+        },
+        {
+          "type": "p",
+          "text": "McKeown, who lives in L.A., says the popularity of the show caught him off guard."
+        },
+        {
+          "type": "p",
+          "text": "\"My babysitter was in a Pilates class in West Hollywood and said that she heard Jessica Alba talking to the instructor about Below and raving about it. Jessica Alba knows about Newfoundland.… That, to me, is very surreal.\""
+        },
+        {
+          "type": "p",
+          "text": "Charlie Heaton, left, who plays Wade in Below, speaks with McKeown on the set of the first episode. (Jan Thijs/Netflix)"
+        },
+        {
+          "type": "p",
+          "text": "For McKeown, there's a lesson in how well the show has travelled. When asked why people around the world embraced such a specifically Canadian point of view, he says that's what people yearn for."
+        },
+        {
+          "type": "p",
+          "text": "\"For years it was just like, don't make it Canada. Just make it Seattle or Chicago or whatever, and if it is Canadian, just tamp it down,\" he said."
+        },
+        {
+          "type": "p",
+          "text": "While he's still musing about whether to return to Snook's Arm for another season, McKeown says he feels vindicated about his unabashedly Canadian approach."
+        },
+        {
+          "type": "p",
+          "text": "\"I just think the more you can bring the viewer into a world, and the more real you can make that world to the characters, the better it's going to be and the more it's going to resonate.\""
+        },
+        {
+          "type": "p",
+          "text": "The success of Below, he says, is the world catching up."
+        }
+      ],
+      "truncated": false,
+      "fx": 6,
+      "source_of_text": "page"
     },
     {
       "id": "rap-1im71zx",
@@ -535,7 +1656,7 @@
       "truncated": true,
       "fx": 6,
       "source_of_text": "summary",
-      "why": "direct circuit open after repeated HTTP 403"
+      "why": "direct HTTP 403"
     },
     {
       "id": "inq-1k1f52n",
@@ -560,7 +1681,7 @@
       "truncated": true,
       "fx": 6,
       "source_of_text": "summary",
-      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
+      "why": "doorway HTTP 403; direct HTTP 403"
     },
     {
       "id": "inq-j7u43m",
@@ -585,7 +1706,7 @@
       "truncated": true,
       "fx": 6,
       "source_of_text": "summary",
-      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
+      "why": "doorway circuit open after repeated HTTP 403; direct HTTP 403"
     },
     {
       "id": "inq-1jwj8zz",
@@ -598,7 +1719,7 @@
       "firstSeen": "2026-12-06T09:00:59.064Z",
       "url": "https://cebudailynews.inquirer.net/791671/another-fratman-dies-upsilon-alumni-vow-cooperation-in-probe",
       "image": {
-        "src": "https://cebudailynews.inquirer.net/files/2026/12/934330489_1685763256379160_4186578580972108422_n.jpg-620x620.avif",
+        "src": "https://cebudailynews.inquirer.net/files/2026/12/Untitled-Design-10-620x364.jpg",
         "caption": ""
       },
       "blocks": [
@@ -845,7 +1966,79 @@
       "truncated": true,
       "fx": 6,
       "source_of_text": "summary",
-      "why": "doorway circuit open after repeated HTTP 403; direct HTTP 403"
+      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
+    },
+    {
+      "id": "inq-qvnimg",
+      "source": "inq",
+      "title": "PNP steps up security preps for tentative Duterte trial verdict",
+      "summary": "MANILA, Philippines — The Philippine National Police (PNP) is preparing for heightened security operations ahead of the Senate impeachment court’s tentative schedule for the verdict on Vice President…",
+      "byline": "Andrea Gregorio",
+      "section": "",
+      "published": "2026-12-06T08:13:35.000Z",
+      "firstSeen": "2026-12-06T09:31:02.103Z",
+      "url": "https://newsinfo.inquirer.net/2353022/pnp-steps-up-security-preps-for-tentative-duterte-trial-verdict",
+      "image": {
+        "src": "https://newsinfo.inquirer.net/files/2026/09/PNP-vows-to-rebuild-trust-after-Sara-Dutertes-___I-dont-feel-safe-remark-620x349.png",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "MANILA, Philippines — The Philippine National Police (PNP) is preparing for heightened security operations ahead of the Senate impeachment court’s tentative schedule for the verdict on Vice President Sara Duterte on Dec. 17."
+        },
+        {
+          "type": "p",
+          "text": "“The PNP stands ready to protect public safety and preserve peace and order as we await the decision of the impeachment court,” said PNP chief Gen. Jose Melencio Nartatez Jr. in a statement on Sunday."
+        },
+        {
+          "type": "p",
+          "text": "“We continue to heighten our operational readiness as we prepare for any eventuality,” Nartatez said."
+        },
+        {
+          "type": "p",
+          "text": "On the day of the verdict, each senator-judge will have 15 minutes to explain their vote to either convict or acquit the vice president."
+        },
+        {
+          "type": "p",
+          "text": "The prosecution and defense are scheduled to present their closing arguments on Dec. 16, when the Senate resumes session at 3 p.m., after the defense panel rested its case."
+        },
+        {
+          "type": "p",
+          "text": "Following Duterte’s Dec. 4 appearance, Nartatez said the deployment demonstrated the police force’s ability to secure politically sensitive events while remaining impartial."
+        },
+        {
+          "type": "p",
+          "text": "Police officers were stationed at the Senate complex and surrounding areas in Pasay City as Duterte took the witness stand."
+        },
+        {
+          "type": "p",
+          "text": "The PNP also worked with local government units and other law enforcement agencies to address potential security threats and prevent disruptions."
+        },
+        {
+          "type": "p",
+          "text": "Nartatez attributed the absence of untoward incidents to the police presence and inter-agency coordination."
+        },
+        {
+          "type": "p",
+          "text": "He also thanked demonstrators and other groups who gathered during the proceedings for conducting themselves peacefully despite the political tensions surrounding the impeachment trial."
+        },
+        {
+          "type": "p",
+          "text": "The PNP chief said the police would continue to uphold public safety while respecting citizens’ constitutional right to express their views."
+        },
+        {
+          "type": "p",
+          "text": "He had previously ordered police units to remain non-partisan and apolitical throughout the impeachment proceedings and to exercise maximum tolerance during rallies and demonstrations."
+        },
+        {
+          "type": "p",
+          "text": "The Metropolitan Manila Development Authority (MMDA) estimated that 15,000 to 18,000 people gathered outside the Senate on Friday as Duterte testified in her impeachment trial. /ms"
+        }
+      ],
+      "truncated": false,
+      "fx": 6,
+      "source_of_text": "page"
     },
     {
       "id": "inqg-1n3r4r4",
@@ -1645,31 +2838,6 @@
       "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
     },
     {
-      "id": "inq-12lv0zk",
-      "source": "inq",
-      "title": "PH defends East Asia Cup title at refurbished Rizal Memorial",
-      "summary": "MANILA, Philippines–The Philippines will kick off its pursuit of a record-extending 15th East Asia Cup title on Monday against Indonesia under the spotlight of national attention, with President…",
-      "byline": "",
-      "section": "",
-      "published": "2026-12-06T07:37:57.000Z",
-      "firstSeen": "2026-12-06T08:01:14.422Z",
-      "url": "https://sports.inquirer.net/710174/ph-defends-east-asia-cup-title-at-refurbished-rizal-memorial",
-      "image": {
-        "src": "https://sports.inquirer.net/files/2026/12/PABA-photo-620x414.jpg",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "MANILA, Philippines–The Philippines will kick off its pursuit of a record-extending 15th East Asia Cup title on Monday against Indonesia under the spotlight of national attention, with President Ferdinand Marcos Jr. expected to headline the crowd at the refurbished Rizal Memorial Baseball Stadium. The Filipino batters begin their title defense at 7 p.m. in the main game of a tripleheader presented by the Philippine Sports Commission that will also see the reopening of the Rizal Memorial Baseball Stadium after it underwent a major facelift made possible by the PSC. “The rebirth of the Rizal Memorial Baseball Stadium is far more than [&hellip;]... Keep on reading: PH defends East Asia Cup title at refurbished Rizal Memorial"
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "doorway HTTP 403; direct HTTP 403"
-    },
-    {
       "id": "abs-12rdgy1",
       "source": "abs",
       "title": "PH opens title defense in East Asia Cup at revamped Rizal Memorial Baseball Stadium",
@@ -1943,31 +3111,6 @@
       "truncated": false,
       "fx": 6,
       "source_of_text": "page"
-    },
-    {
-      "id": "inq-1wtij7z",
-      "source": "inq",
-      "title": "CIT-U beats UCLM, secures No. 2 seed in Cesafi Final Four",
-      "summary": "CEBU CITY, Philippines — The Cebu Institute of Technology-University (CIT-U) Junior Wildcats secured the second seed and a twice-to-beat advantage in the Cebu Schools Athletic Foundation, Inc.…",
-      "byline": "",
-      "section": "",
-      "published": "2026-12-06T07:25:00.000Z",
-      "firstSeen": "2026-12-06T07:30:55.700Z",
-      "url": "https://cebudailynews.inquirer.net/791623/cit-u-beats-uclm-secures-no-2-seed-in-cesafi-final-four",
-      "image": {
-        "src": "https://cebudailynews.inquirer.net/files/2026/12/944225624_1144147868212413_8677762704500071345_n-620x465.jpg",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "CEBU CITY, Philippines — The Cebu Institute of Technology-University (CIT-U) Junior Wildcats secured the second seed and a twice-to-beat advantage in the Cebu Schools Athletic Foundation, Inc. (Cesafi) Season 26 high school basketball tournament after beating the University of Cebu Lapu-Lapu and Mandaue (UCLM) Junior Webmasters, 70-62, in the final elimination-round game on Sunday, December [&hellip;]... Keep on reading: CIT-U beats UCLM, secures No. 2 seed in Cesafi Final Four"
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
     },
     {
       "id": "abs-1fp0ly6",
@@ -4553,118 +5696,6 @@
       "source_of_text": "page"
     },
     {
-      "id": "rap-3y0buk",
-      "source": "rap",
-      "title": "Chel Diokno is grieving loss of his brother while interrogating VP Sara",
-      "summary": "Chel Diokno shows none of his profound loss, never missing a beat as he cross-examines Vice President Sara Duterte for the prosecution",
-      "byline": "Dwight de Leon",
-      "section": "Editors' Pick",
-      "published": "2026-12-06T05:13:44.000Z",
-      "firstSeen": "2026-12-06T05:30:56.266Z",
-      "url": "https://www.rappler.com/newsbreak/inside-track/chel-diokno-grieving-death-brother-cross-examining-sara-duterte/",
-      "image": {
-        "src": "https://www.rappler.com/tachyon/2025/05/newsbreak-inside-track.jpeg",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "CALM. House prosecutor Chel Diokno listens to the testimony of Vice President Sara Duterte on her impeachment trial on December 4, 2026."
-        },
-        {
-          "type": "p",
-          "text": "Senate Social Media Unit"
-        },
-        {
-          "type": "p",
-          "text": "Chel Diokno shows none of his profound loss, never missing a beat as he cross-examines Vice President Sara Duterte for the prosecution"
-        },
-        {
-          "type": "list",
-          "ordered": false,
-          "items": [
-            "Prosecutor Chel Diokno, while grieving the loss of his brother Jose Ramon 'Popoy' Diokno, effectively cross-examined Vice President Sara Duterte regarding her alleged unexplained wealth during her trial.",
-            "Despite his personal loss, Diokno's performance in the trial was praised, marking him as the first lawmaker-prosecutor to cross-examine an impeached public official, according to his party-list group Akbayan."
-          ]
-        },
-        {
-          "type": "p",
-          "text": "This is AI-generated. Read the article for full context. Report any errors."
-        },
-        {
-          "type": "p",
-          "text": "Prosecutor Chel Diokno was as sharp and composed as ever while cross-examining Vice President Sara Duterte at her trial on Friday, December 4."
-        },
-        {
-          "type": "p",
-          "text": "But privately, he has been grieving the loss of his brother."
-        },
-        {
-          "type": "p",
-          "text": "Jose Ramon “Popoy” Diokno, one of the 10 children of Filipino statesman and human rights icon Jose W. Diokno, died on Thursday, December 3. He was 75."
-        },
-        {
-          "type": "p",
-          "text": "A wake at Christ the King, Greenmeadows is scheduled until Sunday, December 6."
-        },
-        {
-          "type": "p",
-          "text": "Congressman Chel, in a statement sent to Rappler by his son Pepe on Sunday, spoke fondly of his elder brother."
-        },
-        {
-          "type": "p",
-          "text": "“Popoy was the kuya of the family. He was the second child, while I was the eighth, so there was a considerable age gap between us. Some of my earliest memories are of going to his football games with my siblings and parents, cheering him on. He was also the one who taught me how to play chess. He had a chess clock and would give me 30 minutes while allowing himself only five, but I don’t recall ever beating him,” he said."
-        },
-        {
-          "type": "p",
-          "text": "The lawmaker recalled the time their father wrote to Popoy from jail about the latter’s intention to study law. The letter has been widely shared on social media in recent years."
-        },
-        {
-          "type": "p",
-          "text": "“That letter also inspired me to become a lawyer. When I learned of his passing on Thursday night, those memories came rushing back. Popoy was many things to many people. While age and other things may have separated us, he has a soft place in my heart. May he rest in peace in the arms of my Mom and Dad and the bosom of the Lord,” Congressman Chel added."
-        },
-        {
-          "type": "p",
-          "text": "Rappler originally, tentatively booked Congressman Chel for a post-trial interview on Friday, but it ultimately did not push through as impeachment handlers knew about his bereavement."
-        },
-        {
-          "type": "p",
-          "text": "One source said Diokno became emotional during an internal huddle when the person leading the prayer mentioned his late brother, Popoy."
-        },
-        {
-          "type": "p",
-          "text": "None of this profound loss, however, was apparent as the prosecutor did not miss a beat when cross-examining the Vice President."
-        },
-        {
-          "type": "p",
-          "text": "The four-hour cross-examination saw Diokno press Duterte on questions surrounding her alleged unexplained wealth — from the purported falsification of her Statement of Assets, Liabilities, and Net Worth (SALN) to her ties with Gencorp, which raised questions of conflict of interest and in which she confirmed having a business stake."
-        },
-        {
-          "type": "p",
-          "text": "Fellow prosecutor Lorna Kapunan, speaking on the sidelines of the trial that day, said Diokno successfully extracted admissions from the Vice President."
-        },
-        {
-          "type": "p",
-          "text": "“In a sense, we are triumphant because we are able to complete our cross to secure termination of the presentation of the defense’s evidence,” lead prosecutor Jinky Luistro added in a press conference on Saturday, December 5."
-        },
-        {
-          "type": "p",
-          "text": "The pick for cross-examiner, a source said, narrowed down to Diokno, Kapunan, and Amando Virgil Ligutan, but Diokno ultimately became the consensus pick due to his thorough grasp of the legal and factual dimensions of the Article 2 charge."
-        },
-        {
-          "type": "p",
-          "text": "On social media, Diokno’s party-list group Akbayan also underscored the significant role that its representative played in the trial."
-        },
-        {
-          "type": "p",
-          "text": "“Akbayan Representative Chel Diokno made history as the first lawmaker-prosecutor to cross-examine an impeached public official,” the group said. “It was a masterclass!” – Rappler.com"
-        }
-      ],
-      "truncated": false,
-      "fx": 6,
-      "source_of_text": "page"
-    },
-    {
       "id": "abs-e9tk3l",
       "source": "abs",
       "title": "More than 1,000 sea turtle eggs found in Quezon town",
@@ -5588,127 +6619,6 @@
       "source_of_text": "page"
     },
     {
-      "id": "inqn-1id3m3c",
-      "source": "inqn",
-      "title": "Kasadyaan parade lights up Dumaguete streets",
-      "summary": "DUMAGUETE CITY — For 19-year-old Maria Kezia Vilos, joining Foundation University (FU)’s annual Kasadyaan Parade of Lights is a tradition she looks forward to as much as the celebration itself. “We…",
-      "byline": "mmercado",
-      "section": "Latest News Stories",
-      "published": "2026-12-06T02:43:26.316Z",
-      "firstSeen": "2026-12-06T02:43:26.316Z",
-      "url": "https://newsinfo.inquirer.net/2352865/kasadyaan-parade-lights-up-dumaguete-streets",
-      "image": {
-        "src": "https://newsinfo.inquirer.net/files/2026/12/IMG_9143-scaled.jpeg",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "DUMAGUETE CITY — For 19-year-old Maria Kezia Vilos, joining Foundation University (FU)’s annual Kasadyaan Parade of Lights is a tradition she looks forward to as much as the celebration itself."
-        },
-        {
-          "type": "p",
-          "text": "“We are looking for this every year,” said Vilos, a second-year Bachelor of Science in Business Administration (BSBA) major in Financial Management student."
-        },
-        {
-          "type": "p",
-          "text": "“This gives us a good celebration to enjoy our campus life,” she added."
-        },
-        {
-          "type": "p",
-          "text": "Vilos and fellow student Keith Lynn Sayson, also 19 and a second-year BSBA Financial Management major, were among the Foundationites who took part in the Kasadyaan Parade on Saturday, Dec. 5, as the university brought its annual festival to the streets of Dumaguete City."
-        },
-        {
-          "type": "p",
-          "text": "The procession marked the culmination of Kasadyaan Festival 2026, transforming the city’s streets into a spectacle of lights, music and movement."
-        },
-        {
-          "type": "p",
-          "text": "The university’s 11 departments presented performances inspired by legendary queens of mythology, featuring elaborate costumes, illuminated props and creative storytelling that drew cheers and admiration from spectators."
-        },
-        {
-          "type": "p",
-          "text": "For the students, the parade marked the culmination of weeks of preparation, with their work finally unfolding before fellow students and the wider Dumaguete community."
-        },
-        {
-          "type": "p",
-          "text": "University Chancellor Charlotte Cariño said the presentations reflected the university’s effort to bring together cultural heritage and technological innovation."
-        },
-        {
-          "type": "p",
-          "text": "“There is an integration with technology and culture. The power to create more,” she said."
-        },
-        {
-          "type": "p",
-          "text": "Kasadyaan is not confined to the streets. Throughout the festival, FU transforms into Kasadyaan Village, where colleges and departments put up booths and organize activities for students and visitors."
-        },
-        {
-          "type": "p",
-          "text": "Competitions led by the student government, performances and other campus events keep the university grounds active throughout the celebration."
-        },
-        {
-          "type": "image",
-          "src": "https://newsinfo.inquirer.net/files/2026/12/Kasadyaan-Festival-parade-lights-up-Dumaguete-streets--1200x740.jpeg",
-          "caption": "Foundation University’s Kasadyaan Parada, also known as the Parade of Lights, winds through the streets of Dumaguete City, Negros Oriental, on Saturday, Dec. 5, marking the culmination of Kasadyaan Festival 2026. The tradition traces its roots to the university’s first torch parade in 1949. (Phot…"
-        },
-        {
-          "type": "p",
-          "text": "Among the festival’s highlights is Gabii sa Pasundayag, where performers from the 11 departments showcase their talents and creativity. Hara sa FU, the university’s annual beauty pageant, also draws considerable attention, with student representatives taking the stage to showcase not only their beauty and presence but also their personalities and advocacies."
-        },
-        {
-          "type": "p",
-          "text": "The activities are open to the public, giving visitors a glimpse of university life beyond classrooms, laboratories and academic programs."
-        },
-        {
-          "type": "p",
-          "text": "For FU Chairman and President Architect Victor Vicente “Dean” G. Sinco, this transformation reflects how far the celebration has come from its beginnings as a school tradition."
-        },
-        {
-          "type": "p",
-          "text": "“Not just a university event but a Dumaguete celebration,” Sinco said."
-        },
-        {
-          "type": "p",
-          "text": "Kasadyaan traces its roots to 1949, when university founder Dr. Vicente G. Sinco introduced a Mardi Gras celebration to culminate the school’s Christmas festivities."
-        },
-        {
-          "type": "p",
-          "text": "The early celebration featured a torch parade, with participants wearing colorful costumes as they marched through Dumaguete’s streets. At a time when nighttime processions were uncommon, the sight of illuminated torches and costumed performers brought a new spectacle to the city’s Christmas season."
-        },
-        {
-          "type": "p",
-          "text": "Over the decades, the celebration grew beyond the university grounds. The parade expanded, activities multiplied and the wider community gradually embraced the tradition."
-        },
-        {
-          "type": "p",
-          "text": "The name Kasadyaan, a Visayan word associated with joy and merriment, eventually came to define the festival."
-        },
-        {
-          "type": "p",
-          "text": "The university’s contribution to the province’s festival culture also extends beyond Kasadyaan. Buglasan, now a major province-wide celebration, began as a school activity at Foundation University before it was turned over to the provincial government for further development."
-        },
-        {
-          "type": "p",
-          "text": "Negros Oriental now hosts major festivals throughout the year, including Buglasan in October and Sandurot Festival in November."
-        },
-        {
-          "type": "p",
-          "text": "More than seven decades after its first torch parade, Kasadyaan continues to bring together generations of students, alumni and residents."
-        },
-        {
-          "type": "p",
-          "text": "For Sinco, however, the festival’s enduring significance rests with the students who carry the tradition forward."
-        },
-        {
-          "type": "p",
-          "text": "“Every Kasadyaan belongs to the students who make it happen,” he said. /mcm"
-        }
-      ],
-      "truncated": false,
-      "fx": 6,
-      "source_of_text": "page"
-    },
-    {
       "id": "bbc-v48upk",
       "source": "bbc",
       "title": "BBC speaks to journalist who witnessed Fort Hood firing squad execution",
@@ -5765,58 +6675,6 @@
       "fx": 6,
       "source_of_text": "summary",
       "why": "headline only by design — this outlet blocks article pages"
-    },
-    {
-      "id": "inqn-640cv2",
-      "source": "inqn",
-      "title": "Bukidnon responders on alert as easterlies bring heavy rains",
-      "summary": "VALENCIA CITY, Bukidnon — Rains brought by the easterlies battered Bukidnon province from dawn on Sunday, prompting disaster responders to go on heightened alert for possible flooding and landslides.…",
-      "byline": "mmercado",
-      "section": "Latest News Stories",
-      "published": "2026-12-06T02:30:53.679Z",
-      "firstSeen": "2026-12-06T02:30:53.679Z",
-      "url": "https://newsinfo.inquirer.net/2352851/bukidnon-responders-on-alert-as-easterlies-bring-heavy-rains",
-      "image": {
-        "src": "https://newsinfo.inquirer.net/files/2026/12/Responders-on-alert-as-rains-due-to-easterlies-soak-Bukidnon-.jpeg",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "VALENCIA CITY, Bukidnon — Rains brought by the easterlies battered Bukidnon province from dawn on Sunday, prompting disaster responders to go on heightened alert for possible flooding and landslides."
-        },
-        {
-          "type": "p",
-          "text": "Christian Emmanuel, a weather specialist at the Philippine Atmospheric, Geophysical and Astronomical Services Administration (Pagasa) Mindanao Regional Services Division in El Salvador City, Misamis Oriental, said in a phone interview that the easterlies—winds blowing from east to west across the equatorial region—were driving the wet weather across Bukidnon and Misamis Oriental."
-        },
-        {
-          "type": "p",
-          "text": "While Pagasa’s station at Laguindingan Airport in Misamis Oriental recorded more than 100 millimeters of heavy rainfall at dawn, Bukidnon and nearby areas experienced moderate to occasionally heavy rains, Emmanuel said."
-        },
-        {
-          "type": "p",
-          "text": "In its General Flood Advisory No. 1 for Region 10 (Northern Mindanao), issued at 6 a.m. and valid until 6 p.m. on Sunday, Pagasa warned that light to moderate rains and thunderstorms could trigger flash floods and landslides."
-        },
-        {
-          "type": "p",
-          "text": "In Bukidnon, the advisory specifically flagged rivers and tributaries along the Upper Tagoloan and Upper/Eastern Cagayan river systems, advising residents near mountain slopes and low-lying waterways to take precautionary measures."
-        },
-        {
-          "type": "p",
-          "text": "In this city, a natural catch basin, City Disaster Risk Reduction and Management Office (CDRRMO) chief June Ray Valero ordered barangay disaster responders to closely monitor low-lying and flood-prone communities, particularly those along the Pulangui River."
-        },
-        {
-          "type": "p",
-          "text": "Despite the steady downpour, residents continued their weekend routines."
-        },
-        {
-          "type": "p",
-          "text": "In Barangay Batangan, couple Ferdie, 54, and Maricel, 52, braved the wet weather early Sunday for a 10-minute drive to the farmers’ market to buy fresh vegetables, fruits and poultry ahead of their children’s return to school on Monday. /mcm"
-        }
-      ],
-      "truncated": false,
-      "fx": 6,
-      "source_of_text": "page"
     },
     {
       "id": "gma-1gbxm59",
@@ -10281,97 +11139,6 @@
       "why": "headline only by design — this outlet blocks article pages"
     },
     {
-      "id": "grd-1ujkc3q",
-      "source": "grd",
-      "title": "Germany returns thousands of ‘lost’ prehistoric artefacts to Greece",
-      "summary": "‘Crucial’ objects, missing for decades, were excavated from cave near Thebes during Nazi occupation The German state of Saxony-Anhalt has returned more than 8,000 stone age artefacts excavated by a…",
-      "byline": "Donna Ferguson",
-      "section": "Archaeology",
-      "published": "2026-12-05T14:07:48.000Z",
-      "firstSeen": "2026-12-05T14:00:56.378Z",
-      "url": "https://www.theguardian.com/science/2026/dec/05/germany-returns-lost-prehistoric-artefacts-to-greece",
-      "image": {
-        "src": "https://i.guim.co.uk/img/media/1a06f1d400eff4231e5ee5ca0fe97fc0a52fafe2/40_0_1200_960/master/1200.jpg?width=140&quality=85&auto=format&fit=max&s=0aa0bb0def0c682890a8df0dfcfa407a",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "The German state of Saxony-Anhalt has returned more than 8,000 stone age artefacts excavated by a Nazi archaeologist from a cave in Greece near Thebes in 1941, Greek authorities have said."
-        },
-        {
-          "type": "p",
-          "text": "For decades the artefacts, which consist of 8,086 stone and three bone objects, 29 pottery shards and 677 bone fragments, were thought to be lost."
-        },
-        {
-          "type": "p",
-          "text": "They were recently discovered during an inventory of the archaeology collection at Saxony-Anhalt’s State Museum of Prehistory in Halle. The artefacts have now been handed over to the Greek ambassador at his country’s embassy in Berlin."
-        },
-        {
-          "type": "image",
-          "src": "https://i.guim.co.uk/img/media/d6dc709bd1875cc9c055ecae199e7c81b6036b09/0_0_1600_1268/master/1600.jpg?width=445&dpr=1&s=none&crop=none",
-          "caption": "A bone tool is among the objects being returned – the artefacts shed light on ‘crucial’ aspects of Paleolithic human presence in Greece. Photograph: Hellenic Republic Ministry of Culture"
-        },
-        {
-          "type": "p",
-          "text": "They were excavated from the Seidi Cave in Boeotia during the Nazi occupation of Greece by Dr Rudolf Stampfuß, a German prehistorian who worked for the Nazi party’s office for “intellectual and ideological education”."
-        },
-        {
-          "type": "p",
-          "text": "The cave was used repeatedly by humans approximately 24,000 to 42,000 years ago and so the artefacts shed light on “crucial” aspects of Paleolithic human presence in Greece, the Greek minister of culture, Lina Mendoni, said."
-        },
-        {
-          "type": "p",
-          "text": "They will be repatriated to Greece and reunited with other finds from the same site that are kept in the Archaeological Museum of Thebes."
-        },
-        {
-          "type": "image",
-          "src": "https://i.guim.co.uk/img/media/f0a5fd314efdd9e6539facab0623832ab2b41490/0_0_1471_1099/master/1471.jpg?width=445&dpr=1&s=none&crop=none",
-          "caption": "An animal tooth with a suspension hole.  Photograph: Hellenic Republic Ministry of Culture"
-        },
-        {
-          "type": "p",
-          "text": "Mendoni said: “The protection of our cultural heritage and the claim of the goods that were removed from the country during the German occupation, as well as any monument that has been trafficked illegally, are a political priority of the ministry of culture."
-        },
-        {
-          "type": "p",
-          "text": "“The return to Greece of more than 8,000 archaeological finds from the Seidi Cave in Boeotia is an extremely important moment for Greek cultural heritage. Our country is recovering a valuable archaeological complex, with particular scientific value, which for decades was considered lost, shedding light on crucial aspects of human presence in Greece during the Paleolithic period.”"
-        },
-        {
-          "type": "p",
-          "text": "The importance of repatriation is manifold, she added. “It restores access to valuable prehistoric artefacts, strengthens the capabilities of archaeological research and enriches the material available to our scientific community."
-        },
-        {
-          "type": "p",
-          "text": "“Every successful claim constitutes a practical restoration of historical justice and confirms that cultural heritage is inextricably linked to the place, the history and the people who created it.”"
-        },
-        {
-          "type": "image",
-          "src": "https://i.guim.co.uk/img/media/9584df5638320ad58590350022f9cf8d8d6a0a22/0_0_1272_680/master/1272.jpg?width=445&dpr=1&s=none&crop=none",
-          "caption": "Some of the stone and bone objects from the Seidi Cave in Boeotia. They will find a new home in the Archaeological Museum of Thebes. Photograph: Hellenic Republic Ministry of Culture"
-        },
-        {
-          "type": "p",
-          "text": "She said the return of such objects highlighted “in the best possible way the power and potential of cultural diplomacy”."
-        },
-        {
-          "type": "p",
-          "text": "The Greek prime minister has recently vowed to “ramp up” his country’s claims to get back the Parthenon marbles from the British Museum."
-        },
-        {
-          "type": "p",
-          "text": "Mendoni said: “Greece continues with consistency and determination its policy for the protection, recovery and reunification of its cultural heritage.”"
-        },
-        {
-          "type": "p",
-          "text": "The German minister of education and culture for the state of Saxony-Anhalt, Jan Riedel, said: “The finds come from a context of injustice caused by the war. Their return is a sign of respect for Greece and, at the same time, an example of how important it is to systematically review our own collections.”"
-        }
-      ],
-      "truncated": false,
-      "fx": 6,
-      "source_of_text": "page"
-    },
-    {
       "id": "cbc-1teesna",
       "source": "cbc",
       "title": "Militants kill 5 and take hostages at Canadian company Barrick's Pakistan gold mine, officials say",
@@ -12768,331 +13535,6 @@
       "why": "headline only by design — this outlet blocks article pages"
     },
     {
-      "id": "cbc-do7gjy",
-      "source": "cbc",
-      "title": "'History was made because of my son,' says father of Innu boy whose death prompted inquiry",
-      "summary": "Thunderheart Tshakapesh's death prompted a promise for a public inquiry in 2017. Nearly a decade later, his family hopes the release of the inquiry report will lead to life-saving changes for other…",
-      "byline": "Ryan Cooke",
-      "section": "News/Canada/Nfld. & Labrador",
-      "published": "2026-12-05T09:30:00.000Z",
-      "firstSeen": "2026-12-05T14:00:56.378Z",
-      "url": "https://www.cbc.ca/news/canada/newfoundland-labrador/thunderheart-tshakapesh-simeon-ruby-inquiry-report-released-9.7449323?cmp=rss",
-      "image": {
-        "src": "https://i.cbc.ca/ais/1.4149687,1507191937000/full/max/0/default.jpg?im=Crop%2Crect%3D%2826%2C9%2C514%2C289%29%3BResize%3D620",
-        "caption": "Thunderheart Tshakapesh was an avid musician, with dreams of recording his own music. His death at 16 years of age prompted calls for a public inquiry into the treatment of Innu in the child protection system. (Thunderheart Napeu Tshakapesh/Facebook)"
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "Nfld. & Labrador"
-        },
-        {
-          "type": "p",
-          "text": "Thunderheart Tshakapesh's death prompted a promise for a public inquiry in 2017. Nearly a decade later, his family hopes the release of the inquiry report will lead to life-saving changes for other families involved in the child protection system."
-        },
-        {
-          "type": "h",
-          "text": "Nine years after Thunderheart Tshakapesh's death, parents say he won his fight for change"
-        },
-        {
-          "type": "p",
-          "text": "Ruby Tshakapesh stood in front of a packed room on Friday morning at the youth centre in Sheshatshiu, with the premier of Newfoundland and Labrador to her right and the minister responsible for child protection to her left."
-        },
-        {
-          "type": "p",
-          "text": "She took her phone in her hand, and pulled up the messages her son sent her a decade ago while at a placement in Saskatchewan."
-        },
-        {
-          "type": "p",
-          "text": "“I hate it,\" Thunderheart Tshakapesh wrote to his mother. “I want to go home. I just want to be a normal Innu boy. Mom, please tell them.”"
-        },
-        {
-          "type": "p",
-          "text": "Thunderheart's parents, Ruby and Simeon, spoke on Friday at the release of the final report from the public inquiry into the treatment, experiences and outcomes of Innu in the child protection system."
-        },
-        {
-          "type": "p",
-          "text": "The report placed blame at the feet of the provincial and federal governments for the overrepresentation of Innu in the system, which often came with tragic results."
-        },
-        {
-          "type": "list",
-          "ordered": false,
-          "items": [
-            "‘It has to mean something’: Grief and calls for action as Innu child welfare inquiry delivers final report"
-          ]
-        },
-        {
-          "type": "p",
-          "text": "For the Tshakapesh family, it came with complicated feelings. On one hand, the report offers recommendations on a brighter future for Innu children. On the other hand, the inquiry never would have happened without the death of their son."
-        },
-        {
-          "type": "p",
-          "text": "“I told my son we were going to fight the system. We’ll fight together,\" Ruby said. \"I didn’t think we’d lose him on the way.”"
-        },
-        {
-          "type": "p",
-          "text": "Ruby and Simeon Tshakapesh lost their son, Thunderheart, to suicide in 2017. His death prompted calls for a public inquiry, which finished this fall. (Ryan Cooke/CBC)"
-        },
-        {
-          "type": "p",
-          "text": "Thunderheart entered the child protection system at 14. His parents were worried about growing problems with substance abuse and suicidal ideation. They didn't know where else to turn."
-        },
-        {
-          "type": "p",
-          "text": "He was quickly moved out of his home community of Natuashish, and flown across the country to a residential treatment centre in Saskatchewan."
-        },
-        {
-          "type": "list",
-          "ordered": false,
-          "items": [
-            "'No plan, no services, no support': How an Innu teen died after aging out of system"
-          ]
-        },
-        {
-          "type": "p",
-          "text": "Thunderheart struggled. He messaged home to his family, telling them he was losing touch with his language."
-        },
-        {
-          "type": "p",
-          "text": "\"I don't want to be a white boy. I want to be an Innu boy,\" he wrote."
-        },
-        {
-          "type": "p",
-          "text": "He was later moved to a treatment facility on the island of Newfoundland. The inquiry would later find that staff prohibited Thunderheart from speaking Innu-aimun \"for safety reasons.\""
-        },
-        {
-          "type": "p",
-          "text": "He aged out of care at 16 and returned home to Natuashish. He was dropped back into the community without a plan for aftercare. His family felt helpless."
-        },
-        {
-          "type": "p",
-          "text": "Thunderheart turned 16 in January of 2017. He died by suicide in the woods near Natuashish in May."
-        },
-        {
-          "type": "h",
-          "text": "Family led calls for inquiry"
-        },
-        {
-          "type": "p",
-          "text": "Overwhelmed by grief, Simeon Tshakapesh — who was the deputy grand chief of Innu Nation at the time — flew to St. John's and began demanding change."
-        },
-        {
-          "type": "p",
-          "text": "In July 2017, then-premier Dwight Ball promised a public inquiry to examine the treatment of Innu in the child protection system."
-        },
-        {
-          "type": "p",
-          "text": "That was the beginning of a long process. Commissioners were appointed in 2022, with formal hearings beginning in early 2023."
-        },
-        {
-          "type": "list",
-          "ordered": false,
-          "items": [
-            "'They killed my son': Innu leader calls for child services inquiry following son's suicide"
-          ]
-        },
-        {
-          "type": "p",
-          "text": "At home in Natuashish, Simeon Tshakapesh struggled to cope with the loss of his son. He turned to substance abuse in an attempt to escape the grief."
-        },
-        {
-          "type": "p",
-          "text": "“I didn’t want to feel,\" he said. \"I wanted to numb the pain. But there was no way I could do that through alcohol or drugs. I’m not proud of what I did.”"
-        },
-        {
-          "type": "p",
-          "text": "The report released on Friday features 56 recommendations, starting with a call for the provincial and federal governments to study the root causes for the overrepresentation of Innu in the child protection system and publish costed plans to tackle issues like poverty, food insecurity, lack of housing and unaddressed trauma."
-        },
-        {
-          "type": "p",
-          "text": "It also calls on governments to apologize to the Innu."
-        },
-        {
-          "type": "p",
-          "text": "Simeon said he's glad to finally see the recommendations in print — a living document that demands attention and action."
-        },
-        {
-          "type": "p",
-          "text": "There's a sense of pride in that, even if it is soaked in grief."
-        },
-        {
-          "type": "p",
-          "text": "\"History was made because of my son,\" he said. \"But we had to lose my son for the changes to happen. I’ll never get back my son.”"
-        },
-        {
-          "type": "p",
-          "text": "If you or someone you know is struggling, here’s where to look for help:"
-        },
-        {
-          "type": "list",
-          "ordered": false,
-          "items": [
-            "Canada’s Suicide Crisis Helpline: Call or text 988.",
-            "Provincial and territorial mental health support.",
-            "Kids Help Phone: 1-800-668-6868. Text 686868. Live chat counselling on the website.",
-            "This guide from the Centre for Addiction and Mental Health outlines how to talk about suicide with someone you're worried about."
-          ]
-        },
-        {
-          "type": "p",
-          "text": "Download our free CBC News app to sign up for push alerts for CBC Newfoundland and Labrador. Sign up for our daily headlines newsletter here. Click here to visit our landing page."
-        },
-        {
-          "type": "h",
-          "text": "ABOUT THE AUTHOR"
-        },
-        {
-          "type": "p",
-          "text": "Ryan Cooke is a justice affairs reporter based in St. John's. He can be reached at ryan.cooke@cbc.ca."
-        }
-      ],
-      "truncated": false,
-      "fx": 6,
-      "source_of_text": "page"
-    },
-    {
-      "id": "cbc-1ud8zsc",
-      "source": "cbc",
-      "title": "He survived the Humboldt Broncos crash. Now, he's helping para athletes thrive",
-      "summary": "Kaleb Dahlgren remains in the hockey world in a different way. He works as a sports specialist chiropractor, and is part of the medical team at the 2026 Para Cup.",
-      "byline": "Alex Kennedy",
-      "section": "News/Canada/Nfld. & Labrador",
-      "published": "2026-12-05T09:30:00.000Z",
-      "firstSeen": "2026-12-05T17:30:54.008Z",
-      "url": "https://www.cbc.ca/news/canada/newfoundland-labrador/dahlgren-humboldt-broncos-para-cup-9.7447883?cmp=rss",
-      "image": {
-        "src": "https://i.cbc.ca/ais/5a5d46f5-8672-481a-a3bb-3a062dcdfa14,1796402676239/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3BResize%3D620",
-        "caption": "Kaleb Dahlgren is a former player for the Humboldt Broncos, and one of 13 people to survive the bus crash that killed 16 people in April 2018. He now works as a sports chiropractor, and is part of the medical team at the 2026 Para Cup in Paradise, N.L. (Ted Dillon/CBC)"
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "Nfld. & Labrador"
-        },
-        {
-          "type": "p",
-          "text": "Kaleb Dahlgren remains in the hockey world in a different way. He works as a sports specialist chiropractor, and is part of the medical team at the 2026 Para Cup."
-        },
-        {
-          "type": "h",
-          "text": "Former Bronco Kaleb Dahlgren working with medical team at Para Cup in N.L."
-        },
-        {
-          "type": "p",
-          "text": "In the time that followed the crash that killed 16 people, including many of his junior hockey teammates, former Humboldt Bronco Kaleb Dahlgren thought a lot about how his teammates would feel if the roles had been reversed."
-        },
-        {
-          "type": "p",
-          "text": "\"How would I want them to live their life? … Pursue their dreams, pursue their passions and go for it. To love deeply, go travel the world. I thought 'Well, if I would want them to live their life, then why don't I do that for them and myself?,\" Dahlgren told CBC News from Paradise, N.L., Thursday."
-        },
-        {
-          "type": "p",
-          "text": "\"That was a big thing. That was, like, the turning point.\""
-        },
-        {
-          "type": "p",
-          "text": "Eight years after the crash, Dahlgren remains in the hockey world in a different way. He works as a sports specialist chiropractor, and is part of the medical team at the 2026 Para Cup."
-        },
-        {
-          "type": "p",
-          "text": "Dahlgren, one of 13 Broncos who survived the April 6, 2018, crash, faced severe and traumatic injuries. A fractured and punctured skull, eight broken vertebrae in his neck and back, blood clots and muscle and nerve damage."
-        },
-        {
-          "type": "p",
-          "text": "Dahlgren was a former assistant captain of the Humboldt Broncos, and pursued a career as a chiropractor after his injuries limited his ability to play hockey. (CBC)"
-        },
-        {
-          "type": "p",
-          "text": "On top of it all were immense feelings of survivor's guilt."
-        },
-        {
-          "type": "p",
-          "text": "\"The person in front of me survived, the person behind me passed away. The person behind him passed away. The person beside me passed away,\" Dahlgren said."
-        },
-        {
-          "type": "p",
-          "text": "\"It didn't really make sense.\""
-        },
-        {
-          "type": "h",
-          "text": "Finding his passion"
-        },
-        {
-          "type": "p",
-          "text": "After months of setbacks and healing, Dahlgren went to York University to study business, with the ultimate goal of becoming a chiropractor."
-        },
-        {
-          "type": "p",
-          "text": "He had also committed to playing hockey at York, but a decision to keep him away from contact sports due to his head injury accelerated his plans."
-        },
-        {
-          "type": "p",
-          "text": "Years later, Dahlgren is using what he's learned — and what he experienced — to help athletes."
-        },
-        {
-          "type": "p",
-          "text": "\"For me, working at a Paralympic event, para hockey in particular … Being able to help and support them achieve their goal and dreams is like a full kind of passion for me,\" he said."
-        },
-        {
-          "type": "p",
-          "text": "Resilience on the ice: Kaleb Dahlgren's journey beyond the Humboldt tragedy"
-        },
-        {
-          "type": "p",
-          "text": "\"It is a spiritual component, in a sense. They feel free out there, they feel like they don't have to worry about anything because they're able to just focus on the sport and be with their team in a community. And I think that's what we look for in humanity. Just being part of community.\""
-        },
-        {
-          "type": "p",
-          "text": "Getting to experience the tournament in Newfoundland and Labrador is also significant, Dahlgren said. He said that he and his former teammates heard from people all over the province during their recovery journeys."
-        },
-        {
-          "type": "p",
-          "text": "\"I feel like being a small community, and having Saskatchewan be a small community, they can really relate to lots of travelling on the road and going to different places for hockey. And so that really meant a lot to me,\" he said, adding how thankful he was for the messages."
-        },
-        {
-          "type": "p",
-          "text": "Now also a motivational speaker and author, Dahlgren said he aims to bring the stories of Humboldt to those around the world."
-        },
-        {
-          "type": "p",
-          "text": "“Humboldt had an impact on me as a person and turned me into the person I am today.”"
-        },
-        {
-          "type": "p",
-          "text": "Download our free CBC News app to sign up for push alerts for CBC Newfoundland and Labrador. Sign up for our daily headlines newsletter here. Click here to visit our landing page."
-        },
-        {
-          "type": "p",
-          "text": "With files from Leila Beaudoin"
-        }
-      ],
-      "truncated": false,
-      "fx": 6,
-      "source_of_text": "page"
-    },
-    {
-      "id": "abs-19fiy66",
-      "source": "abs",
-      "title": "Beyond the presentation: What makes a good steak station",
-      "summary": "The Fat Butcher introduces The Seared Experience, a premium cocktail-style steak station designed to elevate weddings, corporate gatherings, and private celebrations with freshly seared steaks served…",
-      "byline": "",
-      "section": "",
-      "published": "2026-12-05T09:00:02.000Z",
-      "firstSeen": "2026-12-05T09:30:53.225Z",
-      "url": "https://www.abs-cbn.com/lifestyle/food-travel/2026/12/5/beyond-the-presentation-what-makes-a-good-steak-station-1700",
-      "image": null,
-      "blocks": [
-        {
-          "type": "p",
-          "text": "The Fat Butcher introduces The Seared Experience, a premium cocktail-style steak station designed to elevate weddings, corporate gatherings, and private celebrations with freshly seared steaks served directly at the event venue."
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "headline only by design — this outlet blocks article pages"
-    },
-    {
       "id": "cbc-16qy3bh",
       "source": "cbc",
       "title": "Prosecutors urge jail time for ex-Porter flight attendant who posed as pilot to fly around world for free",
@@ -13678,199 +14120,26 @@
       "source_of_text": "page"
     },
     {
-      "id": "cbc-f1uyjm",
-      "source": "cbc",
-      "title": "Canada woos state politicians with Disneyland diplomacy",
-      "summary": "A brew pub at Disneyland might seem an unlikely location for Canada to try to persuade U.S. politicians that Donald Trump’s tariffs are a bad idea, but on Friday evening, that became the latest front…",
-      "byline": "Mike Crawley",
-      "section": "News/World",
-      "published": "2026-12-05T09:00:00.000Z",
-      "firstSeen": "2026-12-05T20:30:57.004Z",
-      "url": "https://www.cbc.ca/news/world/canada-us-relations-trade-tariffs-trump-state-governments-9.7449371?cmp=rss",
-      "image": {
-        "src": "https://i.cbc.ca/ais/caff8ebb-42f8-444a-b6f3-60e9c431f58e,1796447218431/full/max/0/default.jpg?im=Crop%2Crect%3D%28221%2C245%2C5275%2C2967%29%3BResize%3D620",
-        "caption": "The Canadian government sponsored a reception in this brew pub at the Disneyland complex in Anaheim, Calif. on Friday as part of the national conference of the Council of State Governments, a non-partisan organization of elected and appointed officials from all 50 states. (Mike Crawley/CBC)"
-      },
+      "id": "abs-lk5rw2",
+      "source": "abs",
+      "title": "ALAMIN: Virtual assistant training at iba pang libreng digital upskilling training ng DICT",
+      "summary": "Nagbabalak pasukin ang freelancing o virtual assistant industry? May oportunidad ang mga Pilipinong mapaunlad ang kanilang digital skills sa pamamagitan ng libreng digital upskilling training mula sa…",
+      "byline": "",
+      "section": "",
+      "published": "2026-12-05T08:58:25.000Z",
+      "firstSeen": "2026-12-06T09:30:59.515Z",
+      "url": "https://www.abs-cbn.com/news/business/2026/12/5/alamin-virtual-assistant-training-at-iba-pang-libreng-digital-upskilling-training-ng-dict-1658",
+      "image": null,
       "blocks": [
         {
           "type": "p",
-          "text": "World"
-        },
-        {
-          "type": "p",
-          "text": "A brew pub at Disneyland might seem an unlikely location for Canada to try to persuade U.S. politicians that Donald Trump’s tariffs are a bad idea, but on Friday evening, that became the latest front in Ottawa’s charm offensive south of the border."
-        },
-        {
-          "type": "h",
-          "text": "Reception in Anaheim an example of Ottawa's under-the-radar persuasion efforts against Trump tariffs"
-        },
-        {
-          "type": "p",
-          "text": "The Government of Canada hosted a reception at the Ballast Point Brewery in Downtown Disney, the outdoor shopping centre that's part of the giant Disneyland Resort in Anaheim, Calif."
-        },
-        {
-          "type": "p",
-          "text": "The reception was for everyone attending the national conference of the Council of State Governments, a non-partisan organization of elected and appointed officials from all 50 states."
-        },
-        {
-          "type": "p",
-          "text": "While Canada’s most high-profile and high-stakes efforts to ease the Trump administration’s trade war squarely target the White House, plenty of cross-border diplomacy is aimed at lower levels of government, happening under the radar at events like this."
-        },
-        {
-          "type": "p",
-          "text": "The Canadian consul general in Los Angeles, Kamal Khera, says it's important to make sure state politicians are aware how much Canada matters to their local economy."
-        },
-        {
-          "type": "p",
-          "text": "\"Decisions don't just get made in Ottawa and Washington,\" Khera told CBC News. \"These people really know their communities and their constituents and I think it was a great way for us to also learn about their priorities and to be able to tell Canada's story.\""
-        },
-        {
-          "type": "p",
-          "text": "Canada's consul general in San Francisco, Rana Sarkar, right, speaks to people attending the Council of State Governments conference in Anaheim while Los Angeles Consul General Kamal Khera, centre, and Hawaii Gov. Josh Green look on. (Mike Crawley/CBC)"
-        },
-        {
-          "type": "p",
-          "text": "The conference comes amid growing signs of momentum toward some sort of deal on tariffs between the Trump administration and the Carney government."
-        },
-        {
-          "type": "p",
-          "text": "If such an agreement is forged soon, it could be signed when the prime minister and president meet at the G20 Summit in Florida on Dec. 14 and 15."
-        },
-        {
-          "type": "h",
-          "text": "Optimism about interim deal"
-        },
-        {
-          "type": "p",
-          "text": "Sources have told CBC News there is optimism about the prospects for a deal on that timeline but that more work needs to be done."
-        },
-        {
-          "type": "p",
-          "text": "Prime Minister Mark Carney told reporters this week that work is ongoing to craft an interim agreement and he doesn't think it's \"helpful to speculate\" on when exactly a deal could come together."
-        },
-        {
-          "type": "p",
-          "text": "At the Anaheim reception, state politicians mingled not only with Khera and other diplomats from the Los Angeles and San Francisco consulates, but also with a few MPs and members of several provincial legislatures."
-        },
-        {
-          "type": "p",
-          "text": "Trump's name did not come up in the speeches, but the damage from his tariffs clearly hung in the air."
-        },
-        {
-          "type": "p",
-          "text": "Roger Victory, a Republican state senator from Michigan, picked up one of the Canadian swag bags at the reception. (Mike Crawley/CBC)"
-        },
-        {
-          "type": "p",
-          "text": "\"Our economies are deeply, deeply integrated,\" Khera told the gathering. \"Canada deeply values your friendship, your partnership, and your continued advocacy.\""
-        },
-        {
-          "type": "p",
-          "text": "Her counterpart in San Francisco, Consul General Rana Sarkar, said, \"We're going through a really rocky patch right now.\""
-        },
-        {
-          "type": "h",
-          "text": "Canada swag bags"
-        },
-        {
-          "type": "p",
-          "text": "Canada handed out mesh swag bags that contained such items as a tiny jar of maple syrup, a Canada-U.S. flag lapel pin and a folder labelled \"Canada-United States: Friends. Partners. Allies\" with a half dozen fact sheets on topics from tariffs to the auto industry to energy."
-        },
-        {
-          "type": "p",
-          "text": "The state politicians appeared to be largely receptive to the message."
-        },
-        {
-          "type": "p",
-          "text": "Hawaii Gov. Josh Green, currently serving as national president of the Council of State Governments, says it makes sense for Canada to foster close ties with the states rather than solely focusing on the White House."
-        },
-        {
-          "type": "p",
-          "text": "\"I would say very savvy for Canada,\" Green told CBC News. \"It's natural to do some advocacy.\""
-        },
-        {
-          "type": "p",
-          "text": "The conference is taking place at a convention centre not far from Disneyland. (Mike Crawley/CBC)"
-        },
-        {
-          "type": "p",
-          "text": "Green says governors play a significant role in pressing the Trump administration on issues of concern."
-        },
-        {
-          "type": "p",
-          "text": "\"We governors spend a lot of time with the cabinet secretaries. I'm on a first-name basis with almost all of them, and they're on speed dial,\" he said."
-        },
-        {
-          "type": "h",
-          "text": "'We hear it loud'"
-        },
-        {
-          "type": "p",
-          "text": "Roger Victory, a Republican state senator in Michigan, says state legislators have influence with elected officials in Washington."
-        },
-        {
-          "type": "p",
-          "text": "\"Sometimes it's just making sure we're in their ear,\" Victory said. \"We're very close to our constituents, and we hear it loud when it comes to issues, especially our Canadian-U.S. relationship.\""
-        },
-        {
-          "type": "p",
-          "text": "Rick Hansen, a Democrat state legislator in Minnesota since 2004, says there's great value in cross-border connections between elected officials at the provincial and state levels."
-        },
-        {
-          "type": "p",
-          "text": "\"We have common interests, regardless of the noise that happens above us,\" Hansen told CBC News. \"Whatever happens at the federal level, we as legislators representing our states or the MLAs representing their provinces are going to work together.\""
-        },
-        {
-          "type": "p",
-          "text": "Rick Hansen is a Democrat state representative in Minnesota, first elected in 2004. (Mike Crawley/CBC)"
-        },
-        {
-          "type": "p",
-          "text": "Hansen says he believes the tension between the U.S. and Canada will pass. \"We [legislators] can't let the negativity or the toxicity wreck our responsibility to the people we represent,\" he said."
-        },
-        {
-          "type": "p",
-          "text": "The Canadian presence at the Council of State Governments conference included three members of Parliament — one Liberal, one Conservative and one Bloc Québécois — all part of the Canada-U.S. Inter-Parliamentary Group, a large assembly of MPs and senators who regularly connect with members of Congress."
-        },
-        {
-          "type": "list",
-          "ordered": false,
-          "items": [
-            "Carney says he sees a potential 'landing zone' for a trade deal with Trump",
-            "Former chief trade negotiator warns of 'danger spots' in Canada's U.S. strategy"
-          ]
-        },
-        {
-          "type": "p",
-          "text": "On the sidelines of the conference, Liberal MP Lisa Hepfner attended an event the Los Angeles consulate organized with California business leaders."
-        },
-        {
-          "type": "p",
-          "text": "\"They were very interested to hear and understand more about the visceral anger so many Canadians have with the way we've been treated by the American president,\" said Hepfner, who represents a Hamilton riding."
-        },
-        {
-          "type": "p",
-          "text": "Although the conference is primarily geared to U.S. legislators, there were a couple of nods to Canada in the official program: the singing of O Canada at the opening plenary, and on the main stage alongside nine Stars and Stripes, one Maple Leaf."
-        },
-        {
-          "type": "h",
-          "text": "ABOUT THE AUTHOR"
-        },
-        {
-          "type": "p",
-          "text": "Mike Crawley is a correspondent for CBC News, based in Washington. He began his career as a newspaper reporter in B.C., spent six years as a freelance journalist in various parts of Africa, then joined the CBC in 2005. Mike reported on Ontario politics for 15 years. He was born and raised in Saint John, N.B."
-        },
-        {
-          "type": "list",
-          "ordered": false,
-          "items": [
-            "Follow Mike Crawley on X"
-          ]
+          "text": "Nagbabalak pasukin ang freelancing o virtual assistant industry? May oportunidad ang mga Pilipinong mapaunlad ang kanilang digital skills sa pamamagitan ng libreng digital upskilling training mula sa Department of Information and Communications Technology (DICT)."
         }
       ],
-      "truncated": false,
+      "truncated": true,
       "fx": 6,
-      "source_of_text": "page"
+      "source_of_text": "summary",
+      "why": "headline only by design — this outlet blocks article pages"
     },
     {
       "id": "bbc-ka9smx",
@@ -15637,158 +15906,6 @@
       "why": "headline only by design — this outlet blocks article pages"
     },
     {
-      "id": "cbc-q33etk",
-      "source": "cbc",
-      "title": "Eurovision Canada: Here's who voters chose to represent the country",
-      "summary": "In an online vote, Canadians from coast-to-coast have chosen Talk as the country's first-ever representative at the Eurovision Song Contest.",
-      "byline": "Helen Surgenor",
-      "section": "News/Entertainment",
-      "published": "2026-12-05T03:30:00.000Z",
-      "firstSeen": "2026-12-05T03:48:31.502Z",
-      "url": "https://www.cbc.ca/news/entertainment/eurovision-song-contest-canada-talk-9.7448488?cmp=rss",
-      "image": {
-        "src": "https://i.cbc.ca/ais/f66228c8-660a-40e2-ac2a-0b4cb9d0a225,1796402524491/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C147%2C8274%2C4654%29%3BResize%3D620",
-        "caption": "Host Chéli Sauvé-Castonguay takes the stage to announce Canada’s first contestants in the Eurovision Song Contest at the CBC Broadcast Centre in Toronto. (Evan Mitsui/CBC)"
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "Entertainment·New"
-        },
-        {
-          "type": "p",
-          "text": "In an online vote, Canadians from coast-to-coast have chosen Talk as the country's first-ever representative at the Eurovision Song Contest."
-        },
-        {
-          "type": "h",
-          "text": "Nearly 600,000 online votes cast in song-contest selection process"
-        },
-        {
-          "type": "p",
-          "text": "Canadians have voted — nearly 600,000 times, in fact — and they've had the final say."
-        },
-        {
-          "type": "p",
-          "text": "Pop-rock artist Talk will be Canada's first-ever representative at the Eurovision Song Contest."
-        },
-        {
-          "type": "p",
-          "text": "The singer, whose birth name is Nick Durocher, was announced as the winner by Chéli Sauvé-Castonguay at a sold-out show in his hometown of Ottawa on Friday night."
-        },
-        {
-          "type": "p",
-          "text": "He said it was \"super special\" to be announced in a place where all his friends and family could be present."
-        },
-        {
-          "type": "p",
-          "text": "\"One great thing is that I can always say that I was first. And I'll make sure to tell all my friends all the time,\" he told CBC News."
-        },
-        {
-          "type": "p",
-          "text": "In an online vote, Canadians from coast-to-coast have chosen Talk as the country’s first-ever representative at the Eurovision Song Contest. (TALK)"
-        },
-        {
-          "type": "p",
-          "text": "Four other contestants were in the running: Rêve, Josiane, Tyler Shaw, and William Cloutier. CBC did not provide a breakdown of how many votes each contestant received."
-        },
-        {
-          "type": "p",
-          "text": "But the celebration for Talk will be short-lived."
-        },
-        {
-          "type": "p",
-          "text": "\"One thing for me is when important things happen or good news happens, I'm not really the jump-up-and-down type,\" he said. \"I'm kind of the type to focus and zone in on something and become obsessed.\""
-        },
-        {
-          "type": "p",
-          "text": "He said since finding out he was the chosen performer, he's been \"dreaming all the time,\" thinking and visualizing what his song will be like."
-        },
-        {
-          "type": "h",
-          "text": "Time to write the song"
-        },
-        {
-          "type": "p",
-          "text": "The Eurovision Song Contest will be held in Burgas, Bulgaria, in May 2027."
-        },
-        {
-          "type": "p",
-          "text": "At that time, viewers won't be voting for a performer; they'll be voting for a song. Canada's hasn't been written yet."
-        },
-        {
-          "type": "p",
-          "text": "That is Talk's job over the coming months. He \"will work closely with a seasoned creative team to write and produce the original song he will perform on the Eurovision stage,\" a statement from CBC said."
-        },
-        {
-          "type": "p",
-          "text": "Creating this song will involve more than just considering lyrics and melody."
-        },
-        {
-          "type": "p",
-          "text": "Singer-songwriter Talk shot to global prominence in 2021 with his smash hit Run Away to Mars, followed by his debut album, Lord of the Flies & Birds & Bees, which went multi-platinum. (CBC)"
-        },
-        {
-          "type": "p",
-          "text": "The collaborators will also have to think how the song will be staged."
-        },
-        {
-          "type": "p",
-          "text": "Eurovision is, after all, the world's biggest stage, one that's often filled with fireworks, backup dancers and an array of props."
-        },
-        {
-          "type": "p",
-          "text": "Talk will also receive performance coaching so he's ready to compete with the campy, over-the-top performances Eurovision is known for."
-        },
-        {
-          "type": "p",
-          "text": "\"I just wanna be the best,\" he said. \"I plan to spend the majority of my time over the next six months making the three minutes we have the greatest three minutes possible.\""
-        },
-        {
-          "type": "h",
-          "text": "Canada takes centre stage"
-        },
-        {
-          "type": "p",
-          "text": "The song and its singer will be under a lot of scrutiny as Canada's first-ever Eurovision entry."
-        },
-        {
-          "type": "p",
-          "text": "But Talk, who wore a Canadian flag cape, jersey and bandana with maple leaf sunglasses on the day the Eurovision shortlist was announced, isn't shy about his desire to put this country in the spotlight."
-        },
-        {
-          "type": "p",
-          "text": "Five finalists make their pitch to represent Canada in Eurovision"
-        },
-        {
-          "type": "p",
-          "text": "\"I think, you know, this whole thing has come at a really important time. And I'm really proud to be Canadian and I want to make Canadians proud,\" he said."
-        },
-        {
-          "type": "p",
-          "text": "It will be a lot of work, but it seems Talk is currently experiencing a creative burst of energy."
-        },
-        {
-          "type": "p",
-          "text": "He's set to release a new concept album called The Ballad of Ozzy Moon in early 2027. It is said to tell the story of a fallen musician turned amateur wrestler seeking redemption."
-        },
-        {
-          "type": "p",
-          "text": "Canada’s official Eurovision entry will be unveiled once the song is complete."
-        },
-        {
-          "type": "h",
-          "text": "ABOUT THE AUTHOR"
-        },
-        {
-          "type": "p",
-          "text": "Helen Surgenor is a producer for CBC News based in Toronto, currently working for the entertainment unit. She spent years waking up before dawn to make the daily news podcast World Report. She has reported in Alberta, Iqaluit and Barbados. You can reach her at helen.surgenor@cbc.ca."
-        }
-      ],
-      "truncated": false,
-      "fx": 6,
-      "source_of_text": "page"
-    },
-    {
       "id": "abs-17fiy6i",
       "source": "abs",
       "title": "What's new in F&B: Morton’s holiday menu, Guinness at Solaire and more",
@@ -17505,50 +17622,6 @@
         {
           "type": "p",
           "text": "Deonte Burton drilled the go-ahead free throws as NLEX slipped past Converge in a thrilling 118-117 series opener in the PBA Season 50 Governors’ Cup semifinals on Friday at the Ninoy Aquino Stadium."
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "headline only by design — this outlet blocks article pages"
-    },
-    {
-      "id": "abs-50tu5t",
-      "source": "abs",
-      "title": "UAAP: Caraig strike keeps UP's title defense alive in men's football",
-      "summary": "University of the Philippines kept its title defense alive in the UAAP Season 89 men's football tournament after a tough 1-0 result against Adamson University in the Final 4, Friday at the Rizal…",
-      "byline": "",
-      "section": "",
-      "published": "2026-12-04T22:39:54.000Z",
-      "firstSeen": "2026-12-05T23:30:59.554Z",
-      "url": "https://www.abs-cbn.com/sports/othersports/2026/12/5/uaap-caraig-strike-keeps-up-s-title-defense-alive-in-men-s-football-0639",
-      "image": null,
-      "blocks": [
-        {
-          "type": "p",
-          "text": "University of the Philippines kept its title defense alive in the UAAP Season 89 men's football tournament after a tough 1-0 result against Adamson University in the Final 4, Friday at the Rizal Memorial Stadium."
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "headline only by design — this outlet blocks article pages"
-    },
-    {
-      "id": "abs-q4okas",
-      "source": "abs",
-      "title": "PBA: TNT holds off Ginebra to draw first blood in semis",
-      "summary": "TNT held off Ginebra late, 96-90, to draw first blood in the PBA Season 50 Governors’ Cup semifinals on Friday at the Ninoy Aquino Stadium.",
-      "byline": "",
-      "section": "",
-      "published": "2026-12-04T22:35:20.000Z",
-      "firstSeen": "2026-12-05T13:01:08.931Z",
-      "url": "https://www.abs-cbn.com/sports/basketball/2026/12/4/pba-tnt-holds-off-ginebra-to-draw-first-blood-in-semis-2010",
-      "image": null,
-      "blocks": [
-        {
-          "type": "p",
-          "text": "TNT held off Ginebra late, 96-90, to draw first blood in the PBA Season 50 Governors’ Cup semifinals on Friday at the Ninoy Aquino Stadium."
         }
       ],
       "truncated": true,
