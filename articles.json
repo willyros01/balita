@@ -1,6 +1,6 @@
 {
   "version": "0.17.20",
-  "updated": "2026-12-06T12:31:27.707Z",
+  "updated": "2026-12-06T13:01:21.055Z",
   "sources": [
     {
       "id": "inq",
@@ -59,7 +59,7 @@
       "summary": "MALANG, Indonesia — A section of a two-story market building in Indonesia&#8217;s East Java province collapsed before dawn Sunday, killing at least three people and injuring another, as rescuers…",
       "byline": "mmercado",
       "section": "Asia",
-      "published": "2026-12-06T12:31:00.700Z",
+      "published": "2026-12-06T13:00:57.650Z",
       "firstSeen": "2026-12-06T05:30:56.214Z",
       "url": "https://globalnation.inquirer.net/351519/indonesias-market-building-collapses",
       "image": {
@@ -84,7 +84,7 @@
       "summary": "WASHINGTON — President Donald Trump has granted a posthumous pardon to celebrated singer Billie Holiday for a federal drug conviction in Pennsylvania nearly 80 years ago, the Justice Department…",
       "byline": "besguerra",
       "section": "Americas",
-      "published": "2026-12-06T12:31:00.698Z",
+      "published": "2026-12-06T13:00:57.648Z",
       "firstSeen": "2026-12-06T11:30:56.686Z",
       "url": "https://globalnation.inquirer.net/351537/trump-grants-posthumous-pardon-to-billie-holiday",
       "image": {
@@ -100,7 +100,7 @@
       "truncated": true,
       "fx": 6,
       "source_of_text": "summary",
-      "why": "doorway HTTP 403; direct HTTP 403"
+      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
     },
     {
       "id": "inqg-wmjv5r",
@@ -109,7 +109,7 @@
       "summary": "SIMI VALLEY, United States — United Nations Ambassador Mike Waltz on Saturday said he will be a “blocker” and a “fighter” for President Donald Trump while serving as the next press secretary,…",
       "byline": "mmercado",
       "section": "Americas",
-      "published": "2026-12-06T12:31:00.698Z",
+      "published": "2026-12-06T13:00:57.648Z",
       "firstSeen": "2026-12-06T06:00:58.965Z",
       "url": "https://globalnation.inquirer.net/351528/mike-waltz-vows-to-be-a-fighter-for-trump-as-next-press-secretary",
       "image": {
@@ -126,6 +126,255 @@
       "fx": 6,
       "source_of_text": "summary",
       "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
+    },
+    {
+      "id": "inqn-5z78hn",
+      "source": "inqn",
+      "title": "Floods, landslide hit Butuan",
+      "summary": "SAN FRANCISCO, Agusan del Sur — Heavy rains caused flooding and a landslide in Butuan City on Sunday, the City Transport and Traffic Management Department (CTTMD) said. READ: Over 17,000 barangays…",
+      "byline": "besguerra",
+      "section": "Latest News Stories",
+      "published": "2026-12-06T13:00:57.648Z",
+      "firstSeen": "2026-12-06T13:00:57.648Z",
+      "url": "https://newsinfo.inquirer.net/2353045/floods-landslide-hit-butuan",
+      "image": {
+        "src": "https://newsinfo.inquirer.net/files/2026/12/Floods-landslide-hit-Butuan-06december2026.jpg",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "SAN FRANCISCO, Agusan del Sur — Heavy rains caused flooding and a landslide in Butuan City on Sunday, the City Transport and Traffic Management Department (CTTMD) said."
+        },
+        {
+          "type": "p",
+          "text": "In a Facebook post, the CTTMD said the landslide blocked two lanes of a road and damaged an electric post in Barangay De Oro."
+        },
+        {
+          "type": "p",
+          "text": "Early-warning barriers have been installed in the area, and traffic personnel were deployed to assist motorists. Rainwater has also begun accumulating at the site, though the remaining portion of the road stays passable."
+        },
+        {
+          "type": "p",
+          "text": "The City Disaster Risk Reduction and Management Department (CDRRMD) immediately dispatched a team to conduct a Rapid Damage Assessment and Needs Analysis (RDANA) at the landslide site."
+        },
+        {
+          "type": "p",
+          "text": "The CTTMD’s flood and traffic monitoring logged varying levels of rainwater buildup across four other barangays, with floodwater in some parts reaching about two feet."
+        },
+        {
+          "type": "p",
+          "text": "It said the road in Barangay Mahay remains passable to four-wheeled vehicles, though motorcycles will have difficulty traversing the flooded stretch."
+        },
+        {
+          "type": "p",
+          "text": "The other flood-affected barangays were Libertad, J.P. Rizal and Sikatuna."
+        },
+        {
+          "type": "p",
+          "text": "In its Flood Advisory No. 4, the Philippine Atmospheric, Geophysical and Astronomical Services Administration (PAGASA) said that while water levels have generally been receding in the Agusan river basin, the Intertropical Convergence Zone (ITCZ) continues to bring scattered rains and thunderstorms in the area. /ms"
+        }
+      ],
+      "truncated": false,
+      "fx": 6,
+      "source_of_text": "page"
+    },
+    {
+      "id": "inqg-1wdu731",
+      "source": "inqg",
+      "title": "ICYMI: Rodrigo Duterte&#8217;s ICC trial Week 1 (Nov. 30 &#8211; Dec. 4, 2026)",
+      "summary": "MANILA, Philippines — Former President Rodrigo Duterte, 81, pleaded not guilty on Nov. 30 to three counts of crimes against humanity before International Criminal Court (ICC) Trial Chamber III in The…",
+      "byline": "Dona Policar",
+      "section": "Latest Global Nation Stories",
+      "published": "2026-12-06T13:00:57.648Z",
+      "firstSeen": "2026-12-06T13:00:57.648Z",
+      "url": "https://globalnation.inquirer.net/351541/icymi-rodrigo-dutertes-icc-trial-week-1",
+      "image": {
+        "src": "https://globalnation.inquirer.net/files/2026/12/Duterte-ICC-defense-1December2026_3.jpg",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "MANILA, Philippines — Former President Rodrigo Duterte, 81, pleaded not guilty on Nov. 30 to three counts of crimes against humanity before International Criminal Court (ICC) Trial Chamber III in The Hague, becoming the first Asian leader to stand trial before the international tribunal. Presiding Judge Joanna Korner opened proceedings before judges Keebong Paek and"
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
+    },
+    {
+      "id": "inqn-rufwh4",
+      "source": "inqn",
+      "title": "After brother&#8217;s death, grieving Diokno grills VP during trial",
+      "summary": "MANILA, Philippines – In the end, it was Akbayan Rep. Chel Diokno who conducted the historic cross-examination of Vice President Sara Duterte who testified in her own impeachment trial. The day…",
+      "byline": "mesarangay",
+      "section": "Latest News Stories",
+      "published": "2026-12-06T13:00:57.648Z",
+      "firstSeen": "2026-12-06T13:00:57.648Z",
+      "url": "https://newsinfo.inquirer.net/2353086/after-brothers-death-grieving-diokno-grills-vp-during-trial",
+      "image": {
+        "src": "https://newsinfo.inquirer.net/files/2026/12/20261204NJO-87.jpg",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "MANILA, Philippines – In the end, it was Akbayan Rep. Chel Diokno who conducted the historic cross-examination of Vice President Sara Duterte who testified in her own impeachment trial. The day before, Diokno had just lost his brother."
+        },
+        {
+          "type": "p",
+          "text": "There were several people who could have conducted the cross, among them the top caliber lawyers from the prosecution."
+        },
+        {
+          "type": "p",
+          "text": "Duterte took the stand in her own defense on Friday, a day after Diokno’s brother, Jose Ramon “Popoy” Diokno, died at 75, according to a memorial announcement from his family. He was one of 10 children of the late statesman Jose W. Diokno, regarded as the father of human rights in the Philippines."
+        },
+        {
+          "type": "p",
+          "text": "Diokno was tasked with questioning Duterte after being directly examined by her lawyer, during which she disclosed, among other things, that she held two dollar accounts while dismissing as untrue and baseless the prosecution’s assessment claiming she held at least P800 million in undeclared assets."
+        },
+        {
+          "type": "p",
+          "text": "The prosecution maintained, however, that Duterte offered only a personal narrative without documentary proof to refute the charges."
+        },
+        {
+          "type": "p",
+          "text": "On Sunday, Manila Rep. Joel Chua said that Diokno’s command of the forensic accounting testimony presented by prosecution witness Alexander Cabrera made him the best suited to question the vice president."
+        },
+        {
+          "type": "p",
+          "text": "“It is a big factor that Cong. Chel is the one who has mastered the Cabrera file,” he told DZRH radio in Filipino. “We can say that he is the one who is truly well-versed in the contents of Atty. Alex Cabrera’s statement and report.” /ms"
+        }
+      ],
+      "truncated": false,
+      "fx": 6,
+      "source_of_text": "page"
+    },
+    {
+      "id": "inq-1anuiii",
+      "source": "inq",
+      "title": "ICYMI: Rodrigo Duterte's ICC trial Week 1 (Nov. 30 - Dec. 4, 2026)",
+      "summary": "MANILA, Philippines — Former President Rodrigo Duterte, 81, pleaded not guilty on Nov. 30 to three counts of crimes against humanity before International Criminal Court (ICC) Trial Chamber III in The…",
+      "byline": "",
+      "section": "",
+      "published": "2026-12-06T12:57:13.000Z",
+      "firstSeen": "2026-12-06T13:00:57.647Z",
+      "url": "https://globalnation.inquirer.net/351541/icymi-rodrigo-dutertes-icc-trial-week-1",
+      "image": {
+        "src": "https://globalnation.inquirer.net/files/2026/12/Duterte-ICC-defense-1December2026_3-620x382.jpg",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "MANILA, Philippines — Former President Rodrigo Duterte, 81, pleaded not guilty on Nov. 30 to three counts of crimes against humanity before International Criminal Court (ICC) Trial Chamber III in The Hague, becoming the first Asian leader to stand trial before the international tribunal. Presiding Judge Joanna Korner opened proceedings before judges Keebong Paek and Nicolas Guillou, with Duterte confirming he understood the charges before entering his plea. The case covers alleged murders and attempted murders committed between 2011 and 2019, encompassing his tenure as Davao City mayor and as Philippine president. More than 500 victims have been authorized to participate [&hellip;]... Keep on reading: ICYMI: Rodrigo Duterte's ICC trial Week 1 (Nov. 30 - Dec. 4, 2026)"
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
+    },
+    {
+      "id": "inq-1ptg8c5",
+      "source": "inq",
+      "title": "Floods, landslide hit Butuan",
+      "summary": "SAN FRANCISCO, Agusan del Sur — Heavy rains caused flooding and a landslide in Butuan City on Sunday, the City Transport and Traffic Management Department (CTTMD) said. READ: Over 17,000 barangays…",
+      "byline": "Chris V. Panganiban",
+      "section": "",
+      "published": "2026-12-06T12:55:27.000Z",
+      "firstSeen": "2026-12-06T13:00:57.648Z",
+      "url": "https://newsinfo.inquirer.net/2353045/floods-landslide-hit-butuan",
+      "image": {
+        "src": "https://newsinfo.inquirer.net/files/2026/12/Floods-landslide-hit-Butuan-06december2026-620x382.jpg",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "SAN FRANCISCO, Agusan del Sur — Heavy rains caused flooding and a landslide in Butuan City on Sunday, the City Transport and Traffic Management Department (CTTMD) said."
+        },
+        {
+          "type": "p",
+          "text": "In a Facebook post, the CTTMD said the landslide blocked two lanes of a road and damaged an electric post in Barangay De Oro."
+        },
+        {
+          "type": "p",
+          "text": "Early-warning barriers have been installed in the area, and traffic personnel were deployed to assist motorists. Rainwater has also begun accumulating at the site, though the remaining portion of the road stays passable."
+        },
+        {
+          "type": "p",
+          "text": "The City Disaster Risk Reduction and Management Department (CDRRMD) immediately dispatched a team to conduct a Rapid Damage Assessment and Needs Analysis (RDANA) at the landslide site."
+        },
+        {
+          "type": "p",
+          "text": "The CTTMD’s flood and traffic monitoring logged varying levels of rainwater buildup across four other barangays, with floodwater in some parts reaching about two feet."
+        },
+        {
+          "type": "p",
+          "text": "It said the road in Barangay Mahay remains passable to four-wheeled vehicles, though motorcycles will have difficulty traversing the flooded stretch."
+        },
+        {
+          "type": "p",
+          "text": "The other flood-affected barangays were Libertad, J.P. Rizal and Sikatuna."
+        },
+        {
+          "type": "p",
+          "text": "In its Flood Advisory No. 4, the Philippine Atmospheric, Geophysical and Astronomical Services Administration (PAGASA) said that while water levels have generally been receding in the Agusan river basin, the Intertropical Convergence Zone (ITCZ) continues to bring scattered rains and thunderstorms in the area. /ms"
+        }
+      ],
+      "truncated": false,
+      "fx": 6,
+      "source_of_text": "page"
+    },
+    {
+      "id": "inq-ppmatp",
+      "source": "inq",
+      "title": "Barili fisherman, 45, drowns in solo spearfishing trip",
+      "summary": "CEBU CITY – A 45-year-old fisherman died during an early morning solo spearfishing trip in the waters off Barangay Candugay, Barili on Sunday, December 6. Police identified the victim as alias…",
+      "byline": "",
+      "section": "",
+      "published": "2026-12-06T12:36:20.000Z",
+      "firstSeen": "2026-12-06T13:00:57.648Z",
+      "url": "https://cebudailynews.inquirer.net/791709/barili-fisherman-45-drowns-in-solo-spearfishing-trip",
+      "image": {
+        "src": "https://cebudailynews.inquirer.net/files/2026/12/Barili-fisherman-who-drowned-620x349.jpg",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "CEBU CITY – A 45-year-old fisherman died during an early morning solo spearfishing trip in the waters off Barangay Candugay, Barili on Sunday, December 6. Police identified the victim as alias &#8220;Veronico,&#8221; 45, married, and a resident of Barangay San Rafael, Barili. According to the investigation by the Barili Municipal Police Station, the victim’s sister and neighbors confirmed that he had been drinking on Saturday night before heading out alone to spearfish around 1:00 a.m. on Sunday. Concerned that he had not returned home by noon, his relatives went to look for him. After spotting his motorcycle parked near the shoreline [&hellip;]... Keep on reading: Barili fisherman, 45, drowns in solo spearfishing trip"
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
+    },
+    {
+      "id": "abs-bz8suc",
+      "source": "abs",
+      "title": "TV PATROL: Pickleball patok sa celebrities",
+      "summary": "Patok na patok sa celebrities ang larong pickleball. Bukod sa kina-career nila ang paglalaro, ang ibang artista nagtatayo pa ng sariling pickleball courts.",
+      "byline": "",
+      "section": "",
+      "published": "2026-12-06T12:31:16.000Z",
+      "firstSeen": "2026-12-06T13:00:57.648Z",
+      "url": "https://www.abs-cbn.com/entertainment/showbiz/celebrities/2026/12/6/tv-patrol-pickleball-patok-sa-celebrities-2031",
+      "image": null,
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Patok na patok sa celebrities ang larong pickleball. Bukod sa kina-career nila ang paglalaro, ang ibang artista nagtatayo pa ng sariling pickleball courts."
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "headline only by design — this outlet blocks article pages"
     },
     {
       "id": "abs-wa1dpo",
@@ -216,7 +465,7 @@
       "truncated": true,
       "fx": 6,
       "source_of_text": "summary",
-      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
+      "why": "doorway HTTP 403; direct HTTP 403"
     },
     {
       "id": "abs-1abl902",
@@ -719,7 +968,7 @@
       "truncated": true,
       "fx": 6,
       "source_of_text": "summary",
-      "why": "doorway circuit open after repeated HTTP 403; direct HTTP 403"
+      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
     },
     {
       "id": "inq-dl0fry",
@@ -744,7 +993,7 @@
       "truncated": true,
       "fx": 6,
       "source_of_text": "summary",
-      "why": "doorway HTTP 403; direct HTTP 403"
+      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
     },
     {
       "id": "inq-bqgwew",
@@ -911,6 +1160,54 @@
       "fx": 6,
       "source_of_text": "summary",
       "why": "headline only by design — this outlet blocks article pages"
+    },
+    {
+      "id": "inq-1pdzgo6",
+      "source": "inq",
+      "title": "After brother's death, grieving Diokno grills VP during trial",
+      "summary": "MANILA, Philippines – In the end, it was Akbayan Rep. Chel Diokno who conducted the historic cross-examination of Vice President Sara Duterte who testified in her own impeachment trial. The day…",
+      "byline": "Kenneth Christiane Basilio",
+      "section": "",
+      "published": "2026-12-06T11:44:10.000Z",
+      "firstSeen": "2026-12-06T13:01:05.647Z",
+      "url": "https://newsinfo.inquirer.net/2353086/after-brothers-death-grieving-diokno-grills-vp-during-trial",
+      "image": {
+        "src": "https://newsinfo.inquirer.net/files/2026/12/20261204NJO-87-620x408.jpg",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "MANILA, Philippines – In the end, it was Akbayan Rep. Chel Diokno who conducted the historic cross-examination of Vice President Sara Duterte who testified in her own impeachment trial. The day before, Diokno had just lost his brother."
+        },
+        {
+          "type": "p",
+          "text": "There were several people who could have conducted the cross, among them the top caliber lawyers from the prosecution."
+        },
+        {
+          "type": "p",
+          "text": "Duterte took the stand in her own defense on Friday, a day after Diokno’s brother, Jose Ramon “Popoy” Diokno, died at 75, according to a memorial announcement from his family. He was one of 10 children of the late statesman Jose W. Diokno, regarded as the father of human rights in the Philippines."
+        },
+        {
+          "type": "p",
+          "text": "Diokno was tasked with questioning Duterte after being directly examined by her lawyer, during which she disclosed, among other things, that she held two dollar accounts while dismissing as untrue and baseless the prosecution’s assessment claiming she held at least P800 million in undeclared assets."
+        },
+        {
+          "type": "p",
+          "text": "The prosecution maintained, however, that Duterte offered only a personal narrative without documentary proof to refute the charges."
+        },
+        {
+          "type": "p",
+          "text": "On Sunday, Manila Rep. Joel Chua said that Diokno’s command of the forensic accounting testimony presented by prosecution witness Alexander Cabrera made him the best suited to question the vice president."
+        },
+        {
+          "type": "p",
+          "text": "“It is a big factor that Cong. Chel is the one who has mastered the Cabrera file,” he told DZRH radio in Filipino. “We can say that he is the one who is truly well-versed in the contents of Atty. Alex Cabrera’s statement and report.” /ms"
+        }
+      ],
+      "truncated": false,
+      "fx": 6,
+      "source_of_text": "page"
     },
     {
       "id": "abs-194hwke",
@@ -5115,137 +5412,6 @@
       "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
     },
     {
-      "id": "inq-1k1f52n",
-      "source": "inq",
-      "title": "Gen Z filmmakers steal the spotlight at PelikulAgraryo grand finals",
-      "summary": "Gen Z filmmakers took center stage at the PelikulAgraryo grand finals. They turned real-life farmer journeys into punchy, crowd-pleasing cinema. Now in its second year, the showcase carried the theme…",
-      "byline": "",
-      "section": "",
-      "published": "2026-12-06T08:50:28.000Z",
-      "firstSeen": "2026-12-06T09:00:58.912Z",
-      "url": "https://entertainment.inquirer.net/693051/gen-z-filmmakers-steal-the-spotlight-at-pelikulagraryo-grand-finals",
-      "image": {
-        "src": "https://entertainment.inquirer.net/files/2026/12/20261206-Gen-Z-filmmakers-steal-the-spotlight-at-PelikulAgraryo-grand-finals-700x450.png",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "Gen Z filmmakers took center stage at the PelikulAgraryo grand finals. They turned real-life farmer journeys into punchy, crowd-pleasing cinema. Now in its second year, the showcase carried the theme &#8220;Tinig ng Lupang Malaya: Kwento at Aral-Agraryo, Butil na Pamana sa Kabataan.&#8221; The event drew 176 short film entries and spotlighted grit, recovery and wins from agrarian reform beneficiaries and their organizations. READ: Gen Z star Ashtine Olviga champions respectful activism Regional winners brought fresh energy and sharp visual style to this Department of Agrarian Reform (DAR) event. Meanwhile, Agrarian Reform Secretary Conrad “DARling” Estrella III joined young creators at the [&hellip;]... Keep on reading: Gen Z filmmakers steal the spotlight at PelikulAgraryo grand finals"
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
-    },
-    {
-      "id": "inq-j7u43m",
-      "source": "inq",
-      "title": "A touch of Disney magic at the Sun Life Premier Suite",
-      "summary": "The magic of Disney came alive at SM Seaside Cebu Arena as Disney On Ice presents Let&#8217;s Dance! brought some of the world&#8217;s most beloved stories to Cebu through a spectacular showcase of…",
-      "byline": "",
-      "section": "",
-      "published": "2026-12-06T08:45:33.000Z",
-      "firstSeen": "2026-12-06T09:00:59.005Z",
-      "url": "https://cebudailynews.inquirer.net/791628/a-touch-of-disney-magic-at-the-sun-life-premier-suite",
-      "image": {
-        "src": "https://cebudailynews.inquirer.net/files/2026/12/01-disney-on-ice-cebu-moana-sailboat-620x465.jpg",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "The magic of Disney came alive at SM Seaside Cebu Arena as Disney On Ice presents Let&#8217;s Dance! brought some of the world&#8217;s most beloved stories to Cebu through a spectacular showcase of music, imagination and artistry. On Friday, December 4, 2026, Sun Life Philippines welcomed members of the media and special guests to its Premier Suite for one of the performances of Disney On Ice&#8217;s Cebu leg, offering an exclusive viewing experience that paired the enchantment of Disney with the comfort and elegance of premium hospitality. The Premier Suites at SM Seaside Cebu Arena provide brands with dedicated spaces to host valued [&hellip;]... Keep on reading: A touch of Disney magic at the Sun Life Premier Suite"
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
-    },
-    {
-      "id": "inq-1jwj8zz",
-      "source": "inq",
-      "title": "Another fratman dies: Upsilon alumni vow cooperation in probe",
-      "summary": "MANILA, Philippines — Upsilon Sigma Phi fraternity alumni said they are taking “very seriously” the circumstances surrounding the death of its resident member, while coordinating with authorities and…",
-      "byline": "",
-      "section": "",
-      "published": "2026-12-06T08:40:39.000Z",
-      "firstSeen": "2026-12-06T09:00:59.064Z",
-      "url": "https://cebudailynews.inquirer.net/791671/another-fratman-dies-upsilon-alumni-vow-cooperation-in-probe",
-      "image": {
-        "src": "https://cebudailynews.inquirer.net/files/2026/12/Untitled-Design-10-620x364.jpg",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "MANILA, Philippines — Upsilon Sigma Phi fraternity alumni said they are taking “very seriously” the circumstances surrounding the death of its resident member, while coordinating with authorities and standing firm against violence amid reports on hazing. On December 2, Nico Sebastian “Basti” Elepaño Roque reportedly passed away at the age of 19. In a statement on Sunday, the Upsilon Sigma Phi Alumni Association said: “We are coordinating with the University of the Philippines (UP), which is conducting its own investigation, and remain committed to cooperating fully with the appropriate authorities and respecting due process.” “We remain unequivocal in our stand against [&hellip;]... Keep on reading: Another fratman dies: Upsilon alumni vow cooperation in probe"
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
-    },
-    {
-      "id": "inq-6ia1nf",
-      "source": "inq",
-      "title": "UP student leaders demand impartial probe into alleged hazing death",
-      "summary": "MANILA, Philippines — Student leaders of the University of the Philippines (UP) on Sunday called for a thorough, impartial and transparent investigation into the death of 19-year-old Nico Sebastian…",
-      "byline": "Dexter Cabalza",
-      "section": "",
-      "published": "2026-12-06T08:35:18.000Z",
-      "firstSeen": "2026-12-06T10:01:06.488Z",
-      "url": "https://newsinfo.inquirer.net/2353032/up-student-leaders-demand-impartial-probe-into-alleged-hazing-death",
-      "image": {
-        "src": "https://newsinfo.inquirer.net/files/2025/12/UP-Diliman-16december2025-620x349.jpg",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "MANILA, Philippines — Student leaders of the University of the Philippines (UP) on Sunday called for a thorough, impartial and transparent investigation into the death of 19-year-old Nico Sebastian “Basti” Roque amid suspicions that he may have been a victim of fraternity hazing."
-        },
-        {
-          "type": "p",
-          "text": "The calls came as both the UP Diliman administration and the UP System had yet to issue public statements on the alleged hazing incident as of Sunday, four days after Roque’s death."
-        },
-        {
-          "type": "p",
-          "text": "Rommer Publico, head of the UP Diliman University Student Council’s (USC) Committee on Organizations, Fraternities and Sororities (COFS), disclosed that Roque was also a member of the committee’s task force."
-        },
-        {
-          "type": "p",
-          "text": "“The recent reports surrounding his death, particularly the accounts of his mother regarding possible hazing, are deeply concerning and must not be taken lightly. We demand a thorough and impartial investigation into the circumstances surrounding his death, with full transparency and accountability,” Publico said in a statement."
-        },
-        {
-          "type": "p",
-          "text": "He vowed to assist Roque’s family and coordinate with concerned university offices in their pursuit of truth and justice."
-        },
-        {
-          "type": "p",
-          "text": "Roque, a student of the UP College of Business Administration and a member of the Upsilon Sigma Phi fraternity, died on Dec. 2."
-        },
-        {
-          "type": "p",
-          "text": "According to the university’s official student publication, Philippine Collegian, Roque’s parents suspect that hazing may have caused his death after bruises and hematomas were found on various parts of his body."
-        },
-        {
-          "type": "p",
-          "text": "His family has filed a report with the Valenzuela City Police Station and is awaiting the results of an autopsy."
-        },
-        {
-          "type": "p",
-          "text": "The Upsilon Sigma Phi Alumni Association earlier said it was coordinating with UP, which was conducting its own investigation, and pledged to cooperate fully with authorities. /ms"
-        }
-      ],
-      "truncated": false,
-      "fx": 6,
-      "source_of_text": "page"
-    },
-    {
       "id": "inqg-yadpap",
       "source": "inqg",
       "title": "Brazil&#8217;s Lula has cancerous skin lesion removed",
@@ -8624,106 +8790,6 @@
       "fx": 6,
       "source_of_text": "summary",
       "why": "headline only by design — this outlet blocks article pages"
-    },
-    {
-      "id": "inqn-1v1kwpb",
-      "source": "inqn",
-      "title": "Sara Duterte trial: Prosecution yet to choose closing speaker – Luistro",
-      "summary": "MANILA, Philippines — The prosecution in the impeachment trial of Vice President Sara Duterte has yet to select a member who will deliver the closing arguments as proceedings before the Senate…",
-      "byline": "mmercado",
-      "section": "Latest News Stories",
-      "published": "2026-12-06T05:01:03.188Z",
-      "firstSeen": "2026-12-06T05:01:03.188Z",
-      "url": "https://newsinfo.inquirer.net/2352932/sara-duterte-trial-prosecution-yet-to-choose-closing-speaker-luistro",
-      "image": {
-        "src": "https://newsinfo.inquirer.net/files/2026/07/1254157.jpeg",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "MANILA, Philippines — The prosecution in the impeachment trial of Vice President Sara Duterte has yet to select a member who will deliver the closing arguments as proceedings before the Senate Impeachment Court draw to a close, lead prosecutor and Batangas Rep. Gerville Luistro said."
-        },
-        {
-          "type": "p",
-          "text": "Luistro said the task should fall to one of the lawmakers serving as public prosecutors rather than any of the private lawyers assisting the prosecution team."
-        },
-        {
-          "type": "p",
-          "text": "“We are not certain yet who among the prosecution will be doing this closing argument, but what I remember from the rules is it has to be public prosecutors,” Luistro said in Filipino during the Saturday News Forum."
-        },
-        {
-          "type": "p",
-          "text": "The impeachment court had tentatively scheduled the closing arguments in Duterte’s trial for Wednesday, Dec. 16, followed by the verdict vote on Dec. 17."
-        },
-        {
-          "type": "p",
-          "text": "Luistro said both the prosecution and Duterte’s defense counsel would get one hour each for their closing arguments and could agree to split that time to allow for rebuttals."
-        },
-        {
-          "type": "p",
-          "text": "“What is clear from the guidance of the impeachment court is that the prosecution and the defense only have one hour each for the purpose of the closing argument,” she said in Filipino."
-        },
-        {
-          "type": "p",
-          "text": "“But it will depend on the party’s strategy. If you wish to split it into two, you will have a chance to respond to whatever will be pronounced by the other party,” she added. /mcm"
-        }
-      ],
-      "truncated": false,
-      "fx": 6,
-      "source_of_text": "page"
-    },
-    {
-      "id": "inqn-3m4w9y",
-      "source": "inqn",
-      "title": "Lanao del Sur gov proposes task force to settle electric co-op’s debt",
-      "summary": "MARAWI CITY — Lanao del Sur Gov. Mamintal Adiong Jr. has proposed creating a Provincial Power and Energy Task Force to address problems facing the Lanao del Sur Electric Cooperative Inc. (Lasureco),…",
-      "byline": "mmercado",
-      "section": "Latest News Stories",
-      "published": "2026-12-06T05:01:03.188Z",
-      "firstSeen": "2026-12-06T05:01:03.188Z",
-      "url": "https://newsinfo.inquirer.net/2352914/lanao-del-sur-gov-proposes-task-force-to-settle-electric-co-ops-debt",
-      "image": {
-        "src": "https://newsinfo.inquirer.net/files/2022/09/Lanao-del-Sur-map-filephoto-091522.jpg",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "MARAWI CITY — Lanao del Sur Gov. Mamintal Adiong Jr. has proposed creating a Provincial Power and Energy Task Force to address problems facing the Lanao del Sur Electric Cooperative Inc. (Lasureco), which had accumulated nearly P19.4 billion in debt as of October 2026."
-        },
-        {
-          "type": "p",
-          "text": "Adiong noted that the utility’s debt had been compounded, among other factors, by nonpaying power consumers across the province."
-        },
-        {
-          "type": "p",
-          "text": "“Let us stop blaming and pointing fingers at each other. Instead, we need to work together and find solutions to improve the system. I urged every household to pay their electric bills religiously,” Adiong said."
-        },
-        {
-          "type": "p",
-          "text": "During the First Lanao del Sur Power and Energy Summit held here on Thursday last week, Adiong suggested that members of the task force, once organized, meet monthly to discuss issues and problems besetting the electric cooperative."
-        },
-        {
-          "type": "p",
-          "text": "The summit carried the theme “One Provincial Voice for Continued, Fair and Affordable Power – From Our Lake to Every Home.”"
-        },
-        {
-          "type": "p",
-          "text": "Adiong said local government units in the province could help Lasureco repay its debts by paying portions of their constituents’ electric bills."
-        },
-        {
-          "type": "p",
-          "text": "In his presentation during the summit, Engr. Junaid Lao, head of Lasureco’s area services department, disclosed that the utility owed the National Grid Corporation of the Philippines about P2.4 billion, the Power Sector Assets and Liabilities Management Corp. P16.7 billion, and the National Electrification Administration (NEA) P283.5 million."
-        },
-        {
-          "type": "p",
-          "text": "NEA data showed that Lasureco’s monthly collections surpassed P30 million for the first time last September. /mcm"
-        }
-      ],
-      "truncated": false,
-      "fx": 6,
-      "source_of_text": "page"
     },
     {
       "id": "inqg-dnbi0i",
@@ -14457,50 +14523,6 @@
       "source_of_text": "page"
     },
     {
-      "id": "abs-zsrble",
-      "source": "abs",
-      "title": "TV PATROL: ICC detention facility kung saan nakadetine si Duterte ipinasilip sa media",
-      "summary": "Sa pambihirang pagkakataon, pinayagan ng International Criminal Court ang ilang mamamahayag na makapasok at masilip ang detention facility sa scheveningen para mas maintindihan ang sistema at…",
-      "byline": "",
-      "section": "",
-      "published": "2026-12-05T12:56:55.000Z",
-      "firstSeen": "2026-12-05T13:01:01.665Z",
-      "url": "https://www.abs-cbn.com/news/world/2026/12/5/tv-patrol-icc-detention-facility-kung-saan-nakadetine-si-duterte-ipinasilip-sa-media-2056",
-      "image": null,
-      "blocks": [
-        {
-          "type": "p",
-          "text": "Sa pambihirang pagkakataon, pinayagan ng International Criminal Court ang ilang mamamahayag na makapasok at masilip ang detention facility sa scheveningen para mas maintindihan ang sistema at patakaran sa loob ng gusali."
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "headline only by design — this outlet blocks article pages"
-    },
-    {
-      "id": "abs-1x9q47a",
-      "source": "abs",
-      "title": "TV PATROL: DMW siniguro ang tulong para sa mga biktima ng human trafficking sa Russia",
-      "summary": "Paparating na ang tulong sa mga hinihinalang biktima ng human trafficking sa Russia.",
-      "byline": "",
-      "section": "",
-      "published": "2026-12-05T12:52:04.000Z",
-      "firstSeen": "2026-12-05T13:01:01.666Z",
-      "url": "https://www.abs-cbn.com/news/nation/2026/12/5/tv-patrol-dmw-siniguro-ang-tulong-para-sa-mga-biktima-ng-human-trafficking-sa-russia-2052",
-      "image": null,
-      "blocks": [
-        {
-          "type": "p",
-          "text": "Paparating na ang tulong sa mga hinihinalang biktima ng human trafficking sa Russia."
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "headline only by design — this outlet blocks article pages"
-    },
-    {
       "id": "abs-1cjmmiw",
       "source": "abs",
       "title": "China coast guard ship carried out dangerous maneuvers vs BRP Teresa Magbanua, PCG says",
@@ -14617,20 +14639,130 @@
       "source_of_text": "page"
     },
     {
-      "id": "abs-14hx3sx",
+      "id": "abs-m1iz6t",
       "source": "abs",
-      "title": "TV PATROL: Babae sugatan sa bumigay na bahagi ng tulay sa Guinobatan, Albay",
-      "summary": "Sugatan ang limampu't apat na taong gulang na babae matapos ma-stranded sa bumigay na bahagi ng tulay sa Guinobatan, Albay nitong Biyernes, December 4.",
+      "title": "TV PATROL: 5 sasakyan nasunog sa QC",
+      "summary": "Limang sasakyan ang nasunog sa Quezon City ngayong Sabado ng madaling araw.",
       "byline": "",
       "section": "",
-      "published": "2026-12-05T12:33:46.000Z",
-      "firstSeen": "2026-12-05T13:01:02.592Z",
-      "url": "https://www.abs-cbn.com/news/regions/2026/12/5/tv-patrol-babae-sugatan-sa-bumigay-na-bahagi-ng-tulay-sa-guinobatan-albay-2033",
+      "published": "2026-12-05T12:29:07.000Z",
+      "firstSeen": "2026-12-06T13:00:57.648Z",
+      "url": "https://www.abs-cbn.com/news/nation/2026/12/5/tv-patrol-5-sasakyan-nasunog-sa-qc-2029",
       "image": null,
       "blocks": [
         {
           "type": "p",
-          "text": "Sugatan ang limampu't apat na taong gulang na babae matapos ma-stranded sa bumigay na bahagi ng tulay sa Guinobatan, Albay nitong Biyernes, December 4."
+          "text": "Limang sasakyan ang nasunog sa Quezon City ngayong Sabado ng madaling araw."
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "headline only by design — this outlet blocks article pages"
+    },
+    {
+      "id": "abs-zoljes",
+      "source": "abs",
+      "title": "TV PATROL: 130 merchants lumahok sa Maginhawa Arts and Food Festival",
+      "summary": "Umarangkada ang Maginhawa Arts and Food Festival sa Quezon City.",
+      "byline": "",
+      "section": "",
+      "published": "2026-12-05T12:22:38.000Z",
+      "firstSeen": "2026-12-06T13:00:57.649Z",
+      "url": "https://www.abs-cbn.com/lifestyle/food-travel/2026/12/5/tvpatrol-130-merchants-lumahok-sa-maginhawa-arts-and-food-festival-sa-quezon-city-2022",
+      "image": null,
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Umarangkada ang Maginhawa Arts and Food Festival sa Quezon City."
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "headline only by design — this outlet blocks article pages"
+    },
+    {
+      "id": "abs-1k7u5n6",
+      "source": "abs",
+      "title": "Filipino athletes bag silver, bronze in Tagaytay CT Track Asia Cup",
+      "summary": "Filipino athletes displayed their potential in track cycling by clinching a silver and a bronze medal on Day 1 of the Track Asia Cup on Friday at the Tagaytay CT Velodrome.",
+      "byline": "",
+      "section": "",
+      "published": "2026-12-05T12:18:28.000Z",
+      "firstSeen": "2026-12-06T13:00:59.523Z",
+      "url": "https://www.abs-cbn.com/sports/othersports/2026/12/5/filipino-athletes-bag-silver-bronze-in-tagaytay-ct-track-asia-cup-2018",
+      "image": null,
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Filipino athletes displayed their potential in track cycling by clinching a silver and a bronze medal on Day 1 of the Track Asia Cup on Friday at the Tagaytay CT Velodrome."
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "headline only by design — this outlet blocks article pages"
+    },
+    {
+      "id": "abs-12lmww1",
+      "source": "abs",
+      "title": "TV PATROL: Dating UN Rapporteur idinetalye ang umano'y 'pattern' ng pagpatay ng Davao Death Squad",
+      "summary": "Sumalang bilang ikalawang testigo ng prosekusyon sa International Criminal Court ang dating United Nations Special Rapporteur na si Philip Alston nitong Biyernes.",
+      "byline": "",
+      "section": "",
+      "published": "2026-12-05T12:15:47.000Z",
+      "firstSeen": "2026-12-06T13:01:04.079Z",
+      "url": "https://www.abs-cbn.com/news/nation/2026/12/5/tv-patrol-dating-un-rapporteur-idinetalye-ang-umano-y-pattern-ng-pagpatay-ng-davao-death-squad-2015",
+      "image": null,
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Sumalang bilang ikalawang testigo ng prosekusyon sa International Criminal Court ang dating United Nations Special Rapporteur na si Philip Alston nitong Biyernes."
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "headline only by design — this outlet blocks article pages"
+    },
+    {
+      "id": "abs-1w3sko7",
+      "source": "abs",
+      "title": "Volleyball: FEU, Adamson to battle for SSL Unity Cup crown",
+      "summary": "Far Eastern University and Adamson University will clash for the 2026 Shakey’s Super League (SSL) Unity Cup title in a best-of-three championship series starting on Sunday at the Rizal Memorial…",
+      "byline": "",
+      "section": "",
+      "published": "2026-12-05T12:14:33.000Z",
+      "firstSeen": "2026-12-06T13:01:05.647Z",
+      "url": "https://www.abs-cbn.com/sports/volleyball/2026/12/5/volleyball-feu-adamson-to-battle-for-ssl-unity-cup-crown-2014",
+      "image": null,
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Far Eastern University and Adamson University will clash for the 2026 Shakey’s Super League (SSL) Unity Cup title in a best-of-three championship series starting on Sunday at the Rizal Memorial Coliseum."
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "headline only by design — this outlet blocks article pages"
+    },
+    {
+      "id": "abs-1ln09k4",
+      "source": "abs",
+      "title": "TV PATROL: 300 kaanak ng drug war victims dumalo sa pagtitipon para sa Kapaskuhan",
+      "summary": "Pasko ng paghilom. Ito ang temang naging sentro ng pagtitipon ngayong kapaskuhan ng mga pamilya ng biktima ng war on drugs ng nakaraang administrasyon.",
+      "byline": "",
+      "section": "",
+      "published": "2026-12-05T12:11:41.000Z",
+      "firstSeen": "2026-12-06T13:01:08.489Z",
+      "url": "https://www.abs-cbn.com/news/nation/2026/12/5/tv-patrol-300-kaanak-ng-drug-war-victims-dumalo-sa-pagtitipon-para-sa-kapaskuhan-2011",
+      "image": null,
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Pasko ng paghilom. Ito ang temang naging sentro ng pagtitipon ngayong kapaskuhan ng mga pamilya ng biktima ng war on drugs ng nakaraang administrasyon."
         }
       ],
       "truncated": true,
@@ -14798,6 +14930,50 @@
       "truncated": false,
       "fx": 6,
       "source_of_text": "page"
+    },
+    {
+      "id": "abs-45qzkt",
+      "source": "abs",
+      "title": "UAAP: UST sweeps beach volleyball elims despite NU's first-set shocker",
+      "summary": "UST's Sofiah Pagara and Khy Progella dropped a set for the first time in two years, but the defending women's champions still prevailed over NU's Honey Grace Cordero and Kizil Quijote, 19-21, 21-8,…",
+      "byline": "",
+      "section": "",
+      "published": "2026-12-05T12:08:47.000Z",
+      "firstSeen": "2026-12-06T13:01:08.489Z",
+      "url": "https://www.abs-cbn.com/sports/volleyball/2026/12/5/uaap-ust-sweeps-beach-volleyball-elims-despite-nu-s-first-set-shocker-2008",
+      "image": null,
+      "blocks": [
+        {
+          "type": "p",
+          "text": "UST's Sofiah Pagara and Khy Progella dropped a set for the first time in two years, but the defending women's champions still prevailed over NU's Honey Grace Cordero and Kizil Quijote, 19-21, 21-8, 15-7, to complete a sweep of the UAAP Season 89 beach volleyball eliminations Saturday."
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "headline only by design — this outlet blocks article pages"
+    },
+    {
+      "id": "abs-1xdt8pz",
+      "source": "abs",
+      "title": "TV PATROL: Paulo Avelino tiniyak na babalik si Kim Chiu para i-promote ang 'A Perfect Marriage'",
+      "summary": "Nagpaliwanag si Paulo Avelino kung bakit wala sa grand media conference ng 'A Perfect Marriage' ang ka-love team na si Kim Chiu.",
+      "byline": "",
+      "section": "",
+      "published": "2026-12-05T12:08:31.000Z",
+      "firstSeen": "2026-12-06T13:01:08.489Z",
+      "url": "https://www.abs-cbn.com/entertainment/showbiz/movies-series/2026/12/5/tv-patrol-paulo-avelino-tiniyak-na-babalik-si-kim-chiu-para-i-promote-ang-a-perfect-marriage-2008",
+      "image": null,
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Nagpaliwanag si Paulo Avelino kung bakit wala sa grand media conference ng 'A Perfect Marriage' ang ka-love team na si Kim Chiu."
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "headline only by design — this outlet blocks article pages"
     },
     {
       "id": "inqg-xzu9fo",
@@ -17241,6 +17417,28 @@
       "why": "headline only by design — this outlet blocks article pages"
     },
     {
+      "id": "abs-rwds1j",
+      "source": "abs",
+      "title": "'Pinatunayan mo na kaya mo:' Kuya validates Daniela’s 'ambag' following her team’s successful LigTask finish",
+      "summary": "Let us look back into the highly emotional, heartfelt, and insightful conversation of “PBB Collab 3.0” housemate Daniela Stranner with Big Brother.",
+      "byline": "",
+      "section": "",
+      "published": "2026-12-05T06:38:28.000Z",
+      "firstSeen": "2026-12-06T13:01:09.206Z",
+      "url": "https://www.abs-cbn.com/entertainment/studios/tv/2026/12/4/kuya-validates-daniela-s-ambag-following-her-team-s-successful-ligtask-challenge-1953",
+      "image": null,
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Let us look back into the highly emotional, heartfelt, and insightful conversation of “PBB Collab 3.0” housemate Daniela Stranner with Big Brother."
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "headline only by design — this outlet blocks article pages"
+    },
+    {
       "id": "grd-1xmw9qc",
       "source": "grd",
       "title": "Canadian pilot angers Cuba by dropping ‘freedom’ leaflets over Havana",
@@ -17651,31 +17849,6 @@
       "why": "headline only by design — this outlet blocks article pages"
     },
     {
-      "id": "inqg-15ahmnn",
-      "source": "inqg",
-      "title": "Ex-UN monitor recalls ‘climate of fear’ under mayor Duterte",
-      "summary": "The prosecution in the trial of former President Rodrigo Duterte for crimes against humanity presented as its second witness a former UN official who investigated the extrajudicial killings (EJKs)…",
-      "byline": "jcristobal",
-      "section": "Headlines",
-      "published": "2026-12-05T05:32:00.000Z",
-      "firstSeen": "2026-12-05T22:01:12.750Z",
-      "url": "https://globalnation.inquirer.net/351401/ex-un-monitor-recalls-climate-of-fear-under-mayor-duterte",
-      "image": {
-        "src": "https://globalnation.inquirer.net/files/2026/12/News1343266.jpg",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "The prosecution in the trial of former President Rodrigo Duterte for crimes against humanity presented as its second witness a former UN official who investigated the extrajudicial killings (EJKs) committed when the Philippine leader was still Davao City mayor. Former UN special rapporteur Philip Alston told the International Criminal Court (ICC) judges that Duterte was"
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
-    },
-    {
       "id": "abs-lffa0",
       "source": "abs",
       "title": "Judy Ann Santos on reunion project with Piolo Pascual: 'Move on na tayo'",
@@ -17894,28 +18067,6 @@
         {
           "type": "p",
           "text": "US President Donald Trump on Friday signed an executive order to rename a California national forest in honor of the late actor John Wayne."
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "headline only by design — this outlet blocks article pages"
-    },
-    {
-      "id": "abs-1xvry4s",
-      "source": "abs",
-      "title": "Imus City lights up 40-foot Christmas tree to mark holiday season",
-      "summary": "The plaza of Imus City in Cavite was once again illuminated with dazzling Christmas lights as the local government held its annual Christmas lighting ceremony, marking the start of the holiday…",
-      "byline": "",
-      "section": "",
-      "published": "2026-12-05T03:37:27.000Z",
-      "firstSeen": "2026-12-06T04:31:04.297Z",
-      "url": "https://www.abs-cbn.com/news/regions/2026/12/5/imus-city-lights-up-40-foot-christmas-tree-to-mark-holiday-season-1137",
-      "image": null,
-      "blocks": [
-        {
-          "type": "p",
-          "text": "The plaza of Imus City in Cavite was once again illuminated with dazzling Christmas lights as the local government held its annual Christmas lighting ceremony, marking the start of the holiday celebrations."
         }
       ],
       "truncated": true,
