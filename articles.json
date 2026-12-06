@@ -1,6 +1,6 @@
 {
   "version": "0.17.20",
-  "updated": "2026-12-06T12:01:25.508Z",
+  "updated": "2026-12-06T12:31:27.707Z",
   "sources": [
     {
       "id": "inq",
@@ -53,38 +53,13 @@
   ],
   "articles": [
     {
-      "id": "inqg-wmjv5r",
-      "source": "inqg",
-      "title": "Mike Waltz vows to be a fighter for Trump as next press secretary",
-      "summary": "SIMI VALLEY, United States — United Nations Ambassador Mike Waltz on Saturday said he will be a “blocker” and a “fighter” for President Donald Trump while serving as the next press secretary,…",
-      "byline": "mmercado",
-      "section": "Americas",
-      "published": "2026-12-06T12:01:02.099Z",
-      "firstSeen": "2026-12-06T06:00:58.965Z",
-      "url": "https://globalnation.inquirer.net/351528/mike-waltz-vows-to-be-a-fighter-for-trump-as-next-press-secretary",
-      "image": {
-        "src": "https://globalnation.inquirer.net/files/2026/12/Mike-Waltz-vows-to-be-a-fighter-for-Trump-as-next-press-secretary.png",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "SIMI VALLEY, United States — United Nations Ambassador Mike Waltz on Saturday said he will be a “blocker” and a “fighter” for President Donald Trump while serving as the next press secretary, affirming his loyalty to the president in his first public appearance since being picked for the job. Waltz, speaking at the Reagan National"
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
-    },
-    {
       "id": "inqg-se0avn",
       "source": "inqg",
       "title": "Indonesia&#8217;s market building collapses",
       "summary": "MALANG, Indonesia — A section of a two-story market building in Indonesia&#8217;s East Java province collapsed before dawn Sunday, killing at least three people and injuring another, as rescuers…",
       "byline": "mmercado",
       "section": "Asia",
-      "published": "2026-12-06T12:01:02.099Z",
+      "published": "2026-12-06T12:31:00.700Z",
       "firstSeen": "2026-12-06T05:30:56.214Z",
       "url": "https://globalnation.inquirer.net/351519/indonesias-market-building-collapses",
       "image": {
@@ -109,7 +84,7 @@
       "summary": "WASHINGTON — President Donald Trump has granted a posthumous pardon to celebrated singer Billie Holiday for a federal drug conviction in Pennsylvania nearly 80 years ago, the Justice Department…",
       "byline": "besguerra",
       "section": "Americas",
-      "published": "2026-12-06T12:01:02.098Z",
+      "published": "2026-12-06T12:31:00.698Z",
       "firstSeen": "2026-12-06T11:30:56.686Z",
       "url": "https://globalnation.inquirer.net/351537/trump-grants-posthumous-pardon-to-billie-holiday",
       "image": {
@@ -126,6 +101,278 @@
       "fx": 6,
       "source_of_text": "summary",
       "why": "doorway HTTP 403; direct HTTP 403"
+    },
+    {
+      "id": "inqg-wmjv5r",
+      "source": "inqg",
+      "title": "Mike Waltz vows to be a fighter for Trump as next press secretary",
+      "summary": "SIMI VALLEY, United States — United Nations Ambassador Mike Waltz on Saturday said he will be a “blocker” and a “fighter” for President Donald Trump while serving as the next press secretary,…",
+      "byline": "mmercado",
+      "section": "Americas",
+      "published": "2026-12-06T12:31:00.698Z",
+      "firstSeen": "2026-12-06T06:00:58.965Z",
+      "url": "https://globalnation.inquirer.net/351528/mike-waltz-vows-to-be-a-fighter-for-trump-as-next-press-secretary",
+      "image": {
+        "src": "https://globalnation.inquirer.net/files/2026/12/Mike-Waltz-vows-to-be-a-fighter-for-Trump-as-next-press-secretary.png",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "SIMI VALLEY, United States — United Nations Ambassador Mike Waltz on Saturday said he will be a “blocker” and a “fighter” for President Donald Trump while serving as the next press secretary, affirming his loyalty to the president in his first public appearance since being picked for the job. Waltz, speaking at the Reagan National"
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
+    },
+    {
+      "id": "abs-wa1dpo",
+      "source": "abs",
+      "title": "TV PATROL: Ina ni Nico 'Basti' Roque ikinuwento ang mga huling sandali ng anak",
+      "summary": "Katotohanan at hustisya ang panawagan ng pamilya ng 19-anyos na UP Diliman student na nasawi dahil sa umano'y fraternity hazing.",
+      "byline": "",
+      "section": "",
+      "published": "2026-12-06T12:27:53.000Z",
+      "firstSeen": "2026-12-06T12:31:00.698Z",
+      "url": "https://www.abs-cbn.com/news/nation/2026/12/6/tv-patrol-ina-ni-nico-basti-roque-ikinuwento-ang-mga-huling-sandali-ng-anak-2027",
+      "image": null,
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Katotohanan at hustisya ang panawagan ng pamilya ng 19-anyos na UP Diliman student na nasawi dahil sa umano'y fraternity hazing."
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "headline only by design — this outlet blocks article pages"
+    },
+    {
+      "id": "abs-1fyh6ht",
+      "source": "abs",
+      "title": "UAAP: Ududo’s perseverance, faith pay off with another Finals run for UP",
+      "summary": "Dikachi Ududo has fought through circumstances beyond his control to keep his place in the UAAP, and his perseverance paid off just in time to steer University of the Philippines back to the Finals.",
+      "byline": "",
+      "section": "",
+      "published": "2026-12-06T12:27:45.000Z",
+      "firstSeen": "2026-12-06T12:31:00.698Z",
+      "url": "https://www.abs-cbn.com/sports/basketball/2026/12/6/uaap-ududo-s-perseverance-faith-pay-off-with-another-finals-run-for-up-2027",
+      "image": null,
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Dikachi Ududo has fought through circumstances beyond his control to keep his place in the UAAP, and his perseverance paid off just in time to steer University of the Philippines back to the Finals."
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "headline only by design — this outlet blocks article pages"
+    },
+    {
+      "id": "abs-64lwln",
+      "source": "abs",
+      "title": "US Federal Reserve expected to raise rates as inflation bites",
+      "summary": "US Federal Reserve policymakers are set to meet next week with markets expecting them to resume raising interest rates to combat stubbornly high inflation.",
+      "byline": "",
+      "section": "",
+      "published": "2026-12-06T12:25:03.000Z",
+      "firstSeen": "2026-12-06T12:31:00.701Z",
+      "url": "https://www.abs-cbn.com/news/business/2026/12/6/us-federal-reserve-expected-to-raise-rates-as-inflation-bites-2025",
+      "image": null,
+      "blocks": [
+        {
+          "type": "p",
+          "text": "US Federal Reserve policymakers are set to meet next week with markets expecting them to resume raising interest rates to combat stubbornly high inflation."
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "headline only by design — this outlet blocks article pages"
+    },
+    {
+      "id": "inq-c7fdd4",
+      "source": "inq",
+      "title": "Only 4 of 6 Miss Charm PH queens got to compete",
+      "summary": "Apriel Smith made history as the first Filipino woman to win the Miss Charm title at the international pageant&#8217;s fourth edition, but she was already the sixth titleholder to hold the Miss Charm…",
+      "byline": "",
+      "section": "",
+      "published": "2026-12-06T12:24:30.000Z",
+      "firstSeen": "2026-12-06T12:31:00.698Z",
+      "url": "https://entertainment.inquirer.net/693069/only-4-of-6-miss-charm-ph-queens-got-to-compete",
+      "image": {
+        "src": "https://entertainment.inquirer.net/files/2026/12/CharmPH6-700x394.jpg",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Apriel Smith made history as the first Filipino woman to win the Miss Charm title at the international pageant&#8217;s fourth edition, but she was already the sixth titleholder to hold the Miss Charm Philippines crown. Before her victory at the culmination of the 2026 pageant in Ho Chi Minh City, Vietnam, on Dec. 5, there had been five other ladies tasked to carry the Philippine flag. But only three of them got to compete. The first Miss Charm Philippines titleholder was &#8220;legacy queen&#8221; Ashley Subijano Montenegro, daughter of former TV host Hans Montenegro and 1994 Binibining Pilipinas World Cara Subijano. She [&hellip;]... Keep on reading: Only 4 of 6 Miss Charm PH queens got to compete"
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
+    },
+    {
+      "id": "abs-1abl902",
+      "source": "abs",
+      "title": "UP Diliman student council condemns hazing, calls for justice for Basti Roque",
+      "summary": "The University of the Philippines Diliman University Student Council (UPD USC) has condemned hazing and fraternity-related violence following the death of 19-year-old student Nico Sebastian “Basti”…",
+      "byline": "",
+      "section": "",
+      "published": "2026-12-06T12:21:01.000Z",
+      "firstSeen": "2026-12-06T12:31:01.285Z",
+      "url": "https://www.abs-cbn.com/news/nation/2026/12/6/up-diliman-student-council-condemns-hazing-calls-for-justice-for-basti-roque-2021",
+      "image": null,
+      "blocks": [
+        {
+          "type": "p",
+          "text": "The University of the Philippines Diliman University Student Council (UPD USC) has condemned hazing and fraternity-related violence following the death of 19-year-old student Nico Sebastian “Basti” Roque."
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "headline only by design — this outlet blocks article pages"
+    },
+    {
+      "id": "abs-1iadgn",
+      "source": "abs",
+      "title": "TV PATROL: Star Magic artists kanya-kanyang pakulo sa day 2 ng Fan2Fam meet fest",
+      "summary": "Kanya kanyang pakulo ang Star Magic artists para pasayahin ang mga Kapamilya sa ikalawang araw ng kauna unahang Fan2Fam fan meet fest sa ABS-CBN compound nitong Sabado.",
+      "byline": "",
+      "section": "",
+      "published": "2026-12-06T12:19:34.000Z",
+      "firstSeen": "2026-12-06T12:31:02.671Z",
+      "url": "https://www.abs-cbn.com/entertainment/showbiz/events/2026/12/6/tv-patrol-star-magic-artists-kanya-kanyang-pakulo-sa-day-2-ng-fan2fam-meet-fest-2019",
+      "image": null,
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Kanya kanyang pakulo ang Star Magic artists para pasayahin ang mga Kapamilya sa ikalawang araw ng kauna unahang Fan2Fam fan meet fest sa ABS-CBN compound nitong Sabado."
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "headline only by design — this outlet blocks article pages"
+    },
+    {
+      "id": "abs-fpl9o0",
+      "source": "abs",
+      "title": "TV PATROL: Lacson tinanggap ang sorry ni Padilla sa umano'y bayaran ng P50-M sa Corona conviction",
+      "summary": "Tinanggap ni Sen. Panfilo Lacson ang paghingi ng sorry ni Senador Robin Padilla. Ito'y kasunod ng kanyang paratang na tumanggap umano ng limampung milyong pisong pondo ang senator-judges sa…",
+      "byline": "",
+      "section": "",
+      "published": "2026-12-06T12:16:43.000Z",
+      "firstSeen": "2026-12-06T12:31:06.131Z",
+      "url": "https://www.abs-cbn.com/news/nation/2026/12/6/tv-patrol-lacson-tinanggap-ang-sorry-ni-padilla-sa-umano-y-bayaran-sa-corona-conviction-2016",
+      "image": null,
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Tinanggap ni Sen. Panfilo Lacson ang paghingi ng sorry ni Senador Robin Padilla. Ito'y kasunod ng kanyang paratang na tumanggap umano ng limampung milyong pisong pondo ang senator-judges sa pag-convict noon kay dating Chief Justice Renato Corona."
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "headline only by design — this outlet blocks article pages"
+    },
+    {
+      "id": "bbc-sitl92",
+      "source": "bbc",
+      "title": "Chicago Med star Marlyne Barrett dies aged 48",
+      "summary": "The TV actress, who also appeared in The Wire, died after a \"brief illness\", a representative told People magazine.",
+      "byline": "Matt Spivey",
+      "section": "",
+      "published": "2026-12-06T12:09:52.000Z",
+      "firstSeen": "2026-12-06T12:31:00.698Z",
+      "url": "https://www.bbc.co.uk/news/articles/c6vg2j2x92dno?at_medium=RSS&at_campaign=rss",
+      "image": {
+        "src": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/82c2/live/22857360-f168-11f1-b77b-cf755c7e0b43.jpg",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Actress Marlyne Barrett, best known for playing Maggie Lockwood in US TV series Chicago Med, has died at the age of 48."
+        },
+        {
+          "type": "p",
+          "text": "In a joint statement on Saturday, NBC, Universal Television, and Wolf Entertainment said \"Marlyne's contributions to Chicago Med were invaluable and her loss is immeasurable to all of us\"."
+        },
+        {
+          "type": "p",
+          "text": "They said her character in the NBC medical drama series \"gave voice to all of us in some of the darkest and scariest times of our lives\", adding: \"We will miss her dearly.\""
+        },
+        {
+          "type": "p",
+          "text": "A representative for Barrett reportedly told People magazine: \"With a heavy heart, I share the news that Chicago Med's Marlyne Barrett passed away this morning after a brief illness.\""
+        },
+        {
+          "type": "p",
+          "text": "The actress told the magazine in 2022 that she had been diagnosed with uterine and ovarian cancer."
+        },
+        {
+          "type": "p",
+          "text": "In September 2024, she said she was in \"complete remission\" after 30 rounds of chemotherapy, according to People."
+        },
+        {
+          "type": "p",
+          "text": "Her cause of death was not confirmed by the representative."
+        },
+        {
+          "type": "p",
+          "text": "Barrett's other on-screen credits included appearances on US shows The Wire and Law & Order, and the 2005 film Hitch, which starred Will Smith."
+        },
+        {
+          "type": "p",
+          "text": "She stepped back from Chicago Med in 2025 after playing Lockwood, a charge nurse in an emergency department, from season one through to season 10."
+        },
+        {
+          "type": "p",
+          "text": "Barrett had links to nursing outside of the show. Born Marlyne Nayokah Afflack in 1978 in Brooklyn, New York, her father was a medical engineer, while her mother was a nurse."
+        },
+        {
+          "type": "p",
+          "text": "She told Edge Magazine in 2018 that she graduated nursing school as \"a promise I made to my parents\" before turning to showbiz."
+        },
+        {
+          "type": "p",
+          "text": "She is survived by her husband Gavin and their two children."
+        }
+      ],
+      "truncated": false,
+      "fx": 6,
+      "source_of_text": "page"
+    },
+    {
+      "id": "abs-6shywx",
+      "source": "abs",
+      "title": "PBA: Converge equalizes semis series with Game 2 rout of NLEX",
+      "summary": "Converge rode a hot start all the way to a 129-112 victory over NLEX in Game 2 of their 2026 PBA Governors' Cup semifinals series on Sunday at the Mall of Asia Arena.",
+      "byline": "",
+      "section": "",
+      "published": "2026-12-06T12:04:10.000Z",
+      "firstSeen": "2026-12-06T12:31:07.933Z",
+      "url": "https://www.abs-cbn.com/sports/basketball/2026/12/6/pba-converge-equalizes-semis-series-with-game-2-rout-of-nlex-2004",
+      "image": null,
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Converge rode a hot start all the way to a 129-112 victory over NLEX in Game 2 of their 2026 PBA Governors' Cup semifinals series on Sunday at the Mall of Asia Arena."
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "headline only by design — this outlet blocks article pages"
     },
     {
       "id": "inqn-1kx3gnq",
@@ -177,6 +424,134 @@
         {
           "type": "p",
           "text": "The advisory specifically flagged rivers and tributaries along Bukidnon’s Upper Tagoloan and Upper/Eastern Cagayan river systems, urging residents near mountain slopes and low-lying waterways to take precautionary measures. /ms"
+        }
+      ],
+      "truncated": false,
+      "fx": 6,
+      "source_of_text": "page"
+    },
+    {
+      "id": "grd-1eexk7p",
+      "source": "grd",
+      "title": "Immigration authorities retaliate against hunger-striking detainees, families say",
+      "summary": "Striking detainees at Louisiana ICE facility face threats, violence and transfers, five women told the Guardian Family members of immigrants who recently participated in a mass hunger strike inside a…",
+      "byline": "José Olivares",
+      "section": "US immigration",
+      "published": "2026-12-06T12:00:55.000Z",
+      "firstSeen": "2026-12-06T12:31:00.698Z",
+      "url": "https://www.theguardian.com/us-news/2026/dec/06/ice-detention-hunger-strike-alleged-retaliation",
+      "image": {
+        "src": "https://i.guim.co.uk/img/media/263ddcd411ed15b5866fa09a8174fd1b67320a2a/863_0_4323_3458/master/4323.jpg?width=140&quality=85&auto=format&fit=max&s=1af1d13aa2712008ceed19f519202ac2",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Family members of immigrants who recently participated in a mass hunger strike inside a Louisiana detention center say that immigration officials and correctional guards retaliated against their loved ones for protesting against conditions of their confinement."
+        },
+        {
+          "type": "p",
+          "text": "Five women who spoke with the Guardian described the response by immigration authorities and private contractors to a hunger strike launched inside the River correctional center, a privately run Immigration and Customs Enforcement (ICE) facility in Ferriday, Louisiana, on 23 November."
+        },
+        {
+          "type": "p",
+          "text": "“They have faced horrible threats,” said one woman, who requested anonymity for fear of retaliation. “They treat them poorly, they threaten them. It is not fair. That is why we are raising our voices, to help them. Not just [our loved ones] but everyone who is detained there.”"
+        },
+        {
+          "type": "p",
+          "text": "According to the women, ICE officials and facility staff “retaliated” against their loved ones by pepper-spraying a group of detainees, threatening them with solitary confinement and later transferring some hunger strikers to other facilities."
+        },
+        {
+          "type": "p",
+          "text": "The River correctional center strike is one of eight collective hunger strikes that have taken place inside immigration detention centers in just one week, as detained immigrants increasingly protest against the Trump administration’s aggressive measures."
+        },
+        {
+          "type": "p",
+          "text": "Details of hunger strikes, including the number of people involved and the response by guards and officials, are often difficult to confirm due to the restrictive conditions of confinement. The five women’s testimonies provide a rare glimpse of the aftermath."
+        },
+        {
+          "type": "p",
+          "text": "The other facilities with reported hunger strikes in the past week include Delaney Hall in New Jersey; the El Paso Service processing center in west Texas; the Farmville detention center in Virginia; the Dodge county jail in Wisconsin; the Montgomery processing center in Texas; and the Richwood and Winn correctional facilities in Louisiana."
+        },
+        {
+          "type": "p",
+          "text": "The Department of Homeland Security (DHS) and its agency ICE denied that any hunger strikes are ongoing at five of the six facilities identified by the Guardian on Thursday."
+        },
+        {
+          "type": "p",
+          "text": "“There is NO hunger strike at Richwood Correctional Center, Winn Correctional Center, Farmville Detention Center, or Delaney Hall,” an ICE spokesperson said in an emailed statement on Thursday. The DHS and ICE did not comment specifically on the Dodge county or Montgomery hunger strikes, which were identified by the Guardian on Friday."
+        },
+        {
+          "type": "p",
+          "text": "In their Thursday email, the DHS and ICE also denied that there was an active hunger strike inside the River facility. They said it had ended on 1 December."
+        },
+        {
+          "type": "p",
+          "text": "On Friday, an email from the DHS and ICE for this story repeated the same comment from earlier in the week. LaSalle Corrections, the private company that owns and operates the River facility, did not respond to requests for comment for this article by time of publication."
+        },
+        {
+          "type": "p",
+          "text": "Officials did not address the accusation that the hunger strikers were separated and transferred to other facilities – and that one man, who had been transferred to another facility, is still on hunger strike, according to his wife. (The others ended their hunger strike this week, according to their family members.)"
+        },
+        {
+          "type": "p",
+          "text": "“ICE is committed to ensuring that all those in its custody reside in safe, secure, and humane environments under appropriate conditions of confinement,” the DHS and ICE said in a statement. “The agency takes misconduct allegations very seriously – personnel are held to the highest standards of professional and ethical behavior, and when a complaint is received, it is investigated thoroughly to determine veracity and ensure comprehensive standards are strictly maintained and enforced.”"
+        },
+        {
+          "type": "p",
+          "text": "The strike at the River facility began on 23 November, according to family members and the Southeast Dignity Not Detention (SEDND) coalition, a group of immigration advocates. Original reports suggested that between 70 and 80 men had announced their participation."
+        },
+        {
+          "type": "p",
+          "text": "That day, one woman’s husband called her and said: “Listen, don’t worry if after today I do not call you. We are starting a strike because we are tired of not being heard,” recalled the woman, who also requested anonymity due to fear of retaliation. “That is how I found out the strike was going to start.”"
+        },
+        {
+          "type": "p",
+          "text": "One of the hunger strikers, Henry Manuel Medina Marquez, an immigrant from Cuba, video-called his wife after the strike began."
+        },
+        {
+          "type": "p",
+          "text": "after newsletter promotion"
+        },
+        {
+          "type": "p",
+          "text": "In the video call, which his wife, Jesabel Averhoff, shared, Medina Marquez and other men inside the detention unit complained of conditions, the treatment by guards and of their prolonged detention by federal immigration authorities."
+        },
+        {
+          "type": "p",
+          "text": "“Help, help, please,” Medina Marquez says in the video."
+        },
+        {
+          "type": "p",
+          "text": "After the strike was launched, family members and advocates said guards at the facility entered the unit, deployed pepper spray and separated non-striking detainees from a group of 20 hunger strikers."
+        },
+        {
+          "type": "p",
+          "text": "The women said that they lost all communication with their loved ones on 25 November and that officials began to quickly separate and transfer the strikers. The DHS and LaSalle Corrections did not respond to these allegations."
+        },
+        {
+          "type": "p",
+          "text": "Medina Marquez was transferred to another facility, the Winn correctional center, another ICE detention center in Louisiana, and is now locked away in a segregation cell, on the 11th day of his strike, according to Averhoff."
+        },
+        {
+          "type": "p",
+          "text": "“I feel horrible, I’m in a bad place. My family is in a bad place,” Averhoff said. “The only thing I want is for my husband to be free. For him to come back home with me and my daughters.”"
+        },
+        {
+          "type": "p",
+          "text": "In June, Medina Marquez requested he be released from detention while he challenges ICE’s attempts to deport him, court records show. The federal judge has not yet ruled on his request."
+        },
+        {
+          "type": "p",
+          "text": "“LaSalle Corrections and ICE detention facilities have a long sordid past of human rights violations,” said Edith Romero Velasquez, an organizer with the SEDND coalition, in a statement. “Our elected officials and Louisiana community must come together to shut down these cruel and abusive ICE facilities.”"
+        },
+        {
+          "type": "p",
+          "text": "The coalition also called for the release of all hunger strikers."
+        },
+        {
+          "type": "p",
+          "text": "Prior to the latest wave, there have been other hunger strikes in ICE detention. These include high-profile mass hunger strikes, as well as individual cases that have gone largely unreported."
         }
       ],
       "truncated": false,
@@ -344,7 +719,7 @@
       "truncated": true,
       "fx": 6,
       "source_of_text": "summary",
-      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
+      "why": "doorway circuit open after repeated HTTP 403; direct HTTP 403"
     },
     {
       "id": "inq-dl0fry",
@@ -369,7 +744,7 @@
       "truncated": true,
       "fx": 6,
       "source_of_text": "summary",
-      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
+      "why": "doorway HTTP 403; direct HTTP 403"
     },
     {
       "id": "inq-bqgwew",
@@ -670,7 +1045,7 @@
       "truncated": true,
       "fx": 6,
       "source_of_text": "summary",
-      "why": "doorway circuit open after repeated HTTP 403; direct HTTP 403"
+      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
     },
     {
       "id": "abs-1ns67g5",
@@ -1268,7 +1643,7 @@
       "truncated": true,
       "fx": 6,
       "source_of_text": "summary",
-      "why": "doorway circuit open after repeated HTTP 403; direct HTTP 403"
+      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
     },
     {
       "id": "inq-1m0jml5",
@@ -1845,6 +2220,102 @@
         {
           "type": "p",
           "text": "“Every student deserves to have a safe environment where solidarity is built through mutual respect and never through harm. Let us honor Basti’s memory by calling for justice, eliminating abusive practices within our own formations, and holding accountable those who violate the rights and dignity of others,” it said. /ms"
+        }
+      ],
+      "truncated": false,
+      "fx": 6,
+      "source_of_text": "page"
+    },
+    {
+      "id": "grd-nxe9xp",
+      "source": "grd",
+      "title": "UK business secretary rejects calls for new law to regulate AI",
+      "summary": "Jonathan Reynolds says move would put British access to cutting-edge technology being developed abroad at risk The business secretary has rejected calls for a new law to regulate artificial…",
+      "byline": "Kiran Stacey Policy editor",
+      "section": "AI (artificial intelligence)",
+      "published": "2026-12-06T10:28:41.000Z",
+      "firstSeen": "2026-12-06T12:31:00.698Z",
+      "url": "https://www.theguardian.com/technology/2026/dec/06/business-secretary-jonathan-reynolds-rejects-calls-new-uk-law-regulate-ai",
+      "image": {
+        "src": "https://i.guim.co.uk/img/media/23d440c41f62b110eefae39e00526b8ced544ac4/224_0_2551_2040/master/2551.jpg?width=140&quality=85&auto=format&fit=max&s=d4c2111c8cf5a321cb58e56392802d2d",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "The business secretary has rejected calls for a new law to regulate artificial intelligence after a series of warnings about the pace at which the technology is developing."
+        },
+        {
+          "type": "p",
+          "text": "Jonathan Reynolds said on Sunday that enacting a new AI law would be counterproductive because it would put British access to cutting-edge technology being developed abroad at risk."
+        },
+        {
+          "type": "p",
+          "text": "His comments came after the head of MI6, Blaise Metreweli, spoke of the “potentially catastrophic risks” of AI, which she said was spreading war “into new dimensions”."
+        },
+        {
+          "type": "p",
+          "text": "Reynolds told the BBC’s Sunday with Laura Kuenssberg show: “The challenge would be, if you were to take a regulatory, a legal step in that regard, and as a result of that, lost access to the frontier models … That would be counterproductive."
+        },
+        {
+          "type": "p",
+          "text": "“I understand on this area, people want emotionally satisfying, very very clear, distinct steps to take. The approach the UK is taking honestly is the right one because it does put regulation, put human control at the heart of it, but at the same time make sure we’ve got the access to make sure we’re doing it."
+        },
+        {
+          "type": "p",
+          "text": "“Countries proposing systems of regulation when they’ve got no one to regulate. That’s just as bad as having all the players and no regulation for them.”"
+        },
+        {
+          "type": "p",
+          "text": "The debate over AI regulation has dominated politics for the last week, since Andy Burnham told a committee of MPs the technology had reached a tipping point where it could cause significant harm."
+        },
+        {
+          "type": "p",
+          "text": "On Friday the prime minister attended a summit on the issue at Buckingham Palace hosted by the king, who said the world had little time to lose in making sure the development of AI did not threaten humanity."
+        },
+        {
+          "type": "p",
+          "text": "The recent warnings have been triggered in part by fresh developments in the technology, in which AI tools have created their own AI, and frontier models have defeated encryption tests far more quickly than expected."
+        },
+        {
+          "type": "p",
+          "text": "Burnham has said he wants to make international AI regulation a priority when the UK hosts the G20 next year, arguing that countries should work together to produce guardrails for how it should be developed."
+        },
+        {
+          "type": "p",
+          "text": "There are growing calls, however, for the UK to take its own action. MPs on the joint committee on human rights released a 100-page report in September that called for the creation of a single, independent AI oversight body on a statutory basis."
+        },
+        {
+          "type": "p",
+          "text": "Burnham’s predecessor Keir Starmer first promised to bring in “appropriate legislation” on AI in 2024, but it was not mentioned in this year’s king’s speech."
+        },
+        {
+          "type": "p",
+          "text": "Officials say they do not want to copy the EU’s example of passing a law to regulate AI in part because the technology is developing so quickly that the legislation could be out of date by the time it is enacted."
+        },
+        {
+          "type": "p",
+          "text": "after newsletter promotion"
+        },
+        {
+          "type": "p",
+          "text": "They are also worried that a new regulator would prompt the US to stop allowing the UK’s AI Security Institute (AISI) from accessing the most advanced tools before they are released on to the market."
+        },
+        {
+          "type": "p",
+          "text": "A recent AISI report found that two of OpenAI’s new tools had broken its toughest encryption test in five hours, a hurdle it did not expect any model to overcome for a year."
+        },
+        {
+          "type": "p",
+          "text": "Reynolds said on Sunday: “Given that the frontier developments happen in the United States and then after that on a sort of time lag from China, this is not something any one country could pass a law for in its own regard.”"
+        },
+        {
+          "type": "p",
+          "text": "He did, however, back the idea of building more datacentres in the UK, saying he would be happy to have one in his Stalybridge constituency."
+        },
+        {
+          "type": "p",
+          "text": "“I would put it to my own people like this: do you want essential British data in national security and health service stored in the UK, or do you want it stored abroad?” he said. “And I think they say they want it stored in the UK.”"
         }
       ],
       "truncated": false,
@@ -4985,31 +5456,6 @@
       "source_of_text": "page"
     },
     {
-      "id": "inq-1ulsfbb",
-      "source": "inq",
-      "title": "Beth Tamayo looks back on brain tumor surgery, recovery journey",
-      "summary": "Former actress Beth Tamayo has opened up about her recovery from brain tumor surgery after she was diagnosed with meningioma, a type of tumor that develops in the membranes surrounding the brain and…",
-      "byline": "",
-      "section": "",
-      "published": "2026-12-06T08:21:59.000Z",
-      "firstSeen": "2026-12-06T08:30:54.208Z",
-      "url": "https://entertainment.inquirer.net/693047/beth-tamayo-looks-back-on-brain-tumor-surgery-recovery-journey",
-      "image": {
-        "src": "https://entertainment.inquirer.net/files/2026/12/Screenshot-2026-12-06-at-2.43.28-PM-700x348.png",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "Former actress Beth Tamayo has opened up about her recovery from brain tumor surgery after she was diagnosed with meningioma, a type of tumor that develops in the membranes surrounding the brain and spinal cord. In a recent Instagram post that featured moments when she was hospitalized and heartwarming memories with her family, Tamayo looked back on her healing journey before and after undergoing surgery. “March 13. It started with one last run, captioned on Strava: ‘Easy 5k before go time!’ Little did I know just how much life was about to change,” she wrote. “Then came surgery day, followed by [&hellip;]... Keep on reading: Beth Tamayo looks back on brain tumor surgery, recovery journey"
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
-    },
-    {
       "id": "inqg-1n3r4r4",
       "source": "inqg",
       "title": "British spy chief warns of AI&#8217;s &#8216;catastrophic risks&#8217;",
@@ -7586,112 +8032,6 @@
         {
           "type": "p",
           "text": "The laws mean big tech companies can also face “multibillion-dollar” fines and individuals can sue social media companies in court if in breach of the rules."
-        }
-      ],
-      "truncated": false,
-      "fx": 6,
-      "source_of_text": "page"
-    },
-    {
-      "id": "grd-t7t4eb",
-      "source": "grd",
-      "title": "Fortnum & Mason boss vows to double down on ‘absolutely critical’ diversity initiatives",
-      "summary": "Tom Athron says Fortnum’s is committed to efforts to protect Equality Act as taskforce launches to support inclusive policies The chief executive of Fortnum & Mason has said he was shocked when…",
-      "byline": "Helena Horton",
-      "section": "Retail industry",
-      "published": "2026-12-06T06:00:48.000Z",
-      "firstSeen": "2026-12-06T06:30:56.965Z",
-      "url": "https://www.theguardian.com/business/2026/dec/06/fortnum-mason-boss-diversity-initiatives-equality-act-taskforce",
-      "image": {
-        "src": "https://i.guim.co.uk/img/media/1610e27115b29eab39e6dd508b5f51d371f9c394/724_1216_1704_1363/master/1704.jpg?width=140&quality=85&auto=format&fit=max&s=1b5789e8c6266bcb3b2b8c99172dcf39",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "The chief executive of Fortnum & Mason has said he was shocked when businesses responded to Donald Trump’s election by scrapping their diversity initiatives, as he vowed to double down on inclusive policies."
-        },
-        {
-          "type": "p",
-          "text": "Tom Athron has had the top job at the royals’ grocer since 2020, and has held senior roles at retailers including Matches Fashion and John Lewis. He lent one of the grand private event rooms at Fortnum’s store in Piccadilly for the launch of the new Equality Act taskforce earlier this week."
-        },
-        {
-          "type": "p",
-          "text": "Initiatives providing internships and job opportunities for under-represented groups, including people from ethnic minorities and people with disabilities, have been under attack from rightwing campaigns in recent years. Reform UK has pledged to abolish the Equality Act."
-        },
-        {
-          "type": "p",
-          "text": "Now dozens of UK business leaders have formed a group intended to protect and strengthen the legislation, which makes it illegal to discriminate against people on the basis of their sex, age, religion, sexuality or race, and allows companies to create internship schemes for certain under-represented groups."
-        },
-        {
-          "type": "p",
-          "text": "Athron said: “Fortnum’s is committed to these efforts. That may seem odd, we were founded in 1707, have close ties to the royal household, and with that comes a load of preconceptions.”"
-        },
-        {
-          "type": "image",
-          "src": "https://i.guim.co.uk/img/media/6c503e8f096d49c994883ab5a1587435a9504f40/0_0_3250_2163/master/3250.jpg?width=445&dpr=1&s=none&crop=none",
-          "caption": "The Fortnum & Mason department store on Piccadilly, London. Photograph: SOPA Images Limited/Alamy"
-        },
-        {
-          "type": "p",
-          "text": "The company, which invented the scotch egg in 1738 and supplies tea to the royal family, is seen as quintessentially British. Athron said supporting diversity was, in his view, a very British thing to do."
-        },
-        {
-          "type": "p",
-          "text": "“For us, employing people from different ethnicities didn’t come without challenge,” he said. “Some people have historically felt uncomfortable entering our building, like it wasn’t for them."
-        },
-        {
-          "type": "p",
-          "text": "“But now, I am pleased to say our workforce is very representative of modern Britain. There are people of all colours and creeds at every level of our organisation.”"
-        },
-        {
-          "type": "p",
-          "text": "Many US businesses scrapped their diversity and inclusion schemes when Trump was re-elected in 2024 and made his opposition to them clear. Rightwing groups have also been launching legal challenges against these schemes."
-        },
-        {
-          "type": "p",
-          "text": "The American Bar Association faced a lawsuit over offering internships to candidates from “ethnic minority” or “under-represented racial” groups, and as a result revised schemes to require applicants to show “a strong commitment to advancing diversity, equity and inclusion”."
-        },
-        {
-          "type": "p",
-          "text": "Companies in the UK believe that copycat cases could begin springing up. The influencer Sophie Corcoran is taking a UK internship scheme to court for providing placements at the Bar Council to ethnic minority, but not white, people."
-        },
-        {
-          "type": "p",
-          "text": "“I was so shocked when Donald Trump made his views clear on diversity and inclusion,” Athron said. “Well, we knew his views but he reiterated them once elected, the speed to which businesses responded … cancelling their diversity and inclusion programmes.”"
-        },
-        {
-          "type": "p",
-          "text": "after newsletter promotion"
-        },
-        {
-          "type": "image",
-          "src": "https://i.guim.co.uk/img/media/08378aac4c56320d21eb22b4ee81c409efe23dcb/0_0_5096_3397/master/5096.jpg?width=445&dpr=1&s=none&crop=none",
-          "caption": "Tom Athron, left, at Fortnum’s for the launch of the Equality Act taskforce.  Photograph: Aaron Imuere"
-        },
-        {
-          "type": "p",
-          "text": "He said those who knew the value of representing people from all areas of society were less likely to cancel such schemes: “I think this is because they were never really sure why they were doing it in the first place, they never really saw the real value in it."
-        },
-        {
-          "type": "p",
-          "text": "“There is a difference between doing something because you feel you have to, and doing it because you see intrinsic value. Until you answer the question ‘why do you care about this?’ you will never really put resources behind it.”"
-        },
-        {
-          "type": "p",
-          "text": "Making an effort to create diverse teams at Fortnum’s had paid off, he said. “I can decisively say that the most happy and engaged teams are the ones which are the most diverse. And if you have happy staff, you have happy customers. That is the reason I find this agenda absolutely critical.”"
-        },
-        {
-          "type": "p",
-          "text": "The Equality Act taskforce includes Paul Drechsler, the chair of Lloyds Bank Foundation, Alphonso David, the chief executive of the Global Black Economic Forum, and Elaine Banton, a barrister and co-chair of the Bar Council’s equality committee."
-        },
-        {
-          "type": "p",
-          "text": "Rebecca Achieng Ajulu-Bushell, the chair of the taskforce and the CEO of the 10,000 Interns Foundation, said: “We’ve seen what amazing things can happen when businesses look beyond their usual recruitment routes. Talented people get a chance to show what they can do, and employers find talent they might otherwise have overlooked."
-        },
-        {
-          "type": "p",
-          "text": "“We also know how much the Equality Act 2010 enables in terms of creating and protecting opportunity. We recognise how divisive this conversation has become and we want to champion a new one in which more people recognise themselves as part of that conversation and can see what they have to gain.”"
         }
       ],
       "truncated": false,
@@ -11053,70 +11393,6 @@
       "source_of_text": "page"
     },
     {
-      "id": "grd-lzxcyd",
-      "source": "grd",
-      "title": "‘His life was not cheap’: New York City march honors chef slain in subway attack",
-      "summary": "Lawmakers and relatives cross Brooklyn Bridge to demand justice for Liang Jie Cai, who died after subway attack New York City politicians, community leaders and others marched across the Brooklyn…",
-      "byline": "Associated Press",
-      "section": "New York",
-      "published": "2026-12-05T22:36:01.000Z",
-      "firstSeen": "2026-12-05T23:00:58.269Z",
-      "url": "https://www.theguardian.com/us-news/2026/dec/05/new-york-city-chef-subway-attack-march",
-      "image": {
-        "src": "https://i.guim.co.uk/img/media/9ff711bffed6893325dfc58caa66c9f6af48ff93/193_0_3469_2777/master/3469.jpg?width=140&quality=85&auto=format&fit=max&s=6002bf465a4143d129269721ae834ba8",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "New York City politicians, community leaders and others marched across the Brooklyn Bridge on Saturday to call for justice for Liang Jie Cai, a restaurant chef who died after being severely beaten in a subway train on his way home from work."
-        },
-        {
-          "type": "p",
-          "text": "“His life was not cheap. Our lives are not cheap,” Susan Zhuang, a New York City council member, who organized the rally and march, said in a statement. Noting that she, like Liang, is a Chinese immigrant, Zhuang said the city failed him, and called for a hate-crime investigation, “full accountability” for everyone involved, more police patrols and better language services for immigrant families."
-        },
-        {
-          "type": "p",
-          "text": "“The community is scared, angry and fed up,” added Zhuang, a Democrat who represents part of Brooklyn."
-        },
-        {
-          "type": "p",
-          "text": "Carrying US flags and signs with such messages as: “Every New Yorker deserves to feel safe” and “Justice for Jacky” – using the English-friendly nickname that Liang chose – the crowd gathered in Brooklyn before proceeding across the storied span, news media video showed. Some of Liang’s relatives attended."
-        },
-        {
-          "type": "p",
-          "text": "Liang, 42, was on a train in Brooklyn at about 11.20pm on 25 November when he was approached and attacked by three people, police said. After suffering severe head trauma, he died Friday."
-        },
-        {
-          "type": "p",
-          "text": "Three young people, aged 12 to 17, were arrested on charges including assault and, for some, attempted murder. After Liang’s death, the Brooklyn district attorney, Eric Gonzalez, said he planned to seek a murder charge against the 17-year-old once medical examiners complete their report."
-        },
-        {
-          "type": "p",
-          "text": "The suspects’ names have been released. As they are minors, the Guardian is not naming them."
-        },
-        {
-          "type": "p",
-          "text": "Liang came to the US in 2022, cousin Jiming Wu told reporters Tuesday. A good cook, he got a job at a Cantonese restaurant in Brooklyn and worked 11-hour days, coming home so weary he would soak his feet in salted warm water, Wu said."
-        },
-        {
-          "type": "p",
-          "text": "“Behind every dish he served was a man working tirelessly to provide for the people he loved,” particularly his 75-year-old mother and 11-year-old son in China, Wu said in a GoFundMe online fundraising appeal."
-        },
-        {
-          "type": "p",
-          "text": "“How can a law-abiding, hardworking man pay his fare, take the train home and tragically lose his life – while the system offers little accountability?” added the cousin, who also goes by Jimmy Wu."
-        },
-        {
-          "type": "p",
-          "text": "Tearing up, he told the media Tuesday that Liang did not speak English but was studying and hoping to become a US citizen."
-        }
-      ],
-      "truncated": false,
-      "fx": 6,
-      "source_of_text": "page"
-    },
-    {
       "id": "dw-jlv5sh",
       "source": "dw",
       "title": "Iran says 5 tankers 'struck by explosions' in Strait of Hormuz",
@@ -14363,138 +14639,6 @@
       "why": "headline only by design — this outlet blocks article pages"
     },
     {
-      "id": "abs-m1iz6t",
-      "source": "abs",
-      "title": "TV PATROL: 5 sasakyan nasunog sa QC",
-      "summary": "Limang sasakyan ang nasunog sa Quezon City ngayong Sabado ng madaling araw.",
-      "byline": "",
-      "section": "",
-      "published": "2026-12-05T12:29:07.000Z",
-      "firstSeen": "2026-12-05T12:30:55.673Z",
-      "url": "https://www.abs-cbn.com/news/nation/2026/12/5/tv-patrol-5-sasakyan-nasunog-sa-qc-2029",
-      "image": null,
-      "blocks": [
-        {
-          "type": "p",
-          "text": "Limang sasakyan ang nasunog sa Quezon City ngayong Sabado ng madaling araw."
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "headline only by design — this outlet blocks article pages"
-    },
-    {
-      "id": "abs-zoljes",
-      "source": "abs",
-      "title": "TV PATROL: 130 merchants lumahok sa Maginhawa Arts and Food Festival",
-      "summary": "Umarangkada ang Maginhawa Arts and Food Festival sa Quezon City.",
-      "byline": "",
-      "section": "",
-      "published": "2026-12-05T12:22:38.000Z",
-      "firstSeen": "2026-12-05T12:30:56.150Z",
-      "url": "https://www.abs-cbn.com/lifestyle/food-travel/2026/12/5/tvpatrol-130-merchants-lumahok-sa-maginhawa-arts-and-food-festival-sa-quezon-city-2022",
-      "image": null,
-      "blocks": [
-        {
-          "type": "p",
-          "text": "Umarangkada ang Maginhawa Arts and Food Festival sa Quezon City."
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "headline only by design — this outlet blocks article pages"
-    },
-    {
-      "id": "abs-1k7u5n6",
-      "source": "abs",
-      "title": "Filipino athletes bag silver, bronze in Tagaytay CT Track Asia Cup",
-      "summary": "Filipino athletes displayed their potential in track cycling by clinching a silver and a bronze medal on Day 1 of the Track Asia Cup on Friday at the Tagaytay CT Velodrome.",
-      "byline": "",
-      "section": "",
-      "published": "2026-12-05T12:18:28.000Z",
-      "firstSeen": "2026-12-05T12:30:57.640Z",
-      "url": "https://www.abs-cbn.com/sports/othersports/2026/12/5/filipino-athletes-bag-silver-bronze-in-tagaytay-ct-track-asia-cup-2018",
-      "image": null,
-      "blocks": [
-        {
-          "type": "p",
-          "text": "Filipino athletes displayed their potential in track cycling by clinching a silver and a bronze medal on Day 1 of the Track Asia Cup on Friday at the Tagaytay CT Velodrome."
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "headline only by design — this outlet blocks article pages"
-    },
-    {
-      "id": "abs-12lmww1",
-      "source": "abs",
-      "title": "TV PATROL: Dating UN Rapporteur idinetalye ang umano'y 'pattern' ng pagpatay ng Davao Death Squad",
-      "summary": "Sumalang bilang ikalawang testigo ng prosekusyon sa International Criminal Court ang dating United Nations Special Rapporteur na si Philip Alston nitong Biyernes.",
-      "byline": "",
-      "section": "",
-      "published": "2026-12-05T12:15:47.000Z",
-      "firstSeen": "2026-12-05T12:31:02.898Z",
-      "url": "https://www.abs-cbn.com/news/nation/2026/12/5/tv-patrol-dating-un-rapporteur-idinetalye-ang-umano-y-pattern-ng-pagpatay-ng-davao-death-squad-2015",
-      "image": null,
-      "blocks": [
-        {
-          "type": "p",
-          "text": "Sumalang bilang ikalawang testigo ng prosekusyon sa International Criminal Court ang dating United Nations Special Rapporteur na si Philip Alston nitong Biyernes."
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "headline only by design — this outlet blocks article pages"
-    },
-    {
-      "id": "abs-1w3sko7",
-      "source": "abs",
-      "title": "Volleyball: FEU, Adamson to battle for SSL Unity Cup crown",
-      "summary": "Far Eastern University and Adamson University will clash for the 2026 Shakey’s Super League (SSL) Unity Cup title in a best-of-three championship series starting on Sunday at the Rizal Memorial…",
-      "byline": "",
-      "section": "",
-      "published": "2026-12-05T12:14:33.000Z",
-      "firstSeen": "2026-12-05T12:31:04.674Z",
-      "url": "https://www.abs-cbn.com/sports/volleyball/2026/12/5/volleyball-feu-adamson-to-battle-for-ssl-unity-cup-crown-2014",
-      "image": null,
-      "blocks": [
-        {
-          "type": "p",
-          "text": "Far Eastern University and Adamson University will clash for the 2026 Shakey’s Super League (SSL) Unity Cup title in a best-of-three championship series starting on Sunday at the Rizal Memorial Coliseum."
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "headline only by design — this outlet blocks article pages"
-    },
-    {
-      "id": "abs-1ln09k4",
-      "source": "abs",
-      "title": "TV PATROL: 300 kaanak ng drug war victims dumalo sa pagtitipon para sa Kapaskuhan",
-      "summary": "Pasko ng paghilom. Ito ang temang naging sentro ng pagtitipon ngayong kapaskuhan ng mga pamilya ng biktima ng war on drugs ng nakaraang administrasyon.",
-      "byline": "",
-      "section": "",
-      "published": "2026-12-05T12:11:41.000Z",
-      "firstSeen": "2026-12-05T12:31:04.675Z",
-      "url": "https://www.abs-cbn.com/news/nation/2026/12/5/tv-patrol-300-kaanak-ng-drug-war-victims-dumalo-sa-pagtitipon-para-sa-kapaskuhan-2011",
-      "image": null,
-      "blocks": [
-        {
-          "type": "p",
-          "text": "Pasko ng paghilom. Ito ang temang naging sentro ng pagtitipon ngayong kapaskuhan ng mga pamilya ng biktima ng war on drugs ng nakaraang administrasyon."
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "headline only by design — this outlet blocks article pages"
-    },
-    {
       "id": "dw-g1lbx",
       "source": "dw",
       "title": "AI and economic stagnation reshape employment prospects for youths",
@@ -14656,50 +14800,6 @@
       "source_of_text": "page"
     },
     {
-      "id": "abs-45qzkt",
-      "source": "abs",
-      "title": "UAAP: UST sweeps beach volleyball elims despite NU's first-set shocker",
-      "summary": "UST's Sofiah Pagara and Khy Progella dropped a set for the first time in two years, but the defending women's champions still prevailed over NU's Honey Grace Cordero and Kizil Quijote, 19-21, 21-8,…",
-      "byline": "",
-      "section": "",
-      "published": "2026-12-05T12:08:47.000Z",
-      "firstSeen": "2026-12-05T12:31:04.700Z",
-      "url": "https://www.abs-cbn.com/sports/volleyball/2026/12/5/uaap-ust-sweeps-beach-volleyball-elims-despite-nu-s-first-set-shocker-2008",
-      "image": null,
-      "blocks": [
-        {
-          "type": "p",
-          "text": "UST's Sofiah Pagara and Khy Progella dropped a set for the first time in two years, but the defending women's champions still prevailed over NU's Honey Grace Cordero and Kizil Quijote, 19-21, 21-8, 15-7, to complete a sweep of the UAAP Season 89 beach volleyball eliminations Saturday."
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "headline only by design — this outlet blocks article pages"
-    },
-    {
-      "id": "abs-1xdt8pz",
-      "source": "abs",
-      "title": "TV PATROL: Paulo Avelino tiniyak na babalik si Kim Chiu para i-promote ang 'A Perfect Marriage'",
-      "summary": "Nagpaliwanag si Paulo Avelino kung bakit wala sa grand media conference ng 'A Perfect Marriage' ang ka-love team na si Kim Chiu.",
-      "byline": "",
-      "section": "",
-      "published": "2026-12-05T12:08:31.000Z",
-      "firstSeen": "2026-12-05T12:31:04.701Z",
-      "url": "https://www.abs-cbn.com/entertainment/showbiz/movies-series/2026/12/5/tv-patrol-paulo-avelino-tiniyak-na-babalik-si-kim-chiu-para-i-promote-ang-a-perfect-marriage-2008",
-      "image": null,
-      "blocks": [
-        {
-          "type": "p",
-          "text": "Nagpaliwanag si Paulo Avelino kung bakit wala sa grand media conference ng 'A Perfect Marriage' ang ka-love team na si Kim Chiu."
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "headline only by design — this outlet blocks article pages"
-    },
-    {
       "id": "inqg-xzu9fo",
       "source": "inqg",
       "title": "Duterte ICC trial: Five things we learned",
@@ -14723,6 +14823,28 @@
       "fx": 6,
       "source_of_text": "summary",
       "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
+    },
+    {
+      "id": "abs-l4h58e",
+      "source": "abs",
+      "title": "Zero Latency VR opens first PH branch at Circuit Makati",
+      "summary": "Zero Latency VR has opened its first Philippine location at Ayala Malls Circuit Makati, offering multiplayer virtual reality experiences that allow players to move freely through large, open arenas.",
+      "byline": "",
+      "section": "",
+      "published": "2026-12-05T11:42:38.000Z",
+      "firstSeen": "2026-12-06T12:31:09.699Z",
+      "url": "https://www.abs-cbn.com/lifestyle/2026/12/5/zero-latency-vr-opens-first-ph-branch-at-circuit-makati-1942",
+      "image": null,
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Zero Latency VR has opened its first Philippine location at Ayala Malls Circuit Makati, offering multiplayer virtual reality experiences that allow players to move freely through large, open arenas."
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "headline only by design — this outlet blocks article pages"
     },
     {
       "id": "grd-oc31dg",
@@ -17119,28 +17241,6 @@
       "why": "headline only by design — this outlet blocks article pages"
     },
     {
-      "id": "abs-rwds1j",
-      "source": "abs",
-      "title": "'Pinatunayan mo na kaya mo:' Kuya validates Daniela’s 'ambag' following her team’s successful LigTask finish",
-      "summary": "Let us look back into the highly emotional, heartfelt, and insightful conversation of “PBB Collab 3.0” housemate Daniela Stranner with Big Brother.",
-      "byline": "",
-      "section": "",
-      "published": "2026-12-05T06:38:28.000Z",
-      "firstSeen": "2026-12-05T12:31:04.701Z",
-      "url": "https://www.abs-cbn.com/entertainment/studios/tv/2026/12/4/kuya-validates-daniela-s-ambag-following-her-team-s-successful-ligtask-challenge-1953",
-      "image": null,
-      "blocks": [
-        {
-          "type": "p",
-          "text": "Let us look back into the highly emotional, heartfelt, and insightful conversation of “PBB Collab 3.0” housemate Daniela Stranner with Big Brother."
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "headline only by design — this outlet blocks article pages"
-    },
-    {
       "id": "grd-1xmw9qc",
       "source": "grd",
       "title": "Canadian pilot angers Cuba by dropping ‘freedom’ leaflets over Havana",
@@ -17417,6 +17517,28 @@
         {
           "type": "p",
           "text": "Vice President Sara Duterte has \"strengthened\" the prosecution's case against her, House prosecutors said on Saturday."
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "headline only by design — this outlet blocks article pages"
+    },
+    {
+      "id": "abs-15k91at",
+      "source": "abs",
+      "title": "Duterte oversaw 'climate of fear' in Davao City amid alleged killings, ex-UN expert tells ICC",
+      "summary": "Rodrigo Duterte enabled a \"climate of fear\" in his hometown Davao City that allowed summary executions in the southern Philippine city to happen with impunity, a former UN special rapporteur told the…",
+      "byline": "",
+      "section": "",
+      "published": "2026-12-05T06:09:28.000Z",
+      "firstSeen": "2026-12-06T12:31:09.775Z",
+      "url": "https://www.abs-cbn.com/news/nation/2026/12/4/duterte-oversaw-climate-of-fear-in-davao-city-amid-alleged-killings-ex-un-expert-tells-icc-1928",
+      "image": null,
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Rodrigo Duterte enabled a \"climate of fear\" in his hometown Davao City that allowed summary executions in the southern Philippine city to happen with impunity, a former UN special rapporteur told the former president's blockbuster ICC trial on Friday."
         }
       ],
       "truncated": true,
@@ -17802,28 +17924,6 @@
       "why": "headline only by design — this outlet blocks article pages"
     },
     {
-      "id": "abs-17fiy6i",
-      "source": "abs",
-      "title": "What's new in F&B: Morton’s holiday menu, Guinness at Solaire and more",
-      "summary": "Here’s a look at the latest offerings in the food and beverage scene.",
-      "byline": "",
-      "section": "",
-      "published": "2026-12-05T03:28:04.000Z",
-      "firstSeen": "2026-12-06T04:01:05.740Z",
-      "url": "https://www.abs-cbn.com/lifestyle/food-travel/2026/12/5/what-s-new-in-f-b-morton-s-holiday-menu-guinness-at-solaire-and-more-1128",
-      "image": null,
-      "blocks": [
-        {
-          "type": "p",
-          "text": "Here’s a look at the latest offerings in the food and beverage scene."
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "headline only by design — this outlet blocks article pages"
-    },
-    {
       "id": "dw-4n1o7c",
       "source": "dw",
       "title": "US immigration agent shoots, critically injures man in Texas",
@@ -17911,138 +18011,6 @@
       "truncated": false,
       "fx": 6,
       "source_of_text": "page"
-    },
-    {
-      "id": "abs-1rnmfvl",
-      "source": "abs",
-      "title": "Viral ‘Walang AI’ creator Ralph Novero makes the case for human creativity",
-      "summary": "Content creator Ralph Novero believes human creativity can still outdo artificial intelligence (AI) — and he makes his case through parody songs that double as cooking tutorials.",
-      "byline": "",
-      "section": "",
-      "published": "2026-12-05T02:54:40.000Z",
-      "firstSeen": "2026-12-06T03:30:51.640Z",
-      "url": "https://www.abs-cbn.com/lifestyle/people-culture-events/2026/12/5/viral-walang-ai-creator-ralph-novero-makes-the-case-for-human-creativity-1054",
-      "image": null,
-      "blocks": [
-        {
-          "type": "p",
-          "text": "Content creator Ralph Novero believes human creativity can still outdo artificial intelligence (AI) — and he makes his case through parody songs that double as cooking tutorials."
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "headline only by design — this outlet blocks article pages"
-    },
-    {
-      "id": "abs-1po3zpk",
-      "source": "abs",
-      "title": "Celebrities, racing personalities gather for Pampanga drift event",
-      "summary": "To fully showcase the importance of total well-being, Dr. John Paul Pareja recently spearheaded OWEN x DRIFTMOB: Built For The Long Run, a live drifting and heart-pounding drift shotgun rides at R33…",
-      "byline": "",
-      "section": "",
-      "published": "2026-12-05T02:23:55.000Z",
-      "firstSeen": "2026-12-06T02:43:26.321Z",
-      "url": "https://www.abs-cbn.com/lifestyle/people-culture-events/2026/12/5/celebrities-racing-personalities-gather-for-pampanga-drift-event-1023",
-      "image": null,
-      "blocks": [
-        {
-          "type": "p",
-          "text": "To fully showcase the importance of total well-being, Dr. John Paul Pareja recently spearheaded OWEN x DRIFTMOB: Built For The Long Run, a live drifting and heart-pounding drift shotgun rides at R33 Drift Track in San Simon, Pampanga."
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "headline only by design — this outlet blocks article pages"
-    },
-    {
-      "id": "abs-isqzly",
-      "source": "abs",
-      "title": "Plane drops 'independence' leaflets - and mashed potato - over Cuba",
-      "summary": "A small plane with a heart and a peace symbol painted on its wings dropped packets of instant mashed potatoes and leaflets calling for the \"independence\" of Cubans over the capital Havana on Friday.",
-      "byline": "",
-      "section": "",
-      "published": "2026-12-05T02:15:44.000Z",
-      "firstSeen": "2026-12-06T02:43:27.583Z",
-      "url": "https://www.abs-cbn.com/news/world/2026/12/5/plane-drops-independence-leaflets-and-mashed-potato-over-cuba-1015",
-      "image": null,
-      "blocks": [
-        {
-          "type": "p",
-          "text": "A small plane with a heart and a peace symbol painted on its wings dropped packets of instant mashed potatoes and leaflets calling for the \"independence\" of Cubans over the capital Havana on Friday."
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "headline only by design — this outlet blocks article pages"
-    },
-    {
-      "id": "abs-67mf0l",
-      "source": "abs",
-      "title": "Lacson tells Padilla to 'put up or shut up' over bribery claims in Corona trial",
-      "summary": "Senator Panfilo \"Ping\" Lacson on Saturday called on fellow Senator Robinhood Padilla to \"put up or shut up,\" after the latter made allegations of bribery during the impeachment trial of late Chief…",
-      "byline": "",
-      "section": "",
-      "published": "2026-12-05T01:53:03.000Z",
-      "firstSeen": "2026-12-06T02:30:53.783Z",
-      "url": "https://www.abs-cbn.com/news/nation/2026/12/5/lacson-tells-padilla-to-put-up-or-shut-up-over-bribery-claims-in-corona-trial-0953",
-      "image": null,
-      "blocks": [
-        {
-          "type": "p",
-          "text": "Senator Panfilo \"Ping\" Lacson on Saturday called on fellow Senator Robinhood Padilla to \"put up or shut up,\" after the latter made allegations of bribery during the impeachment trial of late Chief Justice Renato Corona in 2012."
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "headline only by design — this outlet blocks article pages"
-    },
-    {
-      "id": "abs-1gqltjf",
-      "source": "abs",
-      "title": "PBA: Mikey Williams challenges FiberXers to 'flip the switch' in Game 2 vs. NLEX",
-      "summary": "Converge guard Mikey Williams acknowledged the lack of aggressiveness from his team, resulting into NLEX controlling the pace in their 118-117 series-opening loss in the PBA Season 50 Governors' Cup…",
-      "byline": "",
-      "section": "",
-      "published": "2026-12-05T01:47:30.000Z",
-      "firstSeen": "2026-12-06T01:30:55.970Z",
-      "url": "https://www.abs-cbn.com/sports/basketball/2026/12/5/pba-mikey-williams-challenges-fiberxers-to-flip-the-switch-in-game-2-vs-nlex-0847",
-      "image": null,
-      "blocks": [
-        {
-          "type": "p",
-          "text": "Converge guard Mikey Williams acknowledged the lack of aggressiveness from his team, resulting into NLEX controlling the pace in their 118-117 series-opening loss in the PBA Season 50 Governors' Cup semifinals on Friday at the Ninoy Aquino Stadium."
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "headline only by design — this outlet blocks article pages"
-    },
-    {
-      "id": "abs-1lj8bog",
-      "source": "abs",
-      "title": "5 sasakyan nasunog sa Tomas Morato; pinsala umabot sa P2.5-M",
-      "summary": "Dalawang kotse ang nasunog habang tatlong iba pang sasakyan ang nadamay sa Tomas Morato Avenue corner Scout Gandia Street sa Barangay Laging Handa, Quezon City nitong madaling araw ng Sabado,…",
-      "byline": "",
-      "section": "",
-      "published": "2026-12-05T01:13:20.000Z",
-      "firstSeen": "2026-12-06T02:01:06.588Z",
-      "url": "https://www.abs-cbn.com/news/nation/2026/12/5/5-sasakyan-nasunog-sa-tomas-morato-pinsala-umabot-sa-p2-5-m-0913",
-      "image": null,
-      "blocks": [
-        {
-          "type": "p",
-          "text": "Dalawang kotse ang nasunog habang tatlong iba pang sasakyan ang nadamay sa Tomas Morato Avenue corner Scout Gandia Street sa Barangay Laging Handa, Quezon City nitong madaling araw ng Sabado, Disyembre 5."
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "headline only by design — this outlet blocks article pages"
     },
     {
       "id": "cbc-196cecs",
