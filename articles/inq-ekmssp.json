@@ -1,0 +1,101 @@
+{
+  "id": "inq-ekmssp",
+  "source": "inq",
+  "title": "Post-quantum cryptography and theoretical apocalypses",
+  "summary": "Last weekend, the rumor mill ran a double shift: a &#8220;frontier AI lab&#8221; had cracked RSA-2048, the key size guarding a big chunk of the web&#8217;s certificates, VPNs and signed software. The…",
+  "byline": "Tin Erispe",
+  "section": "",
+  "published": "2026-12-07T14:55:40.000Z",
+  "firstSeen": "2026-12-07T15:00:56.808Z",
+  "url": "https://technology.inquirer.net/150949/post-quantum-cryptography-and-theoretical-apocalypses",
+  "image": {
+    "src": "https://technology.inquirer.net/files/2026/12/pexels-googledeepmind-25626446-470x264.jpg",
+    "caption": ""
+  },
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Last weekend, the rumor mill ran a double shift: a “frontier AI lab” had cracked RSA-2048, the key size guarding a big chunk of the web’s certificates, VPNs and signed software. The evidence was a vague post on X and Elon Musk’s reply that he’d “heard this from a few people.” No one published a working attack, though."
+    },
+    {
+      "type": "p",
+      "text": "Then on December 2, the NSA dropped a harder advisory telling national security systems to immediately accelerate the move to post-quantum cryptography (PQC). They called it a “significant threat.”, then noted in a joint statement with CISA and the White House that it does not yet amount to an immediate and widespread one."
+    },
+    {
+      "type": "image",
+      "src": "https://technology.inquirer.net/files/2026/12/pexels-googledeepmind-25626446-1200x740.jpg",
+      "caption": "Quantum Computing"
+    },
+    {
+      "type": "p",
+      "text": "That same evening, Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle backed this US government guidance urging a faster transition to post-quantum cryptography."
+    },
+    {
+      "type": "p",
+      "text": "Then on December 4, Google announced Chrome will show full-page warnings for sites still using ECDSA P-256 certificate authority keys. Mozilla is also dumping P-256. Bitcoin took a hit with its price sliding from around $60,000 toward lows near $50,000s."
+    },
+    {
+      "type": "p",
+      "text": "Then came the rumor that OpenAI had proven P = BQP, which would mean ordinary computers can do everything quantum ones can. It came from a former pharma executive named Martin Shkreli. OpenAI researchers Dan Roberts and Mark Chen quickly and directly denied the claim. Bitcoin reportedly sank to roughly $42,000 anyway."
+    },
+    {
+      "type": "p",
+      "text": "Theoretical computer science, it turns out, is now a powerful market-moving asset class."
+    },
+    {
+      "type": "p",
+      "text": "All clues still point to disruption in the security margins of the encryption schemes that we use everywhere. Had I believed every breathless post on X, I would be losing my mind too. But you see, the internet is not broken… at least not yet. There’s time to make the changes, and that’s the difference between sensible urgency and running naked in panic."
+    },
+    {
+      "type": "h",
+      "text": "Separating facts from rumors"
+    },
+    {
+      "type": "p",
+      "text": "Quantum computers could solve some math problems that ordinary computers would choke on, and some of those hard problems are what today’s internet encryption standards were built upon. Their security relies on the hardness of these problems. Well, that’s the bad news."
+    },
+    {
+      "type": "p",
+      "text": "The good news is that useful quantum computers that can run long computations weren’t built yet. Quantum bits are fragile and error-prone, and a long, useful computation needs far more stable ones and those are extremely difficult to engineer."
+    },
+    {
+      "type": "p",
+      "text": "So far, the path to running Shor’s (or a classical equivalent if there is one) on a computer is not yet established. And there wasn’t a single proof that this was accelerated in any way."
+    },
+    {
+      "type": "p",
+      "text": "The timing is what nags me. We’ve known Shor’s algorithm since 1994. So it has long been accepted that RSA and elliptic curves were living on borrowed time. In 2024, NIST already published the standards for PQC. Engineers and researchers have been preparing for years."
+    },
+    {
+      "type": "p",
+      "text": "Yet here we are in 2026, Cloudflare’s CEO told everyone to migrate now citing a briefing he couldn’t describe, and the next day Cloudflare published “Project Quantum Leap,” pulling its own deadline from 2029 to 2027 for fully PQC systems. Its shares jumped roughly 10–13%, and other security and quantum stocks rallied too. None of this proves bad faith, but investors clearly bought the companies positioned to sell the fix."
+    },
+    {
+      "type": "p",
+      "text": "The lack of any concrete public technical detail makes the whole thing hardly a security disclosure. Maybe the secrecy is meant to prevent exploits while the fixes roll out, sure. But we have tools for this: zero-knowledge proofs can show knowledge without revealing it. If that’s still risky, they can simply publish a key it claims can be cracked and let an independent party try. So demonstrating capability without revealing the steps that went behind it shouldn’t be a problem."
+    },
+    {
+      "type": "h",
+      "text": "Harvest now, decrypt later"
+    },
+    {
+      "type": "p",
+      "text": "Adversaries can record encrypted traffic today and decrypt it later when better classical or quantum techniques become available. This scheme justifies moving to hybrid post-quantum key exchange as quickly as practical even without a confirmed attack."
+    },
+    {
+      "type": "p",
+      "text": "But even this has its nuances. First, “harvest now, decrypt later” only applies to encryption schemes. It doesn’t apply to signatures, because you will need to forge signatures in real time to make it useful. Second, this is my argument for migrating now. It does not justify the current tone of secret briefings, vague language, and “trust me, bro” energy."
+    },
+    {
+      "type": "p",
+      "text": "So migrate to PQC. For ordinary people that mostly means keeping browsers and apps updated since the heavy lifting happens on the backend. For engineers and architects, that means inventory your cryptography, make systems more agile, and budget for the transition. The doomposting is completely optional."
+    },
+    {
+      "type": "p",
+      "text": "If eight of the world’s most powerful companies and the US federal government want us to rebuild the internet’s locks, they should tell at least which one is broken and provide proof. Until then: sensible urgency only. Keep an eye on what you would migrate to. And maybe check your pockets."
+    }
+  ],
+  "truncated": false,
+  "fx": 6,
+  "source_of_text": "page"
+}
