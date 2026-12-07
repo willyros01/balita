@@ -14,12 +14,17 @@
   },
   "blocks": [
     {
-      "type": "p",
-      "text": "<p>In an exclusive, the Guardian’s policy editor, Kiran Stacey, reveals that Andy Burnham is considering turning Thames Water into a customer-owned mutual along similar lines to John Lewis or the Co-op. The move would put control of the company in the hands of its customers rather than investors. But questions remain about how its debt would be paid off and where future investment would come from.</p><p>Plus, the government will publish its plans for the BBC licence fee this week – and it could be another tricky moment for Burnham</p><p>Watch episodes of Politics Weekly on our YouTube channel <a href=\"https://www.youtube.com/@politicsweekly\">here</a></p><p>You can read Kiran’s exclusive on Thames Water <a href=\"https://www.theguardian.com/profile/kiran-stacey\">here</a></p><p>You can read Lexy’s article on the Hillsborough law <a href=\"https://www.theguardian.com/politics/2026/dec/07/row-hillsborough-law-amendment-lords-bill-final-stages\">here</a></p><p>Send questions for Pippa and Kiran to <a href=\"mailto:politicsweeklyuk@theguardian.com\">politicsweeklyuk@theguardian.com</a></p> <a href=\"https://www.theguardian.com/politics/audio/2026/dec/07/will-andy-burnham-hand-thames-water-over-to-customers-podcast\">Continue reading...</a>"
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Watch episodes of Politics Weekly on our YouTube channel here",
+        "You can read Kiran’s exclusive on Thames Water here",
+        "You can read Lexy’s article on the Hillsborough law here",
+        "Send questions for Pippa and Kiran to politicsweeklyuk@theguardian.com"
+      ]
     }
   ],
   "truncated": true,
   "fx": 6,
-  "source_of_text": "summary",
-  "why": "direct circuit open after repeated HTTP 403"
+  "source_of_text": "page"
 }
