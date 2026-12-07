@@ -1,6 +1,6 @@
 {
   "version": "0.17.20",
-  "updated": "2026-12-07T04:01:16.867Z",
+  "updated": "2026-12-07T04:31:21.048Z",
   "sources": [
     {
       "id": "inq",
@@ -59,7 +59,7 @@
       "summary": "TOKYO, Japan — Japan said on Friday it will shut down a government-backed fund created to promote Japanese animé and culture overseas, after it racked up more than $335 million in losses. The “Cool…",
       "byline": "cbuban",
       "section": "Asia & Pacific",
-      "published": "2026-12-07T04:01:06.075Z",
+      "published": "2026-12-07T04:31:06.677Z",
       "firstSeen": "2026-12-06T21:30:55.088Z",
       "url": "https://globalnation.inquirer.net/351551/japan-to-scrap-anime-fund-after-heavy-losses",
       "image": {
@@ -84,7 +84,7 @@
       "summary": "RIYADH, Saudi Arabia — The Saudi-led military coalition fighting the Houthis in Yemen said Sunday the Iran-backed group had struck a power station on Saudi Arabia&#8217;s Farasan Island in the Red…",
       "byline": "Dona Policar",
       "section": "Middle East",
-      "published": "2026-12-07T04:01:02.640Z",
+      "published": "2026-12-07T04:31:05.856Z",
       "firstSeen": "2026-12-06T23:01:03.675Z",
       "url": "https://globalnation.inquirer.net/351555/yemens-houthis-hit-power-station-on-saudi-red-sea-island",
       "image": {
@@ -103,13 +103,89 @@
       "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
     },
     {
+      "id": "inqn-1v7ychk",
+      "source": "inqn",
+      "title": "Senate panel seeks advice over suspended Estrada’s P1-B budget amendments",
+      "summary": "MANILA, Philippines – The Senate finance committee is seeking legal advice on whether or not it will accept the proposed P1 billion in budget amendments of suspended Sen. Jinggoy Estrada, panel head…",
+      "byline": "postie",
+      "section": "Latest News Stories",
+      "published": "2026-12-07T04:31:02.458Z",
+      "firstSeen": "2026-12-07T04:31:02.458Z",
+      "url": "https://newsinfo.inquirer.net/2353266/finance-panel-seeks-advice-over-suspended-estradas-budget-amendments",
+      "image": {
+        "src": "https://newsinfo.inquirer.net/files/2026/06/02june2026jinggoy10.jpg",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "MANILA, Philippines – The Senate finance committee is seeking legal advice on whether or not it will accept the proposed P1 billion in budget amendments of suspended Sen. Jinggoy Estrada, panel head Sen. JV Ejercito said on Monday."
+        },
+        {
+          "type": "p",
+          "text": "Estrada, who is under a 90-day preventive suspension due to a plunder charge in the Sandiganbayan, submitted a letter to his brother, Ejercito, proposing P1 billion worth of amendments for the P7.2 trillion 2027 General Appropriations Bill."
+        },
+        {
+          "type": "p",
+          "text": "“We sought legal opinion on how to treat his case… We cannot just act or accept, we might be liable if we accept the individual amendments of suspended Senators. That is the reason we sought legal opinion of [the Senate Secretary General and Legal Division],” Ejercito told the Inquirer via text message."
+        },
+        {
+          "type": "p",
+          "text": "(We sought legal opinion on how to treat his case… We cannot just act or accept, we might be liable if we accept the individual amendments of suspended Senators. That is the reason we sought legal opinion of [the Senate Secretary General and Legal Division])"
+        },
+        {
+          "type": "p",
+          "text": "He continued: “Pag-sinabi allowed then we allow.” (If they say it’s allowed, then we’ll allow it.)"
+        },
+        {
+          "type": "p",
+          "text": "To recall, Estrada’s plunder case comes amid allegations that he was involved in “illegal budgetary insertions and project allocations” worth P573 million in the 2025 national budget."
+        },
+        {
+          "type": "p",
+          "text": "Estrada and Ejercito are half brothers. Their father is former president Joseph Estrada."
+        },
+        {
+          "type": "p",
+          "text": "Over the weekend, Senate President Sherwin Gatchalian said suspended senators are not considered working under the chamber, therefore making Estrada’s proposals moot"
+        },
+        {
+          "type": "p",
+          "text": "“Pag suspended ka ibig sabihin parang hindi ka pumapasok eh, hindi ka nagtatrabaho. Hindi maaaring tanggapin ng Finance Committee yung kanyang proposals dahil na officially suspended siya,” Gatchalian said in a dzBB interview on Sunday."
+        },
+        {
+          "type": "p",
+          "text": "(If you are suspended, it means you are not going to work, you are not working. The Finance Committee cannot accept his proposals because he is officially suspended.)"
+        },
+        {
+          "type": "p",
+          "text": "He also said that most of Estrada’s proposals are for infrastructure."
+        },
+        {
+          "type": "p",
+          "text": "“Iba-iba yung mga kanyang proposals. Infra-related. Karamihan infra-related,” Gatchalian said."
+        },
+        {
+          "type": "p",
+          "text": "(His proposals are different. [Infrastructures]-related. Most of them are [Infrastractures]-related.)"
+        },
+        {
+          "type": "p",
+          "text": "Apart from Estrada, Sen. Rodante Marcoleta is also under a 90-day preventive suspension for a plunder charge involving supposed undeclared campaign donations worth P75 million. /cdv"
+        }
+      ],
+      "truncated": false,
+      "fx": 6,
+      "source_of_text": "page"
+    },
+    {
       "id": "inqg-18xe18s",
       "source": "inqg",
       "title": "US military says F-16 downed in Mideast by friendly fire",
       "summary": "THE US military said Sunday that an F-16 fighter jet went down in the Middle East two days ago after “incorrect targeting” by another American aircraft and that the pilot made an emergency ejection.…",
       "byline": "Dona Policar",
       "section": "Middle East",
-      "published": "2026-12-07T04:01:00.124Z",
+      "published": "2026-12-07T04:31:01.032Z",
       "firstSeen": "2026-12-06T23:30:54.729Z",
       "url": "https://globalnation.inquirer.net/351559/us-military-says-f-16-downed-in-mideast-by-friendly-fire",
       "image": {
@@ -126,6 +202,953 @@
       "fx": 6,
       "source_of_text": "summary",
       "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
+    },
+    {
+      "id": "inqn-1vfbkvg",
+      "source": "inqn",
+      "title": "Police remove 3 ‘Goodbye, Sara’ tarpaulins in Quezon City",
+      "summary": "MANILA, Philippines — Authorities removed three “Goodbye, Sara” tarpaulins in Quezon City on Monday, three days after Vice President Sara Duterte testified in her own impeachment trial. The…",
+      "byline": "Dona Policar",
+      "section": "Latest News Stories",
+      "published": "2026-12-07T04:31:00.889Z",
+      "firstSeen": "2026-12-07T04:31:00.889Z",
+      "url": "https://newsinfo.inquirer.net/2353284/police-remove-3-goodbye-sara-tarpaulins-in-quezon-city",
+      "image": {
+        "src": "https://newsinfo.inquirer.net/files/2026/12/image-31.png",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "MANILA, Philippines — Authorities removed three “Goodbye, Sara” tarpaulins in Quezon City on Monday, three days after Vice President Sara Duterte testified in her own impeachment trial."
+        },
+        {
+          "type": "p",
+          "text": "The tarpaulins were found along Quezon Avenue corner G. Garcia Street, Quezon Avenue corner Esguerra Street, and near the Scout Chuatoco footbridge."
+        },
+        {
+          "type": "p",
+          "text": "In a Viber message to the Inquirer, National Capital Region Police Office spokesperson Police Lt. Col. Hazel Asilo said personnel of the Kamuning Police Station removed the banners at around 10:50 a.m."
+        },
+        {
+          "type": "p",
+          "text": "Asilo said the police have yet to identify the individual or group behind the “Goodbye, Sara” tarpaulins."
+        },
+        {
+          "type": "p",
+          "text": "On Friday, both critics and supporters of Duterte staged separate rallies about 500 meters from the Senate building in Pasay City amid her appearance at the impeachment trial.The Senate impeachment court has tentatively scheduled the voting on the vice president’s impeachment case for Dec. 17 after the defense team rested its case. /dp"
+        }
+      ],
+      "truncated": false,
+      "fx": 6,
+      "source_of_text": "page"
+    },
+    {
+      "id": "inqg-1mnjecb",
+      "source": "inqg",
+      "title": "Duterte trial enters second week with new expert testimony",
+      "summary": "THE HAGUE, Netherlands — The historic crimes against humanity trial of former president Rodrigo Duterte resumes for its second week on Monday, December 7, with prosecutors set to present a third…",
+      "byline": "postie",
+      "section": "Latest Global Nation Stories",
+      "published": "2026-12-07T04:30:59.438Z",
+      "firstSeen": "2026-12-07T00:31:03.320Z",
+      "url": "https://globalnation.inquirer.net/351562/duterte-trial-enters-second-week-with-new-expert-testimony",
+      "image": {
+        "src": "https://globalnation.inquirer.net/files/2026/12/IMG_1877.jpeg",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "THE HAGUE, Netherlands — The historic crimes against humanity trial of former president Rodrigo Duterte resumes for its second week on Monday, December 7, with prosecutors set to present a third expert witness to establish an alleged systemic pattern behind the deadly anti-drug campaign. Trial Chamber III will reconvene at 10:30 a.m. Hague time (5:30"
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
+    },
+    {
+      "id": "inqn-12gvpnm",
+      "source": "inqn",
+      "title": "Boy found dead, senior missing in Agusan del Sur amid heavy rains",
+      "summary": "SAN FRANCISCO, Agusan del Sur — A 12-year-old boy was found dead in Prosperidad town, and a 79-year-old man went missing in Bayugan City, both in Agusan del Sur, amid heavy rains on Sunday. The bad…",
+      "byline": "cavendano",
+      "section": "Latest News Stories",
+      "published": "2026-12-07T04:30:58.722Z",
+      "firstSeen": "2026-12-07T04:30:58.722Z",
+      "url": "https://newsinfo.inquirer.net/2353298/boy-found-dead-senior-missing-in-agusan-del-sur-amid-heavy-rains",
+      "image": {
+        "src": "https://newsinfo.inquirer.net/files/2026/12/prosperidad-floods-07dec2026.png",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "SAN FRANCISCO, Agusan del Sur — A 12-year-old boy was found dead in Prosperidad town, and a 79-year-old man went missing in Bayugan City, both in Agusan del Sur, amid heavy rains on Sunday."
+        },
+        {
+          "type": "p",
+          "text": "The bad weather, triggered by the easterlies, displaced at least 225 families across three towns and affected more than 25,800 residents."
+        },
+        {
+          "type": "p",
+          "text": "Search and rescue teams continue to scour Barangay Fili in Bayugan City for Domingo Gino-o, 79, a resident of Purok 9, who was believed to have been swept away by floodwaters on Sunday afternoon."
+        },
+        {
+          "type": "p",
+          "text": "In neighboring Prosperidad, the provincial capital, Dodo Merigildo, 12, went missing around noon on Sunday after a group of youth tried to cross a swollen river in Barangay Salimbogaon to catch fish, his aunt, Ruby Oplenia Raganas, said."
+        },
+        {
+          "type": "p",
+          "text": "He was later found dead from drowning, Raganas said in a social media post."
+        },
+        {
+          "type": "p",
+          "text": "Across Prosperidad, the Municipal Disaster Risk Reduction and Management Council reported that 7,204 families, or 25,839 individuals, across 19 barangays were affected by flooding as of 5 p.m. on Sunday."
+        },
+        {
+          "type": "p",
+          "text": "In San Luis town, at least 60 families, or 298 individuals, evacuated after the overflowing Maasam River submerged parts of Barangay Mahagsay on Sunday afternoon. A submerged solar-powered Wi-Fi system caused a communication blackout in Mahagsay, as deep floodwaters prevented officials from assessing crop damage as evacuees sheltered at the Barangay Social Hall, basketball court stage, and elevated homes."
+        },
+        {
+          "type": "p",
+          "text": "In neighboring Talacogon, rising waters forced 19 households in Barangay Del Monte to evacuate./coa"
+        }
+      ],
+      "truncated": false,
+      "fx": 6,
+      "source_of_text": "page"
+    },
+    {
+      "id": "inqg-1o22j1o",
+      "source": "inqg",
+      "title": "Tornado injures at least 25 in Arkansas as dangerous storm system",
+      "summary": "ARKANSAS, USA – A strong tornado whipped through a small city in northwestern Arkansas early Sunday, tearing apart buildings, knocking down power lines and leaving more than two dozen people injured.…",
+      "byline": "chitoDLV",
+      "section": "Latest Global Nation Stories",
+      "published": "2026-12-07T04:30:58.633Z",
+      "firstSeen": "2026-12-07T00:31:03.320Z",
+      "url": "https://globalnation.inquirer.net/351564/tornado-injures-at-least-25-in-arkansas",
+      "image": {
+        "src": "https://globalnation.inquirer.net/files/2026/12/WhatsApp-Image-2026-12-07-at-7.19.45-AM.jpeg",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "ARKANSAS, USA – A strong tornado whipped through a small city in northwestern Arkansas early Sunday, tearing apart buildings, knocking down power lines and leaving more than two dozen people injured. The twister was part of an outbreak from a large storm system moving across the Plains and the U.S. South that threatened to bring"
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "doorway HTTP 403; direct HTTP 403"
+    },
+    {
+      "id": "inqn-1h9p64n",
+      "source": "inqn",
+      "title": "Marcos hits critics who ‘invent’ issues to attack administration",
+      "summary": "MANILA, Philippines — President Ferdinand Marcos Jr. on Monday took a subtle jab at critics of his administration, saying some people make a living out of inventing issues. Speaking during a…",
+      "byline": "Dona Policar",
+      "section": "Latest News Stories",
+      "published": "2026-12-07T04:30:58.633Z",
+      "firstSeen": "2026-12-07T04:30:58.633Z",
+      "url": "https://newsinfo.inquirer.net/2353291/marcos-hits-critics-who-invent-issues-to-attack-administration",
+      "image": {
+        "src": "https://newsinfo.inquirer.net/files/2026/11/marcos-nov-28-2026.jpeg",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "MANILA, Philippines — President Ferdinand Marcos Jr. on Monday took a subtle jab at critics of his administration, saying some people make a living out of inventing issues."
+        },
+        {
+          "type": "p",
+          "text": "Speaking during a flag-raising ceremony and breakfast gathering with officials and employees of the Office of the President (OP), Marcos thanked the staff and officials for their hard work and sacrifices throughout the year."
+        },
+        {
+          "type": "p",
+          "text": "“It is sometimes a thankless job when there are people out there na walang…ang habupuhay na lang nila ay mag-imbento ng problema na kahit wala namang problema para lang may masabi, para mapintasan ang administrasyon,” Marcos said."
+        },
+        {
+          "type": "p",
+          "text": "(It is sometimes a thankless job when there are people out there whose only livelihood seems to be inventing problems where none exist just so they have something to say and criticize the administration.)"
+        },
+        {
+          "type": "p",
+          "text": "Calling their work the “most important” in public service, Marcos urged government workers to always keep their eyes on the goal and remain focused on their responsibilities despite criticisms."
+        },
+        {
+          "type": "p",
+          "text": "“Kasama lang ‘yan sa buhay natin, hindi natin maiiwasan ‘yan. Ngunit siguro ay alalahanin na lang natin kapag medyo nakakalungkot na dahil wala naman tayong ginagawang mali, maraming sinasabi na kung ano-ano. Alam naman ninyo sa inyong sariling konsensiya na tama ‘yung inyong ginagawa at talagang nagsasakripisyo kayo,” said Marcos."
+        },
+        {
+          "type": "p",
+          "text": "(That is just part of life, and something we cannot avoid. But perhaps we should remind ourselves of this whenever we feel a little disheartened because, despite doing nothing wrong, people still have all sorts of things to say. You know in your own conscience that what you are doing is right and that you are truly making sacrifices.)"
+        },
+        {
+          "type": "p",
+          "text": "“I cannot think of an aspiration, what is more important in any work that any of our kababayans are doing, here in the Philippines or in or abroad,” the president said."
+        },
+        {
+          "type": "p",
+          "text": "“Kaya take solace in that, take solace in that you in the end, when you put together a piece of a document, when you clear a document, when you do research, when you study, when you have meetings, the effect of this is to make life better,” he continued."
+        },
+        {
+          "type": "p",
+          "text": "The OP serves as the president’s main administrative and support office."
+        },
+        {
+          "type": "p",
+          "text": "Its primary responsibility is to assist the president in managing the government, implementing policies, and ensuring coordination among government agencies./dp"
+        }
+      ],
+      "truncated": false,
+      "fx": 6,
+      "source_of_text": "page"
+    },
+    {
+      "id": "star-1juy8se",
+      "source": "star",
+      "title": "Ukraine condemns Russia’s ‘deceptive’ recruitment after reports of Filipino death",
+      "summary": "The Ukrainian embassy also urges Russia to release those recruited into military service through deception.",
+      "byline": "Ian Laqui",
+      "section": "",
+      "published": "2026-12-07T04:27:00.000Z",
+      "firstSeen": "2026-12-07T04:30:58.633Z",
+      "url": "https://www.philstar.com/headlines/2026/12/07/2575195/ukraine-condemns-russias-deceptive-recruitment-after-reports-filipino-death",
+      "image": {
+        "src": "https://media.philstar.com/photos/2026/11/30/filipino-workers-russia_2026-11-30_09-34-46.jpg",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "December 7, 2026 | 12:27pm"
+        },
+        {
+          "type": "p",
+          "text": "Filipinos working in Russia"
+        },
+        {
+          "type": "p",
+          "text": "Bicol News Express FB page via Raffy Tulfo in Action FB page"
+        },
+        {
+          "type": "p",
+          "text": "MANILA, Philippines — The Ukrainian Embassy in Manila has expressed concern over reports that a Filipino may have died in Russia and that other Filipinos promised civilian jobs were instead subjected to military training."
+        },
+        {
+          "type": "p",
+          "text": "\"The Embassy of Ukraine has noted with concern reports that a Philippine national may have died and that a group of Filipinos who had been offered civilian employment received military training in Russia,\" the embassy said in a statement Monday, December 7."
+        },
+        {
+          "type": "p",
+          "text": "The embassy also noted that details of both cases, including cause of the reported death, are yet to be verified."
+        },
+        {
+          "type": "p",
+          "text": "\"We urge Philippine nationals to verify offers of employment abroad with the Philippine Department of Migrant Workers (DMW),\" it added."
+        },
+        {
+          "type": "p",
+          "text": "Citing findings by the United Nations Independent International Commission of Inquiry on Ukraine, the embassy pointed to Russia's recruitment of foreign nationals, including Filipinos, into its armed forces through deception or coercion."
+        },
+        {
+          "type": "p",
+          "text": "\"Ukraine condemns this practice and calls on Russia to end recruitment through deception or coercion, discharge those recruited by such means from military service, and facilitate their safe return home,\" the embassy said."
+        },
+        {
+          "type": "p",
+          "text": "The embassy also said foreign nationals captured while fighting alongside Russian troops are granted prisoner-of-war status and afforded protections under the 1949 Geneva Convention relative to the Treatment of Prisoners of War."
+        },
+        {
+          "type": "p",
+          "text": "Patters of alleged Russian recruitment. Philippine authorities have investigated reports that Filipinos recruited for civilian jobs in Russia were instead pressured to undergo military training and possible deployment in the war against Ukraine."
+        },
+        {
+          "type": "p",
+          "text": "The DMW said on December 1 that it had identified at least 36 Filipinos who may have been deceived into joining the Russian military, including 11 who were reportedly still undergoing training."
+        },
+        {
+          "type": "p",
+          "text": "Separately, the Bureau of Immigration reported that it had intercepted 86 Filipinos at Philippine airports between November 2025 and Nov. 26, 2026, over suspected recruitment for foreign military service."
+        },
+        {
+          "type": "p",
+          "text": "Migrant Workers Secretary Hans Leo Cacdac also said an alleged recruiter linked to the cases faces outstanding arrest warrants in the Philippines for illegal recruitment and estafa."
+        },
+        {
+          "type": "p",
+          "text": "Foreign Affairs Secretary Theresa Lazaro met with Russian Ambassador Marat Pavlov on December 1 to discuss efforts to locate and repatriate Filipinos allegedly recruited into Russia's military."
+        }
+      ],
+      "truncated": false,
+      "fx": 6,
+      "source_of_text": "page"
+    },
+    {
+      "id": "inq-v3yb94",
+      "source": "inq",
+      "title": "Fuel prices to rise by nearly P3/liter this week",
+      "summary": "MANILA, Philippines — After weeks of relief at the pump, motorists face price hikes of up to P2.90 per liter on Tuesday. In a media briefing on Monday, the Department of Energy (DOE) said gasoline…",
+      "byline": "",
+      "section": "",
+      "published": "2026-12-07T04:24:20.000Z",
+      "firstSeen": "2026-12-07T04:30:58.633Z",
+      "url": "https://business.inquirer.net/625263/fuel-prices-to-rise-by-nearly-p3-liter-this-week",
+      "image": {
+        "src": "https://business.inquirer.net/files/2026/10/Oil-price-fuel-hike-2October2026_3-620x413.jpg",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "MANILA, Philippines — After weeks of relief at the pump, motorists face price hikes of up to P2.90 per liter on Tuesday. In a media briefing on Monday, the Department of Energy (DOE) said gasoline prices would increase by P2.90 per liter. READ: Bahrain says Iran struck industrial site as tankers hit in Hormuz Diesel and kerosene products would also be costlier by P1.30 and 65 centavos per liter, respectively. Jetti Petroleum president Leo Bellas said global oil prices were on the rise anew amid supply disruption fears due to ship attacks on major maritime routes. READ: US strikes Iranian island in [&hellip;]... Keep on reading: Fuel prices to rise by nearly P3/liter this week"
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
+    },
+    {
+      "id": "inq-1fc232h",
+      "source": "inq",
+      "title": "Marcos hits critics who ‘invent’ issues to attack administration",
+      "summary": "MANILA, Philippines — President Ferdinand Marcos Jr. on Monday took a subtle jab at critics of his administration, saying some people make a living out of inventing issues. Speaking during a…",
+      "byline": "Luisa Cabato",
+      "section": "",
+      "published": "2026-12-07T04:20:52.000Z",
+      "firstSeen": "2026-12-07T04:30:58.718Z",
+      "url": "https://newsinfo.inquirer.net/2353291/marcos-hits-critics-who-invent-issues-to-attack-administration",
+      "image": {
+        "src": "https://newsinfo.inquirer.net/files/2026/11/marcos-nov-28-2026-620x413.jpeg",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "MANILA, Philippines — President Ferdinand Marcos Jr. on Monday took a subtle jab at critics of his administration, saying some people make a living out of inventing issues."
+        },
+        {
+          "type": "p",
+          "text": "Speaking during a flag-raising ceremony and breakfast gathering with officials and employees of the Office of the President (OP), Marcos thanked the staff and officials for their hard work and sacrifices throughout the year."
+        },
+        {
+          "type": "p",
+          "text": "“It is sometimes a thankless job when there are people out there na walang…ang habupuhay na lang nila ay mag-imbento ng problema na kahit wala namang problema para lang may masabi, para mapintasan ang administrasyon,” Marcos said."
+        },
+        {
+          "type": "p",
+          "text": "(It is sometimes a thankless job when there are people out there whose only livelihood seems to be inventing problems where none exist just so they have something to say and criticize the administration.)"
+        },
+        {
+          "type": "p",
+          "text": "Calling their work the “most important” in public service, Marcos urged government workers to always keep their eyes on the goal and remain focused on their responsibilities despite criticisms."
+        },
+        {
+          "type": "p",
+          "text": "“Kasama lang ‘yan sa buhay natin, hindi natin maiiwasan ‘yan. Ngunit siguro ay alalahanin na lang natin kapag medyo nakakalungkot na dahil wala naman tayong ginagawang mali, maraming sinasabi na kung ano-ano. Alam naman ninyo sa inyong sariling konsensiya na tama ‘yung inyong ginagawa at talagang nagsasakripisyo kayo,” said Marcos."
+        },
+        {
+          "type": "p",
+          "text": "(That is just part of life, and something we cannot avoid. But perhaps we should remind ourselves of this whenever we feel a little disheartened because, despite doing nothing wrong, people still have all sorts of things to say. You know in your own conscience that what you are doing is right and that you are truly making sacrifices.)"
+        },
+        {
+          "type": "p",
+          "text": "“I cannot think of an aspiration, what is more important in any work that any of our kababayans are doing, here in the Philippines or in or abroad,” the president said."
+        },
+        {
+          "type": "p",
+          "text": "“Kaya take solace in that, take solace in that you in the end, when you put together a piece of a document, when you clear a document, when you do research, when you study, when you have meetings, the effect of this is to make life better,” he continued."
+        },
+        {
+          "type": "p",
+          "text": "The OP serves as the president’s main administrative and support office."
+        },
+        {
+          "type": "p",
+          "text": "Its primary responsibility is to assist the president in managing the government, implementing policies, and ensuring coordination among government agencies./dp"
+        }
+      ],
+      "truncated": false,
+      "fx": 6,
+      "source_of_text": "page"
+    },
+    {
+      "id": "inq-12xyjzh",
+      "source": "inq",
+      "title": "EU joins US in denouncing China’s actions vs PH Coast Guard",
+      "summary": "MANILA, Philippines — The European Union (EU) joined the United States in denouncing China’s latest actions against a Philippine Coast Guard (PCG) vessel off northern Luzon, drawing praise from the…",
+      "byline": "jbarrion",
+      "section": "",
+      "published": "2026-12-07T04:20:37.000Z",
+      "firstSeen": "2026-12-07T04:31:00.678Z",
+      "url": "https://www.inquirer.net/498205/eu-joins-us-in-denouncing-chinas-actions-vs-ph-coast-guard/",
+      "image": {
+        "src": "https://www.inquirer.net/wp-content/uploads/2026/12/eu-flag-file-photo-7dec26-620x382.png",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "MANILA, Philippines — The European Union (EU) joined the United States in denouncing China’s latest actions against a Philippine Coast Guard (PCG) vessel off northern Luzon, drawing praise from the PCG for explicitly identifying Beijing as the aggressor in the maritime encounter."
+        },
+        {
+          "type": "p",
+          "text": "In a statement on Sunday, the Delegation of the EU to the Philippines said the Chinese Coast Guard’s (CCG) actions against the BRP Teresa Magbanua undermined regional peace and stability, and reiterated its call for compliance with international maritime law."
+        },
+        {
+          "type": "p",
+          "text": "“The latest incident against Philippine Coast Guard vessel BRP Teresa Magbanua by Chinese Coast Guard vessel CCG 4304 undermines stability, peace and security in the South China Sea,” the EU said."
+        },
+        {
+          "type": "p",
+          "text": "“The EU firmly upholds the peaceful settlement of disputes and calls for full compliance with international law, in particular Unclos, including its provisions on marine scientific research,” it added, referring to the United Nations Convention on the Law of the Sea."
+        },
+        {
+          "type": "p",
+          "text": "PCG spokesperson for the West Philippine Sea Rear Adm. Jay Tarriela welcomed the EU’s statement, particularly its specifically naming of the CCG vessel involved in the incident."
+        },
+        {
+          "type": "p",
+          "text": "“Thank you to the European Union in the Philippines for standing up for international law, and thank you for naming the aggressor!” Tarriela said in a Facebook post on Sunday."
+        },
+        {
+          "type": "p",
+          "text": "“BRP Teresa Magbanua was lawfully challenging unauthorized marine scientific research inside the Philippine EEZ,” he added, referring to the country’s exclusive economic zone."
+        },
+        {
+          "type": "p",
+          "text": "The EU’s statement came as US Ambassador to the Philippines Lee Lipton also strongly condemned China’s “irresponsible and dangerous actions” against the BRP Teresa Magbanua and called on Beijing to halt its unauthorized marine scientific research within the Philippine EEZ."
+        },
+        {
+          "type": "p",
+          "text": "“The United States stands with our Philippine Allies and commends the sustained professionalism and restraint of the Philippine Coast Guard in the face of repeated aggressive actions by the China Coast Guard that undermine regional stability and security,” Lipton said in a separate statement on Sunday."
+        },
+        {
+          "type": "p",
+          "text": "The US envoy also expressed concern over the Chinese research vessel Tan Suo Er Hao conducting marine scientific research within the Philippine EEZ for several days without the consent of the Philippine government, as required under Unclos."
+        },
+        {
+          "type": "p",
+          "text": "“The United States supports the Philippines in exercising its sovereign rights and jurisdiction over its resources. We call on China to cease unauthorized scientific research in the Philippines’ Exclusive Economic Zone,” Lipton said."
+        },
+        {
+          "type": "p",
+          "text": "The expressions of international support came a day after the Chinese coast guard fired its water cannon at the BRP Teresa Magbanua in two separate encounters as the Philippine vessel challenged the unauthorized activities of the Tan Suo Er Hao off northern Luzon."
+        },
+        {
+          "type": "p",
+          "text": "The National Task Force for the West Philippine Sea said the Chinese coast guard vessel also repeatedly crossed the bow of the Philippine ship, creating a serious risk of collision and directly endangering the lives of Filipino personnel."
+        },
+        {
+          "type": "p",
+          "text": "The Department of Foreign Affairs (DFA) on Sunday confirmed that it had lodged a formal diplomatic protest with the Chinese Embassy in Manila over the incident."
+        },
+        {
+          "type": "p",
+          "text": "As of Dec. 7, Monday, the PCG monitored three Chinese research and test vessels operating within the Philippine EEZ off Ilocos Norte and Batanes: Tan Suo Er Hao, Dian Ke 1 Hao, and Bei Diao 996./ts"
+        },
+        {
+          "type": "p",
+          "text": "For comprehensive coverage, in-depth analysis, visit our special page for West Philippine Sea updates. Stay informed with articles, videos, and expert opinions."
+        }
+      ],
+      "truncated": false,
+      "fx": 6,
+      "source_of_text": "page"
+    },
+    {
+      "id": "grd-a8j8lq",
+      "source": "grd",
+      "title": "Alan Jones’s defence collapsed after five ‘honest, credible’ men gave sexual assault evidence, court told",
+      "summary": "<p>Court hears closing arguments in trial of former 2GB host, who has pleaded not guilty to 19 counts of indecent assault and two counts of sexual touching</p><p>The sweeping claims made by Alan…",
+      "byline": "Amanda Meade Media correspondent",
+      "section": "Australia news",
+      "published": "2026-12-07T04:16:05.000Z",
+      "firstSeen": "2026-12-07T04:30:58.710Z",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/07/alan-jones-trial-case-collapsed-with-credible-evidence-closing-arguments-ntwnfb",
+      "image": {
+        "src": "https://i.guim.co.uk/img/media/d0478a2b300d9c169ef68ef0c03d338597d19250/786_0_7857_6286/master/7857.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=e8c369398a460280ae143df45dbf1e3b",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "The sweeping claims made by Alan Jones’s defence team at the start of his four-month trial collapsed after five “honest, credible” men gave evidence that they were indecently assaulted or sexually touched by the former broadcaster, a Sydney court has heard."
+        },
+        {
+          "type": "p",
+          "text": "“Your honour, the defendant’s position in this trial has been that none of these 21 offences occurred,” prosecutor Georgina Wright SC said in her closing arguments on Monday."
+        },
+        {
+          "type": "p",
+          "text": "“He says the acts didn’t happen. The opening on his behalf claimed ‘rivalry, treachery, double dealing, money, hatred, falls from favour, desperation, opportunism and more as being’ at the heart of the allegations made against him.”"
+        },
+        {
+          "type": "p",
+          "text": "Jones’s defence barrister Gabrielle Bashir SC said in her opening that the five men either invented or fabricated their version of events with a view to extracting money out of the 85-year old commentator or were influenced by media reporting and media rivals, such as 2GB broadcaster Ray Hadley. Bashir alleged that Hadley “wanted to destroy” Jones."
+        },
+        {
+          "type": "p",
+          "text": "On Monday, Wright said: “None of the sweeping claims made at the start of the trial finds support in the evidence your honour has heard over four months, and each such claim has fallen away in the face of the honest, credible men who gave evidence of the actions of the defendant against them.”"
+        },
+        {
+          "type": "p",
+          "text": "She said that Jones has a tendency to be sexually interested in men significantly younger than himself. Between 2003 and 2020 he “had a clear sexual interest in [the five complainants]” and he acted upon it in a professional or social context, “not during an intimate or romantic encounter”."
+        },
+        {
+          "type": "p",
+          "text": "“The defendant indecently assaulted or sexually touched these much younger men by touching their thigh, genitals or buttocks, or by kissing them on the mouth or lips. And he did so in circumstances where none of them did or said anything to invite the sexual touching.”"
+        },
+        {
+          "type": "p",
+          "text": "She said complainant J was a promising young athlete Jones referred to as coming from “Number 1, struggle street” after he contacted him to come into the radio studio for an interview about his athletics career."
+        },
+        {
+          "type": "p",
+          "text": "Jones provided a “significant amount of financial and material support” to J which “coloured the context of the relationship”, in which it is alleged Jones indecently assaulted him on nine occasions."
+        },
+        {
+          "type": "p",
+          "text": "The young athlete “felt powerless to confront the defendant with all his profile and influence” Wright said – and he had testified that if he pushed the older man off he was scared he would lose all the support. The court heard Jones deposited $400 a week into his bank account and bought him a car and a mobile phone, among other gifts."
+        },
+        {
+          "type": "p",
+          "text": "Wright said J “simply told the truth” about the nine indecent assaults he alleges took place and did not seek to paint Jones in a bad light. She said he was a credible witness who provided honest testimony."
+        },
+        {
+          "type": "p",
+          "text": "The crown submitted that Judge Glenn Walsh should be satisfied beyond a reasonable doubt that Jones is guilty of all 21 offences he has been charged for."
+        },
+        {
+          "type": "p",
+          "text": "The former 2GB host was arrested in November 2024 and has pleaded not guilty to 19 counts of indecent assault and two counts of sexual touching."
+        },
+        {
+          "type": "p",
+          "text": "The Downing Centre local court heard that the accounts given by some complainants on certain charges are so similar that “the only explanation is that the defendant did act in that similar way towards them, and therefore their accounts are true”."
+        },
+        {
+          "type": "p",
+          "text": "The judge-alone trial continues and is yet to hear closing arguments from the defence."
+        }
+      ],
+      "truncated": false,
+      "fx": 6,
+      "source_of_text": "page"
+    },
+    {
+      "id": "inq-snrukq",
+      "source": "inq",
+      "title": "PBB Collab 3.0 Roundup: Heated clashes, secret tasks, and nominations",
+      "summary": "Tension, unexpected visits, and high-stakes immunity battles defined Week 6 inside the Bahay ni Kuya. From November 30 to December 6, 2026, the housemates of &#8220;Pinoy Big Brother: Collab…",
+      "byline": "",
+      "section": "",
+      "published": "2026-12-07T04:15:11.000Z",
+      "firstSeen": "2026-12-07T04:31:01.301Z",
+      "url": "https://entertainment.inquirer.net/693117/pbb-collab-3-0-roundup-heated-clashes-secret-tasks-and-nominations",
+      "image": {
+        "src": "https://entertainment.inquirer.net/files/2026/11/Screenshot-2026-11-30-at-10.20.56-AM-700x413.png",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Tension, unexpected visits, and high-stakes immunity battles defined Week 6 inside the Bahay ni Kuya. From November 30 to December 6, 2026, the housemates of &#8220;Pinoy Big Brother: Collab 3.0&#8221; faced strict housekeeping crackdowns, secret missions, and intense group confrontations. The week opened on Day 38 with Big Brother addressing ongoing discipline and cleanliness issues inside the house. Winwyn Marquez relayed a stern announcement regarding house chores, prompting a house-wide meeting to divide responsibilities more fairly. READ: PBB Collab 3.0 brings fresh spark amid high-stakes tasks Beyond daily duties, Kuya also challenged the housemates with a &#8220;pagpapakatotoo&#8221; task to test their [&hellip;]... Keep on reading: PBB Collab 3.0 Roundup: Heated clashes, secret tasks, and nominations"
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
+    },
+    {
+      "id": "abs-173rg3j",
+      "source": "abs",
+      "title": "Boardroom Tea: SEC Chair Francis Lim’s struggle to add financial literacy as a standalone subject in schools",
+      "summary": "A financially literate nation, he believes, won’t just deepen capital markets by teaching students how markets work. It will also protect everyone from scams and wanton spending.",
+      "byline": "",
+      "section": "",
+      "published": "2026-12-07T04:12:35.000Z",
+      "firstSeen": "2026-12-07T04:30:58.633Z",
+      "url": "https://www.abs-cbn.com/news/business/2026/11/19/boardroom-tea-sec-chair-s-struggle-to-add-financial-literacy-as-subject-in-schools-1916",
+      "image": null,
+      "blocks": [
+        {
+          "type": "p",
+          "text": "A financially literate nation, he believes, won’t just deepen capital markets by teaching students how markets work. It will also protect everyone from scams and wanton spending."
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "headline only by design — this outlet blocks article pages"
+    },
+    {
+      "id": "inq-17ikdws",
+      "source": "inq",
+      "title": "Boy found dead, senior missing in Agusan del Sur amid heavy rains",
+      "summary": "SAN FRANCISCO, Agusan del Sur — A 12-year-old boy was found dead in Prosperidad town, and a 79-year-old man went missing in Bayugan City, both in Agusan del Sur, amid heavy rains on Sunday. The bad…",
+      "byline": "Chris V. Panganiban",
+      "section": "",
+      "published": "2026-12-07T04:09:37.000Z",
+      "firstSeen": "2026-12-07T04:31:05.856Z",
+      "url": "https://newsinfo.inquirer.net/2353298/boy-found-dead-senior-missing-in-agusan-del-sur-amid-heavy-rains",
+      "image": {
+        "src": "https://newsinfo.inquirer.net/files/2026/12/prosperidad-floods-07dec2026-620x306.png",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "SAN FRANCISCO, Agusan del Sur — A 12-year-old boy was found dead in Prosperidad town, and a 79-year-old man went missing in Bayugan City, both in Agusan del Sur, amid heavy rains on Sunday."
+        },
+        {
+          "type": "p",
+          "text": "The bad weather, triggered by the easterlies, displaced at least 225 families across three towns and affected more than 25,800 residents."
+        },
+        {
+          "type": "p",
+          "text": "Search and rescue teams continue to scour Barangay Fili in Bayugan City for Domingo Gino-o, 79, a resident of Purok 9, who was believed to have been swept away by floodwaters on Sunday afternoon."
+        },
+        {
+          "type": "p",
+          "text": "In neighboring Prosperidad, the provincial capital, Dodo Merigildo, 12, went missing around noon on Sunday after a group of youth tried to cross a swollen river in Barangay Salimbogaon to catch fish, his aunt, Ruby Oplenia Raganas, said."
+        },
+        {
+          "type": "p",
+          "text": "He was later found dead from drowning, Raganas said in a social media post."
+        },
+        {
+          "type": "p",
+          "text": "Across Prosperidad, the Municipal Disaster Risk Reduction and Management Council reported that 7,204 families, or 25,839 individuals, across 19 barangays were affected by flooding as of 5 p.m. on Sunday."
+        },
+        {
+          "type": "p",
+          "text": "In San Luis town, at least 60 families, or 298 individuals, evacuated after the overflowing Maasam River submerged parts of Barangay Mahagsay on Sunday afternoon. A submerged solar-powered Wi-Fi system caused a communication blackout in Mahagsay, as deep floodwaters prevented officials from assessing crop damage as evacuees sheltered at the Barangay Social Hall, basketball court stage, and elevated homes."
+        },
+        {
+          "type": "p",
+          "text": "In neighboring Talacogon, rising waters forced 19 households in Barangay Del Monte to evacuate./coa"
+        }
+      ],
+      "truncated": false,
+      "fx": 6,
+      "source_of_text": "page"
+    },
+    {
+      "id": "inq-18ny21b",
+      "source": "inq",
+      "title": "SMPC mulls backing out of coal mine bidding",
+      "summary": "MANILA, Philippines — Semirara Mining and Power Corp. (SMPC), the country&#8217;s largest coal producer, may withdraw from the highly anticipated coal mine bidding amid mounting concerns about…",
+      "byline": "",
+      "section": "",
+      "published": "2026-12-07T04:09:20.000Z",
+      "firstSeen": "2026-12-07T04:31:06.677Z",
+      "url": "https://business.inquirer.net/625253/smpc-mulls-backing-out-of-coal-mine-bidding",
+      "image": {
+        "src": "https://business.inquirer.net/files/2022/11/Semirara-Mining-and-Power-Corp-SMPC-filephoto-110222-300x169.png",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "MANILA, Philippines — Semirara Mining and Power Corp. (SMPC), the country&#8217;s largest coal producer, may withdraw from the highly anticipated coal mine bidding amid mounting concerns about auction rules. In a regulatory filing on Monday, the Consunji-led firm hinted at this possibility, after the Department of Energy (DOE) maintained its stance on keeping controversial bidding guidelines that SMPC previously described as &#8220;unfair&#8221; and &#8220;booby traps&#8221; to discourage the group from joining. READ: DOE insists on Semirara asset disclosure for ‘fair’ auction &#8220;The company has yet to decide on its participation in the coal bid round,&#8221; it said, citing the terms and conditions [&hellip;]... Keep on reading: SMPC mulls backing out of coal mine bidding"
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
+    },
+    {
+      "id": "inq-1mwacde",
+      "source": "inq",
+      "title": "Police remove 3 ‘Goodbye, Sara’ tarpaulins in Quezon City",
+      "summary": "MANILA, Philippines — Authorities removed three “Goodbye, Sara” tarpaulins in Quezon City on Monday, three days after Vice President Sara Duterte testified in her own impeachment trial. The…",
+      "byline": "Mary Joy Salcedo",
+      "section": "",
+      "published": "2026-12-07T04:08:46.000Z",
+      "firstSeen": "2026-12-07T04:31:06.703Z",
+      "url": "https://newsinfo.inquirer.net/2353284/police-remove-3-goodbye-sara-tarpaulins-in-quezon-city",
+      "image": {
+        "src": "https://newsinfo.inquirer.net/files/2026/12/image-31-620x362.png",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "MANILA, Philippines — Authorities removed three “Goodbye, Sara” tarpaulins in Quezon City on Monday, three days after Vice President Sara Duterte testified in her own impeachment trial."
+        },
+        {
+          "type": "p",
+          "text": "The tarpaulins were found along Quezon Avenue corner G. Garcia Street, Quezon Avenue corner Esguerra Street, and near the Scout Chuatoco footbridge."
+        },
+        {
+          "type": "p",
+          "text": "In a Viber message to the Inquirer, National Capital Region Police Office spokesperson Police Lt. Col. Hazel Asilo said personnel of the Kamuning Police Station removed the banners at around 10:50 a.m."
+        },
+        {
+          "type": "p",
+          "text": "Asilo said the police have yet to identify the individual or group behind the “Goodbye, Sara” tarpaulins."
+        },
+        {
+          "type": "p",
+          "text": "On Friday, both critics and supporters of Duterte staged separate rallies about 500 meters from the Senate building in Pasay City amid her appearance at the impeachment trial.The Senate impeachment court has tentatively scheduled the voting on the vice president’s impeachment case for Dec. 17 after the defense team rested its case. /dp"
+        }
+      ],
+      "truncated": false,
+      "fx": 6,
+      "source_of_text": "page"
+    },
+    {
+      "id": "gma-qb40cl",
+      "source": "gma",
+      "title": "DFA defends Lazaro amid calls to replace her",
+      "summary": "The Department of Foreign Affairs on Monday defended Secretary Ma. Theresa Lazaro amid calls to have her replaced over the administration\"s foreign policy approach to tensions in the West Philippine…",
+      "byline": "GISELLE OMBAY, GMA News",
+      "section": "",
+      "published": "2026-12-07T04:08:24.000Z",
+      "firstSeen": "2026-12-07T04:30:58.710Z",
+      "url": "https://www.gmanetwork.com/news/topstories/nation/1011873/dfa-defends-lazaro-amid-calls-to-replace-her/story/",
+      "image": {
+        "src": "https://images.gmanews.tv/webpics/2026/11/2026-11-14T035005Z_403910468_RC2FNOAX1WLM_RTRMADP_3_ASEAN-SUMMIT_2026_11_15_20_38_00.jpg",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Published December 7, 2026 12:08pm"
+        },
+        {
+          "type": "p",
+          "text": "The Department of Foreign Affairs (DFA) on Monday defended Secretary Ma. Theresa Lazaro amid calls to have her replaced over the administration’s foreign policy approach to tensions in the West Philippine Sea."
+        },
+        {
+          "type": "p",
+          "text": "In a statement, the DFA stressed that diplomacy requires upholding the Philippines' legal positions while managing consequences should another country fail to act in good faith."
+        },
+        {
+          "type": "p",
+          "text": "“It is easy for those outside government, including those whose views are apparently driven by spite or motivated by private interests, to demand a tougher posture when the operational, diplomatic, and escalation costs are borne by others,” it said."
+        },
+        {
+          "type": "p",
+          "text": "“Diplomacy requires defending legal positions firmly while managing consequences when talks fail or when the other party acts in bad faith. The Department will continue to do both,” it added."
+        },
+        {
+          "type": "p",
+          "text": "The DFA thus reaffirmed its commitment to protecting the country’s sovereignty, sovereign rights, and jurisdiction, particularly in the West Philippine Sea, stressing that its actions “are undertaken under the guidance and direction of the President and in pursuit of the national interest.”"
+        },
+        {
+          "type": "p",
+          "text": "“The Department takes serious issue with recent commentary that mischaracterizes the Philippines’ foreign policy approach and calls for the replacement of the Secretary of Foreign Affairs,” the agency said."
+        },
+        {
+          "type": "p",
+          "text": "“While we fully respect the plurality of views in a democracy, public discourse on national security and foreign policy should be grounded in facts, institutional context, and a clear understanding of the costs and consequences of different policy choices,” it added."
+        },
+        {
+          "type": "p",
+          "text": "The DFA also denied barring public officials, including those in the executive branch, from issuing statements within their respective mandates."
+        },
+        {
+          "type": "p",
+          "text": "The agency also emphasized that its approach to dialogue and negotiation with China “is not based on faith in Beijing’s good intentions.”"
+        },
+        {
+          "type": "p",
+          "text": "“Practitioners of diplomacy understand that negotiation is a tool for managing risk, testing proposals, rejecting unacceptable terms, and protecting Filipino personnel and fishermen when disagreement persists,” it said."
+        },
+        {
+          "type": "p",
+          "text": "\"The measure of policy is whether it advances the Philippines’ long-term strategic interests, not whether it produces the most confrontational or provocative headline,” it continued."
+        },
+        {
+          "type": "p",
+          "text": "The DFA likewise pointed out that “concrete gains have been achieved” through calibrated diplomacy, citing the conduct of 18 rotation and resupply missions to the BRP Sierra Madre under the Provisional Understanding without incident, and efforts within ASEAN to finish the South China Sea Code of Conduct."
+        },
+        {
+          "type": "p",
+          "text": "It also maintained that the Philippines’ foreign policy “is not defined by any single official or by any one strategic vocabulary.”"
+        },
+        {
+          "type": "p",
+          "text": "“It is defined by the President’s direction, the national interest, and the collective work of the interagency. The Department remains focused on that work,” the DFA added."
+        },
+        {
+          "type": "p",
+          "text": "Over the weekend, the DFA confirmed that a formal diplomatic protest has been filed with the Chinese Embassy in Manila."
+        },
+        {
+          "type": "p",
+          "text": "This came after the Philippine Coast Guard (PCG) reported that a China Coast Guard fired a water cannon at the BRP Teresa Magbanua, one of PCG’s largest multi-role response vessels, in the waters of Ilocos Norte."
+        },
+        {
+          "type": "p",
+          "text": "The BRP Teresa Magbanua was reportedly deployed to challenge the Chinese research vessel Tan Suo Er Hao, which has been operating within the Philippine exclusive economic zone (EEZ) for several days now."
+        },
+        {
+          "type": "p",
+          "text": "Aside from the Tan Suo ER Hao, two other Chinese research and test vessels are being monitored by the PCG inside the Philippine EEZ off Ilocos Norte and Batanes."
+        },
+        {
+          "type": "p",
+          "text": "These vessels are the Dian Ke 1 Hao and Bei Diao 996. —KG, GMA News"
+        }
+      ],
+      "truncated": false,
+      "fx": 6,
+      "source_of_text": "page"
+    },
+    {
+      "id": "inq-9bcjnc",
+      "source": "inq",
+      "title": "Gulf marks 125 years of progress with Gulf CARSTOP Professional launch in the Philippines",
+      "summary": "Gulf Oil Philippines hosted a special launch event on November 13, 2026, to commemorate Gulf’s 125th global anniversary, which was officially celebrated on November 10. The launch of Gulf CARSTOP…",
+      "byline": "",
+      "section": "",
+      "published": "2026-12-07T04:07:26.000Z",
+      "firstSeen": "2026-12-07T04:31:07.499Z",
+      "url": "https://business.inquirer.net/625254/gulf-marks-125-years-of-progress-with-gulf-carstop-professional-launch-in-the-philippines",
+      "image": {
+        "src": "https://business.inquirer.net/files/2026/12/Gulf-marks-125-years-of-progress-with-Gulf-CARSTOP-Professional-launch-in-the-Philippines-620x349.png",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Gulf Oil Philippines hosted a special launch event on November 13, 2026, to commemorate Gulf’s 125th global anniversary, which was officially celebrated on November 10. The launch of Gulf CARSTOP Professional and the introduction of redesigned lubricant packaging at Trident Autocenter in Makati City, brought together workshop partners, distributors, and motoring media. The event celebrated Gulf’s legacy of innovation and quality under the anniversary theme, “125 Years of Moving Forward,” while reinforcing its commitment to delivering innovative lubricant solutions and strengthening its network of branded workshops across the Philippines. A new chapter: The Gulf CARSTOP Professional Network The highlight of the [&hellip;]... Keep on reading: Gulf marks 125 years of progress with Gulf CARSTOP Professional launch in the Philippines"
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
+    },
+    {
+      "id": "inq-asng3e",
+      "source": "inq",
+      "title": "Philippines posts record-high rice imports",
+      "summary": "MANILA, Philippines — Philippine rice imports hit a new record high, surpassing the 2024 peak, while the country&#8217;s total rice inventory grew by more than 10 percent as of early November,…",
+      "byline": "",
+      "section": "",
+      "published": "2026-12-07T04:06:00.000Z",
+      "firstSeen": "2026-12-07T04:31:07.499Z",
+      "url": "https://cebudailynews.inquirer.net/791780/philippines-posts-record-high-rice-imports",
+      "image": {
+        "src": "https://cebudailynews.inquirer.net/files/2026/12/12-07-rice-imports-620x419.jpeg",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "MANILA, Philippines — Philippine rice imports hit a new record high, surpassing the 2024 peak, while the country&#8217;s total rice inventory grew by more than 10 percent as of early November, government data showed. The country brought in 4.85 million metric tons (MT) of rice from Jan. 1 to Nov. 19, exceeding the previous record of [&hellip;]... Keep on reading: Philippines posts record-high rice imports"
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
+    },
+    {
+      "id": "inq-1gu18gm",
+      "source": "inq",
+      "title": "Award-winning Gaza documentary 'NAZA' becomes available online for free",
+      "summary": "The award-winning documentary &#8220;NAZA,&#8221; which accuses the Israeli military of widespread civilian killings in Gaza and has been denounced by Israel, becomes available for free online…",
+      "byline": "",
+      "section": "",
+      "published": "2026-12-07T04:02:35.000Z",
+      "firstSeen": "2026-12-07T04:31:07.634Z",
+      "url": "https://entertainment.inquirer.net/693128/award-winning-gaza-documentary-naza-becomes-available-online-for-free",
+      "image": {
+        "src": "https://entertainment.inquirer.net/files/2026/12/AFP__20260926__C9FV2K8__v1__HighRes__SpainCinemaFilmFestival-1-700x467.jpg",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "The award-winning documentary &#8220;NAZA,&#8221; which accuses the Israeli military of widespread civilian killings in Gaza and has been denounced by Israel, becomes available for free online Monday, with the directors hoping it will be widely seen. In an 80-minute documentary filmed on the rooftops of Tel Aviv, Israeli directors Yuval Abraham and Rachel Szor spoke to 24 Israeli military or intelligence whistleblowers who outlined the AI-powered targeting systems used to bombard Gaza. The film has won numerous awards, including the special jury prize at the Venice Film Festival, where it received a historic 25-minute standing ovation. But it also triggered a [&hellip;]... Keep on reading: Award-winning Gaza documentary 'NAZA' becomes available online for free"
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
+    },
+    {
+      "id": "rap-1qyxgaw",
+      "source": "rap",
+      "title": "Fuel prices rise on December 8, ending weeks of rollbacks",
+      "summary": "Energy Secretary Sharon Garin cites three reasons for the price increase",
+      "byline": "Lance Spencer Yu",
+      "section": "Business",
+      "published": "2026-12-07T04:01:03.000Z",
+      "firstSeen": "2026-12-07T04:30:58.633Z",
+      "url": "https://www.rappler.com/business/fuel-prices-adjustments-december-8-2026/",
+      "image": {
+        "src": "https://www.rappler.com/tachyon/2026/03/fuel-price-increase-manila-march-17-2026-001-scaled.jpg",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "A gas station in Manila adjusts fuel prices after another round of oil price increases, with partial adjustments already in effect, on March 17, 2026."
+        },
+        {
+          "type": "p",
+          "text": "Rappler"
+        },
+        {
+          "type": "p",
+          "text": "Energy Secretary Sharon Garin cites three reasons for the price increase"
+        },
+        {
+          "type": "p",
+          "text": "MANILA, Philippines – Fuel prices are going up again starting Tuesday, December 8, ending four consecutive weeks of rollback."
+        },
+        {
+          "type": "p",
+          "text": "The Department of Energy (DOE) announced the following permitted price adjustments for December 8 to 14:"
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "Gasoline – maximum price increase of P2.90 per liter",
+            "Diesel – increase of P1.30 per liter",
+            "Kerosene – increase of P0.65 liter"
+          ]
+        },
+        {
+          "type": "p",
+          "text": "The adjustments follow last week’s rollbacks of P2.40 to P3.90 per liter for gasoline, P1.60 to P3.10 for diesel, and P1.50 to P3 for kerosene."
+        },
+        {
+          "type": "p",
+          "text": "Energy Secretary Sharon Garin outlined three reasons for the price increase. The first was tighter supply due to reduced output from Russian and Thai refineries. The second was higher demand due to increased year-end travel. Finally, global oil prices also climbed because of renewed concerns over oil supplies from the Middle East. Attacks on oil and gas tankers passing through the Strait of Hormuz have continued into December, while Yemen’s Houthi rebels have targeted Saudi Arabia’s energy infrastructure and civilian buildings."
+        },
+        {
+          "type": "p",
+          "text": "Local pump prices remain substantially higher than before the US and Israel attacked Iran on February 28. In the last full week before the conflict, common Metro Manila prices stood at around P54 to P56 for gasoline, P55 for diesel, and P83.47 for kerosene."
+        },
+        {
+          "type": "p",
+          "text": "The Philippines imports much of its petroleum requirements as finished products, making domestic prices vulnerable to changes in regional fuel markets, freight costs, and foreign exchange rates."
+        },
+        {
+          "type": "p",
+          "text": "Excise taxes on liquefied petroleum gas and kerosene have been suspended since late September, under Executive Order No. 125 issued by President Ferdinand Marcos Jr. The relief does not cover gasoline or diesel. – Rappler.com"
+        }
+      ],
+      "truncated": false,
+      "fx": 6,
+      "source_of_text": "page"
     },
     {
       "id": "inqn-1oj4l1j",
@@ -172,31 +1195,6 @@
       "source_of_text": "page"
     },
     {
-      "id": "inqg-1mnjecb",
-      "source": "inqg",
-      "title": "Duterte trial enters second week with new expert testimony",
-      "summary": "THE HAGUE, Netherlands — The historic crimes against humanity trial of former president Rodrigo Duterte resumes for its second week on Monday, December 7, with prosecutors set to present a third…",
-      "byline": "postie",
-      "section": "Latest Global Nation Stories",
-      "published": "2026-12-07T04:00:58.169Z",
-      "firstSeen": "2026-12-07T00:31:03.320Z",
-      "url": "https://globalnation.inquirer.net/351562/duterte-trial-enters-second-week-with-new-expert-testimony",
-      "image": {
-        "src": "https://globalnation.inquirer.net/files/2026/12/IMG_1877.jpeg",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "THE HAGUE, Netherlands — The historic crimes against humanity trial of former president Rodrigo Duterte resumes for its second week on Monday, December 7, with prosecutors set to present a third expert witness to establish an alleged systemic pattern behind the deadly anti-drug campaign. Trial Chamber III will reconvene at 10:30 a.m. Hague time (5:30"
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
-    },
-    {
       "id": "inqn-zrfjsu",
       "source": "inqn",
       "title": "Infighting erupts among MILF members in SGA-BARMM",
@@ -239,31 +1237,6 @@
       "truncated": false,
       "fx": 6,
       "source_of_text": "page"
-    },
-    {
-      "id": "inqg-1o22j1o",
-      "source": "inqg",
-      "title": "Tornado injures at least 25 in Arkansas as dangerous storm system",
-      "summary": "ARKANSAS, USA – A strong tornado whipped through a small city in northwestern Arkansas early Sunday, tearing apart buildings, knocking down power lines and leaving more than two dozen people injured.…",
-      "byline": "chitoDLV",
-      "section": "Latest Global Nation Stories",
-      "published": "2026-12-07T04:00:58.119Z",
-      "firstSeen": "2026-12-07T00:31:03.320Z",
-      "url": "https://globalnation.inquirer.net/351564/tornado-injures-at-least-25-in-arkansas",
-      "image": {
-        "src": "https://globalnation.inquirer.net/files/2026/12/WhatsApp-Image-2026-12-07-at-7.19.45-AM.jpeg",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "ARKANSAS, USA – A strong tornado whipped through a small city in northwestern Arkansas early Sunday, tearing apart buildings, knocking down power lines and leaving more than two dozen people injured. The twister was part of an outbreak from a large storm system moving across the Plains and the U.S. South that threatened to bring"
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "doorway HTTP 403; direct HTTP 403"
     },
     {
       "id": "inqn-1qbtypj",
@@ -717,7 +1690,7 @@
       "truncated": true,
       "fx": 6,
       "source_of_text": "summary",
-      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
+      "why": "doorway circuit open after repeated HTTP 403; direct HTTP 403"
     },
     {
       "id": "gma-11j0860",
@@ -819,6 +1792,106 @@
       "fx": 6,
       "source_of_text": "summary",
       "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
+    },
+    {
+      "id": "grd-qvwrls",
+      "source": "grd",
+      "title": "Hacked personal data of 10m Woolworths customers offered for sale on dark web",
+      "summary": "<p>Supermarket giant apologises after it ‘identified that a sample of data claimed to relate to our customers’ appeared online</p><ul><li><p> Get our <a…",
+      "byline": "Josh Taylor Technology reporter",
+      "section": "Woolworths",
+      "published": "2026-12-07T03:41:14.000Z",
+      "firstSeen": "2026-12-07T04:31:00.287Z",
+      "url": "https://www.theguardian.com/business/2026/dec/07/hacked-personal-data-woolworths-customers-offered-for-sale-on-dark-web-ntwnfb",
+      "image": {
+        "src": "https://i.guim.co.uk/img/media/ddddc54dd415879a31903b2757e07b75423e9040/257_0_2864_2292/master/2864.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=624ce0099aa8d065994760776c5d9ffa",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "A purported hacker on the dark web is offering to sell the personal information of up to 14 million Australians obtained in the Woolworths hack last week, the supermarket giant has confirmed."
+        },
+        {
+          "type": "p",
+          "text": "According to screenshots of the site seen by Guardian Australia, a person known as “KrimCo” claimed they had 93 gigabytes’ worth of personal data of Woolworths customers up for sale."
+        },
+        {
+          "type": "p",
+          "text": "“With a total population of just under 28m, this is one of the worst data breaches to happen to Australia,” KrimCo posted."
+        },
+        {
+          "type": "p",
+          "text": "They said they had 10.3m records that contained both emails and phone numbers for customers, and were seeking between US$100,000 and $200,000 for the stolen information."
+        },
+        {
+          "type": "p",
+          "text": "A Woolworths spokesperson said the company had “identified that a sample of data claimed to relate to our customers has been published online” and that “the data has not been verified”."
+        },
+        {
+          "type": "p",
+          "text": "“We are deeply sorry for the concern and inconvenience that this has caused to our customers,” Woolworths said."
+        },
+        {
+          "type": "p",
+          "text": "“When the cyber incident occurred on Friday we immediately communicated with customers."
+        },
+        {
+          "type": "p",
+          "text": "“We are continuing to respond to the cyber incident with the support of external cyber security experts, and we are working with the relevant government authorities.”"
+        },
+        {
+          "type": "p",
+          "text": "On Friday, Woolworths had announced that up to 14 million member and customer records could have been compromised in the attack, with data including first and last name, addresses, email addresses, phone numbers, dates of birth, and Everyday Rewards loyalty card numbers."
+        },
+        {
+          "type": "p",
+          "text": "The compromised database does not contain credit card information, banking details, passwords, transaction histories, or identity documents."
+        },
+        {
+          "type": "p",
+          "text": "The Woolworths Group’s chief executive, Amanda Bardwell, had told reporters that it became aware on Friday morning that there had been unauthorised access to its customer database after the technology team had identified “some unusual activity”."
+        },
+        {
+          "type": "p",
+          "text": "Bardwell said the company had not received a ransom demand as of Friday, and had a policy of not paying ransoms."
+        },
+        {
+          "type": "p",
+          "text": "The attack on Woolworths followed other reported cyber-attacks on businesses operating in Australia last week, including Monash IVF, DoorDash and Dan Murphy’s."
+        },
+        {
+          "type": "p",
+          "text": "Justin Allen, the Asia-Pacific head of security operations for cybersecurity firm Huntress, said if a business the size of Woolworths can be breached, nobody should believe they’re safe."
+        },
+        {
+          "type": "p",
+          "text": "“No business can promise it won’t happen,” he said in a statement. “What matters is how quickly it can recover what was impacted, restore productivity and resume operations.”"
+        },
+        {
+          "type": "p",
+          "text": "Christiaan Beek, vice-president of threat analytics at cybersecurity firm Rapid7, said it was reassuring there were no passwords or card details in the breach, but other data was valuable for scammers who may try to contact customers caught up in the breach."
+        },
+        {
+          "type": "p",
+          "text": "“A criminal doesn’t need your password if they can phone you, use your first name, quote your birthday and know that you shop at Woolworths,” he said in a statement. “That context is what makes people believe the caller, and it will get used.”"
+        },
+        {
+          "type": "p",
+          "text": "Allen said people caught up in the breach should be wary of any unexpected text, call or email claiming to be from the supermarket, a bank, or delivery company."
+        },
+        {
+          "type": "p",
+          "text": "“A message that knows who you are doesn’t prove it’s genuine.”"
+        },
+        {
+          "type": "p",
+          "text": "Woolworths said it has notified the Australian Cyber Security Centre and the Office of the Australian Information Commissioner of the incident."
+        }
+      ],
+      "truncated": false,
+      "fx": 6,
+      "source_of_text": "page"
     },
     {
       "id": "abs-17lyfjj",
@@ -1313,6 +2386,82 @@
       "why": "headline only by design — this outlet blocks article pages"
     },
     {
+      "id": "inq-z5im0m",
+      "source": "inq",
+      "title": "Senate panel seeks advice over suspended Estrada’s P1-B budget amendments",
+      "summary": "MANILA, Philippines – The Senate finance committee is seeking legal advice on whether or not it will accept the proposed P1 billion in budget amendments of suspended Sen. Jinggoy Estrada, panel head…",
+      "byline": "Keith Clores",
+      "section": "",
+      "published": "2026-12-07T03:21:31.000Z",
+      "firstSeen": "2026-12-07T04:31:10.056Z",
+      "url": "https://newsinfo.inquirer.net/2353266/finance-panel-seeks-advice-over-suspended-estradas-budget-amendments",
+      "image": {
+        "src": "https://newsinfo.inquirer.net/files/2026/06/02june2026jinggoy10-620x391.jpg",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "MANILA, Philippines – The Senate finance committee is seeking legal advice on whether or not it will accept the proposed P1 billion in budget amendments of suspended Sen. Jinggoy Estrada, panel head Sen. JV Ejercito said on Monday."
+        },
+        {
+          "type": "p",
+          "text": "Estrada, who is under a 90-day preventive suspension due to a plunder charge in the Sandiganbayan, submitted a letter to his brother, Ejercito, proposing P1 billion worth of amendments for the P7.2 trillion 2027 General Appropriations Bill."
+        },
+        {
+          "type": "p",
+          "text": "“We sought legal opinion on how to treat his case… We cannot just act or accept, we might be liable if we accept the individual amendments of suspended Senators. That is the reason we sought legal opinion of [the Senate Secretary General and Legal Division],” Ejercito told the Inquirer via text message."
+        },
+        {
+          "type": "p",
+          "text": "(We sought legal opinion on how to treat his case… We cannot just act or accept, we might be liable if we accept the individual amendments of suspended Senators. That is the reason we sought legal opinion of [the Senate Secretary General and Legal Division])"
+        },
+        {
+          "type": "p",
+          "text": "He continued: “Pag-sinabi allowed then we allow.” (If they say it’s allowed, then we’ll allow it.)"
+        },
+        {
+          "type": "p",
+          "text": "To recall, Estrada’s plunder case comes amid allegations that he was involved in “illegal budgetary insertions and project allocations” worth P573 million in the 2025 national budget."
+        },
+        {
+          "type": "p",
+          "text": "Estrada and Ejercito are half brothers. Their father is former president Joseph Estrada."
+        },
+        {
+          "type": "p",
+          "text": "Over the weekend, Senate President Sherwin Gatchalian said suspended senators are not considered working under the chamber, therefore making Estrada’s proposals moot"
+        },
+        {
+          "type": "p",
+          "text": "“Pag suspended ka ibig sabihin parang hindi ka pumapasok eh, hindi ka nagtatrabaho. Hindi maaaring tanggapin ng Finance Committee yung kanyang proposals dahil na officially suspended siya,” Gatchalian said in a dzBB interview on Sunday."
+        },
+        {
+          "type": "p",
+          "text": "(If you are suspended, it means you are not going to work, you are not working. The Finance Committee cannot accept his proposals because he is officially suspended.)"
+        },
+        {
+          "type": "p",
+          "text": "He also said that most of Estrada’s proposals are for infrastructure."
+        },
+        {
+          "type": "p",
+          "text": "“Iba-iba yung mga kanyang proposals. Infra-related. Karamihan infra-related,” Gatchalian said."
+        },
+        {
+          "type": "p",
+          "text": "(His proposals are different. [Infrastructures]-related. Most of them are [Infrastractures]-related.)"
+        },
+        {
+          "type": "p",
+          "text": "Apart from Estrada, Sen. Rodante Marcoleta is also under a 90-day preventive suspension for a plunder charge involving supposed undeclared campaign donations worth P75 million. /cdv"
+        }
+      ],
+      "truncated": false,
+      "fx": 6,
+      "source_of_text": "page"
+    },
+    {
       "id": "gma-rodgxk",
       "source": "gma",
       "title": "PNP: Security plan in place for Sara Duterte impeachment verdict",
@@ -1386,138 +2535,6 @@
         {
           "type": "p",
           "text": "Follow GMA News Online on Facebook for real-time news and developments in the Philippines and around the world."
-        }
-      ],
-      "truncated": false,
-      "fx": 6,
-      "source_of_text": "page"
-    },
-    {
-      "id": "inq-1048nz4",
-      "source": "inq",
-      "title": "DFA rejects calls to replace Lazaro, defends China policy",
-      "summary": "MANILA, Philippines — The Department of Foreign Affairs (DFA) on Monday pushed back against calls for the replacement of Foreign Affairs Secretary Ma. Theresa Lazaro, defending the agency’s…",
-      "byline": "jbarrion",
-      "section": "",
-      "published": "2026-12-07T03:18:43.000Z",
-      "firstSeen": "2026-12-07T03:30:54.081Z",
-      "url": "https://www.inquirer.net/498203/dfa-rejects-calls-replace-lazaro-defends-china-policy/",
-      "image": {
-        "src": "https://www.inquirer.net/wp-content/uploads/2025/07/DFA-11July2025-620x349.jpg",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "MANILA, Philippines — The Department of Foreign Affairs (DFA) on Monday pushed back against calls for the replacement of Foreign Affairs Secretary Ma. Theresa Lazaro, defending the agency’s diplomatic approach toward China and accusing some critics of being “driven by spite or private interests.”"
-        },
-        {
-          "type": "p",
-          "text": "In a strongly worded statement, the DFA rejected what it described as the “mischaracterization of the country’s foreign policy.” The agency also asserted that its actions were undertaken under the guidance and direction of President Ferdinand Marcos Jr. as chief architect of foreign policy."
-        },
-        {
-          "type": "p",
-          "text": "“While we fully respect the plurality of views in a democracy, public discourse on national security and foreign policy should be grounded in facts, institutional context, and a clear understanding of the costs and consequences of different policy choices,” it said."
-        },
-        {
-          "type": "p",
-          "text": "The department did not identify the individuals or groups whose remarks prompted the statement or those calling for Lazaro’s replacement."
-        },
-        {
-          "type": "p",
-          "text": "The DFA also denied claims that it had instructed government officials to refrain from issuing public statements, including those concerning the West Philippine Sea."
-        },
-        {
-          "type": "p",
-          "text": "“The department has never instructed public officials to refrain from making statements, including officials within the executive branch who speak within their respective mandates,” it said."
-        },
-        {
-          "type": "h",
-          "text": "‘Good intentions’"
-        },
-        {
-          "type": "p",
-          "text": "The DFA also said that its continued engagement with China through dialogue and negotiations should not be mistaken for “faith in Beijing’s good intentions.”"
-        },
-        {
-          "type": "p",
-          "text": "“Practitioners of diplomacy understand that negotiation is a tool for managing risk, testing proposals, rejecting unacceptable terms, and protecting Filipino personnel and fishermen when disagreement persists,” the agency said."
-        },
-        {
-          "type": "p",
-          "text": "“The measure of policy is whether it advances the Philippines’ long-term strategic interests, not whether it produces the most confrontational or provocative headline,” it added."
-        },
-        {
-          "type": "p",
-          "text": "While acknowledging the plurality of views in a democracy, the DFA said discussions on national security and foreign policy should be grounded in facts and an understanding of the consequences of policy decisions."
-        },
-        {
-          "type": "h",
-          "text": "Swipe at critics"
-        },
-        {
-          "type": "p",
-          "text": "“It is easy for those outside government, including those whose views are apparently driven by spite or motivated by private interests, to demand a tougher posture when the operational, diplomatic, and escalation costs are borne by others,” it said, without identifying the individuals it was referring to."
-        },
-        {
-          "type": "p",
-          "text": "“Diplomacy requires defending legal positions firmly while managing consequences when talks fail or when the other party acts in bad faith. The Department will continue to do both,” it added."
-        },
-        {
-          "type": "p",
-          "text": "The DFA stressed that Philippine foreign policy was not defined by any single official or strategic vocabulary but by the president’s direction, the national interest and the collective work of government agencies."
-        },
-        {
-          "type": "p",
-          "text": "Defending its approach, the DFA cited the successful conduct of 18 rotation and resupply missions to the BRP Sierra Madre in Ayungin (Second Thomas) Shoal without incident under the provisional understanding between Manila and Beijing."
-        },
-        {
-          "type": "p",
-          "text": "It also pointed to sustained efforts within the Association of Southeast Asian Nations to advance the substantial completion of the Code of Conduct in the South China Sea."
-        },
-        {
-          "type": "p",
-          "text": "The DFA likewise defended the country’s position on the Biodiversity Beyond National Jurisdiction Agreement, saying it was formulated through an interagency process involving senior government officials and experts."
-        },
-        {
-          "type": "p",
-          "text": "“No single voice can overturn that Philippine position,” it said, noting that the department continued to advance the country’s interests in accordance with the United Nations Convention on the Law of the Sea (Unclos) and the 2016 arbitral award. /cdv"
-        },
-        {
-          "type": "p",
-          "text": "For comprehensive coverage, in-depth analysis, visit our special page for West Philippine Sea updates. Stay informed with articles, videos, and expert opinions."
-        }
-      ],
-      "truncated": false,
-      "fx": 6,
-      "source_of_text": "page"
-    },
-    {
-      "id": "inq-12gujgi",
-      "source": "inq",
-      "title": "1,300 flee as heavy rains trigger floods, landslide in Bukidnon",
-      "summary": "VALENCIA CITY, Bukidnon — Heavy rains brought by the easterlies displaced almost 1,300 residents across five barangays in Valencia City and destroyed a house in Impasug-ong town on Sunday. No…",
-      "byline": "Mel N. Velez",
-      "section": "",
-      "published": "2026-12-07T03:18:36.000Z",
-      "firstSeen": "2026-12-07T03:30:54.147Z",
-      "url": "https://newsinfo.inquirer.net/2353234/1300-flee-as-heavy-rains-trigger-floods-landslide-in-bukidnon",
-      "image": {
-        "src": "https://newsinfo.inquirer.net/files/2026/12/1300-individuals-evacuated-as-heavy-rains-trigger-floods-landslide-in-Bukidnon-620x382.png",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "VALENCIA CITY, Bukidnon — Heavy rains brought by the easterlies displaced almost 1,300 residents across five barangays in Valencia City and destroyed a house in Impasug-ong town on Sunday."
-        },
-        {
-          "type": "p",
-          "text": "No casualties were reported."
-        },
-        {
-          "type": "p",
-          "text": "In Valencia City, flooding began around 1:00 p.m. as persistent rainfall and swelling upstream waters from Cabanglasan and San Fernando caused the Pulangui River to overflow.June Ray Valero, City Disaster Risk Reduction and Management Office (CDRRMO) chief, told the Inquirer that proactive response measures and early warning activations prevented any loss of life, noting that residents in flood-prone zones were already familiar with evacuation procedures.One cow was reported swept away by strong currents in the Pulangui River.As of 8 p.m., a CDRRMO progress report tallied 399 families (1,279 individuals) sheltering in evacuation centers across Barangay Maapag (176 families or 506 individuals), Catumbalon (156 families or 607 individuals), Poblacion (51 families or 111 individuals), Lumbo (14 families or 49 individuals), and Nabag-o (two families or six individuals)."
         }
       ],
       "truncated": false,
@@ -1637,56 +2654,6 @@
       "source_of_text": "page"
     },
     {
-      "id": "inq-1265ua4",
-      "source": "inq",
-      "title": "PCSO chief Robles clinches 2026 GCG Leadership Award, agency earns three distinctions",
-      "summary": "Philippine Charity Sweepstakes Office (PCSO) General Manager Melquiades A. Robles clinched the 2026 Leadership Award during Thursday’s Governance Commission for GOCCs (GCG) awards ceremony at the…",
-      "byline": "",
-      "section": "",
-      "published": "2026-12-07T03:15:00.000Z",
-      "firstSeen": "2026-12-07T03:30:55.478Z",
-      "url": "https://globalnation.inquirer.net/351356/pcso-chief-robles-clinches-2026-gcg-leadership-award-agency-earns-three-distinctions",
-      "image": {
-        "src": "https://globalnation.inquirer.net/files/2026/12/PCSO-1-1-620x338.png",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "Philippine Charity Sweepstakes Office (PCSO) General Manager Melquiades A. Robles clinched the 2026 Leadership Award during Thursday’s Governance Commission for GOCCs (GCG) awards ceremony at the Philippine International Convention Center, while PCSO earned three distinctions at the ceremony, winning a Performance Evaluation System (PES) award, ranking among the top performers on the 2025 Corporate Governance Scorecard (CGS), and securing a finalist spot for the inaugural GOCC of the Year award. Under Robles’ leadership, PCSO expanded the reach of its charitable programs, providing patient transport vehicles to local governments nationwide and helping Filipinos pay for medical treatment. Robles shared the Leadership Award [&hellip;]... Keep on reading: PCSO chief Robles clinches 2026 GCG Leadership Award, agency earns three distinctions"
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
-    },
-    {
-      "id": "inq-18whuft",
-      "source": "inq",
-      "title": "NBA: Doncic, Reaves lead the Lakers past the Thunder 117-113",
-      "summary": "OKLAHOMA CITY — Luka Doncic scored 27 points, Austin Reaves had 12 of his 26 in the fourth quarter and the Los Angles Lakers beat the Oklahoma City Thunder 117-113 on Sunday night. Ziaire Williams…",
-      "byline": "",
-      "section": "",
-      "published": "2026-12-07T03:14:41.000Z",
-      "firstSeen": "2026-12-07T03:30:56.094Z",
-      "url": "https://cebudailynews.inquirer.net/791770/nba-doncic-reaves-lead-the-lakers-past-the-thunder-117-113",
-      "image": {
-        "src": "https://cebudailynews.inquirer.net/files/2026/12/AP26341048532673-620x400.jpg",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "OKLAHOMA CITY — Luka Doncic scored 27 points, Austin Reaves had 12 of his 26 in the fourth quarter and the Los Angles Lakers beat the Oklahoma City Thunder 117-113 on Sunday night. Ziaire Williams added 17 points and was 5 for 7 on 3-pointers for Los Angeles (18-5), which got the tiebreaking basket from Walker Kessler with 29 seconds remaining. READ: NBA: Thompson moves third in all-time 3-pointer list as Heat top Wizards Shai Gilgeous-Alexander scored 23 points for Oklahoma City (11-12) which has lost eight of 10. He missed a 22-foot jumper with 24 seconds left that would have [&hellip;]... Keep on reading: NBA: Doncic, Reaves lead the Lakers past the Thunder 117-113"
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
-    },
-    {
       "id": "abs-yho1o",
       "source": "abs",
       "title": "Eugene Domingo on being child-free: ‘Hindi ko talaga siya nakita sa akin’",
@@ -1729,90 +2696,6 @@
       "fx": 6,
       "source_of_text": "summary",
       "why": "headline only by design — this outlet blocks article pages"
-    },
-    {
-      "id": "inq-kqd734",
-      "source": "inq",
-      "title": "Quezon town mayor rallies residents to protect nests of `pawikan'",
-      "summary": "LUCENA CITY — More than 1,000 sea turtle eggs, locally known as “pawikan,” were discovered along the coast of Mulabay, Quezon, prompting the town mayor to urge more residents to help protect the…",
-      "byline": "Delfin T. Mallari Jr.",
-      "section": "",
-      "published": "2026-12-07T03:06:45.000Z",
-      "firstSeen": "2026-12-07T03:30:57.717Z",
-      "url": "https://newsinfo.inquirer.net/2353256/quezon-town-mayor-rallies-residents-to-protect-nests-of-pawikan",
-      "image": {
-        "src": "https://newsinfo.inquirer.net/files/2026/12/1000034735-620x465.jpg",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "LUCENA CITY — More than 1,000 sea turtle eggs, locally known as “pawikan,” were discovered along the coast of Mulabay, Quezon, prompting the town mayor to urge more residents to help protect the nesting sites."
-        },
-        {
-          "type": "p",
-          "text": "Mayor Aristotle Aguirre recognized residents’ cooperation and active participation in safeguarding the marine environment in a social media post on Saturday afternoon."
-        },
-        {
-          "type": "p",
-          "text": "“A big shout-out to our fellow residents for their concern and active participation in protecting our marine environment. This proves that when we work together, we can do so much more for nature,” Aguirre said."
-        },
-        {
-          "type": "p",
-          "text": "He also urged the public to continue protecting the town’s coastlines to give the baby sea turtles a better chance of survival."
-        },
-        {
-          "type": "p",
-          "text": "“Let us continue protecting our coastlines and give these little sea turtles a chance to survive and thrive. See you soon, baby turtles!” he added."
-        },
-        {
-          "type": "p",
-          "text": "On Dec. 2, a sea turtle was spotted laying eggs along the coast of Tayabas Bay in Barangay Sta. Rosa. Additional eggs were discovered in Barangay Yuni in the succeeding days."
-        },
-        {
-          "type": "p",
-          "text": "Aguirre had directed the Municipal Environment and Natural Resources Office (MENRO) to coordinate with the Community Environment and Natural Resources Office (CENRO) in neighboring Catanauan town to inspect and assess the nesting sites and ensure their protection."
-        },
-        {
-          "type": "p",
-          "text": "The areas surrounding the nests have been fenced off and secured with protective netting to prevent any disturbances and to safeguard the eggs."
-        },
-        {
-          "type": "p",
-          "text": "The local government urged residents and visitors to a nearby beach resort not to dig in or step on sea turtle nests and to refrain from touching, collecting, or transferring the eggs."
-        },
-        {
-          "type": "p",
-          "text": "“If you spot a sea turtle coming ashore to lay eggs, keep your distance and allow it to return to the sea undisturbed. If you see newly hatched sea turtles, do not touch them or obstruct their path to the sea,” the Mulabay public information office said."
-        },
-        {
-          "type": "p",
-          "text": "The public was also encouraged to report immediately sightings of sea turtles, nesting sites, or hatchlings to barangay officials or the MENRO."
-        },
-        {
-          "type": "p",
-          "text": "At least 103 newly laid sea turtle eggs were recovered along the coast of Tayabas Bay in Sariaya, Quezon, on Sunday morning."
-        },
-        {
-          "type": "p",
-          "text": "Edwin Frias, a deputized bantay dagat (fish warden) and one of the locality’s principal sea turtle protectors, said over 2,900 eggs were also being safeguarded at the nesting site while awaiting hatching."
-        },
-        {
-          "type": "p",
-          "text": "Sea turtle nesting activity generally peaks from October to December, with eggs typically hatching 45 to 60 days of incubation."
-        },
-        {
-          "type": "p",
-          "text": "All sea turtle species found in the Philippines are protected under Republic Act No. 9147, or the Wildlife Resources Conservation and Protection Act. The Convention on International Trade in Endangered Species of Wild Fauna and Flora (CITES) regulates their international trade."
-        },
-        {
-          "type": "p",
-          "text": "Under Section 27 of RA 9147, catching sea turtles, collecting their eggs, and destroying their nesting sites are strictly prohibited. /coa"
-        }
-      ],
-      "truncated": false,
-      "fx": 6,
-      "source_of_text": "page"
     },
     {
       "id": "rap-1ah8gro",
@@ -2003,56 +2886,6 @@
       "truncated": false,
       "fx": 6,
       "source_of_text": "page"
-    },
-    {
-      "id": "inq-rlnvel",
-      "source": "inq",
-      "title": "Why is Dec. 8 a holiday in PH? How much should workers earn?",
-      "summary": "CEBU CITY, Philippines — Filipino workers who report for duty on December 8, a special non-working holiday honoring the country&#8217;s principal patroness, are entitled to higher pay, with the…",
-      "byline": "",
-      "section": "",
-      "published": "2026-12-07T03:03:55.000Z",
-      "firstSeen": "2026-12-07T03:31:01.076Z",
-      "url": "https://cebudailynews.inquirer.net/791749/why-is-dec-8-a-holiday-in-ph-how-much-should-workers-earn",
-      "image": {
-        "src": "https://cebudailynews.inquirer.net/files/2026/12/December-8-special-non-working-holiday-620x349.jpeg",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "CEBU CITY, Philippines — Filipino workers who report for duty on December 8, a special non-working holiday honoring the country&#8217;s principal patroness, are entitled to higher pay, with the amount depending on whether the holiday falls on their scheduled rest day and whether they render overtime. The annual holiday commemorates the Feast of the Immaculate Conception of the Blessed Virgin Mary, a Catholic solemnity that marks Mary&#8217;s conception without original sin, not the conception of Jesus Christ. President Rodrigo Duterte signed Republic Act No. 10966 on Dec. 28, 2017, declaring December 8 a special non-working holiday nationwide to allow Filipinos to [&hellip;]... Keep on reading: Why is Dec. 8 a holiday in PH? How much should workers earn?"
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
-    },
-    {
-      "id": "inq-1y0x5vy",
-      "source": "inq",
-      "title": "NBA: Luka Doncic, Austin Reaves lead Lakers past Thunder",
-      "summary": "OKLAHOMA CITY — Luka Doncic scored 27 points, Austin Reaves had 12 of his 26 in the fourth quarter and the Los Angles Lakers beat the Oklahoma City Thunder 117-113 on Sunday night. Ziaire Williams…",
-      "byline": "",
-      "section": "",
-      "published": "2026-12-07T03:02:07.000Z",
-      "firstSeen": "2026-12-07T03:31:03.112Z",
-      "url": "https://sports.inquirer.net/710322/nba-luka-doncic-austin-reaves-lead-lakers-past-thunder",
-      "image": {
-        "src": "https://sports.inquirer.net/files/2026/12/AP26341048532673-620x400.jpg",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "OKLAHOMA CITY — Luka Doncic scored 27 points, Austin Reaves had 12 of his 26 in the fourth quarter and the Los Angles Lakers beat the Oklahoma City Thunder 117-113 on Sunday night. Ziaire Williams added 17 points and was 5 for 7 on 3-pointers for Los Angeles (18-5), which got the tiebreaking basket from Walker Kessler with 29 seconds remaining. Shai Gilgeous-Alexander scored 23 points for Oklahoma City (11-12), which has lost eight of 10. He missed a 22-foot jumper with 24 seconds left that would have tied it at 113 and the Thunder blew another chance to tie when [&hellip;]... Keep on reading: NBA: Luka Doncic, Austin Reaves lead Lakers past Thunder"
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "doorway HTTP 403; direct HTTP 403"
     },
     {
       "id": "inqn-1eusxnz",
@@ -2329,133 +3162,6 @@
       "why": "headline only by design — this outlet blocks article pages"
     },
     {
-      "id": "inq-1wxxvi6",
-      "source": "inq",
-      "title": "NBA: Anthony Davis, Wizards extend Knicks' skid to 5",
-      "summary": "NEW YORK — Anthony Davis had 37 points and 16 rebounds, and the Washington Wizards beat the New York Knicks 115-112 on Sunday night, winning for the first time under interim coach Adam Caporn and…",
-      "byline": "",
-      "section": "",
-      "published": "2026-12-07T02:55:46.000Z",
-      "firstSeen": "2026-12-07T03:31:03.464Z",
-      "url": "https://sports.inquirer.net/710318/nba-anthony-davis-wizards-extend-knicks-skid-to-5",
-      "image": {
-        "src": "https://sports.inquirer.net/files/2026/12/AP26341080998446-620x413.jpg",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "NEW YORK — Anthony Davis had 37 points and 16 rebounds, and the Washington Wizards beat the New York Knicks 115-112 on Sunday night, winning for the first time under interim coach Adam Caporn and extending the NBA champions&#8217; losing streak to five games. Davis scored 25 points in the first half, then made a few big baskets down the stretch with the Knicks trying to come back after falling behind by 12 early in the fourth quarter. AJ Dybantsa added 22 points and eight rebounds in the No. 1 pick&#8217;s first pro game at Madison Square Garden and Kyshawn George [&hellip;]... Keep on reading: NBA: Anthony Davis, Wizards extend Knicks' skid to 5"
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
-    },
-    {
-      "id": "inq-ykzz8e",
-      "source": "inq",
-      "title": "Palawan Santa Run 2026 raises West PH Sea awareness",
-      "summary": "PUERTO PRINCESA CITY — The campaign to raise awareness in the fight for Philippine for territorial rights and sovereignty over West Philippine Sea (WPS) is a responsibility that is not only of the…",
-      "byline": "cavendano",
-      "section": "",
-      "published": "2026-12-07T02:51:45.000Z",
-      "firstSeen": "2026-12-07T03:31:03.831Z",
-      "url": "https://www.inquirer.net/498199/palawan-santa-run-2026-raises-west-ph-sea-awareness/",
-      "image": {
-        "src": "https://www.inquirer.net/wp-content/uploads/2026/12/1000034734-620x349.jpg",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "PUERTO PRINCESA CITY — The campaign to raise awareness in the fight for Philippine for territorial rights and sovereignty over West Philippine Sea (WPS) is a responsibility that is not only of the Armed Forces of the Philippines but also in the hands of the civilian populace, Rear Admiral Vincent Sibala, chief of the Naval Command West (NavComWest), said on Sunday."
-        },
-        {
-          "type": "p",
-          "text": "Sibala made the statement on the heels of the Navy-backed Santa Run 2026 at the Naval Detachment Oyster Bay View Deck here."
-        },
-        {
-          "type": "p",
-          "text": "While the fun run was held to usher in the holiday season, its main objective was to raise public awareness of issues and concerns in WPS."
-        },
-        {
-          "type": "p",
-          "text": "“When it comes to the West Philippine Sea na usapin (as a topic for discussion), the number one thing we need is the shift in mindset. Because until now, many of our kababayans are still not convinced and are not aware that the West Philippine Sea is ours,” he told the media in an interview."
-        },
-        {
-          "type": "p",
-          "text": "“So through activities like this, our objective is for the Filipino people to know that WPS is part of the Philippines. Because even in our national anthem, we are saying that the sea is part of our territory. Di ba sinasabi natin, sa ‘dagat at bundok (Don’t we say from the seas to the mountains),’” he said."
-        },
-        {
-          "type": "p",
-          "text": "The civilian populace plays an important role in information dissemination because WPS issues are not purely military concerns, Sibala said, noting that the area provides livelihood for Filipino fishermen."
-        },
-        {
-          "type": "p",
-          "text": "“So the people should be made aware because this can not be done by the AFP alone. This should be a whole community, whole region, and a global approach so that we will be united as one in protecting our sovereignty,” he elaborated./coa"
-        },
-        {
-          "type": "p",
-          "text": "For comprehensive coverage, in-depth analysis, visit our special page for West Philippine Sea updates. Stay informed with articles, videos, and expert opinions."
-        }
-      ],
-      "truncated": false,
-      "fx": 6,
-      "source_of_text": "page"
-    },
-    {
-      "id": "inq-1k2qa9g",
-      "source": "inq",
-      "title": "Federal Land’s Siena Towers: An award-winning starter home for the family in Marikina",
-      "summary": "Taking the first step toward homeownership is a milestone, especially for young professionals and growing families looking for a home that fits their needs and budget. Recognized as Best Starter Home…",
-      "byline": "",
-      "section": "",
-      "published": "2026-12-07T02:51:25.000Z",
-      "firstSeen": "2026-12-07T03:31:04.534Z",
-      "url": "https://business.inquirer.net/625220/federal-lands-siena-towers-an-award-winning-starter-home-for-the-family-in-marikina",
-      "image": {
-        "src": "https://business.inquirer.net/files/2026/12/Federal-Lands-Siena-Towers_-An-award-winning-starter-home-for-the-family-in-Marikina-620x349.png",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "Taking the first step toward homeownership is a milestone, especially for young professionals and growing families looking for a home that fits their needs and budget. Recognized as Best Starter Home Condominium at the Philippine Real Estate Awards 2026, Siena Towers by Federal Land brings together attainable homeownership, practical living spaces, and family-friendly conveniences in Marikina City. The recognition, alongside Federal Land’s distinction as Developer of the Year, underscores its commitment to building quality homes and communities. Smart-value condo Located within Marikina Town Center, Siena Towers units start at Php 16,400 monthly, making it an attractive option for first-time homeowners, young [&hellip;]... Keep on reading: Federal Land’s Siena Towers: An award-winning starter home for the family in Marikina"
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
-    },
-    {
-      "id": "inq-1cthzmy",
-      "source": "inq",
-      "title": "Ahtisa Manalo ecstatic after Lady Gaga used her photo as GIF",
-      "summary": "Ahtisa Manalo could hardly contain her excitement after pop superstar Lady Gaga used her photo as a GIF in a social media comment. Manalo took to her Instagram Story on Sunday, Dec. 6, to share a…",
-      "byline": "",
-      "section": "",
-      "published": "2026-12-07T02:50:57.000Z",
-      "firstSeen": "2026-12-07T03:00:58.073Z",
-      "url": "https://entertainment.inquirer.net/693112/ahtisa-manalo-ecstatic-after-lady-gaga-used-her-photo-as-gif",
-      "image": {
-        "src": "https://entertainment.inquirer.net/files/2026/12/Screenshot-2026-12-07-at-9.45.52-AM-700x349.png",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "Ahtisa Manalo could hardly contain her excitement after pop superstar Lady Gaga used her photo as a GIF in a social media comment. Manalo took to her Instagram Story on Sunday, Dec. 6, to share a screenshot of Gaga’s comment on a makeup review posted by a content creator. In the screenshot, Gaga’s verified account commented, “STUNNING thank you so much for this beautiful review,” accompanied by a photo of Manalo wearing her Mak Tumang evening gown during the Miss Universe 2025. Reacting to the unexpected comment, Manalo expressed her disbelief, writing, “OMG MOTHER USED ME AS A GIF” alongside a [&hellip;]... Keep on reading: Ahtisa Manalo ecstatic after Lady Gaga used her photo as GIF"
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
-    },
-    {
       "id": "abs-1su23qi",
       "source": "abs",
       "title": "Oil Price Watch: Fuel price hikes set on December 8",
@@ -2478,15 +3184,15 @@
       "why": "headline only by design — this outlet blocks article pages"
     },
     {
-      "id": "star-b7d7hh",
+      "id": "star-1p5t17l",
       "source": "star",
-      "title": "Week 2 of Duterte's trial: 3rd witness, patterns of violence take focus",
+      "title": "Week 2 of Duterte's trial: 3rd witness, patterns of violence take focus at ICC",
       "summary": "The Duterte ICC trial enters its second week with an expert expected to testify about alleged patterns of violence.",
       "byline": "Philstar.com",
       "section": "",
       "published": "2026-12-07T02:45:00.000Z",
-      "firstSeen": "2026-12-07T03:30:54.814Z",
-      "url": "https://www.philstar.com/headlines/2026/12/07/2575185/week-2-dutertes-trial-3rd-witness-patterns-violence-take-focus",
+      "firstSeen": "2026-12-07T04:31:00.021Z",
+      "url": "https://www.philstar.com/headlines/2026/12/07/2575185/week-2-dutertes-trial-3rd-witness-patterns-violence-take-focus-icc",
       "image": {
         "src": "https://media.philstar.com/photos/2026/12/07/icc-judges-rodrigo-duterte-second-week-curtain-raiser_2026-12-07_10-46-10.jpg",
         "caption": ""
@@ -4548,173 +5254,6 @@
         {
           "type": "p",
           "text": "The ICC Trial Chamber III earlier found Duterte fit to stand trial, stating that he “is able to effectively exercise his fair trial rights in the proceedings.” —KG, GMA News"
-        }
-      ],
-      "truncated": false,
-      "fx": 6,
-      "source_of_text": "page"
-    },
-    {
-      "id": "rap-112ds51",
-      "source": "rap",
-      "title": "LIST: The many times Sara Duterte said &#8216;I don&#8217;t know&#8217; during her trial testimony",
-      "summary": "The Vice President repeatedly professes ignorance of details about her wealth, from properties to bank accounts, during her testimony before the impeachment court",
-      "byline": "Dwight de Leon",
-      "section": "Explainers",
-      "published": "2026-12-07T00:32:07.000Z",
-      "firstSeen": "2026-12-07T01:00:56.433Z",
-      "url": "https://www.rappler.com/philippines/list-instances-sara-duterte-claimed-lack-knowledge-impeachment-trial-testimony/",
-      "image": {
-        "src": "https://www.youtube.com/embed/__s07ubs0GA",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "list",
-          "ordered": false,
-          "items": [
-            "Vice President Sara Duterte testified before the impeachment court, but her responses to allegations of unexplained wealth were unsatisfactory to critics.",
-            "During her testimony, she repeatedly claimed ignorance regarding her financial arrangements, properties, and bank accounts, stating she was unaware of many details related to her wealth.",
-            "Key points included her lack of knowledge about joint bank accounts with her father, properties transferred to her, and the financial dealings of her husband's law office."
-          ]
-        },
-        {
-          "type": "p",
-          "text": "This is AI-generated. Read the article for full context. Report any errors."
-        },
-        {
-          "type": "p",
-          "text": "Vice President Sara Duterte finally faced the music and testified before the impeachment court, but her answers to allegations of unexplained wealth left her critics wanting."
-        },
-        {
-          "type": "p",
-          "text": "On several occasions on Friday, December 4, she insisted she had no knowledge of specific details about her bank records, businesses, and properties."
-        },
-        {
-          "type": "p",
-          "text": "Rappler notes the many times she said she lacked information or could not recall details during her testimony:"
-        },
-        {
-          "type": "p",
-          "text": "Duterte confirmed that she had declared her ties to food company GenCorp in her Statement of Assets, Liabilities, and Net Worth (SALN). She said these stemmed from an investment in a Jollibee franchise that her father, Rodrigo Duterte, had given her. She insisted there was no conflict of interest despite the company securing contracts with the Davao City government, led by her brother, Mayor Sebastian, since 2022."
-        },
-        {
-          "type": "p",
-          "text": "She also confirmed receiving returns of capital from GenCorp but said she did not know how the money was computed."
-        },
-        {
-          "type": "p",
-          "text": "“I don’t ask about the computation because from the start, I wasn’t there for whatever arrangement Rodrigo Duterte and Jaime Cruz had regarding the money, so I don’t know,” Duterte said in Filipino."
-        },
-        {
-          "type": "p",
-          "text": "Duterte said she believes she had to declare Gencorp in her SALN because it was the corporation associated with Jollibee Times Square Plaza branch."
-        },
-        {
-          "type": "p",
-          "text": "But she claimed that she only learned during the course of the trial that Gencorp had numerous Jollibee franchises."
-        },
-        {
-          "type": "p",
-          "text": "“The only thing I did not know was that Gencorp had five stores,” she said."
-        },
-        {
-          "type": "image",
-          "src": "https://www.rappler.com/tachyon/2026/09/Sara-Dutertes-company-won-millions-worth-of-contracts-from-Davao-City-Hall.jpg?fit=449%2C449",
-          "caption": "Sara Duterte’s company won millions’ worth of contracts from Davao City Hall"
-        },
-        {
-          "type": "p",
-          "text": "Duterte was quizzed numerous times about properties declared in her SALN. House prosecutor Chel Diokno confronted her about the declared acquisition costs of these properties and their listing as a “sale,” even though the Vice President didn’t actually purchase them. Some of the properties were either gifted to her or transferred to her after her parents separated."
-        },
-        {
-          "type": "p",
-          "text": "“I would not know if they were not sales. I was not there during the transaction. So I do not know if there was exchange of money from my parents to the seller,” Duterte said."
-        },
-        {
-          "type": "p",
-          "text": "Duterte claimed she only learned of certain properties when she entered public office and had to fill out her SALN in 2007. She said she received five properties in 1999 after her parents parted ways."
-        },
-        {
-          "type": "p",
-          "text": "“In 1999, or whenever those documents were made, I didn’t know anything about all this. So I only found out about it in 2007 when I filed my SALN and was assisted by a lawyer,” Duterte said."
-        },
-        {
-          "type": "p",
-          "text": "Duterte said she was not privy to her parents’ arrangement concerning their land titles, and why properties associated with businessman Sammy Uy were transferred to her."
-        },
-        {
-          "type": "p",
-          "text": "“You don’t know what the arrangement was between your father and Sammy Uy, where, what was supposed to be given to you by your father actually came from Sammy Uy. You don’t know why that happened?” Diokno asked. Duterte answered in the affirmative."
-        },
-        {
-          "type": "p",
-          "text": "Former senator Antonio Trillanes IV has alleged that Uy is a “drug lord” and a known business partner of Michael Yang, former president Duterte’s economic adviser. The latter has been embroiled in scandals involving Pharmally Pharmaceutical Corporation and Philippine offshore gaming operators (POGOs). Uy was also among the top campaign donors of the Duterte patriarch’s 2016 presidential run."
-        },
-        {
-          "type": "p",
-          "text": "The Vice President claimed she was unaware of the joint BPI bank accounts with her father Rodrigo, and supposedly only learned about them when Trillanes exposed them in 2016."
-        },
-        {
-          "type": "p",
-          "text": "“I didn’t know there were such accounts,” Duterte said."
-        },
-        {
-          "type": "p",
-          "text": "She claimed having no access to these accounts, as well as information, since BPI told her that her inquiry about the accounts was covered by bank secrecy laws."
-        },
-        {
-          "type": "p",
-          "text": "Diokno pointed out though that one signature card and two customer information sheets related to the accounts had her signature, but she still denied having knowledge of the accounts, and suggested that they were just among the many documents that her parents had asked her to sign."
-        },
-        {
-          "type": "image",
-          "src": "https://img.youtube.com/vi/__s07ubs0GA/sddefault.jpg",
-          "caption": "LIST: The many times Sara Duterte said ‘I don’t know’ during her trial testimony"
-        },
-        {
-          "type": "p",
-          "text": "Since she and her husband, Mans Carpio, have no prenuptial agreement, she still has to answer questions about her husband’s bank accounts. These include Carpio’s accounts with BDO and PNB, which the Vice President claimed were used by his law firm."
-        },
-        {
-          "type": "p",
-          "text": "A total of P41 million was withdrawn from these accounts on August 6, 2024. Senator Ping Lacson asked what happened to the funds, since they were not declared in her SALN."
-        },
-        {
-          "type": "p",
-          "text": "“I wouldn’t know because that money was with the law office, so I don’t know what happened to the movement of the money in their law office,” she said."
-        },
-        {
-          "type": "p",
-          "text": "The prosecution previously presented Duterte’s insurance policies to show discrepancies between their values and her declarations in her SALN."
-        },
-        {
-          "type": "p",
-          "text": "During her testimony, Duterte confirmed holding insurance policies with all the banks cited by the prosecution, except for one with BDO."
-        },
-        {
-          "type": "p",
-          "text": "“I can’t remember. I looked for all records. I don’t have that record,” Duterte said."
-        },
-        {
-          "type": "p",
-          "text": "An Anti-Money Laundering Council (AMLC) report confirmed the Vice President was the beneficiary of check transactions made by Uy and his associates, worth P14.8 million, from 2011 to 2012."
-        },
-        {
-          "type": "p",
-          "text": "Asked what the manager’s checks from Uy were for, Duterte said: “I don’t know. I have not received any manager’s check from Sammy Uy. I also have not received any money from Sammy Uy since I was young.”"
-        },
-        {
-          "type": "p",
-          "text": "Crucial to the prosecution’s case is the forensic financial report of CPA-lawyer Alexander Cabrera which estimated that Duterte had an undeclared wealth of P817 million."
-        },
-        {
-          "type": "p",
-          "text": "Duterte categorically denied having this much money, and claimed she did not know how Cabrera made his supposed assumptions, from the value of her firearms, to the value of properties, to her supposed undeclared cash."
-        },
-        {
-          "type": "p",
-          "text": "“I don’t know what formula he used, sir,” Duterte said. – Rappler.com"
         }
       ],
       "truncated": false,
@@ -7365,50 +7904,6 @@
       "source_of_text": "page"
     },
     {
-      "id": "inqn-edkoln",
-      "source": "inqn",
-      "title": "18 ginger species in Calanasan boost Apayao’s plant diversity",
-      "summary": "TUGUEGARAO CITY, CAGAYAN, Philippines — Researchers have documented 18 species of the ginger family (Zingiberaceae) in the forest-rich town of Calanasan, part of the Biosphere Reserve of the yApayaos…",
-      "byline": "cbuban",
-      "section": "Headlines",
-      "published": "2026-12-06T21:01:01.357Z",
-      "firstSeen": "2026-12-06T21:01:01.357Z",
-      "url": "https://newsinfo.inquirer.net/2353091/18-ginger-species-in-calanasan-boost-apayaos-plant-diversity",
-      "image": {
-        "src": "https://newsinfo.inquirer.net/files/2024/11/Ginger-stock-04November2024.png",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "TUGUEGARAO CITY, CAGAYAN, Philippines — Researchers have documented 18 species of the ginger family (Zingiberaceae) in the forest-rich town of Calanasan, part of the Biosphere Reserve of the yApayaos (BRyA) in Apayao, adding to scientific knowledge of the province’s plant diversity."
-        },
-        {
-          "type": "p",
-          "text": "The findings were presented during a research exit conference on Dec. 1 at the Apayao provincial capitol."
-        },
-        {
-          "type": "p",
-          "text": "Researchers from Far Eastern University (FEU), in collaboration with the Philippine Eagle Foundation and the Center for Conservation Innovation (CCI), recorded the ginger species across nine genera."
-        },
-        {
-          "type": "p",
-          "text": "The team documented three species of Adelmeria, four of Alpinia, three of Etlingera, and two of Vanoverberghia. It also recorded one species each of Amomum, Globba, Hellwigia, Plagiostachys and Zingiber."
-        },
-        {
-          "type": "p",
-          "text": "The research team was led by Dr. Rudolph Valentino Docot, an FEU faculty member and taxonomist specializing in the ginger family, and Dr. Mary Ann Bautista of CCI."
-        },
-        {
-          "type": "p",
-          "text": "Dorothy Joy Cayaba, officer in charge of the Department of Environment and Natural Resources Community Environment and Natural Resources Office in Calanasan, praised the researchers and their partner institutions for helping document Apayao’s natural resources. /cb"
-        }
-      ],
-      "truncated": false,
-      "fx": 6,
-      "source_of_text": "page"
-    },
-    {
       "id": "inqn-1qw7wl8",
       "source": "inqn",
       "title": "‘Bangus’ prices plunge as Pangasinan producers face mounting losses",
@@ -7517,86 +8012,6 @@
       "source_of_text": "page"
     },
     {
-      "id": "inqn-2ty8xj",
-      "source": "inqn",
-      "title": "Catholic Church seeks homegrown priests in Marawi",
-      "summary": "BALOI, LANAO DEL NORTE, Philippines — Although Muslim-Christian relations have shown significant improvements since militants stormed and pillaged the Catholic Church compound in Marawi during their…",
-      "byline": "cbuban",
-      "section": "Headlines",
-      "published": "2026-12-06T21:01:01.356Z",
-      "firstSeen": "2026-12-06T21:01:01.356Z",
-      "url": "https://newsinfo.inquirer.net/2353093/catholic-church-seeks-homegrown-priests-in-marawi",
-      "image": {
-        "src": "https://newsinfo.inquirer.net/files/2018/01/14bishop-e1796565901220.jpg",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "BALOI, LANAO DEL NORTE, Philippines — Although Muslim-Christian relations have shown significant improvements since militants stormed and pillaged the Catholic Church compound in Marawi during their 2017 siege, Marawi Bishop Edwin dela Peña lamented that security fears still grip priests assigned to the area."
-        },
-        {
-          "type": "p",
-          "text": "Dela Peña noted that priests who are not native to Lanao hold this perception of insecurity because they are not quite familiar with navigating the social landscape."
-        },
-        {
-          "type": "p",
-          "text": "“They are afraid. That is why we have to develop homegrown vocations. We are encouraging people from here to enter the priesthood because they do not have to make such a huge adjustment in terms of culture and working in a place like Marawi, which poses a great challenge to them (priests from outside),” Dela Peña told the Inquirer."
-        },
-        {
-          "type": "p",
-          "text": "Serving the Catholic communities in Marawi City and parts of Lanao del Sur and Lanao del Norte is the prelature of St. Mary, which was established on Nov. 20, 1976, upon a decree by Pope Paul VI. It was carved from the territory of the Iligan diocese."
-        },
-        {
-          "type": "p",
-          "text": "In creating the prelature, the Vatican had emphasized that it is not intended to prosyletize the predominantly Muslim population of Lanao del Sur province but to provide a “reconciling presence” among them in the region."
-        },
-        {
-          "type": "h",
-          "text": "Dialogue"
-        },
-        {
-          "type": "p",
-          "text": "Hence, its priests undertake interreligious dialogue alongside ministering to the spiritual needs of a minority Catholic community in Marawi, including students and staff of the Mindanao State University (MSU). They also minister in the towns of Malabang and Balabagan in Lanao del Sur, and Sultan Naga Dimaporo and Baloi in Lanao del Norte that have significant Christian populations."
-        },
-        {
-          "type": "p",
-          "text": "The war from May to October 2017, which displaced some 350,000 mostly Maranao residents, destroyed the seat of the prelature. It is now temporarily located in Barangay Maria Cristina in Balo-i town."
-        },
-        {
-          "type": "p",
-          "text": "Some three years ago, a bomb ripped through the MSU gymnasium in Marawi where a Catholic Mass was being celebrated. The attack, blamed on Islamic State-linked militants, killed four and tested yet again the relations of Christians and Muslims."
-        },
-        {
-          "type": "p",
-          "text": "It also raised security concerns that discouraged priests from accepting assignments in the prelature, particularly in Marawi."
-        },
-        {
-          "type": "p",
-          "text": "Dela Peña said they have no choice but to turn to young homegrown Christians to pursue a priestly vocation to fill up the gap and serve the faithful in the country’s lone Islamic city."
-        },
-        {
-          "type": "p",
-          "text": "The prelature, which currently has nine priests, encompasses an area with some 1.3 million people, about three percent of whom are Catholics."
-        },
-        {
-          "type": "p",
-          "text": "“We also need to change the image of Marawi,” Dela Peña said."
-        },
-        {
-          "type": "p",
-          "text": "After the St. Mary’s Cathedral or Cathedral of Maria Auxiliadora was destroyed in 2017, the Catholic faithful in Marawi hear Mass at a chapel inside an Army camp."
-        },
-        {
-          "type": "p",
-          "text": "But today, the celebration of Holy Masses in the city now largely depends on the availability of priests, as the prelature continues to grapple with the lack of clergy. /cb"
-        }
-      ],
-      "truncated": false,
-      "fx": 6,
-      "source_of_text": "page"
-    },
-    {
       "id": "inqg-1wdu731",
       "source": "inqg",
       "title": "ICYMI: Rodrigo Duterte&#8217;s ICC trial Week 1 (Nov. 30 &#8211; Dec. 4, 2026)",
@@ -7645,54 +8060,6 @@
       "fx": 6,
       "source_of_text": "summary",
       "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
-    },
-    {
-      "id": "inqn-ynd5er",
-      "source": "inqn",
-      "title": "Inquirer correspondent among 100 int’l ‘Icons of Change’ awardees",
-      "summary": "MANILA, Philippines — Mindoro-based Philippine Daily Inquirer correspondent and peace advocate Madonna T. Virola has been named one of 100 international honorees of the Icons of Change International…",
-      "byline": "cbuban",
-      "section": "Headlines",
-      "published": "2026-12-06T20:31:00.337Z",
-      "firstSeen": "2026-12-06T20:31:00.337Z",
-      "url": "https://newsinfo.inquirer.net/2353092/inquirer-correspondent-among-100-intl-icons-of-change-awardees",
-      "image": {
-        "src": "https://newsinfo.inquirer.net/files/2026/12/Icons-of-Change-07december2026.jpg",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "MANILA, Philippines — Mindoro-based Philippine Daily Inquirer correspondent and peace advocate Madonna T. Virola has been named one of 100 international honorees of the Icons of Change International Awards 2026."
-        },
-        {
-          "type": "p",
-          "text": "Virola was selected from 3,000 nominees worldwide and received the recognition during a virtual ceremony on Saturday, held as part of the Icons of Change Global Day of Changemakers."
-        },
-        {
-          "type": "p",
-          "text": "The award recognizes her decadeslong work in journalism and civic engagement, particularly her efforts to bridge information gaps and amplify the voices of marginalized communities often overlooked by mainstream media."
-        },
-        {
-          "type": "p",
-          "text": "The recognition comes as the United Nations observes 2026 as the International Year of Volunteers for Sustainable Development. Virola’s career demonstrates how journalism and communication can serve as forms of civic volunteerism by bringing relevant information to underserved communities."
-        },
-        {
-          "type": "p",
-          "text": "Honored under the Changemaker Category for Peacebuilding, Ethical Journalism, Education, Social Inclusion, and Community Development, Virola received a citation for her “exemplary leadership, innovation and transformative contributions” toward advancing UN Sustainable Development Goal 16, which promotes peace, justice, and strong institutions."
-        },
-        {
-          "type": "p",
-          "text": "Other Philippine Daily Inquirer journalists recognized as Icons of Change honorees include Philippine Daily Inquirer associate publisher Juliet Javellana who received the Icons of Change International Press Freedom Award and Inquirer.net’s assignment editor Ma. Theresa “Tetch” Torres-Tupas, a veteran judiciary reporter, who was recognized as a 2026 Changemaker for Ethical Legal Journalism."
-        },
-        {
-          "type": "p",
-          "text": "Organized by Australia-based global initiative Icons of Change, founded by philanthropist Justin Ho Guo Shun, the annual awards form part of the International Week for Changemakers. /cb"
-        }
-      ],
-      "truncated": false,
-      "fx": 6,
-      "source_of_text": "page"
     },
     {
       "id": "grd-rl7t29",
@@ -9461,50 +9828,6 @@
       "why": "headline only by design — this outlet blocks article pages"
     },
     {
-      "id": "inqn-cr5ocn",
-      "source": "inqn",
-      "title": "Two Mt. Pulag trekkers rescued due to hypothermia, ankle injury",
-      "summary": "BAGUIO CITY, Philippines — Two tourists were rescued in separate incidents in Mt. Pulag on Saturday and Sunday (Dec. 5 and 6), one after suffering from hypothermia and the other after sustaining an…",
-      "byline": "cbuban",
-      "section": "Latest News Stories",
-      "published": "2026-12-06T16:30:58.215Z",
-      "firstSeen": "2026-12-06T16:30:58.215Z",
-      "url": "https://newsinfo.inquirer.net/2353157/two-mt-pulag-trekkers-rescued-due-to-hypothermia-ankle-injury",
-      "image": {
-        "src": "https://newsinfo.inquirer.net/files/2026/12/Two-Mt-Pulag-trekkers-rescued-due-to-hypothermia-ankle-injury-06december2026.jpg",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "BAGUIO CITY, Philippines — Two tourists were rescued in separate incidents in Mt. Pulag on Saturday and Sunday (Dec. 5 and 6), one after suffering from hypothermia and the other after sustaining an ankle injury, authorities said."
-        },
-        {
-          "type": "p",
-          "text": "On Saturday, a local tourist fainted and collapsed while ascending the trail near Camp 2, reportedly due to hypothermia, according to the Kabayan Municipal Police Station (MPS). The tourist was later brought to Baban’s Homestay for further assistance."
-        },
-        {
-          "type": "p",
-          "text": "Police responded with the help of the Department of Environment and Natural Resources (DENR), the Mt. Pulag Protected Area Management Office, civilian volunteers, porters and local guides."
-        },
-        {
-          "type": "p",
-          "text": "The next day, another local tourist suffered a sprained left ankle after slipping while ascending the trail near the upper portion of Camp 2."
-        },
-        {
-          "type": "p",
-          "text": "Kabayan MPS personnel assigned to the Mt. Pulag Ranger Station Fixed Visibility Point responded with assistance from DENR personnel, civilian volunteers, porters and local guides."
-        },
-        {
-          "type": "p",
-          "text": "Because the areas where the two trekkers were injured are inaccessible to emergency vehicles, both were carried along Mt. Pulag’s narrow, mountainous terrain using the community’s “ambulansyang de paa,” (human-assisted transport), which is a carrier hammock paired with a bamboo stem. /cb"
-        }
-      ],
-      "truncated": false,
-      "fx": 6,
-      "source_of_text": "page"
-    },
-    {
       "id": "dw-1rfrocx",
       "source": "dw",
       "title": "Ukraine: Volodymyr Zelenskyy in UK to strengthen cooperation",
@@ -10307,86 +10630,6 @@
       "source_of_text": "page"
     },
     {
-      "id": "star-1ka94y9",
-      "source": "star",
-      "title": "‘Senate panel rejects Jinggoy budget insertions’",
-      "summary": "The Senate finance committee cannot accept the infrastructure-related 2027 budget amendments proposed by suspended Sen. Jinggoy Estrada, Senate President Sherwin Gatchalian said yesterday.",
-      "byline": "Neil Jayson Servallos",
-      "section": "",
-      "published": "2026-12-06T16:00:00.000Z",
-      "firstSeen": "2026-12-06T16:31:07.215Z",
-      "url": "https://www.philstar.com/headlines/2026/12/07/2575094/senate-panel-rejects-jinggoy-budget-insertions",
-      "image": {
-        "src": "https://media.philstar.com/photos/2026/12/06/4_2026-12-06_22-28-27.jpg",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "December 7, 2026 | 12:00am"
-        },
-        {
-          "type": "p",
-          "text": "Sen.Jinggoy Estrada leaves the Sandiganbayan in Quezon City after attending his scheduled arraignment on the graft case filed against him at the Sandiganbayan in Quezon City on June 2, 2026."
-        },
-        {
-          "type": "p",
-          "text": "STAR / Miguel de Guzman"
-        },
-        {
-          "type": "p",
-          "text": "MANILA, Philippines — The Senate finance committee cannot accept the infrastructure-related 2027 budget amendments proposed by suspended Sen. Jinggoy Estrada, Senate President Sherwin Gatchalian said yesterday."
-        },
-        {
-          "type": "p",
-          "text": "Speaking to radio dzBB, Gatchalian confirmed that Estrada wrote to his brother, finance committee chair Sen. JV Ejercito to propose amendments to the 2027 budget bill, which Sen. Panfilo Lacson earlier said were worth P1 billion."
-        },
-        {
-          "type": "p",
-          "text": "Gatchalian did not confirm the amount but said Estrada’s proposals were mostly infrastructure-related and cannot be accepted because he is officially suspended."
-        },
-        {
-          "type": "p",
-          "text": "“There were amendments being proposed there since he is suspended, and when you’re suspended, it means you are not reporting for work. The finance committee cannot accept his proposals because he is officially suspended,” Gatchalian said."
-        },
-        {
-          "type": "p",
-          "text": "“His proposals are varied, but the majority are infrastructure-related,” he added."
-        },
-        {
-          "type": "p",
-          "text": "Gatchalian also confirmed that wanted fugitive Sen. Ronald dela Rosa and suspended Sen. Rodante Marcoleta did not submit budget amendment requests, reiterating that proposals from both senators also cannot be entertained."
-        },
-        {
-          "type": "p",
-          "text": "Meanwhile, Sen. Loren Legarda, who faces plunder and graft charges and is currently abroad, submitted her proposals earlier."
-        },
-        {
-          "type": "p",
-          "text": "She has not been suspended and remains finance committee vice chair."
-        },
-        {
-          "type": "p",
-          "text": "“Most of her amendments are institutional, related to the agencies, and there are a lot of cultural amendments as well,” Gatchalian said."
-        },
-        {
-          "type": "p",
-          "text": "Asked whether Legarda’s proposals would be considered, Gatchalian left the decision to Ejercito."
-        },
-        {
-          "type": "p",
-          "text": "Gatchalian said senators would propose amendments and close second reading on the 2027 budget bill during today’s plenary session beginning at 3 p.m."
-        },
-        {
-          "type": "p",
-          "text": "The Senate did not seek a presidential certificate of urgency to give lawmakers three days to review the clean copy ahead of third-reading approval on Dec. 10."
-        }
-      ],
-      "truncated": false,
-      "fx": 6,
-      "source_of_text": "page"
-    },
-    {
       "id": "dw-1bjv87b",
       "source": "dw",
       "title": "Chuck Schumer to retire from US Senate in 2029",
@@ -11038,98 +11281,6 @@
         {
           "type": "p",
           "text": "Menzel said: “We want to put our country in a position where, when the US president decides to start a war in the Middle East, we don’t need to worry about it because we’re self-supplying our energy needs with renewables here at home, and electrification is the way of doing it.”"
-        }
-      ],
-      "truncated": false,
-      "fx": 6,
-      "source_of_text": "page"
-    },
-    {
-      "id": "grd-m1ylmn",
-      "source": "grd",
-      "title": "Sydney auction clearance rate remains on six-year low ahead of Reserve Bank meeting",
-      "summary": "More than half of properties auctioned in week ending Sunday fail to sell, taking national clearance rate to 44.4%, according to Cotality data Get our daily political email , free app or daily news…",
-      "byline": "Luca Ittimani",
-      "section": "Housing",
-      "published": "2026-12-06T14:00:59.000Z",
-      "firstSeen": "2026-12-06T14:30:56.174Z",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/07/sydney-auction-clearance-rate-remains-on-six-year-low-ahead-of-reserve-bank-meeting",
-      "image": {
-        "src": "https://i.guim.co.uk/img/media/991adbb5211e66d07ff5a3d7cf75ba6550d8e103/498_0_6880_5504/master/6880.jpg?width=140&quality=85&auto=format&fit=max&s=897b09528f539bd0ef059c4c3993b941",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "For a second week running, Sydney’s auctions have recorded their worst results since the pandemic lockdowns, with the Reserve Bank expected to keep interest rates at 18-year highs on Tuesday."
-        },
-        {
-          "type": "p",
-          "text": "Australia’s housing downturn continued into December with more than half of properties auctioned in the week ending Sunday failing to sell, taking the national clearance rate to 44.4%, according to property data firm Cotality."
-        },
-        {
-          "type": "p",
-          "text": "The Reserve Bank board was expected to leave official interest rates on hold at 4.85%, an 18-year-high, at its next decision on Tuesday, weighing on home loan demand."
-        },
-        {
-          "type": "p",
-          "text": "Sydney’s clearance rate for the week was 43.6%, according to Cotality’s preliminary data. That matched the previous week’s outcome, which was the city’s lowest result since the first pandemic lockdowns in April 2020."
-        },
-        {
-          "type": "p",
-          "text": "Melbourne recorded an early clearance rate of 50.4%, lifting the national average. It has recorded higher rates than Sydney for most of 2026, even though sellers are now required to disclose their reserve price, a measure introduced by the former state government in a bid to combat underquoting."
-        },
-        {
-          "type": "p",
-          "text": "The city recorded 877 auctions, more than Sydney’s 747 in the week, though numbers in both cities were far below averages a year earlier as the national housing market faced its biggest slump in more than 40 years."
-        },
-        {
-          "type": "p",
-          "text": "Brisbane auctioned 187 properties, only 27.7% of which successfully sold, while Adelaide recorded a 38.6% clearance rate across 147 auctions."
-        },
-        {
-          "type": "p",
-          "text": "Homebuyer demand has crumbled in the wake of the RBA’s five interest rate rises in 2026 and the federal government’s reform to property investor taxes."
-        },
-        {
-          "type": "p",
-          "text": "Loan Market, the mortgage broker company, recorded a 19.6% fall in loan applications in November compared to the same month last year. First home buyer applications were 25.6% lower and investors were down 33.8%"
-        },
-        {
-          "type": "p",
-          "text": "The treasurer, Jim Chalmers, on Sunday told News24 auctions and house prices have weakened for a “range” of reasons."
-        },
-        {
-          "type": "p",
-          "text": "He said the reforms to capital gains tax and removal of negative gearing for investment properties had seen property investor demand ease, as intended."
-        },
-        {
-          "type": "p",
-          "text": "after newsletter promotion"
-        },
-        {
-          "type": "p",
-          "text": "“I think these reforms are really important,” Chalmers said. “They’re even more important now than when we announced them.”"
-        },
-        {
-          "type": "p",
-          "text": "On Sunday, the prime minister, Anthony Albanese, appeared to avoid ruling out reform to the tax proposals, including around taxation of trusts, when asked if he was open to changing them on the ABC’s Insiders."
-        },
-        {
-          "type": "p",
-          "text": "“What we do all the time is to examine the circumstances we’re in, examine policies, but what we don’t change is our values,” Albanese said."
-        },
-        {
-          "type": "p",
-          "text": "The RBA board will meet on Monday and Tuesday to discuss interest rates. Money markets were certain rates would stay on hold at 4.85% with no cuts until August 2027."
-        },
-        {
-          "type": "p",
-          "text": "Shane Oliver, chief economist at AMP, said that would probably see house prices fall 15% and potentially 20% if the downturn worsened, in a note on Saturday. Prices have already fallen 8.5% nationally."
-        },
-        {
-          "type": "p",
-          "text": "“Sydney, Brisbane, Perth and maybe Adelaide are likely to come close to that [20% drop] anyway,” Oliver said."
         }
       ],
       "truncated": false,
@@ -13361,6 +13512,163 @@
       "fx": 6,
       "source_of_text": "summary",
       "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
+    },
+    {
+      "id": "grd-7kv2tc",
+      "source": "grd",
+      "title": "Former soldier named as Australian hostage killed by militants in Pakistan mine",
+      "summary": "<p>Pakistan’s foreign ministry confirms three foreign nationals among eight killed after militant group attacked Barrick Mining’s Reko Diq copper-gold project</p><ul><li><p>Get our <a…",
+      "byline": "Ben Smee with agencies",
+      "section": "Australia news",
+      "published": "2026-12-06T09:43:22.000Z",
+      "firstSeen": "2026-12-07T04:31:01.050Z",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/06/one-australian-hostage-killed-by-militants-in-pakistan-barrick-reko-diq-mine-attack",
+      "image": {
+        "src": "https://i.guim.co.uk/img/media/5957cd87ccfaf7b82b4eb66555b38c5afc0a2d39/530_0_2534_2028/master/2534.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=96055f9a809f22142b97fd3d11be2e1b",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Former Australian army soldier Shane Hudson has been identified by a federal MP as one of eight people killed by armed militants who attacked a copper-goldmine project in Pakistan."
+        },
+        {
+          "type": "p",
+          "text": "A second Australian hostage is believed to have survived, while two South Africans and five Pakistani nationals were also killed."
+        },
+        {
+          "type": "p",
+          "text": "Hudson, the head of security at Canadian miner Barrick’s Reko Diq copper-goldmine project, had appeared in a hostage video immediately after the attack in which he asked for his life to be spared."
+        },
+        {
+          "type": "p",
+          "text": "“My name is Shane, I’m an Australian,” he says."
+        },
+        {
+          "type": "p",
+          "text": "“I appeal to the international community for my safe passage as well as the safe passage of all the employees of Reko Diq project, both expat and national.”"
+        },
+        {
+          "type": "p",
+          "text": "Phil Thompson, the MP for Herbert, which covers Townsville, posted on Facebook on Sunday that Hudson had been killed."
+        },
+        {
+          "type": "p",
+          "text": "“Once Shane is repatriated a planned memorial service will be held in Townsville early January 2027 so his military family can then say farewell to their brother.”"
+        },
+        {
+          "type": "p",
+          "text": "Hudson, a former warrant officer class 2, had been the company sergeant major of the 1RAR regiment based in Townsville. His LinkedIn profile said Hudson had joined the army in 1990 and that he had been the head of security at Reko Diq since 2024."
+        },
+        {
+          "type": "p",
+          "text": "The Australian prime minister, Anthony Albanese, said the country “unequivocally condemns this terrorist attack”."
+        },
+        {
+          "type": "p",
+          "text": "“Our hearts go out to the family and friends of the Australian killed at the Reko Diq mine in Pakistan,” Albanese said on X."
+        },
+        {
+          "type": "p",
+          "text": "“Other Australians affected by the attack are now safe and Dfat is providing ongoing consular assistance to them and their families."
+        },
+        {
+          "type": "p",
+          "text": "“Our thoughts are with them during this incredibly difficult time.”"
+        },
+        {
+          "type": "p",
+          "text": "Pakistan’s prime minister, Shehbaz Sharif, said in a statement: “I express my deepest sorrow and extend heartfelt condolences to the bereaved families, as well as to the Governments and people of Australia and South Africa.”"
+        },
+        {
+          "type": "p",
+          "text": "Pakistan’s foreign affairs ministry said the attack resulted “in the tragic loss of lives of one Australian, two South African and five Pakistani nationals”."
+        },
+        {
+          "type": "p",
+          "text": "“Pakistan strongly condemns the reprehensible terrorist attack on a Reko Diq mining project, perpetrated by Fitna-ul-Hindustan, resulting in the tragic loss of lives of one Australian, two South Africans and five Pakistani nationals, including a member of the Security Forces,” the ministry said on X."
+        },
+        {
+          "type": "p",
+          "text": "The Australian foreign affairs minister, Penny Wong, said the government offered its “deepest condolences to the family and friends of an Australian killed at the Reko Diq mine after being taken hostage by terrorists”."
+        },
+        {
+          "type": "p",
+          "text": "“We condemn this appalling terrorist attack in the strongest terms,” she said."
+        },
+        {
+          "type": "p",
+          "text": "“The Pakistani government has confirmed that a number of other Australians affected by the attack are now safe. Consular officials are also supporting their families. We remain in close contact with Pakistani and Canadian authorities and Barrick Mining.”"
+        },
+        {
+          "type": "p",
+          "text": "All seven attackers and a soldier were killed in the Pakistani military rescue operation that was launched ‌after the militants attacked ‌the project ⁠camp, the Pakistani government said. The operation was over, it added."
+        },
+        {
+          "type": "p",
+          "text": "after newsletter promotion"
+        },
+        {
+          "type": "p",
+          "text": "Australia’s high commissioner to Pakistan, Timothy Kane, has met with the country’s foreign secretary, Asim Iftikhar Ahmad, who expressed deep condolences and “reaffirmed Pakistan’s unwavering commitment to fight the menace of terrorism”."
+        },
+        {
+          "type": "p",
+          "text": "Officials said the gunmen took about two dozen people hostage at the Reko Diq camp in Chagai district in the country’s south-west Balochistan province."
+        },
+        {
+          "type": "p",
+          "text": "Pakistani security forces launched an operation to secure the release of the hostages, Balochistan’s chief minister, Sarfraz Bugti, said on social media."
+        },
+        {
+          "type": "p",
+          "text": "Elite forces of the Pakistani army evacuated more than 1,000 workers during a rescue operation lasting several hours."
+        },
+        {
+          "type": "image",
+          "src": "https://i.guim.co.uk/img/media/586fd8f903db96e998df572868230fbeb7257ebf/0_0_3445_2322/master/3445.jpg?width=445&dpr=1&s=none&crop=none",
+          "caption": "Trailers used to house workers at the Reko Diq gold and copper mine in Pakistan’s Balochistan province. Photograph: Reuters"
+        },
+        {
+          "type": "p",
+          "text": "Pakistan’s government said the gunmen recorded propaganda videos before killing the eight people."
+        },
+        {
+          "type": "p",
+          "text": "Canadian mining company Barrick confirmed the attack and said it was working closely with local authorities to respond to the unfolding situation."
+        },
+        {
+          "type": "p",
+          "text": "“The safety of our people is our utmost priority, and we are working closely with local government authorities to respond,” the miner said."
+        },
+        {
+          "type": "p",
+          "text": "The mineral-rich province of Balochistan has been plagued by a separatist insurgency for decades, with militants accusing Pakistan’s central government of exploiting the region’s natural resources."
+        },
+        {
+          "type": "p",
+          "text": "The Reko Diq project, which is yet to enter production, contains one of the world’s largest undeveloped deposits of copper and gold."
+        },
+        {
+          "type": "p",
+          "text": "Barrick holds a 50% stake in the project, with the remainder owned by Pakistani state-owned companies and the provincial government."
+        },
+        {
+          "type": "p",
+          "text": "The Australian government advises against all travel to Balochistan due to the volatile security situation and the heightened threat of terrorism and kidnapping."
+        },
+        {
+          "type": "p",
+          "text": "The province is subject to Australia’s highest-level travel warning, with authorities cautioning that foreign nationals may be specifically targeted."
+        },
+        {
+          "type": "p",
+          "text": "Australians are advised to reconsider their need to travel to Pakistan."
+        }
+      ],
+      "truncated": false,
+      "fx": 6,
+      "source_of_text": "page"
     },
     {
       "id": "dw-sybriu",
@@ -15681,98 +15989,6 @@
       "source_of_text": "page"
     },
     {
-      "id": "grd-zwrgwf",
-      "source": "grd",
-      "title": "Man arrested as crowds begin to gather at Sydney’s Bondi to honour victims of terror attack",
-      "summary": "Large police presence in area ahead of event expected to draw about 15,000 people Jewish community members are beginning to gather at Bondi where there is a major security and police presence to…",
-      "byline": "Caitlin Cassidy",
-      "section": "Sydney",
-      "published": "2026-12-06T06:24:34.000Z",
-      "firstSeen": "2026-12-06T06:30:53.393Z",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/06/bondi-beach-anniversary-terror-attack-we-are-one-event-ntwnfb",
-      "image": {
-        "src": "https://i.guim.co.uk/img/media/6f91fd98586c93826de8f061623d73780ca4c421/0_0_6880_5504/master/6880.jpg?width=140&quality=85&auto=format&fit=max&s=8f9666f233072c3e5085488969679459",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "Jewish community members are beginning to gather at Bondi where there is a major security and police presence to remember the victims of a terror attack last December."
-        },
-        {
-          "type": "p",
-          "text": "Some 15,000 people were expected to gather at Bondi Park on Sunday evening for the Chabad of Bondi’s event, titled “We Are One – From Darkness to Light”. The event was touted as an opportunity to remember those lives lost, and find a way through collective grief to a celebration of Jewish identity."
-        },
-        {
-          "type": "p",
-          "text": "Fifteen people were killed in a terrorist attack targeting a Hanukah gathering on 14 December. A 90-year-old Holocaust survivor, who was injured in the attack, died last month."
-        },
-        {
-          "type": "p",
-          "text": "Alex Ryvchin, co-chief executive of the Executive Council of Australian Jewry, said some Jewish Australians would feel “apprehensive” to attend public gatherings but added “ultimately, we have to choose how we live our lives”."
-        },
-        {
-          "type": "p",
-          "text": "A major tactical operation was in place at Bondi from Sunday afternoon, with dozens of police officers stationed throughout the area, including armed response command carrying long arms weapons."
-        },
-        {
-          "type": "p",
-          "text": "Around 3pm, parts of Campbell Parade were shut off to the public as specialist officers from the rescue and bomb disposal unit attended and examined a fridge in the park and a car parked on the street."
-        },
-        {
-          "type": "p",
-          "text": "A 32-year-old man was arrested, and the area was deemed safe. Curious tourists in wet bathers were directed away from the stage, and police helicopters circled overhead – the new normal for a part of Sydney that had been better known for its crisp blue water and laidback village community."
-        },
-        {
-          "type": "p",
-          "text": "NSW police will deploy more than 2,000 officers across the state for the Hanukah period, which began on Friday until the anniversary of the attack."
-        },
-        {
-          "type": "p",
-          "text": "“From a safety point of view, this will be the safest place you could be in the country,” Ryvchin told reporters at Bondi on Sunday morning. “In the Jewish tradition, 12 months after a death, you are compelled to cease to mourn. That means we’ll never forget what happened here .. but it’s time to start experiencing joy once more.”"
-        },
-        {
-          "type": "p",
-          "text": "The prime minister, Anthony Albanese, was among the dignitaries to attend on Sunday. Albanese was booed when attending a commemoration event soon after the shooting but Ryvchin said he expected crowds to respect the prime minister’s appearance."
-        },
-        {
-          "type": "p",
-          "text": "Albanese told ABC’s Insiders program on Sunday morning that it would be a “very difficult weekend” for people grieving loved ones, and for Jewish Australians who felt the terror attack was an “attack on them, and their faith, and their community”."
-        },
-        {
-          "type": "p",
-          "text": "“But an attack on Jewish Australians is also an attack on Australia – on our values,” he said. “What should have been a celebration of life, the victory of light over darkness … became a deadly antisemitic attack.”"
-        },
-        {
-          "type": "p",
-          "text": "Asked if he had any regrets for his response to the attack, Albanese said “you can always do better, but we are focused on making a difference”."
-        },
-        {
-          "type": "p",
-          "text": "“What we need to do is very much focus on working with the community. This isn’t something that will go away,” he said."
-        },
-        {
-          "type": "p",
-          "text": "Assistant rabbi at Chabad of Bondi, Rabbi Mendy Ulman, helped organise Chanukah by the Sea last year alongside his brother-in-law, Rabbi Eli Schlanger, who was killed by the shooters, leaving behind his wife and five children."
-        },
-        {
-          "type": "p",
-          "text": "“The Jewish people have been here before,” Ulman told reporters on Sunday morning. “We’ve been through camps, we’ve been through inquisitions, pogroms, and the menorah always stayed lit. Tonight the menorah will still be lit and we’ll do it with the entire country.”"
-        },
-        {
-          "type": "p",
-          "text": "His father Rabbi Yehoram Ulman, the chief rabbi of the Chabad of Bondi, said Sunday evening would be the largest Chanukah lighting in the world."
-        },
-        {
-          "type": "p",
-          "text": "“The world has to see that the resilience that we are showing is the only answer to such attacks,” Ulman said. “To continue with positive, with light, with goodness and with kindness.”"
-        }
-      ],
-      "truncated": false,
-      "fx": 6,
-      "source_of_text": "page"
-    },
-    {
       "id": "gma-15bam5z",
       "source": "gma",
       "title": "Sherwin Gatchalian: No cuts to foreign-assisted projects in 2027 budget",
@@ -16418,20 +16634,20 @@
       "why": "headline only by design — this outlet blocks article pages"
     },
     {
-      "id": "abs-1d1na6x",
+      "id": "abs-18dtiyb",
       "source": "abs",
-      "title": "US envoy condemns China’s dangerous maneuvers vs PH Coast Guard",
-      "summary": "United States Ambassador to the Philippines Lee Lipton on Sunday condemned China’s recent “irresponsible and dangerous actions” against the Philippine Coast Guard in the West Philippine Sea.",
+      "title": "‘Apology accepted’: Lacson to Padilla over bribery claims in Corona trial",
+      "summary": "Sen. Panfilo “Ping” Lacson on Sunday said he accepts the apology of Sen. Robinhood Padilla after exchanging remarks over the latter’s bribery claims against senator-judges during the trial of…",
       "byline": "",
       "section": "",
-      "published": "2026-12-06T04:04:50.000Z",
-      "firstSeen": "2026-12-06T04:30:57.049Z",
-      "url": "https://www.abs-cbn.com/news/nation/2026/12/6/us-envoy-condemns-china-s-dangerous-maneuvers-vs-ph-coast-guard-1204",
+      "published": "2026-12-06T03:45:05.000Z",
+      "firstSeen": "2026-12-07T04:31:00.287Z",
+      "url": "https://www.abs-cbn.com/news/nation/2026/12/6/-apology-accepted-lacson-to-padilla-over-bribery-claims-in-corona-trial-1145",
       "image": null,
       "blocks": [
         {
           "type": "p",
-          "text": "United States Ambassador to the Philippines Lee Lipton on Sunday condemned China’s recent “irresponsible and dangerous actions” against the Philippine Coast Guard in the West Philippine Sea."
+          "text": "Sen. Panfilo “Ping” Lacson on Sunday said he accepts the apology of Sen. Robinhood Padilla after exchanging remarks over the latter’s bribery claims against senator-judges during the trial of impeached Chief Justice Renato Corona."
         }
       ],
       "truncated": true,
@@ -16621,82 +16837,6 @@
         {
           "type": "p",
           "text": "These include a growing coastal population, an increased uptake of water sports and thicker wetsuits that allow swimmers to stay in the ocean for longer, experts say."
-        }
-      ],
-      "truncated": false,
-      "fx": 6,
-      "source_of_text": "page"
-    },
-    {
-      "id": "gma-1b9jcyw",
-      "source": "gma",
-      "title": "US Embassy slams China's 'irresponsible, dangerous' actions vs PCG ship off Ilocos Norte",
-      "summary": "The United States Embassy in the Philippines on Sunday condemned China for firing a water cannon at the Philippine Coast Guard ship in the waters of Ilocos Norte, calling the action “irresponsible…",
-      "byline": "GMA News",
-      "section": "",
-      "published": "2026-12-06T03:03:19.000Z",
-      "firstSeen": "2026-12-06T03:30:51.641Z",
-      "url": "https://www.gmanetwork.com/news/topstories/nation/1011803/us-embassy-slams-china-s-irresponsible-dangerous-actions-vs-pcg-ship-off-ilocos-norte/story/",
-      "image": {
-        "src": "https://images.gmanews.tv/webpics/2026/12/China_blasts_water_cannon_at_BRP_Teresa_Magbanua_off_Ilocos_Norte_Courtesy_PCG_20260512_2026_12_05_15_44_02.jpg",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "Published December 6, 2026 11:03am"
-        },
-        {
-          "type": "p",
-          "text": "The United States Embassy in the Philippines on Sunday condemned China for firing a water cannon at the Philippine Coast Guard ship in the waters of Ilocos Norte, calling the action “irresponsible and dangerous.”"
-        },
-        {
-          "type": "p",
-          "text": "“The United States strongly condemns China’s irresponsible and dangerous actions directed toward the Philippine Coast Guard (PCG) vessel BRP Teresa Magbanua as it carried out a lawful mission to challenge and document the unauthorized maritime scientific research of the Chinese vessel Tan Suo Er Hao within the Philippine Exclusive Economic Zone on December 5, 2026,” US Ambassador Lee Lipton said."
-        },
-        {
-          "type": "quote",
-          "text": "Read my statement standing with our Philippine Allies in condemning China’s actions in the Philippine Exclusive Economic Zone off the coast of Ilocos Norte on December 5. https://t.co/0VBcaQdg3Y https://t.co/fA1DQ7vkGM— U.S. Ambassador Lee Lipton (@USAmbPH) December 6, 2026"
-        },
-        {
-          "type": "p",
-          "text": "The US ambassador made the statement as he backed the Philippines’ response to China’s attacks."
-        },
-        {
-          "type": "p",
-          "text": "“The United States stands with our Philippine Allies and commends the sustained professionalism and restraint of the Philippine Coast Guard in the face of repeated aggressive actions by the China Coast Guard that undermine regional stability and security,” Lipton said."
-        },
-        {
-          "type": "p",
-          "text": "“The United States supports the Philippines in exercising its sovereign rights and jurisdiction over its resources. We call on China to cease unauthorized scientific research in the Philippines’ Exclusive Economic Zone,” he added."
-        },
-        {
-          "type": "p",
-          "text": "According to a Super Radyo dzBB report on Saturday, the PCG said the Chinese vessel came within 80 yards of the BRP Teresa Magbanua, one of PCG’s largest multi-role response vessels."
-        },
-        {
-          "type": "p",
-          "text": "The report said the Philippine ship was on its way to document the activities of a Chinese research vessel when it was met with water cannon blasts."
-        },
-        {
-          "type": "p",
-          "text": "In a statement from the PCG, the Magbanua was deployed to challenge the Chinese research vessel Tan Suo Er Hao, which has been operating within the Philippine exclusive economic zone (EEZ) for nine days now."
-        },
-        {
-          "type": "p",
-          "text": "The Department of Foreign Affairs (DFA) has not issued an application for an MSR (marine scientific research), therefore its activity is illegal, the PCG said."
-        },
-        {
-          "type": "p",
-          "text": "On July 12, 2016, the Permanent Court of Arbitration in The Hague ruled that China’s sweeping claims over nearly the entire South China Sea had no legal basis under the United Nations Convention on the Law of the Sea (UNCLOS), but China has rejected the ruling."
-        },
-        {
-          "type": "p",
-          "text": "Tensions have nevertheless persisted as China claims almost the entire South China Sea, a major waterway through which more than $3 trillion in annual shipborne commerce passes."
-        },
-        {
-          "type": "p",
-          "text": "Parts of the sea are also claimed by the Philippines, Vietnam, Malaysia, Brunei, and Indonesia. —Mariel Celine Serquiña/RF, GMA News"
         }
       ],
       "truncated": false,
@@ -18234,28 +18374,6 @@
         {
           "type": "p",
           "text": "The SexBomb Girls are promising a spectacle unlike any they have staged before as they prepare for their “Puksaan sa Cebu: Laban o Bawi?”"
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "headline only by design — this outlet blocks article pages"
-    },
-    {
-      "id": "abs-14gi9pw",
-      "source": "abs",
-      "title": "Ahn Bo-hyun and Claudia Kim attend special premiere of ‘Sacred Jewel’ in Manila",
-      "summary": "South Korean stars Ahn Bo-hyun and Claudia Kim attended the screening of their new Prime Video series “Sacred Jewel” held in Mandaluyong City on Saturday.",
-      "byline": "",
-      "section": "",
-      "published": "2026-12-05T15:34:45.000Z",
-      "firstSeen": "2026-12-06T16:31:02.689Z",
-      "url": "https://www.abs-cbn.com/entertainment/showbiz/movies-series/2026/12/5/ahn-bo-hyun-and-claudia-kim-attend-special-premiere-of-sacred-jewel-in-manila-2334",
-      "image": null,
-      "blocks": [
-        {
-          "type": "p",
-          "text": "South Korean stars Ahn Bo-hyun and Claudia Kim attended the screening of their new Prime Video series “Sacred Jewel” held in Mandaluyong City on Saturday."
         }
       ],
       "truncated": true,
