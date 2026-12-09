@@ -1,0 +1,118 @@
+{
+  "id": "rap-96q8z4",
+  "source": "rap",
+  "title": "AI agents could become new entry points for cyberattacks – report",
+  "summary": "AI agents are set to shake up business operations by 2027, but cybersecurity firm Fortinet warns of emerging threats as attackers target these systems, exploiting their access to sensitive…",
+  "byline": "Gelo Gonzales",
+  "section": "Business",
+  "published": "2026-12-09T11:43:26.000Z",
+  "firstSeen": "2026-12-09T12:00:53.488Z",
+  "url": "https://www.rappler.com/technology/ai-agents-new-entry-points-cyberattacks/",
+  "image": {
+    "src": "https://www.rappler.com/tachyon/2026/12/google-encryption-reuters-dec-8-scaled.jpg",
+    "caption": ""
+  },
+  "blocks": [
+    {
+      "type": "p",
+      "text": "CYBERSECURITY. A padlock is placed on a computer motherboard in this illustration picture taken May 4, 2021"
+    },
+    {
+      "type": "p",
+      "text": "Dado Ruvic/Reuters"
+    },
+    {
+      "type": "p",
+      "text": "AI agents are set to shake up business operations by 2027, but cybersecurity firm Fortinet warns of emerging threats as attackers target these systems, exploiting their access to sensitive information and expanding the insider threat landscape"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "AI agents are expected to play a larger role in business operations, but their adoption poses new cybersecurity risks, as attackers could hijack these agents to exploit their access privileges.",
+        "Techniques like prompt injection can allow attackers to manipulate AI agents into disclosing confidential information or performing unauthorized actions.",
+        "Organizations need to implement stronger controls over AI agents, including distinct identities and limited permissions, to mitigate the security risks associated with their use."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "This is AI-generated. Read the article for full context. Report any errors."
+    },
+    {
+      "type": "p",
+      "text": "MANILA, Philippines – AI agents designed to autonomously handle tasks and access internal systems are expected to become a bigger part of business operations in the coming years, but this trend is also opening up industries to new vulnerabilities, cybersecurity firm Fortinet warned in its predictions for 2027."
+    },
+    {
+      "type": "p",
+      "text": "In its report “Cybersecurity Predictions for 2027: Emerging Threats and Evolving Defensive Priorities,” the firm highlighted the foreseen adoption of AI agents in industries as an emerging cybersecurity risk."
+    },
+    {
+      "type": "p",
+      "text": "The danger, the firm said, is that attackers could target these very agents and take control of them."
+    },
+    {
+      "type": "p",
+      "text": "What can these AI agents do? They can retrieve information, interact with applications and perform business tasks on behalf of employees. But in order to do so, these AI agents are given legitimate permissions to connect to company systems such as email, cloud storage, databases, and internal document repositories."
+    },
+    {
+      "type": "p",
+      "text": "If an attacker is able to hijack one of these AI agents, then the attacker is also able to take advantage of the access privileges or the sensitive information given to the agents."
+    },
+    {
+      "type": "p",
+      "text": "One top technique, the firm said, is known as a prompt injection, wherein an attacker can embed malicious instructions in seemingly ordinary emails, documents or webpages that an AI agent encounters while performing its tasks."
+    },
+    {
+      "type": "p",
+      "text": "If the agent follows these instructions, it could disclose confidential information or perform unauthorized actions using its existing permissions."
+    },
+    {
+      "type": "p",
+      "text": "Fortinet expects attackers to increasingly target the identities and permissions of AI agents over the next 12 to 18 months, effectively expanding the traditional insider threat to include automated systems operating with legitimate organizational authority."
+    },
+    {
+      "type": "p",
+      "text": "Beyond targeting AI systems, cybercriminals are also expected to increasingly use AI to make their operations more efficient and commercially viable, continuing a trend over the past few years."
+    },
+    {
+      "type": "p",
+      "text": "One new prediction from the firm is the emergence of so-called “AI brokers” or specialized underground providers of AI-powered hacking services."
+    },
+    {
+      "type": "p",
+      "text": "These may offer capabilities for different stages of cyberattacks, including identifying potential victims, generating phishing messages and obtaining initial access to systems."
+    },
+    {
+      "type": "p",
+      "text": "Stolen credentials for paid AI services also remain a top commodity, allowing criminals to access expensive models and generate charges on victims’ accounts. One example that the firm identified in a September 2026 report is an incident in which attackers used a compromised Amazon Web Services administrator access key to subscribe to foundation models and generate billable AI activity."
+    },
+    {
+      "type": "p",
+      "text": "The report also expects AI-assisted automation to accelerate the exploitation of software vulnerabilities, continuing another trend that started in October 2026 when a spate of hacks — now known as “Black October” — happened worldwide tied to AI systems being able to quickly spot vulnerabilities to explore."
+    },
+    {
+      "type": "image",
+      "src": "https://www.rappler.com/tachyon/2026/12/google-encryption-reuters-dec-8-scaled.jpg?fit=449%2C449",
+      "caption": "Google Chrome races towards next-gen security amid Anthropic’s findings"
+    },
+    {
+      "type": "p",
+      "text": "Fortinet said organizations must establish stronger controls over AI agents, including assigning them distinct identities, limiting their permissions and requiring additional approval for consequential actions."
+    },
+    {
+      "type": "p",
+      "text": "Organizations must also be able to revoke an agent’s access quickly and terminate connected activities if a compromise is detected."
+    },
+    {
+      "type": "p",
+      "text": "The company stressed that verifying an AI agent’s identity is not enough. Even an authenticated agent with legitimate permissions can be manipulated into performing actions never intended by its user."
+    },
+    {
+      "type": "p",
+      "text": "As businesses delegate more responsibilities to AI, the report warned, they must also account for the security risks created by giving these systems access to sensitive information and the authority to act. – Rappler.com"
+    }
+  ],
+  "truncated": false,
+  "fx": 6,
+  "source_of_text": "page"
+}
