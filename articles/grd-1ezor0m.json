@@ -15,11 +15,35 @@
   "blocks": [
     {
       "type": "p",
-      "text": "<p>Customers told internet banking unavailable on Wednesday night, while banking app appears to also not be working</p><ul><li><p>Get our <a href=\"https://www.theguardian.com/email-newsletters?CMP=cvau_sfl\">breaking news email</a>, <a href=\"https://app.adjust.com/w4u7jx3\">free app</a> or <a href=\"https://www.theguardian.com/australia-news/series/full-story?CMP=cvau_sfl\">daily news podcast</a></p></li></ul><p>National Australia Bank (NAB) customers have reported being unable to access their accounts after an outage appeared to disrupt online banking services.</p><p>Users first reported issues shortly after 4pm, according to the network outage monitoring website Downdetector. The number of reports peaked at 2,000 by the end of the hour.</p> <a href=\"https://www.theguardian.com/australia-news/2026/dec/09/nab-customers-locked-out-of-online-accounts-as-internet-banking-goes-offline\">Continue reading...</a>"
+      "text": "National Australia Bank (NAB) customers have reported being unable to access their accounts after an outage appeared to disrupt online banking services."
+    },
+    {
+      "type": "p",
+      "text": "Users first reported issues shortly after 4pm, according to the network outage monitoring website Downdetector. The number of reports peaked at 2,000 by the end of the hour."
+    },
+    {
+      "type": "image",
+      "src": "https://i.guim.co.uk/img/media/6b4d500cc1d19070204d7f85f433193ed0f9b781/0_0_2784_1582/master/2784.jpg?width=445&dpr=1&s=none&crop=none",
+      "caption": "A screenshot of the NAB website showing internet banking is unavailable at 6pm on 9 December, 2026. Composite: nab.com.au"
+    },
+    {
+      "type": "p",
+      "text": "In a statement, NAB said it was aware of the issue and has apologised “for the inconvenience this is causing”. The cause of the issues remains undetermined."
+    },
+    {
+      "type": "p",
+      "text": "“Our technology teams are investigating and working to restore services as quickly as possible. We’ll continue to keep customers updated,” the statement said."
+    },
+    {
+      "type": "p",
+      "text": "after newsletter promotion"
+    },
+    {
+      "type": "p",
+      "text": "More details soon …"
     }
   ],
-  "truncated": true,
+  "truncated": false,
   "fx": 6,
-  "source_of_text": "summary",
-  "why": "direct circuit open after repeated HTTP 403"
+  "source_of_text": "page"
 }
