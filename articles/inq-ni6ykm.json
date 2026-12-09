@@ -1,0 +1,157 @@
+{
+  "id": "inq-ni6ykm",
+  "source": "inq",
+  "title": "AI design tool promises editable content at lower cost",
+  "summary": "MANILA, Philippines — Visual communication platform Canva has introduced Cora, a new artificial intelligence (AI) assistant designed to handle creative projects across its suite of applications,…",
+  "byline": "Drew Malihan",
+  "section": "",
+  "published": "2026-12-09T06:34:55.000Z",
+  "firstSeen": "2026-12-09T07:00:53.864Z",
+  "url": "https://technology.inquirer.net/150987/ai-design-tool-promises-editable-content-at-lower-cost",
+  "image": {
+    "src": "https://technology.inquirer.net/files/2026/12/Brand-canva-cora-dec9-470x264.png",
+    "caption": ""
+  },
+  "blocks": [
+    {
+      "type": "p",
+      "text": "MANILA, Philippines — Visual communication platform Canva has introduced Cora, a new artificial intelligence (AI) assistant designed to handle creative projects across its suite of applications, following an eight-month overhaul aimed at reducing the cost of operating its AI services."
+    },
+    {
+      "type": "p",
+      "text": "Announced on December 9, Cora allows users to create and modify presentations, documents, spreadsheets, websites, social media content, and other visual materials through a single conversational interface."
+    },
+    {
+      "type": "p",
+      "text": "Unlike conventional AI image generators that produce static outputs, Cora creates designs with individual elements that users can edit, rearrange, or replace without regenerating the entire project."
+    },
+    {
+      "type": "p",
+      "text": "The assistant also allows users to move between different content formats, including turning a product image into marketing materials or converting spreadsheet data into a presentation."
+    },
+    {
+      "type": "p",
+      "text": "Its introduction follows the company’s decision to pause the rollout of Canva AI 2.0, introduced in April, after usage tripled and the company found its operating costs too high to sustain at scale."
+    },
+    {
+      "type": "h",
+      "text": "Rebuilding AI technology"
+    },
+    {
+      "type": "p",
+      "text": "Canva co-founder and Chief Product Officer Cameron Adams told INQUIRER.net that the company reduced the cost of delivering AI by approximately 95% through changes across its technology infrastructure."
+    },
+    {
+      "type": "p",
+      "text": "“It has been a combination of all of them, and I think it’s been actually really impressive work across a bunch of our teams,” Adams said when asked about the improvements."
+    },
+    {
+      "type": "image",
+      "src": "https://technology.inquirer.net/files/2026/12/New-Prompt-Box-canva-cora-1200x740.png",
+      "caption": ""
+    },
+    {
+      "type": "p",
+      "text": "The overhaul involved developing proprietary foundation models, improving how different AI models are assigned tasks, and optimizing software running on graphics processing units (GPUs)."
+    },
+    {
+      "type": "p",
+      "text": "Adams identified Craft and Brush, Canva’s image and design foundation models, respectively, as important components of the company’s revised AI architecture."
+    },
+    {
+      "type": "p",
+      "text": "Rather than relying exclusively on larger AI models, it now directs tasks to smaller models when more advanced processing is unnecessary."
+    },
+    {
+      "type": "p",
+      "text": "“Sometimes you need one of the smaller models for a certain job, and we’ve gotten really good at routing those models around the different jobs that Cora needs to do,” Adams explained."
+    },
+    {
+      "type": "p",
+      "text": "The company also replaced its previous system of more than a dozen specialized agents with a unified assistant that understands the Canva Design Format, its proprietary architecture for editing different types of designs."
+    },
+    {
+      "type": "p",
+      "text": "According to the company, internal evaluations showed that Cora could generate designs at up to 16 times lower cost than competing frontier AI systems. These comparisons have not been independently verified."
+    },
+    {
+      "type": "p",
+      "text": "RELATED STORY: The new anti-AI font is more of an annoyance than a solution"
+    },
+    {
+      "type": "h",
+      "text": "Addressing concerns in AI-generated designs"
+    },
+    {
+      "type": "p",
+      "text": "Beyond operating costs, Canva is also attempting to address concerns about AI-generated content becoming increasingly similar as more people rely on automated design tools."
+    },
+    {
+      "type": "p",
+      "text": "Asked how Cora could help users retain originality and creative control, particularly amid the growing use of generative AI in the Philippines, Adams pointed to the system’s editable outputs and access to Canva’s design library."
+    },
+    {
+      "type": "p",
+      "text": "“It’s not a flat image. It’s not your traditional AI [output]. It’s something that you can actually change,” he said."
+    },
+    {
+      "type": "p",
+      "text": "Users can modify text, colors, images, and individual design elements after Cora generates an initial output."
+    },
+    {
+      "type": "p",
+      "text": "“We’ve got over a million templates in the library. We’ve got over 100 million assets, such as photos and illustrations in the library. And Cora can draw on all those to create a design,” Adams said."
+    },
+    {
+      "type": "p",
+      "text": "Canva has also introduced a visual prompting interface that displays relevant templates as users enter instructions, allowing them to select or combine design directions."
+    },
+    {
+      "type": "p",
+      "text": "The company said creators whose templates are selected as starting points will receive compensation through its fund supporting human creativity."
+    },
+    {
+      "type": "h",
+      "text": "Rollout and plans for 2027"
+    },
+    {
+      "type": "p",
+      "text": "Cora also supports information from connected applications, including Slack, Salesforce, Gmail, and Notion, allowing users to incorporate existing data into their creative projects."
+    },
+    {
+      "type": "p",
+      "text": "The assistant introduces three AI model tiers—Standard, Premium, and Ultra—intended to balance processing capabilities and cost."
+    },
+    {
+      "type": "p",
+      "text": "Canva said more than 80 million people already use its AI tools, with monthly AI credit consumption reaching approximately one billion credits."
+    },
+    {
+      "type": "p",
+      "text": "Cora is initially rolling out to free and paid users in Australia, New Zealand, Canada, the United States, and the United Kingdom."
+    },
+    {
+      "type": "p",
+      "text": "Adams told Tech INQ that the company intends to expand availability to all markets, including the Philippines, as soon as possible, although no specific launch date was provided."
+    },
+    {
+      "type": "p",
+      "text": "Looking ahead, Adams described Cora as part of a broader effort to expand the platform’s AI business following a challenging year."
+    },
+    {
+      "type": "p",
+      "text": "“I think 2026 has been an up and down year for us,” he said, describing the launch as “the start of the second act of Canva.”"
+    },
+    {
+      "type": "p",
+      "text": "“We are forecasting huge growth on the back of this, not just through the AI capabilities, but the ability for people to bring their ideas to life,” Adams added."
+    },
+    {
+      "type": "p",
+      "text": "RELATED STORY: AI math breakthroughs raise fears of cracking encryption"
+    }
+  ],
+  "truncated": false,
+  "fx": 6,
+  "source_of_text": "page"
+}
