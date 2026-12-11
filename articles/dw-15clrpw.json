@@ -1,0 +1,100 @@
+{
+  "id": "dw-15clrpw",
+  "source": "dw",
+  "title": "Immigration systems breach exposes high-profile travel documents",
+  "summary": "A security researcher claims to have breached immigration systems in Nigeria and five other countries, gaining access to the travel records of millions of people, including world leaders and royals.",
+  "byline": "Emmy Sasipornkarn",
+  "section": "",
+  "published": "2026-12-11T10:33:00.000Z",
+  "firstSeen": "2026-12-11T11:00:47.826Z",
+  "url": "https://www.dw.com/en/immigration-systems-breach-exposes-high-profile-travel-documents/a-80198354?maca=en-rss-en-all-1573-rdf",
+  "image": {
+    "src": "https://static.dw.com/image/79909204_6.jpg",
+    "caption": "Redacted passport biodata pages of the Duke and Duchess of Sussex were posted online as evidence of the data breachImage: Nicolas Tucat/AFP"
+  },
+  "blocks": [
+    {
+      "type": "p",
+      "text": "A US-based cybersecurity researcher has claimed to have breached online immigration systems in six countries, gaining access to sensitive personal information, including that of the Duke and Duchess of Sussex."
+    },
+    {
+      "type": "p",
+      "text": "In a blog post titled \"God Mode at the Border: Compromising Global Passport, Visa and Immigration Systems,\" Eaton Zveare detailed weak spots he had discovered in the immigration platforms of Nigeria, Ethiopia, Fiji, Sri Lanka, Zambia and Ghana."
+    },
+    {
+      "type": "p",
+      "text": "Zveare stressed in the report that the affected vulnerabilities had since been fixed, adding that there was \"no active threat.\""
+    },
+    {
+      "type": "p",
+      "text": "\"These systems hold reams of highly sensitive information and give access to powerful national security functions,\" wrote Zveare, who presented his findings at a cybersecurity conference in London on Thursday."
+    },
+    {
+      "type": "p",
+      "text": "While his research took months and \"was done well before this recent AI hack wave,\" Zveare warned that \"AI now makes hacking like this possible in one day with little human effort.\""
+    },
+    {
+      "type": "h",
+      "text": "Is AI the new weapon of mass data theft?"
+    },
+    {
+      "type": "h",
+      "text": "Politicians, royals and business leaders among those exposed"
+    },
+    {
+      "type": "p",
+      "text": "According to Zveare, the security flaws allowed him to gain access to passports, visa applications and travel information belonging to millions of individuals."
+    },
+    {
+      "type": "p",
+      "text": "In his post, Zveare published images of passports belonging to Prince Harry and Meghan Markle, the Duke and Duchess of Sussex, with sensitive personal information blurred."
+    },
+    {
+      "type": "p",
+      "text": "Other high-profile individuals included Microsoft co-founder Bill Gates and OpenAI CEO Sam Altman."
+    },
+    {
+      "type": "p",
+      "text": "Zveare also posted what appeared to be redacted visa applications belonging to German President Frank-Walter Steinmeier, French President Emmanuel Macron and Indian Prime Minister Narendra Modi, among others."
+    },
+    {
+      "type": "p",
+      "text": "A UK government spokesperson confirmed that authorities were \"urgently investigating a potential breach of British nationals' data from international databases.\""
+    },
+    {
+      "type": "h",
+      "text": "With AI-powered cyberattacks, hackers seem more powerful than ever"
+    },
+    {
+      "type": "h",
+      "text": "Nigeria reportedly the most affected by data breach"
+    },
+    {
+      "type": "p",
+      "text": "Zveare said he had informed the affected governments about the breaches before making his findings public."
+    },
+    {
+      "type": "p",
+      "text": "Nigeria was \"the most impacted by this research,\" he said. The researcher claimed to have obtained \"full access\" to 830,000 passport applications, as well as the ability to approve or reject them."
+    },
+    {
+      "type": "p",
+      "text": "The Nigerian government confirmed a major data breach of its migration database late Thursday. Calling it a \"cyberattack,\" officials said the breach took place in 2025 \"during a period of system upgrades.\""
+    },
+    {
+      "type": "p",
+      "text": "\"The attack exposed vulnerabilities in the border control system. Following the incident, the Service took steps to address the identified vulnerabilities and introduced multiple layers of security to strengthen its border control systems,” the Nigerian Immigration Service said."
+    },
+    {
+      "type": "p",
+      "text": "Apart from Nigeria, Zveare reported finding similar security weaknesses in immigration systems of Ethiopia, Fiji, Sri Lanka, Zambia and Ghana."
+    },
+    {
+      "type": "p",
+      "text": "He also said that he had gained \"full access\" to Ethiopia's electronic visa vetting platform, including 1.3 million applications with sensitive personal information."
+    }
+  ],
+  "truncated": false,
+  "fx": 6,
+  "source_of_text": "page"
+}
