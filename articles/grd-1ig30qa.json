@@ -1,8 +1,8 @@
 {
   "id": "grd-1ig30qa",
   "source": "grd",
-  "title": "Revealed: Woolworths cyber-attack far greater than reported, with CCTV and hot chicken checks hit",
-  "summary": "<p><strong>Exclusive</strong>: Internal documents sent to Woolworths staff reveal extent of hack which brought down supermarket’s online shopping services</p><p>The cyber-attack that shut down…",
+  "title": "Revealed: Woolworths cyber-attack far greater than reported, hitting CCTV and hot food systems",
+  "summary": "<p><strong>Exclusive</strong>: Internal documents sent to Woolworths staff reveal extent of hack which brought down supermarket’s online shopping services</p><ul><li><p><a…",
   "byline": "Josh Taylor",
   "section": "Cybercrime",
   "published": "2026-12-11T01:56:36.000Z",
@@ -15,11 +15,85 @@
   "blocks": [
     {
       "type": "p",
-      "text": "<p><strong>Exclusive</strong>: Internal documents sent to Woolworths staff reveal extent of hack which brought down supermarket’s online shopping services</p><p>The cyber-attack that shut down Woolworths’ online shopping was far more extensive than previously reported, Guardian Australia can reveal.</p><p>Hackers not only forced the supermarket giant to take its website offline, but many of its internal systems were also hit following Tuesday’s cyber-attack on the company.</p> <a href=\"https://www.theguardian.com/technology/2026/dec/11/woolworths-cyber-attack-greater-than-reported-internal-documents-staff\">Continue reading...</a>"
+      "text": "The cyber-attack that shut down Woolworths’ online shopping was far more extensive than previously reported, Guardian Australia can reveal."
+    },
+    {
+      "type": "p",
+      "text": "Hackers not only forced the supermarket giant to take its website offline, but many of its internal systems were also hit following Tuesday’s cyber-attack on the company."
+    },
+    {
+      "type": "p",
+      "text": "Internal documents and sources reveal the disruption affected everything from CCTV, labelling and distributionto temperature recording of hot chickens."
+    },
+    {
+      "type": "p",
+      "text": "A notification sent to staff late on Tuesday revealed more than 20 internal systems were listed as “not operating” or “unavailable”."
+    },
+    {
+      "type": "p",
+      "text": "That included aspects already known to the public such as deliveries and gift cards, but extended much wider to include CCTV not being available centrally, though it was still available in stores. Also affected was the supermarket’s inventory system, markdowns, fleet delivery, scan and go trolley services, and hot food production services."
+    },
+    {
+      "type": "p",
+      "text": "The company told staff to use a manual book to record temperatures for whole chickens and roast products, and that hot food labels would need to be printed manually."
+    },
+    {
+      "type": "p",
+      "text": "Store phones were also reported to be out of operation, requiring staff to use their own mobiles."
+    },
+    {
+      "type": "p",
+      "text": "Woolworths declined to comment, but sources have said some of the systems have since restored, as the company continues working to get services back online."
+    },
+    {
+      "type": "p",
+      "text": "The supermarket’s chief executive, Amanda Bardwell, earlier this week declined to provide much detail about the attack, citing the criminal investigation into the incident."
+    },
+    {
+      "type": "p",
+      "text": "The Woolworths website was taken down on Tuesday, after a second cyber-attack on the company in a week, with 14m customer records exposed last week."
+    },
+    {
+      "type": "p",
+      "text": "On Friday morning, Woolworths said its distribution centres were open and stock continued to flow into stores seven days a week, with 1,500 deliveries made to more than 1,000 stores on Thursday."
+    },
+    {
+      "type": "p",
+      "text": "“While there have been some delays in our distribution centres in recent days due to the impacts of this criminal cyber-attack, we’re moving increased volumes each day,” the company said."
+    },
+    {
+      "type": "p",
+      "text": "“Further local systems within the supply chain are being restored, which will improve capacity and increase deliveries across our network.”"
+    },
+    {
+      "type": "p",
+      "text": "Woolworths advised customers that if supermarket shelves looked thin, more stock is on the way. The Woolworths and Big W websites and apps remain offline, online orders being refunded, and home delivery and Direct to Boot are not available."
+    },
+    {
+      "type": "p",
+      "text": "The home affairs minister, Tony Burke, said on Friday companies should be putting security above continuity of service, including Woolworths."
+    },
+    {
+      "type": "p",
+      "text": "“We should view it as a company acting responsibly, and there will be no pressure put on Woolworths to get something up as quickly as possible,” he said."
+    },
+    {
+      "type": "p",
+      "text": "“We want them to get the security right, and once they’re confident it’s right, that particular service resumes.”"
+    },
+    {
+      "type": "p",
+      "text": "The attack on Woolworths marked the start of a wave of cyber-attacks on Australian businesses, with Bunnings, Boost Juice and 4WD Supacentre among those reporting attacks in the past few days."
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Do you know more? Contact josh.taylor@theguardian.com"
+      ]
     }
   ],
-  "truncated": true,
+  "truncated": false,
   "fx": 6,
-  "source_of_text": "summary",
-  "why": "direct circuit open after repeated HTTP 403"
+  "source_of_text": "page"
 }
