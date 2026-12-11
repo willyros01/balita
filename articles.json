@@ -1,6 +1,6 @@
 {
   "version": "0.17.20",
-  "updated": "2026-12-11T20:01:18.648Z",
+  "updated": "2026-12-11T20:31:05.498Z",
   "sources": [
     {
       "id": "inq",
@@ -59,7 +59,7 @@
       "summary": "MANILA, Philippines — Colleagues of photojournalists Raffy Lerma and Vincent Go expressed their support following both of their testimonies in the trial of former President Rodrigo Duterte before the…",
       "byline": "clopez",
       "section": "Latest Global Nation Stories",
-      "published": "2026-12-11T20:00:58.430Z",
+      "published": "2026-12-11T20:30:42.497Z",
       "firstSeen": "2026-12-11T13:00:45.158Z",
       "url": "https://globalnation.inquirer.net/352378/colleagues-back-photojournos-after-icc-testimonies",
       "image": {
@@ -84,7 +84,7 @@
       "summary": "THE HAGUE, Netherlands – Watching CCTV footage of handcuffed drug war victim Benjamin Visda and seeing some of the crime scene photos taken by two photojournalists during the trial at the…",
       "byline": "clopez",
       "section": "Latest Global Nation Stories",
-      "published": "2026-12-11T20:00:56.661Z",
+      "published": "2026-12-11T20:30:42.064Z",
       "firstSeen": "2026-12-11T14:30:47.659Z",
       "url": "https://globalnation.inquirer.net/352387/watch-drug-war-orphan-sees-no-remorse-in-duterte-at-icc",
       "image": {
@@ -109,7 +109,7 @@
       "summary": "KYIV, Ukraine &#8211; Ukraine accused Russia of being behind a car bombing that killed four people, including senior army officials, in central Kyiv on Friday. The explosion occurred late in the…",
       "byline": "ggaviola",
       "section": "Latest Global Nation Stories",
-      "published": "2026-12-11T20:00:56.290Z",
+      "published": "2026-12-11T20:30:42.056Z",
       "firstSeen": "2026-12-11T14:30:47.617Z",
       "url": "https://globalnation.inquirer.net/352395/ukraine-says-russia-behind-car-blast-that-killed-military-officials-in-kyiv",
       "image": null,
@@ -131,7 +131,7 @@
       "summary": "WASHINGTON &#8211; US President Donald Trump said Friday that Russia&#8217;s Vladimir Putin had agreed during a phone call to observe brief ceasefires in Ukraine over the New Year and Orthodox…",
       "byline": "ggaviola",
       "section": "Latest Global Nation Stories",
-      "published": "2026-12-11T20:00:56.239Z",
+      "published": "2026-12-11T20:30:42.001Z",
       "firstSeen": "2026-12-11T18:30:44.765Z",
       "url": "https://globalnation.inquirer.net/352407/trump-says-putin-agreed-to-ukraine-holiday-ceasefires-prisoner-swap",
       "image": {
@@ -148,6 +148,66 @@
       "fx": 6,
       "source_of_text": "summary",
       "why": "doorway HTTP 403; direct HTTP 403"
+    },
+    {
+      "id": "grd-1gb30e7",
+      "source": "grd",
+      "title": "Ryanair data breach exposes details of half a million passengers",
+      "summary": "<p>Incident involving names, booking references and contact details occurred in systems of payment platform Apexx</p><p>Private details of 500,000 Ryanair passengers have been subject to a data…",
+      "byline": "Press Association",
+      "section": "Ryanair",
+      "published": "2026-12-11T19:46:29.000Z",
+      "firstSeen": "2026-12-11T20:30:42.051Z",
+      "url": "https://www.theguardian.com/business/2026/dec/11/ryanair-data-breach-exposes-details-of-half-a-million-passengers",
+      "image": {
+        "src": "https://i.guim.co.uk/img/media/1cbcf18e5620f4b771f2413a34a73cff8e7c6398/7_0_4320_3456/master/4320.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=bfeb368a6be2daebc85d8337369b94e4",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Private details of 500,000 Ryanair passengers have been subject to a data breach suffered by one of its third-party payment service providers, the airline has said."
+        },
+        {
+          "type": "p",
+          "text": "The breach did not affect payment information, it added in a statement."
+        },
+        {
+          "type": "p",
+          "text": "Ryanair said the incident involving names, contact details and booking reference numbers had occurred in the systems of the payment platform Apexx, and that it had not affected the airline’s IT systems."
+        },
+        {
+          "type": "p",
+          "text": "It also said Apexx was not processing any of its payments “pending a full resolution” of the incident."
+        },
+        {
+          "type": "p",
+          "text": "In a statement, the airline said: “Ryanair today (Friday) confirmed that a data breach suffered by a third-party payment service provider (Apexx) has affected personal data, names, contact details and booking reference numbers, but no payment information of approximately 500,000 Ryanair passengers."
+        },
+        {
+          "type": "p",
+          "text": "“This incident occurred within Apexx’s systems and did not affect Ryanair’s own IT systems."
+        },
+        {
+          "type": "p",
+          "text": "“Ryanair has been working closely with Apexx to understand the nature and extent of the incident and assess its impact on individuals."
+        },
+        {
+          "type": "p",
+          "text": "“We are notifying all affected customers and implementing measures to protect these bookings from unauthorised interference."
+        },
+        {
+          "type": "p",
+          "text": "“Pending full resolution of the incident, Apexx is not processing any Ryanair payments."
+        },
+        {
+          "type": "p",
+          "text": "“Ryanair has notified the data protection authorities and is continuing to monitor these bookings.”"
+        }
+      ],
+      "truncated": false,
+      "fx": 6,
+      "source_of_text": "page"
     },
     {
       "id": "grd-1krc9b1",
@@ -1062,78 +1122,6 @@
         {
           "type": "p",
           "text": "“In the case of the one significant meeting with the owners of Manchester City FC, we are including follow-up emails.”"
-        }
-      ],
-      "truncated": false,
-      "fx": 6,
-      "source_of_text": "page"
-    },
-    {
-      "id": "grd-49j13b",
-      "source": "grd",
-      "title": "Andy Burnham had 54 meetings with Manchester City officials, records show",
-      "summary": "<p>Details of events prime minister attended while Greater Manchester mayor disclosed amid scandal over club’s finances</p><p>Andy Burnham had 54 meetings with Manchester City officials during his…",
-      "byline": "Aletha Adu Political correspondent",
-      "section": "Andy Burnham",
-      "published": "2026-12-11T18:38:19.000Z",
-      "firstSeen": "2026-12-11T19:00:45.840Z",
-      "url": "https://www.theguardian.com/politics/2026/dec/11/andy-burnham-meetings-manchester-city-officials-records-show",
-      "image": {
-        "src": "https://i.guim.co.uk/img/media/5b68776fcac2fe47004f94d146159b4869daf3d3/529_0_4200_3360/master/4200.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=6a27a681e489c34bdf1c3c2fe7da1206",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "Andy Burnham had 54 meetings with Manchester City officials during his eight years as mayor of the region, newly released documents reveal."
-        },
-        {
-          "type": "p",
-          "text": "Two of the engagements were with Khaldoon al-Mubarak, the chair of the football club, including the “significant” one-to-one at an investment summit in 2021. The others were of varying degrees of significance and included lunches, business dinners, cricket and football matches and on official mayoral trips abroad to China and Japan. They also included a visit with Prince Harry to the Etihad Campus in 2017."
-        },
-        {
-          "type": "p",
-          "text": "Nevertheless, the disclosure is likely to raise further questions about the nature of Burnham’s relationship with the Emiratis who are now under huge pressure because of the financial scandal engulfing Manchester City."
-        },
-        {
-          "type": "p",
-          "text": "The release comes after the independent commission found the club guilty of more than 100 breaches of financial rules in September."
-        },
-        {
-          "type": "p",
-          "text": "City were found to have arranged “sham” sponsorships worth more than £900m. On Sunday dcouments showed that at least nine senior figures at the club were aware they were operating a disguised scheme, but not the owner, Sheikh Mansour."
-        },
-        {
-          "type": "p",
-          "text": "The commission found the club’s chair, Khaldoon al-Mubarak, had “approved the operation of the disguised funding scheme” and it “could not have operated without [his] approval”."
-        },
-        {
-          "type": "p",
-          "text": "Burnham has faced a litany of questions over his dealings with the club when he was Greater Manchester mayor, including dinners with Mubarak, and football matches he attended with hospitality seats between 2018 and 2021. He said in September he would be “really concerned to lose” the club’s Emirati owners and described them as a “huge partner in the building of modern Manchester”. Downing Street later rowed back and said the football club was “not above the rules”."
-        },
-        {
-          "type": "p",
-          "text": "Kemi Badenoch, the Conservative party leader, said Burnham’s delay in releasing the full details of his dealings with was “not acceptable” after the prime minister’s press secretary said he could not rule out the possibility the files would not be published until after Christmas."
-        },
-        {
-          "type": "p",
-          "text": "Downing Street had already delayed their publication after ordering more searches, which uncovered additional events Burnham had attended and an awards dinner he went to with club representatives."
-        },
-        {
-          "type": "p",
-          "text": "Badenoch wrote in a letter to Burnham: “The Manchester City scandal is one of the worst crises that has ever hit English football. Millions of fans feel cheated and are concerned about the integrity of the competition."
-        },
-        {
-          "type": "p",
-          "text": "after newsletter promotion"
-        },
-        {
-          "type": "p",
-          "text": "“It is essential that the government, and especially the prime minister, is not seen to interfere in the Premier League’s process, and a vital part of that is being completely transparent about both your contact, and your team’s contact, with the Manchester City ownership.”"
-        },
-        {
-          "type": "p",
-          "text": "She said in an interview with the BBC: “It looks like our prime minister tried to intervene with those comments he made … he rowed back when he realised that he’d put his foot in his mouth.”"
         }
       ],
       "truncated": false,
@@ -14126,6 +14114,129 @@
       "why": "headline only by design — this outlet blocks article pages"
     },
     {
+      "id": "cbc-6v3m2f",
+      "source": "cbc",
+      "title": "Dollarama sees sales boom as shoppers in Canada cut back at major grocers",
+      "summary": "Cash-strapped shoppers are buying more food and household staples at Dollarama, while major Canadian grocery chains see customers purchasing less and making fewer trips to their stores.",
+      "byline": "Jeff Lagerquist",
+      "section": "News/Business",
+      "published": "2026-12-11T09:00:00.000Z",
+      "firstSeen": "2026-12-11T20:00:56.284Z",
+      "url": "https://www.cbc.ca/news/business/dollarama-groceries-inflation-shoppers-9.7456364?cmp=rss",
+      "image": {
+        "src": "https://i.cbc.ca/ais/477766f2-ad01-43bc-815b-87d25047d2c7,1796933089601/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C5280%2C2970%29%3BResize%3D620",
+        "caption": "Sales at Canadian retailer Dollarama rose in the latest quarter, as shoppers turn to discount stores at the expense of major grocery chains amid high prices. (Patrick Morrell/CBC News)"
+      },
+      "blocks": [
+        {
+          "type": "h",
+          "text": "Supermarket aisles on front line in Bank of Canada's war on inflation"
+        },
+        {
+          "type": "p",
+          "text": "Cash-strapped shoppers are buying more food and household staples at Dollarama, while major Canadian grocery chains see customers purchasing less and making fewer trips to their stores."
+        },
+        {
+          "type": "p",
+          "text": "Canada's grocery aisles and fuel pumps have been on the front lines in the Bank of Canada's war on inflation. On Wednesday, bank governor Tiff Macklem spoke about why Canadians must endure steeper borrowing costs as the central bank made back-to-back rate hikes to help control inflation."
+        },
+        {
+          "type": "p",
+          "text": "\"We know this is going to hurt for some people. It's going to be difficult,\" he told reporters at a news conference in Ottawa. \"The thing is, allowing inflation to keep running well above our target is going to hurt all Canadians.\""
+        },
+        {
+          "type": "p",
+          "text": "2027 grocery prices expected to rise 1.5 to 3.5 per cent"
+        },
+        {
+          "type": "p",
+          "text": "A day later, Nova Scotia-based Empire Co. Ltd. — the parent company of Sobeys, FreshCo, Farm Boy and IGA — reported financial results at the same time as Montreal-based Dollarama."
+        },
+        {
+          "type": "p",
+          "text": "The simultaneous reports reflect the behaviour of Canadians adapting to food prices that remain roughly 30 per cent higher than pre-pandemic levels, even as annual grocery inflation has cooled to two per cent."
+        },
+        {
+          "type": "p",
+          "text": "Empire says food sales at its stores open for more than one year slipped 0.5 per cent compared with a year earlier for the three months ended Oct. 31, a reversal from the 2.5 per cent growth in the same period last year."
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "After back-to-back Bank of Canada rate hikes, are more coming in 2027?",
+            "Food prices could increase in 2027 but more moderately, researchers predict"
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Pierre St-Laurent, the company's CEO, told stock market analysts on Thursday that spiking gas prices in August caused a \"quick slowdown in [store] traffic\" and a drop in the physical volume of groceries sold across the industry."
+        },
+        {
+          "type": "p",
+          "text": "Even when financial pressures ease for shoppers, he said, \"it is not necessarily an immediate reaction in terms of customer behaviour in our stores.\""
+        },
+        {
+          "type": "p",
+          "text": "Empire also abandoned its financial targets for 2027, citing \"persistent inflation, softer consumer confidence, volatility in energy markets and continued transportation, supply chain and labour cost pressures.\""
+        },
+        {
+          "type": "p",
+          "text": "Bank of Canada boss says rate hike will 'hurt for some' — but sustained inflation hits everyone"
+        },
+        {
+          "type": "p",
+          "text": "Meanwhile, Dollarama raised its guidance for 2027 sales, as it reported a 4.6 per cent year-over-year gain at stores open for at least a year in its latest quarter."
+        },
+        {
+          "type": "p",
+          "text": "CEO Neil Rossy said demand has been brisk, even as \"household budgets and discretionary spending remain constrained,\" pushing shoppers toward food and everyday household staples."
+        },
+        {
+          "type": "p",
+          "text": "Empire Co. isn't the only grocer seeing shoppers pull back in the food aisles."
+        },
+        {
+          "type": "p",
+          "text": "Last month, financial results from Loblaw Companies Ltd. and Metro Inc. showed consumers are cutting back purchases at supermarkets, trading down to discount stores and stretching their budgets as high fuel and food costs bite."
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "Here's why these 5 grocery staples have skyrocketed in price this year: CBC's Marketplace Cheat Sheet"
+          ]
+        },
+        {
+          "type": "p",
+          "text": "To capture cash-strapped shoppers, Canada's top three grocers have aggressively expanded their discount banners — stores like No Frills, FreshCo, and Food Basics."
+        },
+        {
+          "type": "p",
+          "text": "For Empire's St-Laurent, Canada's economy affirms his company's need to push deeper into discount territory."
+        },
+        {
+          "type": "p",
+          "text": "\"The situation we're facing right now is not fun, but at the same time it's an opportunity,\" he said."
+        },
+        {
+          "type": "p",
+          "text": "\"We have the biggest opportunity in the market right now because we're underdeveloped.\""
+        },
+        {
+          "type": "h",
+          "text": "ABOUT THE AUTHOR"
+        },
+        {
+          "type": "p",
+          "text": "Jeff Lagerquist is a senior writer with CBC News based in Toronto. Originally from Erin, Ont., he studied journalism at Toronto Metropolitan University. Jeff previously worked as a senior reporter for Yahoo Finance Canada. He was also a reporter and digital producer for CTV National News, BNN Bloomberg and The Financial Post. In 2025, he was a Columbia University energy journalism fellow."
+        }
+      ],
+      "truncated": false,
+      "fx": 6,
+      "source_of_text": "page"
+    },
+    {
       "id": "cbc-9c770d",
       "source": "cbc",
       "title": "The U.S. presidential race will soon heat up. Here are the early contenders for each party",
@@ -14438,129 +14549,6 @@
         {
           "type": "p",
           "text": "Julia Wong is a senior reporter based in Edmonton."
-        }
-      ],
-      "truncated": false,
-      "fx": 6,
-      "source_of_text": "page"
-    },
-    {
-      "id": "cbc-6v3m2f",
-      "source": "cbc",
-      "title": "Dollarama sees sales boom as shoppers in Canada cut back at major grocers",
-      "summary": "Cash-strapped shoppers are buying more food and household staples at Dollarama, while major Canadian grocery chains see customers purchasing less and making fewer trips to their stores.",
-      "byline": "Jeff Lagerquist",
-      "section": "News/Business",
-      "published": "2026-12-11T09:00:00.000Z",
-      "firstSeen": "2026-12-11T20:00:56.284Z",
-      "url": "https://www.cbc.ca/news/business/dollarama-groceries-inflation-shoppers-9.7456364?cmp=rss",
-      "image": {
-        "src": "https://i.cbc.ca/ais/477766f2-ad01-43bc-815b-87d25047d2c7,1796933089601/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C5280%2C2970%29%3BResize%3D620",
-        "caption": "Sales at Canadian retailer Dollarama rose in the latest quarter, as shoppers turn to discount stores at the expense of major grocery chains amid high prices. (Patrick Morrell/CBC News)"
-      },
-      "blocks": [
-        {
-          "type": "h",
-          "text": "Supermarket aisles on front line in Bank of Canada's war on inflation"
-        },
-        {
-          "type": "p",
-          "text": "Cash-strapped shoppers are buying more food and household staples at Dollarama, while major Canadian grocery chains see customers purchasing less and making fewer trips to their stores."
-        },
-        {
-          "type": "p",
-          "text": "Canada's grocery aisles and fuel pumps have been on the front lines in the Bank of Canada's war on inflation. On Wednesday, bank governor Tiff Macklem spoke about why Canadians must endure steeper borrowing costs as the central bank made back-to-back rate hikes to help control inflation."
-        },
-        {
-          "type": "p",
-          "text": "\"We know this is going to hurt for some people. It's going to be difficult,\" he told reporters at a news conference in Ottawa. \"The thing is, allowing inflation to keep running well above our target is going to hurt all Canadians.\""
-        },
-        {
-          "type": "p",
-          "text": "2027 grocery prices expected to rise 1.5 to 3.5 per cent"
-        },
-        {
-          "type": "p",
-          "text": "A day later, Nova Scotia-based Empire Co. Ltd. — the parent company of Sobeys, FreshCo, Farm Boy and IGA — reported financial results at the same time as Montreal-based Dollarama."
-        },
-        {
-          "type": "p",
-          "text": "The simultaneous reports reflect the behaviour of Canadians adapting to food prices that remain roughly 30 per cent higher than pre-pandemic levels, even as annual grocery inflation has cooled to two per cent."
-        },
-        {
-          "type": "p",
-          "text": "Empire says food sales at its stores open for more than one year slipped 0.5 per cent compared with a year earlier for the three months ended Oct. 31, a reversal from the 2.5 per cent growth in the same period last year."
-        },
-        {
-          "type": "list",
-          "ordered": false,
-          "items": [
-            "After back-to-back Bank of Canada rate hikes, are more coming in 2027?",
-            "Food prices could increase in 2027 but more moderately, researchers predict"
-          ]
-        },
-        {
-          "type": "p",
-          "text": "Pierre St-Laurent, the company's CEO, told stock market analysts on Thursday that spiking gas prices in August caused a \"quick slowdown in [store] traffic\" and a drop in the physical volume of groceries sold across the industry."
-        },
-        {
-          "type": "p",
-          "text": "Even when financial pressures ease for shoppers, he said, \"it is not necessarily an immediate reaction in terms of customer behaviour in our stores.\""
-        },
-        {
-          "type": "p",
-          "text": "Empire also abandoned its financial targets for 2027, citing \"persistent inflation, softer consumer confidence, volatility in energy markets and continued transportation, supply chain and labour cost pressures.\""
-        },
-        {
-          "type": "p",
-          "text": "Bank of Canada boss says rate hike will 'hurt for some' — but sustained inflation hits everyone"
-        },
-        {
-          "type": "p",
-          "text": "Meanwhile, Dollarama raised its guidance for 2027 sales, as it reported a 4.6 per cent year-over-year gain at stores open for at least a year in its latest quarter."
-        },
-        {
-          "type": "p",
-          "text": "CEO Neil Rossy said demand has been brisk, even as \"household budgets and discretionary spending remain constrained,\" pushing shoppers toward food and everyday household staples."
-        },
-        {
-          "type": "p",
-          "text": "Empire Co. isn't the only grocer seeing shoppers pull back in the food aisles."
-        },
-        {
-          "type": "p",
-          "text": "Last month, financial results from Loblaw Companies Ltd. and Metro Inc. showed consumers are cutting back purchases at supermarkets, trading down to discount stores and stretching their budgets as high fuel and food costs bite."
-        },
-        {
-          "type": "list",
-          "ordered": false,
-          "items": [
-            "Here's why these 5 grocery staples have skyrocketed in price this year: CBC's Marketplace Cheat Sheet"
-          ]
-        },
-        {
-          "type": "p",
-          "text": "To capture cash-strapped shoppers, Canada's top three grocers have aggressively expanded their discount banners — stores like No Frills, FreshCo, and Food Basics."
-        },
-        {
-          "type": "p",
-          "text": "For Empire's St-Laurent, Canada's economy affirms his company's need to push deeper into discount territory."
-        },
-        {
-          "type": "p",
-          "text": "\"The situation we're facing right now is not fun, but at the same time it's an opportunity,\" he said."
-        },
-        {
-          "type": "p",
-          "text": "\"We have the biggest opportunity in the market right now because we're underdeveloped.\""
-        },
-        {
-          "type": "h",
-          "text": "ABOUT THE AUTHOR"
-        },
-        {
-          "type": "p",
-          "text": "Jeff Lagerquist is a senior writer with CBC News based in Toronto. Originally from Erin, Ont., he studied journalism at Toronto Metropolitan University. Jeff previously worked as a senior reporter for Yahoo Finance Canada. He was also a reporter and digital producer for CTV National News, BNN Bloomberg and The Financial Post. In 2025, he was a Columbia University energy journalism fellow."
         }
       ],
       "truncated": false,
