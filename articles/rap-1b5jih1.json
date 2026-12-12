@@ -1,0 +1,140 @@
+{
+  "id": "rap-1b5jih1",
+  "source": "rap",
+  "title": "AI helped find a weakness in internet security. What does it mean for your digital privacy?",
+  "summary": "AI researchers from Anthropic and OpenAI have uncovered a vulnerability in elliptic curve cryptography, prompting urgent calls for organizations to upgrade their online security amid concerns over…",
+  "byline": "Chetan Jaiswal, The Conversation",
+  "section": "Tech Features",
+  "published": "2026-12-12T04:30:00.000Z",
+  "firstSeen": "2026-12-12T04:30:38.094Z",
+  "url": "https://www.rappler.com/technology/features/ai-found-weakness-internet-security-what-does-it-mean-digital-privacy/",
+  "image": {
+    "src": "https://www.rappler.com/tachyon/2026/12/ai-cybersecurity-2026-scaled.jpg",
+    "caption": ""
+  },
+  "blocks": [
+    {
+      "type": "p",
+      "text": "CYBERSECURITY. The words \"AI Cybersecurity\", a keyboard and a robotic hand in this illustration taken September 23, 2026."
+    },
+    {
+      "type": "p",
+      "text": "Dado Ruvic/Reuters"
+    },
+    {
+      "type": "p",
+      "text": "AI researchers from Anthropic and OpenAI have uncovered a vulnerability in elliptic curve cryptography, prompting urgent calls for organizations to upgrade their online security amid concerns over future threats from advanced AI models"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Anthropic and OpenAI researchers discovered a vulnerability in elliptic curve cryptography, which is crucial for securing online communications and transactions.",
+        "The potential threat from future AI models and quantum computing highlights the need for immediate action to protect sensitive information, as encrypted data could be compromised in the future."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "This is AI-generated. Read the article for full context. Report any errors."
+    },
+    {
+      "type": "p",
+      "text": "Anthropic researchers using artificial intelligence found a weakness in the math that underlies widely used cryptography in October 2026, according to a report in The New York Times. OpenAI researchers largely reproduced the finding in November, the paper’s sources said. The math, elliptic curve cryptography, helps secure websites and authorize payments."
+    },
+    {
+      "type": "p",
+      "text": "Anthropic and OpenAI confirmed that researchers using unreleased AI models found a vulnerability, but they didn’t specify the nature of the vulnerability. They briefed American officials including from the National Security Agency and consulted them about what to disclose. They haven’t named any specifics or published their methods. This means that organizations can’t tell from that account whether their web portals and online communications use the affected math or how much computing power an attack would require."
+    },
+    {
+      "type": "p",
+      "text": "The AI companies say that there is no immediate threat to the public, but the news added urgency to recent calls by the NSA and other government entities for organizations to upgrade the security of their online communications."
+    },
+    {
+      "type": "p",
+      "text": "I’m a computer scientist who studies security and privacy. In my view, an aspect of that urgency is the threat posed by future AI models. An encrypted message could be recorded today and decrypted months or years from now."
+    },
+    {
+      "type": "p",
+      "text": "Consider a hospital’s patient portal. An encrypted medical record can stay sensitive for decades. That’s why hospitals and other institutions have reason to act today."
+    },
+    {
+      "type": "p",
+      "text": "When you open a lab result on your phone, how does your browser know it has reached your hospital? What keeps someone listening in on the network from reading along? The answer is public key cryptography, which uses a pair of mathematical “keys,” one public and one private, to lock and unlock digital information."
+    },
+    {
+      "type": "p",
+      "text": "Before showing you data, your browser checks a digital certificate linking your hospital’s website to a public key. The website uses the matching private key to make a digital signature that your browser can verify. Anyone can check the signature, but making it requires the private key."
+    },
+    {
+      "type": "p",
+      "text": "Where does the curve come in? With elliptic curve cryptography, the hospitals’ computer system can quickly turn the math of plotting points on a curve into a public key. With a well-chosen curve, trying to break the security by working backward should take far too long to be practical."
+    },
+    {
+      "type": "p",
+      "text": "Your browser and the hospital’s portal can use elliptic curves and related math to work out a fresh secret for each new connection without communicating the secret itself. That secret provides the keys that scramble your data on its way to your phone or computer."
+    },
+    {
+      "type": "p",
+      "text": "Suppose someone records that traffic today and manages to steal the hospital’s signing key tomorrow. That key could help them impersonate the hospital tomorrow. But the key alone wouldn’t reveal today’s test result. However, the recording would still be at risk later if someone broke the math behind your last connection’s secret."
+    },
+    {
+      "type": "p",
+      "text": "Cryptocurrencies like Bitcoin illustrate why cryptographic signatures matter even when nothing is secret. Cryptocurrency transactions are public records anyone can see, but the signatures are necessary to authorize the transfer of funds."
+    },
+    {
+      "type": "p",
+      "text": "Another widely used public-key system like elliptic curve cryptography is RSA, named after the last initials of the system’s three developers. It can supply the digital signature your browser checks. It uses prime numbers and their multiplication. Multiplying two large prime numbers is easy, but working backward from their product to find those primes, or factors, becomes extraordinarily difficult using modern computers at today’s key sizes, which are typically 2048 bits."
+    },
+    {
+      "type": "p",
+      "text": "In September, Anthropic security researcher Stephen Weis factored an 896-bit experimental key with help from the company’s AI Claude. In November, Google Deepmind Researchers used AI to repeat a signature-forgery experiment involving a 1024-bit RSA key under specific laboratory conditions."
+    },
+    {
+      "type": "p",
+      "text": "The Financial Times reported that two people familiar with the latest disclosures from the AI companies said that RSA-2048 remained intact."
+    },
+    {
+      "type": "p",
+      "text": "The push to upgrade began years before the latest AI findings. A powerful enough quantum computer could uncover private keys used in RSA and elliptic curve cryptography. It could defeat Diffie-Hellman, another cryptography scheme. Nobody knows when such a machine might arrive."
+    },
+    {
+      "type": "p",
+      "text": "In 2024, the National Institute of Standards and Technology, or NIST, finalized its first post-quantum cryptography standards. Cryptographic systems based on the standards use different math. The AI companies said their discovery doesn’t affect those standards."
+    },
+    {
+      "type": "p",
+      "text": "A hospital has to find which of its systems use the old encryption methods, work with suppliers to upgrade the systems, and test replacements — all while patients still need to access their records. NIST urges organizations to start with their highest-risk systems."
+    },
+    {
+      "type": "p",
+      "text": "Mozilla, creator of the Firefox web browser, announced on December 3 that it was speeding up Firefox upgrades even though it had not been told the nature of AI companies’ discovery. Google’s digital certificate issuer plans to replace certain elliptic curve cryptography signing keys while continuing to issue RSA certificates. The NSA urged national security system operators to remove outdated versions of Diffie-Hellman."
+    },
+    {
+      "type": "p",
+      "text": "British cybersecurity official Ollie Whitehouse said he saw no immediate danger of ordinary cybercriminals using AI this way. The disclosures offer no evidence that anyone has read a patient’s records, for example, this way."
+    },
+    {
+      "type": "p",
+      "text": "Some eavesdroppers can afford to wait. The NSA says adversaries already collect encrypted information hoping to read it someday. Researchers call this a “harvest now, decrypt later” attack."
+    },
+    {
+      "type": "p",
+      "text": "A hospital can upgrade its portal next year. It cannot take back a copy someone recorded this year. A lab result takes a minute to read, though you may want it to stay private for the rest of your life."
+    },
+    {
+      "type": "p",
+      "text": "You can and should update your browser and phone to get the benefits of the latest security measures. The catch is that your hospital and every other organization you interact with online must also support the latest available encryption technology. – Rappler.com"
+    },
+    {
+      "type": "p",
+      "text": "This article originally appeared on The Conversation."
+    },
+    {
+      "type": "p",
+      "text": "Chetan Jaiswal, Professor of Computer Science, Quinnipiac University"
+    }
+  ],
+  "truncated": false,
+  "fx": 6,
+  "source_of_text": "page"
+}
