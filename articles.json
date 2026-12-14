@@ -1,6 +1,6 @@
 {
   "version": "0.17.20",
-  "updated": "2026-12-14T13:31:35.494Z",
+  "updated": "2026-12-14T14:01:40.498Z",
   "sources": [
     {
       "id": "inq",
@@ -52,6 +52,1025 @@
     }
   ],
   "articles": [
+    {
+      "id": "inqg-1kfl0uv",
+      "source": "inqg",
+      "title": "PH Coast Guard top target of China-linked cyberespionage – report",
+      "summary": "MANILA, Philippines — A China-linked cyberespionage operation targeting organizations in at least 23 countries directed more hacking commands at the Philippine Coast Guard than at any other…",
+      "byline": "postie",
+      "section": "Latest Global Nation Stories",
+      "published": "2026-12-14T14:01:11.761Z",
+      "firstSeen": "2026-12-14T14:01:11.761Z",
+      "url": "https://globalnation.inquirer.net/352757/philippine-coast-guard-top-target-of-china-linked-cyberespionage-report",
+      "image": {
+        "src": "https://globalnation.inquirer.net/files/2026/06/rimpac1.jpg",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "MANILA, Philippines — A China-linked cyberespionage operation targeting organizations in at least 23 countries directed more hacking commands at the Philippine Coast Guard than at any other identified victim, seeking documents on the West Philippine Sea and United States military activities in the country, often within days of their preparation, a cybersecurity firm said."
+        },
+        {
+          "type": "p",
+          "text": "In a report released Dec. 2, Apiiro said it decoded 80,409 commands issued by the hackers over two years through GitHub, an online platform widely used by software developers. Of these, 3,696 were directed at the Coast Guard over a year, seeking 248 distinct file names."
+        },
+        {
+          "type": "p",
+          "text": "Half of the dated Coast Guard documents sought by the hackers were no more than two days old, compared with a median of 32 days across all victims."
+        },
+        {
+          "type": "p",
+          "text": "“The operators read the Philippine Coast Guard’s papers almost as they were written,” Apiiro said."
+        },
+        {
+          "type": "p",
+          "text": "The researchers were able to establish what the hackers sought but not which documents they successfully obtained."
+        },
+        {
+          "type": "p",
+          "text": "Other targets identified by Apiiro included Taiwan’s three main political parties, a company that builds websites for about 20 of U.S. President Donald Trump’s clubs and resorts, a major U.S. industrial union, and government agencies, military contractors and infrastructure operators across five continents."
+        },
+        {
+          "type": "p",
+          "text": "Tracking maritime and military operations"
+        },
+        {
+          "type": "p",
+          "text": "The timing of the requests, as reconstructed by Apiiro, suggests the hackers were interested not only in past Philippine maritime and military operations but also in activities as they unfolded or before they took place."
+        },
+        {
+          "type": "p",
+          "text": "In less than a month in late 2025, the hackers requested 121 documents from the Coast Guard’s operations staff, including records of vessel deployments in the West Philippine Sea and presentation slides on Chinese vessels at Bajo de Masinloc, or Scarborough Shoal."
+        },
+        {
+          "type": "p",
+          "text": "From a shared-drive folder marked secret, they sought a briefing on the Coast Guard’s capabilities and readiness, according to the report. They also requested intelligence reports, troop movement reports and a troop roster."
+        },
+        {
+          "type": "p",
+          "text": "Among the documents sought in 2026 were a request for an aircraft to fly an official to the Spratly Islands and signed planning papers for a multilateral maritime exercise, two weeks before it began."
+        },
+        {
+          "type": "p",
+          "text": "Apiiro said the hackers also requested a letter concerning the Manila port call of a Japan Coast Guard training ship 10 days before its arrival. The Itsukushima visited Manila from July 16 to 19."
+        },
+        {
+          "type": "p",
+          "text": "Through the Philippine Coast Guard, the hackers also sought to track the activities of U.S. forces in the country."
+        },
+        {
+          "type": "p",
+          "text": "The researchers found requests for a memo on the annual Balikatan military exercise two days after it was written, documents on a U.S. Marine Corps rotation and a report on a joint Philippine-U.S. maritime activity a week after the report was dated."
+        },
+        {
+          "type": "p",
+          "text": "Their interest extended beyond maritime operations. Apiiro said the hackers sought a Coast Guard radio message declaring a red alert for a mass rally in Manila a day after it was issued and a day before the rally began."
+        },
+        {
+          "type": "p",
+          "text": "Beyond the Coast Guard"
+        },
+        {
+          "type": "p",
+          "text": "The Coast Guard was not the only Philippine government agency targeted."
+        },
+        {
+          "type": "p",
+          "text": "In September, the hackers sought exercise planning documents from an Armed Forces of the Philippines operations computer a day after the final presentation was dated. They also requested a slide on maritime awareness concerning the Quad, the security grouping of the U.S., Japan, Australia and India, according to Apiiro."
+        },
+        {
+          "type": "p",
+          "text": "The hackers went after private communications as well."
+        },
+        {
+          "type": "p",
+          "text": "On Oct. 15, the researchers said, the hackers uploaded software designed to decrypt messages stored on the desktop version of Signal, an encrypted messaging app, and issued instructions to export a military user’s messages."
+        },
+        {
+          "type": "p",
+          "text": "Apiiro found five instances of the software being placed on Coast Guard shared drives."
+        },
+        {
+          "type": "p",
+          "text": "The firm also identified the Department of Justice’s Office of Cybercrime and the National Nutrition Council as victims."
+        },
+        {
+          "type": "p",
+          "text": "On Nov. 20, the hackers spread through the council’s network, Apiiro said, three days after cybersecurity firm Kaspersky publicly exposed the espionage operation."
+        },
+        {
+          "type": "p",
+          "text": "How the hackers left a trail"
+        },
+        {
+          "type": "p",
+          "text": "The operation used malicious software called GitDoor, which allowed the hackers to remotely issue instructions to compromised computers through public repositories, or storage spaces, on GitHub."
+        },
+        {
+          "type": "p",
+          "text": "Cybersecurity firm Kaspersky documented the software and its workings in a two-part technical report released Nov. 17, naming the campaign Operation ShadowCloud."
+        },
+        {
+          "type": "p",
+          "text": "Apiiro went a step further, reconstructing the instructions the hackers had issued over two years."
+        },
+        {
+          "type": "p",
+          "text": "Although the hackers routinely deleted their encrypted instructions, GitHub’s version-control system preserved a history of the changes made to the repositories, allowing the researchers to recover and decode the commands."
+        },
+        {
+          "type": "p",
+          "text": "Apiiro identified 104 repositories used by the operators, 97 of them not previously reported. Of the 104, 92 were linked to victims’ computers."
+        },
+        {
+          "type": "p",
+          "text": "The records gave researchers an unusually detailed account of the espionage operation: the organizations targeted, the information sought and the timing of the requests."
+        },
+        {
+          "type": "p",
+          "text": "But Apiiro cautioned that the issuance of a command did not establish its successful execution. The researchers did not examine the private repositories to which the requested files would have been transferred."
+        },
+        {
+          "type": "p",
+          "text": "The sequence of commands, however, indicated that the hackers had visibility into victims’ file systems. They would list the contents of a drive, open a folder and request a specific file inside it, the researchers said."
+        },
+        {
+          "type": "p",
+          "text": "The full extent of the operation remains unknown. More than half of the decoded commands were directed at computers that Apiiro could not link to specific organizations."
+        },
+        {
+          "type": "p",
+          "text": "The China connection"
+        },
+        {
+          "type": "p",
+          "text": "Apiiro assessed that the operation was run from mainland China by six regional teams, one of them dedicated to the Philippines."
+        },
+        {
+          "type": "p",
+          "text": "The researchers based their assessment not only on the language the hackers used but also on when they worked and when they took days off."
+        },
+        {
+          "type": "p",
+          "text": "The teams shared software and technical infrastructure, used Simplified Chinese and observed working hours and holidays consistent with those in mainland China, Apiiro said."
+        },
+        {
+          "type": "p",
+          "text": "Some 85% of the commands were issued between 8 a.m. and 7 p.m. Beijing time, with activity dropping around lunchtime and on weekends."
+        },
+        {
+          "type": "p",
+          "text": "Activity picked up, however, on Saturdays that China designated as official workdays to make up for public holidays."
+        },
+        {
+          "type": "p",
+          "text": "Apiiro said that while any one of these indicators could be fabricated, doing so consistently across six teams over two years would have been difficult."
+        },
+        {
+          "type": "p",
+          "text": "“That is an assessment, not proof,” the researchers said of their conclusion that the operators were based in mainland China."
+        },
+        {
+          "type": "p",
+          "text": "The report did not establish who commissioned the operation or whether the Chinese government directed it."
+        },
+        {
+          "type": "p",
+          "text": "The findings are consistent with those of cybersecurity firm Sophos, which tracked part of the operation to a China-based group it calls Bronze Sandcastle and identified victims in the Philippines, Taiwan, Afghanistan and Namibia."
+        },
+        {
+          "type": "p",
+          "text": "Kaspersky, for its part, said it had insufficient information to attribute the operation to a specific group but found overlaps with the activities of two Chinese-speaking hacking groups, FamousSparrow and CopperTurtle."
+        },
+        {
+          "type": "p",
+          "text": "Exposed but undeterred"
+        },
+        {
+          "type": "p",
+          "text": "Public exposure of the operation did not immediately stop the hackers, Apiiro found."
+        },
+        {
+          "type": "p",
+          "text": "Within 23 minutes of the release of Kaspersky’s report on Nov. 17, the hackers issued another command targeting Taiwan’s main opposition party, the Kuomintang (KMT). They were still targeting the party on Nov. 23, five days before Taiwan’s local elections."
+        },
+        {
+          "type": "p",
+          "text": "Earlier, on April 5, the hackers had requested the final talking points of KMT chair Cheng Li-wun for her meeting with Chinese President Xi Jinping five days later, according to Apiiro."
+        },
+        {
+          "type": "p",
+          "text": "In the Philippines, apart from the intrusion into the National Nutrition Council’s network, Apiiro found that the hackers had deployed separate malicious software that received instructions through Microsoft’s cloud services, allowing them to operate independently of GitHub."
+        },
+        {
+          "type": "p",
+          "text": "Apiiro said it began notifying GitHub, Microsoft, the U.S. Cybersecurity and Infrastructure Security Agency, the FBI and national computer emergency response teams in 17 affected countries on Nov. 19."
+        },
+        {
+          "type": "p",
+          "text": "By Nov. 25, GitHub had taken down all 104 repositories. National cybersecurity response teams that received the lists of victims had confirmed they were notifying the affected organizations, the firm said."
+        },
+        {
+          "type": "p",
+          "text": "Earlier espionage attempts"
+        },
+        {
+          "type": "p",
+          "text": "The findings come amid concerns over the security of Philippine military and maritime information as tensions with China persist in the West Philippine Sea."
+        },
+        {
+          "type": "p",
+          "text": "In June 2024, the Department of Information and Communications Technology linked attempted cyberattacks on Philippine government digital assets, including those of the Coast Guard, to Chinese hacking groups, without attributing them to the Chinese government."
+        },
+        {
+          "type": "p",
+          "text": "In a separate espionage case, Coast Guard spokesperson Jay Tarriela said on March 6 this year that information passed to Chinese intelligence by a suspected spy with ties to a Coast Guard employee had likely compromised Philippine resupply missions to Ayungin Shoal, or Second Thomas Shoal."
+        },
+        {
+          "type": "p",
+          "text": "The Chinese Embassy in Manila denied the espionage allegations at the time, according to Philstar.com."
+        },
+        {
+          "type": "p",
+          "text": "Apiiro’s investigation did not establish a connection between the cyberespionage operation and the earlier incidents. /ms"
+        },
+        {
+          "type": "p",
+          "text": "Yvonne T. Chua serves as a professorial lecturer at the University of the Philippines’ (UP) College of Media and Communication. She retired last year as an associate professor of the state-run university after serving for more than 30 years in its Journalism department. She also teaches at the University of Santo Tomas (UST) Graduate School’s Journalism program, handling the data journalism course."
+        }
+      ],
+      "truncated": false,
+      "fx": 6,
+      "source_of_text": "page"
+    },
+    {
+      "id": "abs-m8wa6a",
+      "source": "abs",
+      "title": "TV PATROL: 5 sugatan sa bumagsak na helicopter sa Muntinlupa City",
+      "summary": "Limang ang sugatan matapos bumagsak ang isang private helicopter sa Muntinlupa City nitong Linggo.",
+      "byline": "",
+      "section": "",
+      "published": "2026-12-14T14:00:22.000Z",
+      "firstSeen": "2026-12-14T14:01:11.761Z",
+      "url": "https://www.abs-cbn.com/news/nation/2026/12/14/tv-patrol-5-sugatan-sa-bumagsak-na-helicopter-sa-muntinlupa-city-2200",
+      "image": null,
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Limang ang sugatan matapos bumagsak ang isang private helicopter sa Muntinlupa City nitong Linggo."
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "headline only by design — this outlet blocks article pages"
+    },
+    {
+      "id": "abs-1ny3kpz",
+      "source": "abs",
+      "title": "MAP retains P40B in 2027 budget as bicam approves P11.4B realignment to zero balance billing",
+      "summary": "The bicameral conference committee agreed to realign P11.4 billion from the Medical Assistance Program (MAP) to the Universal Health Care (UHC) Fund to support the implementation of zero balance…",
+      "byline": "",
+      "section": "",
+      "published": "2026-12-14T13:58:46.000Z",
+      "firstSeen": "2026-12-14T14:01:11.816Z",
+      "url": "https://www.abs-cbn.com/news/nation/2026/12/14/map-retains-p40b-in-2027-budget-as-bicam-approves-p11-4b-realignment-to-zero-balance-billing-2158",
+      "image": null,
+      "blocks": [
+        {
+          "type": "p",
+          "text": "The bicameral conference committee agreed to realign P11.4 billion from the Medical Assistance Program (MAP) to the Universal Health Care (UHC) Fund to support the implementation of zero balance billing."
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "headline only by design — this outlet blocks article pages"
+    },
+    {
+      "id": "abs-708ml8",
+      "source": "abs",
+      "title": "TV PATROL: Brent, Ralph, River at Emilio magpapakilig sa Valentine show",
+      "summary": "Magpapakilig ang Kapamilya stars na sina Brent Manalo, Emilio Daez, River Joseph at Ralph de Leon sa ‘BB Boyz: Four the Love’ na kanilang unang Valentine show.",
+      "byline": "",
+      "section": "",
+      "published": "2026-12-14T13:57:57.000Z",
+      "firstSeen": "2026-12-14T14:01:13.645Z",
+      "url": "https://www.abs-cbn.com/entertainment/showbiz/events/2026/12/14/tv-patrol-brent-ralph-river-at-emilio-magpapakilig-sa-valentine-show-2157",
+      "image": null,
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Magpapakilig ang Kapamilya stars na sina Brent Manalo, Emilio Daez, River Joseph at Ralph de Leon sa ‘BB Boyz: Four the Love’ na kanilang unang Valentine show."
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "headline only by design — this outlet blocks article pages"
+    },
+    {
+      "id": "abs-9bk5ph",
+      "source": "abs",
+      "title": "TV PATROL: Mga frat batchmates ni Basti Roque tumangging sumailalim sa med exam",
+      "summary": "Tumangging sumailalim sa medical examination ang fraternity batchmates at persons of interest sa kaso ng nasawing UP Diliman student na si Basti Roque, ayon sa PNP Criminal Investigation and…",
+      "byline": "",
+      "section": "",
+      "published": "2026-12-14T13:55:41.000Z",
+      "firstSeen": "2026-12-14T14:01:15.571Z",
+      "url": "https://www.abs-cbn.com/news/nation/2026/12/14/tv-patrol-mga-poi-na-frat-batchmates-ni-roque-tumangging-sumailalim-sa-med-exam-2155",
+      "image": null,
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Tumangging sumailalim sa medical examination ang fraternity batchmates at persons of interest sa kaso ng nasawing UP Diliman student na si Basti Roque, ayon sa PNP Criminal Investigation and Detection Group."
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "headline only by design — this outlet blocks article pages"
+    },
+    {
+      "id": "abs-7hx6s5",
+      "source": "abs",
+      "title": "TV PATROL: Isa patay, 2 sugatan sa panghoholdap sa mag-asawang nanalo sa casino",
+      "summary": "Isa ang patay habang dalawa ang sugatan matapos holdapin ang mag-asawa habang bumibiyahe sa bahagi ng Quezon City. Ayon sa Quezon City Police District, galing ang mag-asawang negosyante sa isang…",
+      "byline": "",
+      "section": "",
+      "published": "2026-12-14T13:54:21.000Z",
+      "firstSeen": "2026-12-14T14:01:18.494Z",
+      "url": "https://www.abs-cbn.com/news/nation/2026/12/14/tv-patrol-isa-patay-2-sugatan-sa-panghoholdap-sa-mag-asawang-nanalo-sa-casino-2154",
+      "image": null,
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Isa ang patay habang dalawa ang sugatan matapos holdapin ang mag-asawa habang bumibiyahe sa bahagi ng Quezon City. Ayon sa Quezon City Police District, galing ang mag-asawang negosyante sa isang casino at nanalo umano ng hanggang pitong milyong piso."
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "headline only by design — this outlet blocks article pages"
+    },
+    {
+      "id": "abs-1407bxi",
+      "source": "abs",
+      "title": "LOTTO RESULTS: Disyembre 14, 2026",
+      "summary": "Narito ang mga winning combination para sa 4D Lotto, Megalotto 6/45 at Grand Lotto 6/55 para sa araw ng Lunes, Disyembre 14, 2026, base sa 9 p.m. draw ng Philippine Charity Sweepstakes Office (PCSO).",
+      "byline": "",
+      "section": "",
+      "published": "2026-12-14T13:53:16.000Z",
+      "firstSeen": "2026-12-14T14:01:19.336Z",
+      "url": "https://www.abs-cbn.com/news/nation/2026/12/14/lotto-results-disyembre-14-2027-2153",
+      "image": null,
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Narito ang mga winning combination para sa 4D Lotto, Megalotto 6/45 at Grand Lotto 6/55 para sa araw ng Lunes, Disyembre 14, 2026, base sa 9 p.m. draw ng Philippine Charity Sweepstakes Office (PCSO)."
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "headline only by design — this outlet blocks article pages"
+    },
+    {
+      "id": "inq-1253apx",
+      "source": "inq",
+      "title": "PBA Finals: A title and more could be at stake for MVP teams TNT, NLEX",
+      "summary": "MANILA, Philippines–The first PBA Finals showdown between two teams under Manny V. Pangilinan has perked excitement from no less than the owner himself. And executives of NLEX and TNT are feeling the…",
+      "byline": "Jonas Terrado",
+      "section": "",
+      "published": "2026-12-14T13:53:02.000Z",
+      "firstSeen": "2026-12-14T14:01:11.761Z",
+      "url": "https://sports.inquirer.net/711299/pba-finals-a-title-and-more-could-be-at-stake-for-mvp-teams-tnt-nlex",
+      "image": {
+        "src": "https://sports.inquirer.net/files/2026/12/PBA-Image24-620x413.jpg",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Members of the TNT Tropang 5G and NLEX Road Warriors during the PBA Finals press conference.–PBA IMAGES"
+        },
+        {
+          "type": "p",
+          "text": "MANILA, Philippines–The first PBA Finals showdown between two teams under Manny V. Pangilinan has perked excitement from no less than the owner himself."
+        },
+        {
+          "type": "p",
+          "text": "And executives of NLEX and TNT are feeling the enthusiasm of Pangilinan as they battle for bragging rights—and perhaps monetary considerations—for the Governors’ Cup title."
+        },
+        {
+          "type": "p",
+          "text": "“Boss MVP is very happy and very excited,” said Road Warriors team governor Ronald Dulatre in Monday’s press conference at Novotel Manila in Cubao, Quezon City."
+        },
+        {
+          "type": "p",
+          "text": "An all-MVP showdown became a reality after TNT appeared in the Finals for the sixth consecutive Finals by sweeping Barangay Ginebra in the semis, with NLEX following suit."
+        },
+        {
+          "type": "p",
+          "text": "NLEX eliminated Converge in four games of their own semifinal playoff, albeit in controversial fashion when no foul was called during Cameron Clark’s attempt at forcing a deciding Game 5."
+        },
+        {
+          "type": "p",
+          "text": "That finally gave the Road Warriors a breakthrough Finals berth that had eluded them since making the jump from the defunct PBA D-League in 2014."
+        },
+        {
+          "type": "p",
+          "text": "“He’s very excited and at the same time, he’s very happy for us because we did not expect to be here,” said Dulatre. “But with this achievement, we proved that we belong in the PBA.”"
+        },
+        {
+          "type": "p",
+          "text": "Meanwhile, TNT team manager Jojo Lastimosa said Pangilinan will likely have a fatigue factor rooting for the Tropang 5G, who will try to win their fourth championship in the last nine conferences and 12th overall."
+        },
+        {
+          "type": "p",
+          "text": "“He’s probably tired of seeing us in the Finals so he might root for NLEX,” Lastimosa said."
+        },
+        {
+          "type": "p",
+          "text": "Lastimosa bared that the two teams are scheduled to meet Pangilinan online to discuss the upcoming series, adding that there may be more at stake."
+        },
+        {
+          "type": "p",
+          "text": "“I don’t know what he is going to say, maybe just to intimate how happy he is,” Lastimosa said. “At the same time, maybe he’s going to give us some pot money. But I think he’s more than happy with NLEX than us getting to the Finals.”"
+        }
+      ],
+      "truncated": false,
+      "fx": 6,
+      "source_of_text": "page"
+    },
+    {
+      "id": "abs-11u9hkl",
+      "source": "abs",
+      "title": "TV PATROL: 4 patay, isa sugatan sa engkwentro sa Pasay City",
+      "summary": "Apat ang patay at isa ang sugatan sa engkwentro sa Pasay City.",
+      "byline": "",
+      "section": "",
+      "published": "2026-12-14T13:52:28.000Z",
+      "firstSeen": "2026-12-14T14:01:24.323Z",
+      "url": "https://www.abs-cbn.com/news/nation/2026/12/14/tv-patrol-4-patay-isa-sugatan-kabilang-ang-isang-pulis-sa-engkwentro-sa-pasay-city-2152",
+      "image": null,
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Apat ang patay at isa ang sugatan sa engkwentro sa Pasay City."
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "headline only by design — this outlet blocks article pages"
+    },
+    {
+      "id": "abs-4rkyy",
+      "source": "abs",
+      "title": "TV PATROL: 6 patay, 4 sugatan sa sunog sa Santa Rosa, Nueva Ecija",
+      "summary": "Patay ang anim na magkakamag-anak sa sunog na tumupok sa nasa dalawampung bahay at establisimyento sa Santa Rosa, Nueva Ecija.",
+      "byline": "",
+      "section": "",
+      "published": "2026-12-14T13:50:31.000Z",
+      "firstSeen": "2026-12-14T14:01:24.330Z",
+      "url": "https://www.abs-cbn.com/news/regions/2026/12/14/tv-patrol-6-patay-4-sugatan-sa-sunog-sa-santa-rosa-nueva-ecija-2150",
+      "image": null,
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Patay ang anim na magkakamag-anak sa sunog na tumupok sa nasa dalawampung bahay at establisimyento sa Santa Rosa, Nueva Ecija."
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "headline only by design — this outlet blocks article pages"
+    },
+    {
+      "id": "abs-e66i9i",
+      "source": "abs",
+      "title": "#WalangPasok: Class suspensions on December 15, 2026",
+      "summary": "Classes and office work are suspended in some areas on December 15, Tuesday.",
+      "byline": "",
+      "section": "",
+      "published": "2026-12-14T13:49:46.000Z",
+      "firstSeen": "2026-12-14T14:01:24.335Z",
+      "url": "https://www.abs-cbn.com/news/regions/2026/12/14/-walangpasok-class-suspensions-on-december-15-2026-2149",
+      "image": null,
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Classes and office work are suspended in some areas on December 15, Tuesday."
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "headline only by design — this outlet blocks article pages"
+    },
+    {
+      "id": "abs-1ggk7l0",
+      "source": "abs",
+      "title": "TV PATROL: Mini gas refilling station sa Tagum City nasunog",
+      "summary": "Natupok naman ang isang maliit na gasolinahan sa Barangay Cuambogan, Tagum City, Davao del Norte nitong Linggo ng umaga.",
+      "byline": "",
+      "section": "",
+      "published": "2026-12-14T13:49:38.000Z",
+      "firstSeen": "2026-12-14T14:01:24.344Z",
+      "url": "https://www.abs-cbn.com/news/regions/2026/12/14/tv-patrol-mini-gas-refilling-station-sa-tagum-city-nasunog-2149",
+      "image": null,
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Natupok naman ang isang maliit na gasolinahan sa Barangay Cuambogan, Tagum City, Davao del Norte nitong Linggo ng umaga."
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "headline only by design — this outlet blocks article pages"
+    },
+    {
+      "id": "abs-1k10k7u",
+      "source": "abs",
+      "title": "PSEi sees slight gains, peso firms up vs. dollar",
+      "summary": "Philippine shares open the week with slight gains as investors gear up for the Central Bank's final policy meeting of the year.",
+      "byline": "",
+      "section": "",
+      "published": "2026-12-14T13:47:34.000Z",
+      "firstSeen": "2026-12-14T14:01:24.349Z",
+      "url": "https://www.abs-cbn.com/news/business/2026/12/14/psei-sees-slight-gains-peso-firms-up-vs-dollar-2147",
+      "image": null,
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Philippine shares open the week with slight gains as investors gear up for the Central Bank's final policy meeting of the year."
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "headline only by design — this outlet blocks article pages"
+    },
+    {
+      "id": "grd-1mtzdes",
+      "source": "grd",
+      "title": "House expected to vote on legislation to ‘fix problems’ in farm bill, says Mike Johnson – US politics live",
+      "summary": "<p>Republican House speaker set to hold votes on Monday or Tuesday on provision to bar Chinese entities from buying US farmland</p><p>Hello and welcome to the US politics liveblog.</p><p>The House…",
+      "byline": "Rachel Leingang",
+      "section": "US politics",
+      "published": "2026-12-14T13:46:24.000Z",
+      "firstSeen": "2026-12-14T14:01:24.327Z",
+      "url": "https://www.theguardian.com/us-news/live/2026/dec/14/house-farm-bill-vote-nvidia-g20-politics-blog-latest-updates",
+      "image": {
+        "src": "https://i.guim.co.uk/img/media/e25d1e6090106a071107cbd4170e380e97c599c8/456_0_4560_3648/master/4560.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=765af7e02bb6298be971cc370bb836e1",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "<p>Republican House speaker set to hold votes on Monday or Tuesday on provision to bar Chinese entities from buying US farmland</p><p>Hello and welcome to the US politics liveblog.</p><p>The House and Senate both plan to adjourn for the session on Thursday but before that Republican House speaker Mike Johnson plans to hold votes on legislation to “fix problems” in the farm bill recently passed by the chamber.</p><p>The G20 summit has <a href=\"https://www.theguardian.com/world/live/2026/dec/14/g20-donald-trump-putin-zelenskyy-ukraine-burnham-economy-ai-latest-news-updates\">begun in Miami, Florida</a>, with Vladimir Putin expected to address world leaders via video link</p> <a href=\"https://www.theguardian.com/us-news/live/2026/dec/14/house-farm-bill-vote-nvidia-g20-politics-blog-latest-updates\">Continue reading...</a>"
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "direct circuit open after repeated HTTP 403"
+    },
+    {
+      "id": "grd-qysbv7",
+      "source": "grd",
+      "title": "Japan sentences remote ringleader of tokuryū crime gang to death",
+      "summary": "<p>Yuki Watanabe hired ‘pawns’ on social media to carry out a series of violent robberies in which one person was killed</p><p>A Japanese court has sentenced the ringleader of a criminal gang to…",
+      "byline": "Guaridan staff and agencies in Tokyo",
+      "section": "Japan",
+      "published": "2026-12-14T13:45:09.000Z",
+      "firstSeen": "2026-12-14T14:01:11.809Z",
+      "url": "https://www.theguardian.com/world/2026/dec/14/japan-ringleader-of-tokuryu-gang-yuki-watanabe-sentenced-to-death",
+      "image": {
+        "src": "https://i.guim.co.uk/img/media/1a3c5daeaa87426876fc09ba3b00c93c72de2176/15_115_636_509/master/636.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=7f9feaaec1b7d7820893b04607245665",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "<p>Yuki Watanabe hired ‘pawns’ on social media to carry out a series of violent robberies in which one person was killed</p><p>A Japanese court has sentenced the ringleader of a criminal gang to death for remotely orchestrating a series of violent robberies in which one person was killed, calling his crimes “extremely despicable”.</p><p>The public broadcaster NHK said it was the first time the death sentence had been imposed for robberies resulting in one rather than a number of deaths.</p> <a href=\"https://www.theguardian.com/world/2026/dec/14/japan-ringleader-of-tokuryu-gang-yuki-watanabe-sentenced-to-death\">Continue reading...</a>"
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "direct circuit open after repeated HTTP 403"
+    },
+    {
+      "id": "grd-1gwf5cj",
+      "source": "grd",
+      "title": "The rise of the far right in Germany – Kate Connolly and Philip Oltermann answer your questions",
+      "summary": "<p>Can the AfD’s victory in Saxony-Anhalt be contained? Put your questions to our Berlin correspondent and European culture editor.</p><p><strong>Ask a question: log in or sign up </strong><a…",
+      "byline": "Guardian Staff",
+      "section": "Germany",
+      "published": "2026-12-14T13:44:43.000Z",
+      "firstSeen": "2026-12-14T13:31:04.988Z",
+      "url": "https://www.theguardian.com/community/live/2026/dec/14/the-rise-of-the-far-right-in-germany-kate-connolly-and-philip-oltermann-answer-your-questions",
+      "image": {
+        "src": "https://i.guim.co.uk/img/media/8b6c3daf16f4212c7c35a14bf5d0c4317c3bd010/0_0_2000_1600/master/2000.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=6f7768172408bab1567dc49ee9e5d755",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "<p>Can the AfD’s victory in Saxony-Anhalt be contained? Put your questions to our Berlin correspondent and European culture editor.</p><p><strong>Ask a question: log in or sign up </strong><a href=\"https://profile.theguardian.com/signin\"><strong>here</strong></a></p><p>Since the end of the second world war Germany has sought to maintain a firewall against the return of the far right.</p><p>In what Chancellor Friedrich Merz called a “profound turning point” the AfD’s Ulrich Siegmund was <a href=\"https://www.theguardian.com/world/2026/dec/08/far-right-afd-ulrich-siegmund-elected-germany-saxony-anhalt\">elected leader of the state of Saxony-Anhalt</a> last week.</p> <a href=\"https://www.theguardian.com/community/live/2026/dec/14/the-rise-of-the-far-right-in-germany-kate-connolly-and-philip-oltermann-answer-your-questions\">Continue reading...</a>"
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "direct circuit open after repeated HTTP 403"
+    },
+    {
+      "id": "abs-1o9zvs3",
+      "source": "abs",
+      "title": "PBA: Reyes, Alapag brace for tough battle in Governors' Cup Finals",
+      "summary": "TNT head coach Chot Reyes and NLEX coach Jimmy Alapag expect nothing less than a tough challenge when their squads clash in the 2026 PBA Governors' Cup Finals.",
+      "byline": "",
+      "section": "",
+      "published": "2026-12-14T13:44:39.000Z",
+      "firstSeen": "2026-12-14T14:01:24.352Z",
+      "url": "https://www.abs-cbn.com/sports/basketball/2026/12/14/pba-reyes-alapag-brace-for-tough-battle-in-governors-cup-finals-2144",
+      "image": null,
+      "blocks": [
+        {
+          "type": "p",
+          "text": "TNT head coach Chot Reyes and NLEX coach Jimmy Alapag expect nothing less than a tough challenge when their squads clash in the 2026 PBA Governors' Cup Finals."
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "headline only by design — this outlet blocks article pages"
+    },
+    {
+      "id": "inq-1f1y7os",
+      "source": "inq",
+      "title": "Cebu Provincial Board trims spending requests in ₱14.6B 2027 budget",
+      "summary": "CEBU CITY, Philippines — The Cebu Provincial Board approved on second reading the province’s proposed ₱14.6-billion budget for 2027, following revisions that reduced some office spending requests and…",
+      "byline": "iamante",
+      "section": "",
+      "published": "2026-12-14T13:41:13.000Z",
+      "firstSeen": "2026-12-14T14:01:11.816Z",
+      "url": "https://cebudailynews.inquirer.net/794177/cebu-pb-trims-spending-requests-in-%e2%82%b114-6b-2027-budget",
+      "image": {
+        "src": "https://cebudailynews.inquirer.net/files/2026/12/1000029441-620x465.jpg",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "CEBU CITY, Philippines — The Cebu Provincial Board approved on second reading the province’s proposed ₱14.6-billion budget for 2027, following revisions that reduced some office spending requests and redirected savings to priority services and infrastructure projects."
+        },
+        {
+          "type": "p",
+          "text": "The revised budget prioritizes healthcare, infrastructure, education, agriculture and basic services, while reducing allocations for equipment purchases, computerization programs, and seminar-related activities."
+        },
+        {
+          "type": "p",
+          "text": "The approval came during the board’s regular session on Monday, Dec. 14, 2026, with the appropriation ordinance still requiring third and final reading before it can be enacted."
+        },
+        {
+          "type": "p",
+          "text": "Cebu Capitol trains hospital doctors, nurses amid shortage of trauma surgeons"
+        },
+        {
+          "type": "h",
+          "text": "Spending requests reviewed"
+        },
+        {
+          "type": "p",
+          "text": "Provincial Board Member Celestino “Tining” Martinez III, chairperson of the Committee on Budget and Appropriations, said that the committee examined offices’ actual expenditures and use of funds in 2026 before adjusting their proposed allocations for next year."
+        },
+        {
+          "type": "p",
+          "text": "Some offices had sought additional funding for 2027 despite not fully using their appropriations for 2026. That prompted the committee to review their requests and adjust certain allocations."
+        },
+        {
+          "type": "p",
+          "text": "VP impeachment won’t solve people’s problems: Cebu PB’s Red Duterte"
+        },
+        {
+          "type": "p",
+          "text": "The reductions covered equipment purchases, computerization programs, and seminar-related activities that the committee considered excessive or unnecessary."
+        },
+        {
+          "type": "h",
+          "text": "Cebu PB’s choices"
+        },
+        {
+          "type": "p",
+          "text": "Martinez said that the savings were redirected to programs and services the PB considered more urgent."
+        },
+        {
+          "type": "p",
+          "text": "“We moved it to those priorities like waste disposal, repair of roads and bridges, school buildings, [and] basic services such as water,” Martinez told reporters."
+        },
+        {
+          "type": "p",
+          "text": "Some disaster risk reduction and management funds could not be transferred to other programs. These had to remain under the provincial disaster management office."
+        },
+        {
+          "type": "p",
+          "text": "Performance-based bonus for 2024: 16 Cebu towns, cities qualify"
+        },
+        {
+          "type": "p",
+          "text": "However, Martinez said these allocations could also support agriculture and livelihood initiatives. The province is preparing for the effects of the very strong El Niño phenomenon expected to persist until March."
+        },
+        {
+          "type": "h",
+          "text": "Confidential fund cut by ₱61 million"
+        },
+        {
+          "type": "p",
+          "text": "The committee also reduced the proposed confidential funds under the peace and order program from ₱157 million to ₱96 million, a decrease of ₱61 million or about 39 percent."
+        },
+        {
+          "type": "p",
+          "text": "During the Nov. 3 budget deliberations, Martinez questioned the proposed amount, which was equivalent to 30 percent of the Province’s overall peace and order program budget, on top of its regular allocation."
+        },
+        {
+          "type": "p",
+          "text": "The reduced funding would cover activities involving the police, courts, anti-drug efforts and school safety."
+        },
+        {
+          "type": "h",
+          "text": "Budgeting for school safety"
+        },
+        {
+          "type": "p",
+          "text": "Martinez said the committee retained allocations for school safety amid concerns involving violence, bladed weapons, and drug-related incidents in schools."
+        },
+        {
+          "type": "p",
+          "text": "However, it removed proposed funding for anti-insurgency activities, noting that authorities had not identified insurgency as a problem in Cebu Province."
+        },
+        {
+          "type": "p",
+          "text": "He said the use of confidential funds remained subject to Gov. Pamela Baricuatro’s discretion, liquidation requirements, and Commission on Audit (COA) regulations."
+        },
+        {
+          "type": "h",
+          "text": "Health remains largest allocation"
+        },
+        {
+          "type": "p",
+          "text": "During the session, Martinez cited about ₱5.1 billion for healthcare, the largest among the province’s major spending priorities."
+        },
+        {
+          "type": "p",
+          "text": "About ₱2.1 billion was allotted primarily for road and bridge repairs, basic services, school buildings, and financial assistance to local government units."
+        },
+        {
+          "type": "p",
+          "text": "Education was allocated ₱169 million, while agriculture was allocated nearly ₱170 million to strengthen the sector and help farming communities prepare for El Niño."
+        },
+        {
+          "type": "p",
+          "text": "The budget also provides for medical waste management and disposal, peace and order initiatives, and feasibility studies for future infrastructure and development projects."
+        },
+        {
+          "type": "h",
+          "text": "Still there: Need for more doctors, specialists"
+        },
+        {
+          "type": "p",
+          "text": "Martinez acknowledged the difficulty of balancing the governor’s priorities with funding requests from board members representing different legislative districts."
+        },
+        {
+          "type": "p",
+          "text": "He said the committee had to work within the province’s limited resources despite continuing demands for additional doctors, medical practitioners and specialists."
+        },
+        {
+          "type": "p",
+          "text": "The original ₱14.6-billion proposal was 22.7 percent higher than the province’s ₱11.9-billion budget for 2026."
+        },
+        {
+          "type": "p",
+          "text": "However, officials had yet to release the revised office-by-office budget breakdown to journalists as of Monday, December 14."
+        },
+        {
+          "type": "h",
+          "text": "Board: Monitor implementation"
+        },
+        {
+          "type": "p",
+          "text": "The budget discussion also covered recent COA findings involving provincial spending, personnel and infrastructure projects."
+        },
+        {
+          "type": "p",
+          "text": "Provincial officials will need to provide further explanations and supporting documents on several audit observations raised during the session."
+        },
+        {
+          "type": "p",
+          "text": "Vice Governor Glenn Soco stressed that approving funds represents one part of the process, and that the board must also monitor how projects and programs get carried out."
+        },
+        {
+          "type": "p",
+          "text": "“A budget is measured not by how well it is approved, but how well it is carried out, and by whether the people of Cebu feel its effects in their daily lives,” Soco said."
+        },
+        {
+          "type": "h",
+          "text": "Third and final reading ahead"
+        },
+        {
+          "type": "p",
+          "text": "Soco also raised concerns over delayed bridge and road rehabilitation projects in northern Cebu, including works affected by pending clearances."
+        },
+        {
+          "type": "p",
+          "text": "The proposed 2027 budget covers the provincial government’s general fund operations, provincial hospitals, Cebu North and South Bus Terminals, and the Provincial Inter-LGU Waterworks System Office."
+        },
+        {
+          "type": "p",
+          "text": "Officials have yet to reveal the date of the ordinance’s third and final reading."
+        }
+      ],
+      "truncated": false,
+      "fx": 6,
+      "source_of_text": "page"
+    },
+    {
+      "id": "cbc-1kmoh2t",
+      "source": "cbc",
+      "title": "Gas prices see biggest monthly drop since 2020 as inflation cools to 2.4%: StatsCan",
+      "summary": "The national inflation rate increased 2.4 per cent year-over-year in November, according to data released by Statistics Canada on Monday.",
+      "byline": "Jeff Lagerquist",
+      "section": "News/Business",
+      "published": "2026-12-14T13:36:22.000Z",
+      "firstSeen": "2026-12-14T14:01:11.809Z",
+      "url": "https://www.cbc.ca/news/business/cpi-inflation-november-9.7460429?cmp=rss",
+      "image": {
+        "src": "https://i.cbc.ca/ais/733e61bd-da6f-4fd6-9e5a-7d6d01ef145b,1784333033131/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1180%2C663%29%3BResize%3D620",
+        "caption": "(CBC)"
+      },
+      "blocks": [
+        {
+          "type": "h",
+          "text": "A poll of 13 economists predicted a 2.59% gain year-over-year for November"
+        },
+        {
+          "type": "p",
+          "text": "The national inflation rate increased 2.4 per cent year-over-year in November, according to data released by Statistics Canada on Monday."
+        },
+        {
+          "type": "p",
+          "text": "The consumer price index (CPI) measures changes in the prices of goods and services typically purchased by Canadian households."
+        },
+        {
+          "type": "p",
+          "text": "The pace of price increases at the gas pumps decelerated sharply in November to 11.1 per cent, following a 30.9 per cent gain in October. Statistics Canada says higher output at North American refineries caused prices to fall 13.6 per cent last month."
+        },
+        {
+          "type": "p",
+          "text": "\"This was the largest monthly decline since April 2020, when oil prices fell sharply at the onset of the COVID-19 pandemic,\" the federal data agency stated on Monday."
+        },
+        {
+          "type": "p",
+          "text": "Grocery prices also rose at a slower pace in November at 1.5 per cent, versus two per cent in October. Despite the deceleration last month, prices for groceries have increased 33 per cent since November 2020, StatsCan said."
+        },
+        {
+          "type": "p",
+          "text": "A Bloomberg poll of 13 economists had predicted that November's CPI reading would rise by an average of 2.59 per cent on a year-over-year basis."
+        },
+        {
+          "type": "h",
+          "text": "ABOUT THE AUTHOR"
+        },
+        {
+          "type": "p",
+          "text": "Jeff Lagerquist is a senior writer with CBC News based in Toronto. Originally from Erin, Ont., he studied journalism at Toronto Metropolitan University. Jeff previously worked as a senior reporter for Yahoo Finance Canada. He was also a reporter and digital producer for CTV National News, BNN Bloomberg and The Financial Post. In 2025, he was a Columbia University energy journalism fellow."
+        }
+      ],
+      "truncated": false,
+      "fx": 6,
+      "source_of_text": "page"
+    },
+    {
+      "id": "mb-wj7acy",
+      "source": "mb",
+      "title": "Mel Tiangco announces retirement after 30 years with GMA",
+      "summary": "After decades of delivering the news to Filipino households, veteran broadcast journalist Mel Tiangco is preparing to step away from the newsroom, marking the end of a remarkable 30-year journey with…",
+      "byline": "",
+      "section": "",
+      "published": "2026-12-14T13:36:00.000Z",
+      "firstSeen": "2026-12-14T14:01:11.761Z",
+      "url": "https://mb.com.ph/article/10948568/entertainment/movies-and-tv/spanmel-tiangco-announces-retirement-after-30-years-with-gma-span",
+      "image": {
+        "src": "https://mb.com.ph/manilabulletin/uploads/images/2026/12/14/153839.webp",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "After decades of delivering the news to Filipino households, veteran broadcast journalist Mel Tiangco is preparing to step away from the newsroom, marking the end of a remarkable 30-year journey with GMA Network. The award-winning “24 Oras” anchor announced her retirement Monday, revealing that December 31 will be her final day with the Kapuso network. Her departure closes a career spanning four decades in broadcast journalism, during which she became one of the country's most recognizable and trusted news personalities. In announcing the decision on “24 Oras,” Tiangco admitted that leaving the newsroom was bittersweet, especially after spending much of her professional life connecting with viewers through the news. “Bidding farewell is bittersweet. I spent a number of years of my life with you, sa paghahatid ng Serbisyong Totoo,” she said. However, the veteran journalist is also looking forward to a different kind of fulfillment outside the demands of television. “I am excited to spend more time with my family – my children, and my grandchildren,” she added. Tiangco joined GMA Network in 1996 and eventually became a central figure in its news division. Her presence on “24 Oras” helped establish her as a familiar face in Philippine television journalism, but her contributions extended well beyond the flagship newscast. In 1999, she made history as the first Filipina to serve as a solo news anchor through “Frontpage: Ulat ni Mel Tiangco.” She also became part of other prominent news programs, including “Saksi,” and the public affairs show “Powerhouse.” For many viewers, however, Tiangco was not only associated with hard-hitting news. Through “Magpakailanman,” the award-winning drama anthology she hosted, she helped bring real-life stories of struggle, courage, and resilience to television audiences. Her work outside the newsroom was equally significant. As a prominent figure in the GMA Kapuso Foundation, she helped advance humanitarian initiatives and bring assistance to Filipinos facing difficult circumstances. These contributions earned her numerous distinctions throughout her career, including the Rotary Peace Award in 2019, Hall of Fame recognition from Anak TV and EdukCircle, the Gawad Bagani sa Larangan ng Telebisyon in 2023, and the Reader's Digest Trusted Brand Award in 2025. GMA Network executives also paid tribute to Tiangco, recognizing her influence on the network's journalism and public service initiatives. GMA Network Chairman Felipe L. Gozon described her as both a pillar of the news organization and an icon of public service, highlighting her work on “Frontpage,” “Saksi,” “24 Oras,” and “Magpakailanman,” as well as her involvement with the Kapuso Foundation. President and CEO Gilberto R. Duavit Jr. likewise praised Tiangco's professionalism and compassion, saying her influence reached beyond television and touched countless lives. Meanwhile, Executive Committee Chairman Joel G. Jimenez credited her with helping strengthen the credibility and reputation of GMA News through her years as one of the faces of “24 Oras.” Executive Vice President and Chief Financial Officer Felipe S. Yalong also recalled working alongside Tiangco, describing her as a credible and trustworthy journalist whose concern for others extended beyond her professional responsibilities."
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "direct circuit open after repeated HTTP 403"
+    },
+    {
+      "id": "abs-15qet4n",
+      "source": "abs",
+      "title": "V-League: Tamaraws keep rolling, sweep Bulldogs",
+      "summary": "Far Eastern University maintained its momentum on Monday, sweeping National University 25-20, 25-13, 25-19 for an impressive start in the men's division of the 2026 V-League National Finals at the…",
+      "byline": "",
+      "section": "",
+      "published": "2026-12-14T13:34:02.000Z",
+      "firstSeen": "2026-12-14T14:01:24.355Z",
+      "url": "https://www.abs-cbn.com/sports/volleyball/2026/12/14/v-league-tamaraws-keep-rolling-sweep-bulldogs-2134",
+      "image": null,
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Far Eastern University maintained its momentum on Monday, sweeping National University 25-20, 25-13, 25-19 for an impressive start in the men's division of the 2026 V-League National Finals at the Philsports Arena."
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "headline only by design — this outlet blocks article pages"
+    },
+    {
+      "id": "abs-10p2dwd",
+      "source": "abs",
+      "title": "TV PATROL: Magkapatid patay, tiyahin at 2 pa sugatan sa pamamaril sa QC",
+      "summary": "Nauwi sa trahedya ang masayang Christmas party atapos silang pagbabarilin ng kabarangay sa Bagong Silangan, Quezon City, Linggo ng gabi.",
+      "byline": "",
+      "section": "",
+      "published": "2026-12-14T13:31:35.000Z",
+      "firstSeen": "2026-12-14T14:01:24.359Z",
+      "url": "https://www.abs-cbn.com/news/nation/2026/12/14/tv-patrol-magkapatid-patay-tiyahin-at-2-pa-sugatan-sa-pamamaril-sa-qc-2131",
+      "image": null,
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Nauwi sa trahedya ang masayang Christmas party atapos silang pagbabarilin ng kabarangay sa Bagong Silangan, Quezon City, Linggo ng gabi."
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "headline only by design — this outlet blocks article pages"
+    },
+    {
+      "id": "abs-15go765",
+      "source": "abs",
+      "title": "TV PATROL: Higit P7-B halaga ng shabu na itinago sa solar panels, nasabat",
+      "summary": "Higit isang toneladang shabu na nakatago sa loob ng solar panel na sinasabing galing sa Mexico ang nasabat ng mga awtoridad sa Manila International Container Port.",
+      "byline": "",
+      "section": "",
+      "published": "2026-12-14T13:31:01.000Z",
+      "firstSeen": "2026-12-14T14:01:24.365Z",
+      "url": "https://www.abs-cbn.com/news/nation/2026/12/14/tv-patrol-higit-p7-b-halaga-ng-shabu-na-itinago-sa-solar-panels-nasabat-2131",
+      "image": null,
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Higit isang toneladang shabu na nakatago sa loob ng solar panel na sinasabing galing sa Mexico ang nasabat ng mga awtoridad sa Manila International Container Port."
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "headline only by design — this outlet blocks article pages"
+    },
+    {
+      "id": "grd-15x577x",
+      "source": "grd",
+      "title": "Half of UK’s restaurants and pubs cut or freeze Christmas menu prices to tempt customers",
+      "summary": "<p>Study shows under-pressure chains reducing prices and turning to novel offers such as ‘Breakfast with Santa’</p><p>Almost half of the UK’s biggest restaurants and pub businesses have slashed or…",
+      "byline": "Miatta Mbriwa",
+      "section": "Food & drink industry",
+      "published": "2026-12-14T13:31:00.000Z",
+      "firstSeen": "2026-12-14T14:01:15.579Z",
+      "url": "https://www.theguardian.com/business/2026/dec/14/half-of-uk-restaurants-and-pubs-cut-or-freeze-christmas-menu-prices-to-tempt-customers",
+      "image": {
+        "src": "https://i.guim.co.uk/img/media/e5b61867fc46ee39973ea6b48428003292918271/862_44_4171_3339/master/4171.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=d61b80d665b368ef75daa71e2fd6b48b",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "<p>Study shows under-pressure chains reducing prices and turning to novel offers such as ‘Breakfast with Santa’</p><p>Almost half of the UK’s biggest restaurants and pub businesses have slashed or frozen Christmas menu prices in an effort to win back customers after festive footfall is forecast to drop to its lowest level since 2023, industry research shows.</p><p>The study showed 49% of the top 100 restaurant chains and pub groups have either cut (27%) or frozen (22%) the cost of three-course meals in the run-up to Christmas, according to research by the food service industry analysts Meaningful Vision.</p> <a href=\"https://www.theguardian.com/business/2026/dec/14/half-of-uk-restaurants-and-pubs-cut-or-freeze-christmas-menu-prices-to-tempt-customers\">Continue reading...</a>"
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "direct circuit open after repeated HTTP 403"
+    },
     {
       "id": "rap-1gwpjw0",
       "source": "rap",
@@ -252,15 +1271,15 @@
       "why": "headline only by design — this outlet blocks article pages"
     },
     {
-      "id": "inq-16k8kif",
+      "id": "inq-1by9g6b",
       "source": "inq",
       "title": "PH Coast Guard top target of China-linked cyberespionage – report",
       "summary": "MANILA, Philippines — A China-linked cyberespionage operation targeting organizations in at least 23 countries directed more hacking commands at the Philippine Coast Guard than at any other…",
       "byline": "",
       "section": "",
       "published": "2026-12-14T13:20:16.000Z",
-      "firstSeen": "2026-12-14T13:31:04.994Z",
-      "url": "https://newsinfo.inquirer.net/2357543/ph-coast-guard-top-target-of-china-linked-cyberespionage-report",
+      "firstSeen": "2026-12-14T14:01:13.656Z",
+      "url": "https://newsinfo.inquirer.net/?p=2357543",
       "image": {
         "src": "https://newsinfo.inquirer.net/files/2026/12/pcg-vessel-2dec2026-620x391.jpg",
         "caption": ""
@@ -352,31 +1371,6 @@
       "truncated": false,
       "fx": 6,
       "source_of_text": "page"
-    },
-    {
-      "id": "grd-1gwf5cj",
-      "source": "grd",
-      "title": "The rise of the far right in Germany – Kate Connolly and Philip Oltermann answer your questions",
-      "summary": "<p>Kate Connolly and Philip Oltermann will be answering your questions on the recent AFD win and the rise of the far-right in Germany at 2pm GMT</p><p><strong>Ask a question: log in or sign up…",
-      "byline": "Guardian Staff",
-      "section": "Germany",
-      "published": "2026-12-14T13:18:00.000Z",
-      "firstSeen": "2026-12-14T13:31:04.988Z",
-      "url": "https://www.theguardian.com/community/live/2026/dec/14/the-rise-of-the-far-right-in-germany-kate-connolly-and-philip-oltermann-answer-your-questions",
-      "image": {
-        "src": "https://i.guim.co.uk/img/media/8b6c3daf16f4212c7c35a14bf5d0c4317c3bd010/0_0_2000_1600/master/2000.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=6f7768172408bab1567dc49ee9e5d755",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "<p>Kate Connolly and Philip Oltermann will be answering your questions on the recent AFD win and the rise of the far-right in Germany at 2pm GMT</p><p><strong>Ask a question: log in or sign up </strong><a href=\"https://profile.theguardian.com/signin\"><strong>here</strong></a></p><p>Since the end of the second world war Germany has sought to maintain a firewall against the return of the far right.</p><p>In what Chancellor Friedrich Merz called a “profound turning point” the AfD’s Ulrich Siegmund was <a href=\"https://www.theguardian.com/world/2026/dec/08/far-right-afd-ulrich-siegmund-elected-germany-saxony-anhalt\">elected leader of the state of Saxony-Anhalt</a>.</p> <a href=\"https://www.theguardian.com/community/live/2026/dec/14/the-rise-of-the-far-right-in-germany-kate-connolly-and-philip-oltermann-answer-your-questions\">Continue reading...</a>"
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "direct circuit open after repeated HTTP 403"
     },
     {
       "id": "abs-pfyd22",
@@ -2100,31 +3094,6 @@
       "why": "headline only by design — this outlet blocks article pages"
     },
     {
-      "id": "grd-okizf",
-      "source": "grd",
-      "title": "‘It was abuse’: Paris Hilton leads charge against pornographic deepfakes",
-      "summary": "<p>The 45-year-old has recently joined lawmakers on Capitol Hill to urge Congress to pass bipartisan Defiance Act</p><p>More than two decades after a former boyfriend leaked an intimate video of her…",
-      "byline": "Maya Yang",
-      "section": "Paris Hilton",
-      "published": "2026-12-14T12:00:52.000Z",
-      "firstSeen": "2026-12-14T12:31:15.424Z",
-      "url": "https://www.theguardian.com/lifeandstyle/2026/dec/14/paris-hilton-sexually-explicit-deepfakes",
-      "image": {
-        "src": "https://i.guim.co.uk/img/media/738dd16c9266bb194bf1e8b35aea5a7739cfd36c/228_0_5908_4727/master/5908.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=04d6be922a07c3fe6403b0734451f28d",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "<p>The 45-year-old has recently joined lawmakers on Capitol Hill to urge Congress to pass bipartisan Defiance Act</p><p>More than two decades after a former boyfriend leaked an intimate video of her online without her consent, Paris Hilton is now at the forefront of the fight against deepfake pornography.</p><p>In recent months, the 45-year-old has repeatedly <a href=\"https://problemsolverscaucus.house.gov/news/documentsingle.aspx?DocumentID=930\">joined lawmakers</a> on Capitol Hill to urge Congress to pass the bipartisan Defiance Act, which <a href=\"https://www.theguardian.com/technology/2024/jan/30/taylor-swift-ai-deepfake-nonconsensual-sexual-images-bill\">originated in response</a> to explicit deepfake images of Taylor Swift that went viral in 2024. The proposed legislation, which has passed the Senate, would allow victims of sexually explicit deepfakes to seek civil damages from the people who created or distributed the AI-generated images.</p> <a href=\"https://www.theguardian.com/lifeandstyle/2026/dec/14/paris-hilton-sexually-explicit-deepfakes\">Continue reading...</a>"
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "direct circuit open after repeated HTTP 403"
-    },
-    {
       "id": "abs-6ax3rm",
       "source": "abs",
       "title": "TV PATROL: Senate Finance Comm. Chair Ejercito pinuna ang takbo ng Bicam meeting sa 2027 Budget",
@@ -2982,98 +3951,6 @@
       "fx": 6,
       "source_of_text": "summary",
       "why": "direct circuit open after repeated HTTP 403"
-    },
-    {
-      "id": "inq-1aho9n6",
-      "source": "inq",
-      "title": "Garin: 4 giant screens to let public view budget bicam in real time",
-      "summary": "MANILA, Philippines — Proposed budget adjustments are being displayed on four large screens and recorded in real time during the bicameral conference committee deliberations, allowing the public to…",
-      "byline": "",
-      "section": "",
-      "published": "2026-12-14T11:40:19.000Z",
-      "firstSeen": "2026-12-14T12:01:11.482Z",
-      "url": "https://newsinfo.inquirer.net/2357514/garin-4-giant-screens-to-let-public-view-budget-bicam-in-real-time",
-      "image": {
-        "src": "https://newsinfo.inquirer.net/files/2026/12/Bicam-14december2026-620x399.jpg",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "MANILA, Philippines — Proposed budget adjustments are being displayed on four large screens and recorded in real time during the bicameral conference committee deliberations, allowing the public to follow changes being discussed by the House and Senate contingents. Deputy Speaker Janette Garin described the set-up on Sunday in an interview with Nimfa Ravelo and Isa Avendaño Umali on their program “Bantay Balita sa Kongreso” over Super Radyo DZBB. The transparency measures will be implemented during negotiations on the proposed P7.2 trillion national budget for 2027 at the Philippine International Convention Center (PICC) in Pasay City. READ: P7.2T budget bicam talks enter third [&hellip;]... Keep on reading: Garin: 4 giant screens to let public view budget bicam in real time"
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
-    },
-    {
-      "id": "inq-1h66eu3",
-      "source": "inq",
-      "title": "Grab and Jollibee welcome homebound Filipinos with joy this holiday season",
-      "summary": "Filipinos flying home for the holidays are getting a sweeter welcome the moment they land. Grab and Jollibee have teamed up to greet arriving passengers at NAIA Terminal 3 with complimentary…",
-      "byline": "mdomingo",
-      "section": "",
-      "published": "2026-12-14T11:38:00.000Z",
-      "firstSeen": "2026-12-14T12:01:13.123Z",
-      "url": "https://pop.inquirer.net/385938/grab-and-jollibee-welcome-homebound-filipinos-with-joy-this-holiday-season",
-      "image": {
-        "src": "https://pop.inquirer.net/files/2026/12/Jollibee-1-620x338.png",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "Filipinos flying home for the holidays are getting a sweeter welcome the moment they land. Grab and Jollibee have teamed up to greet arriving passengers at NAIA Terminal 3 with complimentary Yumburgers and a free ride on the Grab Holiday Shuttle."
-        },
-        {
-          "type": "image",
-          "src": "https://pop.inquirer.net/files/2026/12/PHOTO-RELEASE-1-Grab-and-Jollibee-Welcome-Homebound-Filipinos-With-Joy-This-Holiday-Season.jpg",
-          "caption": "Jollibee welcomes homebound travelers to the Grab Holiday Airport Shuttle at NAIA Terminal 3. The free shuttle takes arriving passengers to One Ayala in Makati and PITX in Parañaque during the busiest weekends of the holiday season."
-        },
-        {
-          "type": "p",
-          "text": "The partnership of the two brands kicked off on December 5 at the Terminal 3 shuttle pickup bay, where Jollibee greeted arriving passengers, handed out Yumburgers and refreshments straight from Grab delivery bags, and walked them to their shuttle. That weekend, some travelers waiting for rides around the terminal also got a surprise visit from the beloved bee, who made the rounds with Chickenjoy buckets, burgers and other holiday treats."
-        },
-        {
-          "type": "image",
-          "src": "https://pop.inquirer.net/files/2026/12/PHOTO-RELEASE-2-Grab-and-Jollibee-Welcome-Homebound-Filipinos-With-Joy-This-Holiday-Season.jpg",
-          "caption": "Two young travelers get a warm hug from Jollibee at NAIA Terminal 3, as the Grab team welcomes homecoming families with Jollibee treats served straight from Grab delivery bags."
-        },
-        {
-          "type": "p",
-          "text": "The snack giveaway for Grab Holiday Shuttle passengers continued through December 12 and 13, which are among the busiest stretches at the airport. The shuttle is part of Grab’s long-standing partnership with New NAIA Infra Corp. (NNIC) to improve the arrival experience at NAIA Terminal 3 every holiday season."
-        },
-        {
-          "type": "p",
-          "text": "Now in its third year, the free shuttle service takes passengers from NAIA Terminal 3 to One Ayala in Makati and – for the first time – to the Parañaque Integrated Terminal Exchange (PITX), giving travelers bound for southern Luzon more options. From these hubs, passengers can continue home by bus, train or another ride. Moving more passengers to these hubs also helps ease crowding at the airport during peak arrivals."
-        },
-        {
-          "type": "image",
-          "src": "https://pop.inquirer.net/files/2026/12/PHOTO-RELEASE-3-Grab-and-Jollibee-Welcome-Homebound-Filipinos-With-Joy-This-Holiday-Season.jpg",
-          "caption": "Jollibee and the Grab team welcome a homecoming family outside the Grab Airport Lounge at NAIA Terminal 3. Arriving passengers got complimentary Yumburgers served from Grab delivery bags before heading to the free Grab Holiday Shuttle."
-        },
-        {
-          "type": "p",
-          "text": "Passengers who would rather book a ride can wait at the Grab Airport Lounge, an air-conditioned space with free WiFi, comfortable seating, bottled water and charging stations."
-        },
-        {
-          "type": "p",
-          "text": "The Grab Holiday Shuttle runs from 4 p.m. to 1 a.m., from November 20 to December 21, with pickup at the shuttle bay in front of the NAIA Terminal 3 arrivals gate, near the Grab Airport Lounge and Holiday Shuttle booth. Passengers simply head to the shuttle point and hop on, with no booking or payment needed."
-        },
-        {
-          "type": "p",
-          "text": "ADVT."
-        },
-        {
-          "type": "p",
-          "text": "This article is brought to you by Jollibee."
-        }
-      ],
-      "truncated": false,
-      "fx": 6,
-      "source_of_text": "page"
     },
     {
       "id": "mb-6vqaey",
@@ -6516,103 +7393,6 @@
       "why": "headline only by design — this outlet blocks article pages"
     },
     {
-      "id": "grd-b4j5q4",
-      "source": "grd",
-      "title": "BP announces $3.6bn deal to exit North Sea after more than 60 years",
-      "summary": "<p>Oil company says it expects to close transaction with UK-based Serica Energy by end of next year</p><ul><li><p><a href=\"https://www.theguardian.com/business/live/2026/dec/14/bp-exits-north-sea-deal…",
-      "byline": "Mark Sweney and agencies",
-      "section": "BP",
-      "published": "2026-12-14T09:03:06.000Z",
-      "firstSeen": "2026-12-14T10:01:10.327Z",
-      "url": "https://www.theguardian.com/business/2026/dec/14/bp-deal--exit-north-sea-oil-serica-energy",
-      "image": {
-        "src": "https://i.guim.co.uk/img/media/a71aa36c30d94490e92d461073ff8a81441d21b6/349_0_2913_2329/master/2913.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=dfdd8b98729848ef130b265fb8b37923",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "The oil group BP has announced the sale of its remaining North Sea business to the British company Serica Energy in a deal valued at up to $3.6bn (£2.7bn), ending six decades of work in UK waters."
-        },
-        {
-          "type": "p",
-          "text": "It said the deal was initially worth $2.45bn, along with up to $1.15bn in further payments based on future production and project milestones."
-        },
-        {
-          "type": "p",
-          "text": "The sale involves four producing assets in the North Sea, including the Eastern Trough Area Project in the central North Sea and Glen Lyon, as well as Clair and Clair Ridge located west of Shetland."
-        },
-        {
-          "type": "p",
-          "text": "The business, which employs 1,100 people, has been up for sale since July. The deal ends a chapter in BP’s history that began with oil development in the North Sea in the 1960s."
-        },
-        {
-          "type": "p",
-          "text": "Announcing the sale, the BP chief executive, Meg O’Neill – who is preparing to give a strategy update to investors on Tuesday – said: “The North Sea is a great basin, with high-quality oil and gas resources, highly experienced people and plays an important role in the UK’s energy system."
-        },
-        {
-          "type": "p",
-          "text": "“But when we look at this business within BP’s global portfolio today, it doesn’t compete for capital. This sale is an important step in delivering on our priorities. We’re simplifying BP, making disciplined choices about where we invest and focusing our capital on the opportunities with the strongest potential to create value."
-        },
-        {
-          "type": "p",
-          "text": "“Serica Energy is an established North Sea operator. They have a proven track record of investing in assets to extend their productive lives. We’re confident they can bring that same approach to our North Sea business and we will work closely with them to ensure a safe and orderly transition.”"
-        },
-        {
-          "type": "p",
-          "text": "O’Neill has been pushing the slim down the business and pay down debt. BP said the deal is expected to close by the end of 2027."
-        },
-        {
-          "type": "image",
-          "src": "https://i.guim.co.uk/img/media/6ad930f6fce6874a144b7827c3b1e95c9a878fc5/296_0_3293_2635/master/3293.jpg?width=445&dpr=1&s=none&crop=none",
-          "caption": "A BP worker on the Sea Quest oil platform in 1973. Photograph: Hulton Deutsch/Corbis/Getty Images"
-        },
-        {
-          "type": "p",
-          "text": "Nick Butler, a former group vice-president of strategy and policy development at BP, said the sale was likely to lead to job cuts."
-        },
-        {
-          "type": "p",
-          "text": "“I think the company taking it over will cut costs and manage it in a different way,” he said, speaking on BBC Radio 4’s Today programme. “[Serica] is a very small business compared to BP. I don’t think they will be pushing forward. I think this is a bad day for those employed, particularly in Aberdeen and those in the supply chain. That is the way these deals work.”"
-        },
-        {
-          "type": "p",
-          "text": "Butler said BP’s decision to pull out was the latest example of the North Sea being a “hostile environment” for oil and gas companies, citing factors including the expense of operating and a ban on exploration. “This is a disappointing day for the UK,” he said. “I think it is not surprising and companies are going elsewhere.”"
-        },
-        {
-          "type": "p",
-          "text": "It comes weeks after another of Britain’s biggest oil and gas producers said it was exiting the North Sea to shift its focus to south-east Asia."
-        },
-        {
-          "type": "p",
-          "text": "The UK energy company EnQuest said last month it had agreed to sell its UK upstream business to Neo Next+ for up to $960m, joining a string of other firms that have either sold, merged or cut back their operations in the basin."
-        },
-        {
-          "type": "p",
-          "text": "EnQuest said its decision follows an increasing pivot away from Britain “in response to an uncertain investment environment within the UK”, where energy companies have also faced tax rises in recent years."
-        },
-        {
-          "type": "p",
-          "text": "The government is weighing up whether to approve the development of Rosebank – the largest untapped oilfield in the North Sea, 80 miles north-west of Shetland – amid environmental and political pressure."
-        },
-        {
-          "type": "p",
-          "text": "BP’s involvement in the North Sea dates back to 1964, when it was granted its first exploration licence in the area."
-        },
-        {
-          "type": "p",
-          "text": "The company discovered the West Sole gasfield in the winter of 1965, followed by its largest discovery in the area, the giant Forties oilfield, in 1970."
-        },
-        {
-          "type": "p",
-          "text": "Also in 1965, BP’s Sea Gem – its first drilling rig and the first to discover oil in the North Sea – collapsed, killing 13 of the 32 men onboard."
-        }
-      ],
-      "truncated": false,
-      "fx": 6,
-      "source_of_text": "page"
-    },
-    {
       "id": "cbc-1se1zd7",
       "source": "cbc",
       "title": "What Trump wants from the G20 summit",
@@ -6973,198 +7753,6 @@
       "why": "direct circuit open after repeated HTTP 403"
     },
     {
-      "id": "cbc-1vk689a",
-      "source": "cbc",
-      "title": "Why Air Canada is part of the team building Canada's high-speed train",
-      "summary": "Getting on board with Alto flies in the face of decades of opposition from the country's flag carrier airline, according to an advocate and an aviation management expert. The company says its…",
-      "byline": "Dan Taekema",
-      "section": "News/Canada/Ottawa",
-      "published": "2026-12-14T09:00:00.000Z",
-      "firstSeen": "2026-12-14T11:31:06.678Z",
-      "url": "https://www.cbc.ca/news/canada/ottawa/air-canada-cadence-consortium-high-speed-rail-9.7455747?cmp=rss",
-      "image": {
-        "src": "https://i.cbc.ca/ais/1b135615-1461-49f6-a7ac-48127d21e62e,1775845367249/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C712%2C400%29%3BResize%3D620",
-        "caption": "Air Canada is an equity holder in Cadence, the private consortium that will build and operate the Alto high-speed train. (Alex Lupul/CBC)"
-      },
-      "blocks": [
-        {
-          "type": "h",
-          "text": "Company says different modes of transportation should work together"
-        },
-        {
-          "type": "p",
-          "text": "Why would an airline want to help build high-speed rail?"
-        },
-        {
-          "type": "p",
-          "text": "It's a question some are asking of Air Canada, which has landed in what might seem an unusual position."
-        },
-        {
-          "type": "p",
-          "text": "The company is part owner of Cadence, the private consortium selected to build and operate the roughly 1,000 kilometres of track that would connect Toronto and Quebec City on behalf of Alto, a federal Crown corporation."
-        },
-        {
-          "type": "p",
-          "text": "Neither of the other two bidders for the contract included an airline."
-        },
-        {
-          "type": "p",
-          "text": "The consortium is made up of six partner companies with expertise ranging from engineering to providing rail service in Europe."
-        },
-        {
-          "type": "list",
-          "ordered": false,
-          "items": [
-            "Alto delays announcing Ottawa-Montreal high-speed rail route until January",
-            "Ottawa proposes sweeping new land-seizure powers for Alto high-speed rail project"
-          ]
-        },
-        {
-          "type": "p",
-          "text": "An arm of Quebec's pension fund La Caisse is the other equity owner. Atkins Réalis and Systra will be involved in design and construction, while French train operator SNCF and Keolis are set to operate the train for decades."
-        },
-        {
-          "type": "p",
-          "text": "Cadence said Air Canada offers the group experience around industry partnerships, modelling passenger transportation and delivering customer service, noting its specific role will be better defined as the project goes forward."
-        },
-        {
-          "type": "p",
-          "text": "An Air Canada spokesperson told CBC it \"supports the development of high-speed rail in Canada and recognizes the important role it can play in the country’s transportation system.\""
-        },
-        {
-          "type": "p",
-          "text": "But getting on board with Alto flies in the face of decades of opposition from the country's flag carrier airline."
-        },
-        {
-          "type": "p",
-          "text": "Historically, it's seen high-speed rail as a threat to its market share, according to Peter Miaseck, vice-president of Transport Action Canada, a grassroots advocacy group."
-        },
-        {
-          "type": "p",
-          "text": "\"That did raise some alarm bells,\" he said, adding Air Canada was only included in Cadence's bid at \"the very last minute.\""
-        },
-        {
-          "type": "p",
-          "text": "\"This seemed like a 180-degree turn, and we worried about ulterior motives.\""
-        },
-        {
-          "type": "h",
-          "text": "Airline says its position on rail has 'evolved'"
-        },
-        {
-          "type": "p",
-          "text": "In a statement to CBC, Air Canada spokesperson Yasmine Mehdi said its position has \"evolved alongside our business model and growth opportunities.\""
-        },
-        {
-          "type": "p",
-          "text": "Meet the consortium hired to build and operate the Alto high-speed rail line in Canada"
-        },
-        {
-          "type": "p",
-          "text": "The airline already works with rail companies in countries including Switzerland, South Korea and the U.K."
-        },
-        {
-          "type": "p",
-          "text": "It also offers bus service in Ontario with connections between Toronto Pearson Airport and several cities around the province, along with a route running from downtown Montreal to that city's airport."
-        },
-        {
-          "type": "p",
-          "text": "\"Our participation in Cadence reflects our belief that different modes of transportation should work together to offer Canadians more choice and better connectivity,\" Mehdi wrote in an email."
-        },
-        {
-          "type": "h",
-          "text": "Inside the 'Alto tent'"
-        },
-        {
-          "type": "p",
-          "text": "McGill University aviation management expert John Gradek, who spent 19 years working for Air Canada, said he questions the company's motivation."
-        },
-        {
-          "type": "p",
-          "text": "While it's true the airline brings experience around service, meals and moving high volumes of passengers every day, what it offers to Cadence pales in comparison to the benefits it scores by being part of the consortium, according to Gradek."
-        },
-        {
-          "type": "p",
-          "text": "\"For Air Canada, it's amazing,\" he said, noting there's an advantage to being \"inside the Alto tent\" where the airline can influence decisions, suggesting pricing as one example."
-        },
-        {
-          "type": "p",
-          "text": "John Gradek is an aviation expert with McGill University. (Jacques Poitras/CBC)"
-        },
-        {
-          "type": "p",
-          "text": "\"If Alto says my ticket between Montreal and Toronto is 200 bucks, and Air Canada is at 500, you think Air Canada would react?\" he asked."
-        },
-        {
-          "type": "p",
-          "text": "\"'What are you guys doing at 200 bucks?'\" Gradek said, imagining a fictional conversation between the airline and the Crown corporation. \"'Bring it up to 300, 350 bucks. I'll be happy.'\""
-        },
-        {
-          "type": "h",
-          "text": "Safeguards in place, Air Canada says"
-        },
-        {
-          "type": "p",
-          "text": "In its statement to CBC, Air Canada said it recognizes air travel and rail service will \"overlap on certain routes.\""
-        },
-        {
-          "type": "p",
-          "text": "\"This was taken into account from the outset, with clear commitments to design governance safeguards that will ensure arm's-length decision-making, limit the sharing of commercially sensitive information and ensure compliance with applicable competition laws, particularly in relation to pricing and fare structures,\" wrote Mehdi, the airline's spokesperson."
-        },
-        {
-          "type": "p",
-          "text": "Gradek said another thing that stands out to him is that while Alto would connect major cities, the right of way that's been proposed for it runs directly through \"zero airports.\""
-        },
-        {
-          "type": "p",
-          "text": "He said that's not the case in other countries, and likely makes the rail plans attractive to Air Canada because there's \"no ground-based competition\" where their planes are landing."
-        },
-        {
-          "type": "p",
-          "text": "The company did not directly respond when asked about that observation."
-        },
-        {
-          "type": "p",
-          "text": "Marlee Socket, a spokesperson for Alto, said connectivity with other types of transportation, \"including those that access international airports\" will be an \"important consideration\" as the network is developed."
-        },
-        {
-          "type": "p",
-          "text": "Gradek said Air Canada's change of heart toward trains also comes amid a movement in Europe to replace short-haul flights with high-speed rail, something he said the company has been watching with \"great trepidation.\""
-        },
-        {
-          "type": "p",
-          "text": "For the airline, carrying people between cities that will become stops along Alto's route is very profitable, he said, adding that could now be at risk."
-        },
-        {
-          "type": "p",
-          "text": "\"If that ... golden swan gets hit by directives to basically remove air services for flights under two hours, ouch!\" said Gradek. \"It could be nasty.\""
-        },
-        {
-          "type": "h",
-          "text": "Questions remain for advocacy group"
-        },
-        {
-          "type": "p",
-          "text": "Miasek, the transportation advocate, said he agrees there will be an impact on Air Canada's short-haul flights, but said he believes the airline is trying to get away from them anyway because they clog up airports and exacerbate pilot shortages, while longer trips are more lucrative."
-        },
-        {
-          "type": "p",
-          "text": "Ditching short flights is a position Transport Action Canada also supports, for both environmental and airport capacity reasons."
-        },
-        {
-          "type": "p",
-          "text": "Miasek said he's hoping Air Canada will add value to Alto while building links between air, rail and bus travel."
-        },
-        {
-          "type": "p",
-          "text": "\"I think that's their main motive at this point is to ensure multimodal integration,\" he said, though he added: \"We still have concerns and questions.\""
-        }
-      ],
-      "truncated": false,
-      "fx": 6,
-      "source_of_text": "page"
-    },
-    {
       "id": "cbc-1njc5na",
       "source": "cbc",
       "title": "Supreme Court's Bill 21 ruling opens door to new challenge of Quebec's secularism laws",
@@ -7412,6 +8000,198 @@
         {
           "type": "p",
           "text": "Such a law would be a prime candidate for pre-emptive use of the notwithstanding clause — and for a declaratory judgment."
+        }
+      ],
+      "truncated": false,
+      "fx": 6,
+      "source_of_text": "page"
+    },
+    {
+      "id": "cbc-1vk689a",
+      "source": "cbc",
+      "title": "Why Air Canada is part of the team building Canada's high-speed train",
+      "summary": "Getting on board with Alto flies in the face of decades of opposition from the country's flag carrier airline, according to an advocate and an aviation management expert. The company says its…",
+      "byline": "Dan Taekema",
+      "section": "News/Canada/Ottawa",
+      "published": "2026-12-14T09:00:00.000Z",
+      "firstSeen": "2026-12-14T11:31:06.678Z",
+      "url": "https://www.cbc.ca/news/canada/ottawa/air-canada-cadence-consortium-high-speed-rail-9.7455747?cmp=rss",
+      "image": {
+        "src": "https://i.cbc.ca/ais/1b135615-1461-49f6-a7ac-48127d21e62e,1775845367249/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C712%2C400%29%3BResize%3D620",
+        "caption": "Air Canada is an equity holder in Cadence, the private consortium that will build and operate the Alto high-speed train. (Alex Lupul/CBC)"
+      },
+      "blocks": [
+        {
+          "type": "h",
+          "text": "Company says different modes of transportation should work together"
+        },
+        {
+          "type": "p",
+          "text": "Why would an airline want to help build high-speed rail?"
+        },
+        {
+          "type": "p",
+          "text": "It's a question some are asking of Air Canada, which has landed in what might seem an unusual position."
+        },
+        {
+          "type": "p",
+          "text": "The company is part owner of Cadence, the private consortium selected to build and operate the roughly 1,000 kilometres of track that would connect Toronto and Quebec City on behalf of Alto, a federal Crown corporation."
+        },
+        {
+          "type": "p",
+          "text": "Neither of the other two bidders for the contract included an airline."
+        },
+        {
+          "type": "p",
+          "text": "The consortium is made up of six partner companies with expertise ranging from engineering to providing rail service in Europe."
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "Alto delays announcing Ottawa-Montreal high-speed rail route until January",
+            "Ottawa proposes sweeping new land-seizure powers for Alto high-speed rail project"
+          ]
+        },
+        {
+          "type": "p",
+          "text": "An arm of Quebec's pension fund La Caisse is the other equity owner. Atkins Réalis and Systra will be involved in design and construction, while French train operator SNCF and Keolis are set to operate the train for decades."
+        },
+        {
+          "type": "p",
+          "text": "Cadence said Air Canada offers the group experience around industry partnerships, modelling passenger transportation and delivering customer service, noting its specific role will be better defined as the project goes forward."
+        },
+        {
+          "type": "p",
+          "text": "An Air Canada spokesperson told CBC it \"supports the development of high-speed rail in Canada and recognizes the important role it can play in the country’s transportation system.\""
+        },
+        {
+          "type": "p",
+          "text": "But getting on board with Alto flies in the face of decades of opposition from the country's flag carrier airline."
+        },
+        {
+          "type": "p",
+          "text": "Historically, it's seen high-speed rail as a threat to its market share, according to Peter Miaseck, vice-president of Transport Action Canada, a grassroots advocacy group."
+        },
+        {
+          "type": "p",
+          "text": "\"That did raise some alarm bells,\" he said, adding Air Canada was only included in Cadence's bid at \"the very last minute.\""
+        },
+        {
+          "type": "p",
+          "text": "\"This seemed like a 180-degree turn, and we worried about ulterior motives.\""
+        },
+        {
+          "type": "h",
+          "text": "Airline says its position on rail has 'evolved'"
+        },
+        {
+          "type": "p",
+          "text": "In a statement to CBC, Air Canada spokesperson Yasmine Mehdi said its position has \"evolved alongside our business model and growth opportunities.\""
+        },
+        {
+          "type": "p",
+          "text": "Meet the consortium hired to build and operate the Alto high-speed rail line in Canada"
+        },
+        {
+          "type": "p",
+          "text": "The airline already works with rail companies in countries including Switzerland, South Korea and the U.K."
+        },
+        {
+          "type": "p",
+          "text": "It also offers bus service in Ontario with connections between Toronto Pearson Airport and several cities around the province, along with a route running from downtown Montreal to that city's airport."
+        },
+        {
+          "type": "p",
+          "text": "\"Our participation in Cadence reflects our belief that different modes of transportation should work together to offer Canadians more choice and better connectivity,\" Mehdi wrote in an email."
+        },
+        {
+          "type": "h",
+          "text": "Inside the 'Alto tent'"
+        },
+        {
+          "type": "p",
+          "text": "McGill University aviation management expert John Gradek, who spent 19 years working for Air Canada, said he questions the company's motivation."
+        },
+        {
+          "type": "p",
+          "text": "While it's true the airline brings experience around service, meals and moving high volumes of passengers every day, what it offers to Cadence pales in comparison to the benefits it scores by being part of the consortium, according to Gradek."
+        },
+        {
+          "type": "p",
+          "text": "\"For Air Canada, it's amazing,\" he said, noting there's an advantage to being \"inside the Alto tent\" where the airline can influence decisions, suggesting pricing as one example."
+        },
+        {
+          "type": "p",
+          "text": "John Gradek is an aviation expert with McGill University. (Jacques Poitras/CBC)"
+        },
+        {
+          "type": "p",
+          "text": "\"If Alto says my ticket between Montreal and Toronto is 200 bucks, and Air Canada is at 500, you think Air Canada would react?\" he asked."
+        },
+        {
+          "type": "p",
+          "text": "\"'What are you guys doing at 200 bucks?'\" Gradek said, imagining a fictional conversation between the airline and the Crown corporation. \"'Bring it up to 300, 350 bucks. I'll be happy.'\""
+        },
+        {
+          "type": "h",
+          "text": "Safeguards in place, Air Canada says"
+        },
+        {
+          "type": "p",
+          "text": "In its statement to CBC, Air Canada said it recognizes air travel and rail service will \"overlap on certain routes.\""
+        },
+        {
+          "type": "p",
+          "text": "\"This was taken into account from the outset, with clear commitments to design governance safeguards that will ensure arm's-length decision-making, limit the sharing of commercially sensitive information and ensure compliance with applicable competition laws, particularly in relation to pricing and fare structures,\" wrote Mehdi, the airline's spokesperson."
+        },
+        {
+          "type": "p",
+          "text": "Gradek said another thing that stands out to him is that while Alto would connect major cities, the right of way that's been proposed for it runs directly through \"zero airports.\""
+        },
+        {
+          "type": "p",
+          "text": "He said that's not the case in other countries, and likely makes the rail plans attractive to Air Canada because there's \"no ground-based competition\" where their planes are landing."
+        },
+        {
+          "type": "p",
+          "text": "The company did not directly respond when asked about that observation."
+        },
+        {
+          "type": "p",
+          "text": "Marlee Socket, a spokesperson for Alto, said connectivity with other types of transportation, \"including those that access international airports\" will be an \"important consideration\" as the network is developed."
+        },
+        {
+          "type": "p",
+          "text": "Gradek said Air Canada's change of heart toward trains also comes amid a movement in Europe to replace short-haul flights with high-speed rail, something he said the company has been watching with \"great trepidation.\""
+        },
+        {
+          "type": "p",
+          "text": "For the airline, carrying people between cities that will become stops along Alto's route is very profitable, he said, adding that could now be at risk."
+        },
+        {
+          "type": "p",
+          "text": "\"If that ... golden swan gets hit by directives to basically remove air services for flights under two hours, ouch!\" said Gradek. \"It could be nasty.\""
+        },
+        {
+          "type": "h",
+          "text": "Questions remain for advocacy group"
+        },
+        {
+          "type": "p",
+          "text": "Miasek, the transportation advocate, said he agrees there will be an impact on Air Canada's short-haul flights, but said he believes the airline is trying to get away from them anyway because they clog up airports and exacerbate pilot shortages, while longer trips are more lucrative."
+        },
+        {
+          "type": "p",
+          "text": "Ditching short flights is a position Transport Action Canada also supports, for both environmental and airport capacity reasons."
+        },
+        {
+          "type": "p",
+          "text": "Miasek said he's hoping Air Canada will add value to Alto while building links between air, rail and bus travel."
+        },
+        {
+          "type": "p",
+          "text": "\"I think that's their main motive at this point is to ensure multimodal integration,\" he said, though he added: \"We still have concerns and questions.\""
         }
       ],
       "truncated": false,
@@ -10749,31 +11529,6 @@
       "why": "headline only by design — this outlet blocks article pages"
     },
     {
-      "id": "mb-10xbe47",
-      "source": "mb",
-      "title": "Janno Gibbs reveals how late dad Ronaldo Valdez inspired his new single",
-      "summary": "Janno Gibbs is out with his latest single, “Nung Ikaw Ay Akin.” It might sound very much like a love song but he revealed that it was originally inspired by the death of his father, veteran actor…",
-      "byline": "",
-      "section": "",
-      "published": "2026-12-14T06:40:00.000Z",
-      "firstSeen": "2026-12-14T07:01:14.659Z",
-      "url": "https://mb.com.ph/article/10948512/entertainment/music-and-concerts/janno-gibbs-reveals-how-late-dad-ronaldo-valdez-inspired-his-new-single",
-      "image": {
-        "src": "https://mb.com.ph/manilabulletin/uploads/images/2026/12/14/153680.webp",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "Janno Gibbs is out with his latest single, “Nung Ikaw Ay Akin.” It might sound very much like a love song but he revealed that it was originally inspired by the death of his father, veteran actor Ronaldo Valdez. “I wanted to capture and express the feeling of losing someone,” Janno shared. “Initially, this was about losing my father and still is; but eventually I translated it into a love song — the feeling of someone left behind.” It's a rather interesting journey for a song that carries two kinds of heartbreak: the grief of losing a loved one and the anguish of watching someone walk away. Janno also admitted that bringing those emotions into the recording studio was no easy task. It wasn't just about singing the notes correctly but making sure his voice reflected the pain behind every line. “The challenge was to match the singing with the emotion of the lyrics,” he said. For longtime fans, “Nung Ikaw Ay Akin” is also a reminder of the Janno Gibbs they first came to know as a singer. Before becoming a familiar face in comedy films and television shows, Janno was a major name in OPM, with albums, concerts and memorable hits, including “Fallin’.” Although his career eventually took him deeper into comedy and acting, music has remained part of his identity. His latest release brings him back to the kind of soulful ballads that helped establish his name. Janno hopes “Nung Ikaw Ay Akin” will strike a chord with people who have experienced losing someone or are still haunted by things they wish they had said or done. “I hope they feel that they are not alone,” he said. “Everyone has regrets of ‘should've, could've, would've.’”"
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "direct circuit open after repeated HTTP 403"
-    },
-    {
       "id": "bbc-j98rwx",
       "source": "bbc",
       "title": "Nigeria ranks world's second-deadliest conflict nation after Ukraine",
@@ -12653,7 +13408,7 @@
       "truncated": true,
       "fx": 6,
       "source_of_text": "summary",
-      "why": "doorway circuit open after repeated HTTP 403; direct HTTP 403"
+      "why": "doorway HTTP 403; direct HTTP 403"
     },
     {
       "id": "inqn-12lu7qj",
@@ -13510,28 +14265,6 @@
       "why": "headline only by design — this outlet blocks article pages"
     },
     {
-      "id": "abs-1p0tpa9",
-      "source": "abs",
-      "title": "For Gary Valenciano and family, Christmas begins with putting up the tree",
-      "summary": "Putting up the Christmas tree is an important day for Gary Valenciano's family.",
-      "byline": "",
-      "section": "",
-      "published": "2026-12-14T04:04:12.000Z",
-      "firstSeen": "2026-12-14T04:31:05.898Z",
-      "url": "https://www.abs-cbn.com/entertainment/showbiz/events/2026/12/14/for-gary-valenciano-and-family-christmas-begins-with-putting-up-the-tree-1204",
-      "image": null,
-      "blocks": [
-        {
-          "type": "p",
-          "text": "Putting up the Christmas tree is an important day for Gary Valenciano's family."
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "headline only by design — this outlet blocks article pages"
-    },
-    {
       "id": "abs-13a5c02",
       "source": "abs",
       "title": "Water rates climbing in January 2027",
@@ -13546,28 +14279,6 @@
         {
           "type": "p",
           "text": "Water rates for both Maynilad and Manila Water are expected to climb in January."
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "headline only by design — this outlet blocks article pages"
-    },
-    {
-      "id": "abs-164s4sd",
-      "source": "abs",
-      "title": "Vice Ganda, Ion Perez’s relatives surprise Kapampangans",
-      "summary": "Vice Ganda provided a glimpse into his superstar life with the public during an exclusive event hosted by celebrity entrepreneur Rhea Tan.",
-      "byline": "",
-      "section": "",
-      "published": "2026-12-14T04:03:25.000Z",
-      "firstSeen": "2026-12-14T04:31:09.497Z",
-      "url": "https://www.abs-cbn.com/entertainment/showbiz/events/2026/12/14/vice-ganda-ion-perez-s-relatives-surprise-kapampangans-1203",
-      "image": null,
-      "blocks": [
-        {
-          "type": "p",
-          "text": "Vice Ganda provided a glimpse into his superstar life with the public during an exclusive event hosted by celebrity entrepreneur Rhea Tan."
         }
       ],
       "truncated": true,
@@ -13658,28 +14369,6 @@
       "why": "headline only by design — this outlet blocks article pages"
     },
     {
-      "id": "abs-1isuv87",
-      "source": "abs",
-      "title": "'Guide our senators': CBCP offers prayer for conclusion of VP Duterte impeachment trial",
-      "summary": "The Catholic Bishops' Conference of the Philippines (CBCP) released Monday a prayer for the conclusion of the impeachment trial of Vice President Sara Duterte.",
-      "byline": "",
-      "section": "",
-      "published": "2026-12-14T03:49:05.000Z",
-      "firstSeen": "2026-12-14T04:00:49.475Z",
-      "url": "https://www.abs-cbn.com/news/nation/2026/12/14/-guide-our-senators-cbcp-offers-prayer-for-conclusion-of-vp-duterte-impeachment-trial-1149",
-      "image": null,
-      "blocks": [
-        {
-          "type": "p",
-          "text": "The Catholic Bishops' Conference of the Philippines (CBCP) released Monday a prayer for the conclusion of the impeachment trial of Vice President Sara Duterte."
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "headline only by design — this outlet blocks article pages"
-    },
-    {
       "id": "abs-1y3cc7b",
       "source": "abs",
       "title": "Four Gardiola co-accused surrender",
@@ -13694,138 +14383,6 @@
         {
           "type": "p",
           "text": "Four co-accused of CWS party-list Rep. Edwin Gardiola in malversation and graft cases appeared before the Sandiganbayan on Monday following the issuance of their arrest warrants."
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "headline only by design — this outlet blocks article pages"
-    },
-    {
-      "id": "abs-nbr9rm",
-      "source": "abs",
-      "title": "Frat senior who took selfie with 'dying' Basti Roque should be expelled: dad",
-      "summary": "An Upsilon Sigma Phi senior member who took a selfie with suspected hazing victim Nico Sebastian \"Basti\" Roque a day before he died should be expelled from the University of the Philippines, Roque’s…",
-      "byline": "",
-      "section": "",
-      "published": "2026-12-14T03:36:34.000Z",
-      "firstSeen": "2026-12-14T04:00:54.875Z",
-      "url": "https://www.abs-cbn.com/news/nation/2026/12/14/frat-senior-who-took-selfie-with-dying-basti-roque-should-be-expelled-dad-1136",
-      "image": null,
-      "blocks": [
-        {
-          "type": "p",
-          "text": "An Upsilon Sigma Phi senior member who took a selfie with suspected hazing victim Nico Sebastian \"Basti\" Roque a day before he died should be expelled from the University of the Philippines, Roque’s father said Monday."
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "headline only by design — this outlet blocks article pages"
-    },
-    {
-      "id": "abs-im6xca",
-      "source": "abs",
-      "title": "“Ikaw ang naglapit sa amin!” A forbidden kiss between Ben and Beth shakes Ana in “The Loyalty Game: Level Up”",
-      "summary": "Upon discovering that Beth is a loyalty tester, Ben secretly counters Ana’s schemes by luring Beth into a kiss in “The Loyalty Game: Level Up.”",
-      "byline": "",
-      "section": "",
-      "published": "2026-12-14T03:35:39.000Z",
-      "firstSeen": "2026-12-14T04:00:59.604Z",
-      "url": "https://www.abs-cbn.com/entertainment/studios/tv/2026/12/14/a-forbidden-kiss-between-ben-and-beth-shakes-ana-in-the-loyalty-game-level-up-1135",
-      "image": null,
-      "blocks": [
-        {
-          "type": "p",
-          "text": "Upon discovering that Beth is a loyalty tester, Ben secretly counters Ana’s schemes by luring Beth into a kiss in “The Loyalty Game: Level Up.”"
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "headline only by design — this outlet blocks article pages"
-    },
-    {
-      "id": "abs-zfddl2",
-      "source": "abs",
-      "title": "Anthropic CEO warns 'we don't know how' AI models work",
-      "summary": "Anthropic CEO Dario Amodei said the artificial intelligence giant does not know what happens inside AI models.",
-      "byline": "",
-      "section": "",
-      "published": "2026-12-14T03:32:54.000Z",
-      "firstSeen": "2026-12-14T04:01:01.399Z",
-      "url": "https://www.abs-cbn.com/news/technology/2026/12/14/anthropic-ceo-warns-we-don-t-know-how-ai-models-work-1132",
-      "image": null,
-      "blocks": [
-        {
-          "type": "p",
-          "text": "Anthropic CEO Dario Amodei said the artificial intelligence giant does not know what happens inside AI models."
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "headline only by design — this outlet blocks article pages"
-    },
-    {
-      "id": "abs-ok9m2o",
-      "source": "abs",
-      "title": "'PBB Collab 3.0' housemate Primo Alterado receives automatic nomination",
-      "summary": "Primo Alterado is one of the \"Pinoy Big Brother Collab 3.0\" housemates nominated for eviction this week.",
-      "byline": "",
-      "section": "",
-      "published": "2026-12-14T03:31:03.000Z",
-      "firstSeen": "2026-12-14T04:01:01.926Z",
-      "url": "https://www.abs-cbn.com/entertainment/showbiz/movies-series/2026/12/14/-pbb-collab-3-0-housemate-primo-alterado-receives-automatic-nomination-1131",
-      "image": null,
-      "blocks": [
-        {
-          "type": "p",
-          "text": "Primo Alterado is one of the \"Pinoy Big Brother Collab 3.0\" housemates nominated for eviction this week."
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "headline only by design — this outlet blocks article pages"
-    },
-    {
-      "id": "abs-19frdqf",
-      "source": "abs",
-      "title": "Senate holds security coordination for final week of impeachment trial",
-      "summary": "Three days before the verdict in the impeachment trial of Vice President Sara Duterte is expected to be handed down, the Senate on Monday met with representatives from the House of Representatives…",
-      "byline": "",
-      "section": "",
-      "published": "2026-12-14T03:30:19.000Z",
-      "firstSeen": "2026-12-14T03:30:38.975Z",
-      "url": "https://www.abs-cbn.com/news/nation/2026/12/14/senate-holds-security-coordination-for-final-week-of-impeachment-trial-1130",
-      "image": null,
-      "blocks": [
-        {
-          "type": "p",
-          "text": "Three days before the verdict in the impeachment trial of Vice President Sara Duterte is expected to be handed down, the Senate on Monday met with representatives from the House of Representatives and various government agencies to ensure security in the much-awaited proceedings."
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "headline only by design — this outlet blocks article pages"
-    },
-    {
-      "id": "abs-1v6btdq",
-      "source": "abs",
-      "title": "IU's 2027 concert in Bulacan: Ticket prices, seat map",
-      "summary": "You've been waiting for this, UAENA! The ticketing details for K-pop superstar IU's upcoming concerts at the Philippine Sports Stadium have been announced.",
-      "byline": "",
-      "section": "",
-      "published": "2026-12-14T03:19:54.000Z",
-      "firstSeen": "2026-12-14T03:30:39.418Z",
-      "url": "https://www.abs-cbn.com/entertainment/showbiz/events/2026/12/14/iu-2027-concert-in-bulacan-ticket-prices-seat-map-1119",
-      "image": null,
-      "blocks": [
-        {
-          "type": "p",
-          "text": "You've been waiting for this, UAENA! The ticketing details for K-pop superstar IU's upcoming concerts at the Philippine Sports Stadium have been announced."
         }
       ],
       "truncated": true,
@@ -14152,50 +14709,6 @@
       "source_of_text": "page"
     },
     {
-      "id": "abs-1smzpe4",
-      "source": "abs",
-      "title": "Misleading jobs lure Southeast Asians to Russia's front lines",
-      "summary": "At a recruitment session for the Russian military, Filipino security guard Juan was promised a good salary and safety in exchange for \"general work\" digging trenches, repairing bunkers and possibly…",
-      "byline": "",
-      "section": "",
-      "published": "2026-12-14T02:53:57.000Z",
-      "firstSeen": "2026-12-14T03:00:49.429Z",
-      "url": "https://www.abs-cbn.com/news/nation/2026/12/14/misleading-jobs-lure-southeast-asians-to-russia-s-front-lines-1053",
-      "image": null,
-      "blocks": [
-        {
-          "type": "p",
-          "text": "At a recruitment session for the Russian military, Filipino security guard Juan was promised a good salary and safety in exchange for \"general work\" digging trenches, repairing bunkers and possibly taking care of a cat."
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "headline only by design — this outlet blocks article pages"
-    },
-    {
-      "id": "abs-fy4mwo",
-      "source": "abs",
-      "title": "Ex-DOF official warns 2027 budget may deepen debt without boosting growth",
-      "summary": "The proposed P7.3-trillion national budget for 2027 could further increase the Philippines' debt without delivering enough economic growth if the government fails to improve its spending priorities,…",
-      "byline": "",
-      "section": "",
-      "published": "2026-12-14T02:47:27.000Z",
-      "firstSeen": "2026-12-14T03:00:49.892Z",
-      "url": "https://www.abs-cbn.com/news/business/2026/12/14/ex-dof-official-warns-2027-budget-may-deepen-debt-without-boosting-growth-1047",
-      "image": null,
-      "blocks": [
-        {
-          "type": "p",
-          "text": "The proposed P7.3-trillion national budget for 2027 could further increase the Philippines' debt without delivering enough economic growth if the government fails to improve its spending priorities, former Finance Undersecretary Cielo Magno warned Monday."
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "headline only by design — this outlet blocks article pages"
-    },
-    {
       "id": "cbc-1pu2oas",
       "source": "cbc",
       "title": "Powerful quake in northwest China kills dozens, state media report",
@@ -14242,28 +14755,6 @@
       "truncated": false,
       "fx": 6,
       "source_of_text": "page"
-    },
-    {
-      "id": "abs-1i4amqq",
-      "source": "abs",
-      "title": "Gabo succeeds in leading his first-ever mission with Skullz, Gloria gets heartbroken over Shanti’s letter",
-      "summary": "After earning the trust of Ninong and his fellow Skullz members following the success of his first-ever mission with them, Gabo seems to slowly lose the trust of Gloria after she discovers Shanti's…",
-      "byline": "",
-      "section": "",
-      "published": "2026-12-14T02:33:10.000Z",
-      "firstSeen": "2026-12-14T03:00:51.288Z",
-      "url": "https://www.abs-cbn.com/entertainment/studios/tv/2026/12/14/gabo-succeeds-leading-his-first-ever-mission-with-skullz-gloria-gets-heartbroken-over-shanti-letter-1033",
-      "image": null,
-      "blocks": [
-        {
-          "type": "p",
-          "text": "After earning the trust of Ninong and his fellow Skullz members following the success of his first-ever mission with them, Gabo seems to slowly lose the trust of Gloria after she discovers Shanti's letter for him in “Coco Martin's Sigabo.”"
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "headline only by design — this outlet blocks article pages"
     },
     {
       "id": "inqg-kf0lsr",
@@ -14784,28 +15275,6 @@
       "source_of_text": "page"
     },
     {
-      "id": "abs-1c6ypal",
-      "source": "abs",
-      "title": "Police officer killed in Pasay shooting incident",
-      "summary": "A police officer and a shooting suspect were killed following an armed encounter with responding police officers in Pasay City on Monday morning, December 14, Southern Police District chief Brig. Gen…",
-      "byline": "",
-      "section": "",
-      "published": "2026-12-14T01:55:59.000Z",
-      "firstSeen": "2026-12-14T02:00:51.002Z",
-      "url": "https://www.abs-cbn.com/news/nation/2026/12/14/police-officer-killed-in-pasay-shooting-incident-0955",
-      "image": null,
-      "blocks": [
-        {
-          "type": "p",
-          "text": "A police officer and a shooting suspect were killed following an armed encounter with responding police officers in Pasay City on Monday morning, December 14, Southern Police District chief Brig. Gen Rodel Pastor said."
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "headline only by design — this outlet blocks article pages"
-    },
-    {
       "id": "dw-pw8wep",
       "source": "dw",
       "title": "G20: World leaders double down on diplomacy before summit begins",
@@ -14900,28 +15369,6 @@
       "truncated": false,
       "fx": 6,
       "source_of_text": "page"
-    },
-    {
-      "id": "abs-199jgai",
-      "source": "abs",
-      "title": "Legarda, dela Rosa may vote if they show up on judgment day, says Escudero",
-      "summary": "Senate Impeachment Court Presiding officer Senator Judge Francis Escudero says Senators Ronald dela Rosa and Loren Legarda may vote if they show up on judgment day.",
-      "byline": "",
-      "section": "",
-      "published": "2026-12-14T01:24:05.000Z",
-      "firstSeen": "2026-12-14T10:01:20.774Z",
-      "url": "https://www.abs-cbn.com/news/nation/2026/12/13/legarda-dela-rosa-may-vote-if-they-show-up-on-judgement-day-says-escudero-1717",
-      "image": null,
-      "blocks": [
-        {
-          "type": "p",
-          "text": "Senate Impeachment Court Presiding officer Senator Judge Francis Escudero says Senators Ronald dela Rosa and Loren Legarda may vote if they show up on judgment day."
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "headline only by design — this outlet blocks article pages"
     },
     {
       "id": "grd-11ys7dp",
@@ -15302,28 +15749,6 @@
       "truncated": false,
       "fx": 6,
       "source_of_text": "page"
-    },
-    {
-      "id": "abs-5zzgye",
-      "source": "abs",
-      "title": "Getting home safely amid the Christmas rush",
-      "summary": "The Christmas rush may make getting around the city more challenging, but a safe and worry-free journey home remains an important part of every holiday reunion.",
-      "byline": "",
-      "section": "",
-      "published": "2026-12-14T00:47:36.000Z",
-      "firstSeen": "2026-12-14T01:00:41.964Z",
-      "url": "https://www.abs-cbn.com/news/business/2026/12/14/getting-home-safely-amid-the-christmas-rush-0847",
-      "image": null,
-      "blocks": [
-        {
-          "type": "p",
-          "text": "The Christmas rush may make getting around the city more challenging, but a safe and worry-free journey home remains an important part of every holiday reunion."
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "headline only by design — this outlet blocks article pages"
     },
     {
       "id": "inqg-3brfit",
@@ -16404,90 +16829,6 @@
         {
           "type": "p",
           "text": "With the largest allocations still to be reconciled, the watchdog urged lawmakers to explain amendments publicly and keep the bicameral committee’s decisions open to scrutiny. —With reports from Dianne Sampang and Keith Clores"
-        }
-      ],
-      "truncated": false,
-      "fx": 6,
-      "source_of_text": "page"
-    },
-    {
-      "id": "inqg-ntqp00",
-      "source": "inqg",
-      "title": "5 ICC witnesses lay out alleged pattern in drug killings",
-      "summary": "THE HAGUE, The Netherlands — The testimonies of five prosecution witnesses, seemingly disjointed at first, began to form a single narrative on the drug war in the trial for the crimes against…",
-      "byline": "cbuban",
-      "section": "Latest Global Nation Stories",
-      "published": "2026-12-13T22:00:42.069Z",
-      "firstSeen": "2026-12-13T22:00:42.069Z",
-      "url": "https://globalnation.inquirer.net/352634/5-icc-witnesses-lay-out-alleged-pattern-in-drug-killings",
-      "image": {
-        "src": "https://globalnation.inquirer.net/files/2026/12/Witness-iCC-11December2026.jpg",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "THE HAGUE, The Netherlands — The testimonies of five prosecution witnesses, seemingly disjointed at first, began to form a single narrative on the drug war in the trial for the crimes against humanity case against former President Rodrigo Duterte, according to a relative of two drug war victims."
-        },
-        {
-          "type": "p",
-          "text": "The first witness—Nobel Peace Prize laureate and Rappler cofounder Maria Ressa—testified before the International Criminal Court (ICC) how news organizations in the Philippines tracked bodies appearing nightly in Metro Manila and how Duterte’s camp weaponized social media to discredit journalists."
-        },
-        {
-          "type": "p",
-          "text": "Former UN special rapporteur Philip Alston told the ICC judges that Duterte was the single figure who had virtual control over Davao City as its then mayor and ushered in a “climate of fear” that caused local authorities to turn a blind eye on extrajudicial killings."
-        },
-        {
-          "type": "p",
-          "text": "The third witness, University of the Philippines professor Sol Dorotea, said the killings followed a pattern consistent with “centralized” government control, with violence rising and falling in response to political decisions and public accountability."
-        },
-        {
-          "type": "h",
-          "text": "Single narrative"
-        },
-        {
-          "type": "p",
-          "text": "Next came photojournalist Raffy Lerma, who recalled documenting eight people killed and dumped in Manila streets in a single night during the bloody campaign, calling it “horrific.”"
-        },
-        {
-          "type": "p",
-          "text": "The fifth witness—freelance photojournalist Vincent Go—said the drug killings followed a “systematic” pattern that evolved over the years, from police operations and bodies dumped in public places to attacks by unidentified motorcycle-riding gunmen."
-        },
-        {
-          "type": "p",
-          "text": "“I was kind of looking for where the victims are [in the testimonies]. Then came the second witness (Alston); I was again confused, apart from the fact that he spoke in English,” Grace Garganta, who lost her father and brother in the first wave of the crackdown, told the Inquirer."
-        },
-        {
-          "type": "p",
-          "text": "But after listening to each testimony, she came to realize that a narrative on the drug war was slowly being formed. “Day by day, the experiences are different. But they connect together, like a puzzle that you really need to listen to every day,” she said."
-        },
-        {
-          "type": "h",
-          "text": "‘Science and research’"
-        },
-        {
-          "type": "p",
-          "text": "Garganta, head operations manager at Silingan Coffee, a social enterprise cafe in Quezon City staffed by drug war victims’ kin, said Iglesias’ numbers grounded the human toll. “She studied it; she wasn’t just guessing.”"
-        },
-        {
-          "type": "p",
-          "text": "Dr. Nymia Pimentel Simbulan, chair of the Philippine Alliance of Human Rights Advocates, also defended Iglesia’s methodology from the defense panel, which questioned the accuracy of the professor’s findings."
-        },
-        {
-          "type": "p",
-          "text": "She said that defense lead counsel Peter Haynes “unfairly” tried to impose qualitative parameters on a strictly quantitative study designed to measure correlations between accountability mechanisms and spikes or drops in killings."
-        },
-        {
-          "type": "p",
-          "text": "“If you use research, the rigors of research, and you use science, you can establish the truth,” Simbulan said."
-        },
-        {
-          "type": "p",
-          "text": "Dirk Van Campenhout, human rights advocate and secretary of the International Coalition for Human Rights in the Philippines-Netherlands, said visual and circumstantial patterns, such as cardboard signs left on bodies, are critical."
-        },
-        {
-          "type": "p",
-          "text": "“There is no written document or presidential order instructing the police to kill people because they are connected to drugs; I think this indirect evidence is important,” he said. /cb"
         }
       ],
       "truncated": false,
@@ -17847,208 +18188,6 @@
         {
           "type": "p",
           "text": "He said Miliband's \"goal is to end the occupation. I spoke with him once, and that was it. With him and with others, reconciliation is impossible except at the cost of giving up our interests.\""
-        }
-      ],
-      "truncated": false,
-      "fx": 6,
-      "source_of_text": "page"
-    },
-    {
-      "id": "cbc-15pwg42",
-      "source": "cbc",
-      "title": "Montreal college student to be deported before graduating",
-      "summary": "Her teachers at Dawson College, the CEGEP she attends, describe her as a star student, and she earned the school’s scholarship for international students. But she is facing deportation before she can…",
-      "byline": "Erika Morris",
-      "section": "News/Canada/Montreal",
-      "published": "2026-12-13T17:35:18.000Z",
-      "firstSeen": "2026-12-13T18:00:43.498Z",
-      "url": "https://www.cbc.ca/news/canada/montreal/montreal-college-student-to-be-deported-before-graduating-9.7459671?cmp=rss",
-      "image": {
-        "src": "https://i.cbc.ca/ais/6ead8f62-de0c-43c0-94ef-12ca2835833b,1797168355196/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C201%2C3872%2C2178%29%3BResize%3D620",
-        "caption": "'I’m really scared to go,' says 18-year-old Dawson College student Juliana Chaves Munoz. (Christopher Katsarov/The Canadian Press)"
-      },
-      "blocks": [
-        {
-          "type": "h",
-          "text": "18-year-old came to Canada from Colombia in 2019 as asylum seeker"
-        },
-        {
-          "type": "p",
-          "text": "Juliana Chaves Munoz says she dreams of getting a doctorate in neuropsychology at McGill University and continuing to build her life in Quebec."
-        },
-        {
-          "type": "p",
-          "text": "The 18-year-old, her parents and her brother came to Canada from Colombia in 2019 as asylum seekers."
-        },
-        {
-          "type": "p",
-          "text": "Her teachers at Dawson College, the CEGEP she attends, describe her as a star student, and she earned the school's scholarship for international students."
-        },
-        {
-          "type": "p",
-          "text": "But she is facing deportation before she can obtain her degree."
-        },
-        {
-          "type": "p",
-          "text": "Her family's request for a stay — or temporary suspension — of the deportation order is in limbo."
-        },
-        {
-          "type": "p",
-          "text": "\"I'm really scared to go,\" says Munoz. \"We started making our own lives and … I am a completely different person from the little kid that came here.\""
-        },
-        {
-          "type": "h",
-          "text": "Deportations increasing"
-        },
-        {
-          "type": "p",
-          "text": "The Munoz family's story highlights a larger trend as the federal government quickens the pace of deportations."
-        },
-        {
-          "type": "p",
-          "text": "In 2021, the Canada Border Services Agency recorded 7,523 deportations. That number increased to 15,231 in 2023, 17,397 in 2024 and 23,160 in 2025. The agency also says it enforced 18,275 removals in the first 10 months of 2026."
-        },
-        {
-          "type": "p",
-          "text": "Agency spokesperson Rebecca Purdy says the Canadian government allocated $30.4 million to increase its capacity to complete 20,000 removals between 2025 and 2027 and is on track to meet its target."
-        },
-        {
-          "type": "p",
-          "text": "With just weeks to go before the removal order is enforced, Munoz and her family are hoping for a Christmas miracle to allow them to stay. (Christopher Katsarov/The Canadian Press)"
-        },
-        {
-          "type": "p",
-          "text": "According to the agency, 45 per cent of the people deported from the country between Jan. 1 and Oct. 31 in 2026 were in Quebec. About 30 per cent of requests for a stay were granted in Quebec in 2026, while that ratio is nearly 40 per cent in the rest of Canada."
-        },
-        {
-          "type": "p",
-          "text": "Munoz says she doesn't remember much from her childhood in the South American country. But she associates Colombia with violence, corruption and instability. She says her family had to leave after her mother, an accountant, received death threats."
-        },
-        {
-          "type": "p",
-          "text": "She says the only friend she stayed in touch with after moving to Canada was murdered, and she rarely speaks to her extended family in Colombia. Aside from her parents and brother, her closest family member is a cousin who now lives in Toronto."
-        },
-        {
-          "type": "p",
-          "text": "There were delays in the processing of her family's asylum claim after the pandemic hit. Over seven years, they integrated into Quebec society. They became fluent in French, and Munoz's parents bought a house on Montreal's South Shore."
-        },
-        {
-          "type": "p",
-          "text": "However, they learned in October that they would have to leave Canada."
-        },
-        {
-          "type": "p",
-          "text": "The border services agency says the Munoz family was informed of the removal order on Oct. 15, which would have been enforced within a few weeks."
-        },
-        {
-          "type": "p",
-          "text": "After they requested additional time, the agency says it granted a deferral of removal until Dec. 31, \"allowing the family time to finalize their affairs and make arrangements for their departure from Canada.\""
-        },
-        {
-          "type": "list",
-          "ordered": false,
-          "items": [
-            "CBSA in Quebec enacting 'unprecedented' deportations, forcing family separations, refugee advocates say"
-          ]
-        },
-        {
-          "type": "p",
-          "text": "To obtain another extension, they needed to file an administrative stay request. They have yet to receive an answer."
-        },
-        {
-          "type": "p",
-          "text": "\"Canada has an internationally recognized system for providing refuge for those fleeing persecution in their home country,\" the agency said in a statement."
-        },
-        {
-          "type": "p",
-          "text": "\"However, the government expects people to respect its laws and leave Canada if they are not found to be in need of protection.\""
-        },
-        {
-          "type": "p",
-          "text": "Munoz was devastated. She would have obtained her two-year psychology degree from Dawson College at the end of the following semester were it not for the deportation order. Because she pays tuition rates for international students, her family has put tens of thousands of dollars toward her education."
-        },
-        {
-          "type": "p",
-          "text": "The family has also applied for permanent residence on humanitarian grounds. While they are redoubling their efforts to be allowed to stay until the end of her studies, Munoz says she doesn't want to get her hopes up."
-        },
-        {
-          "type": "h",
-          "text": "Dawson students, director write in support"
-        },
-        {
-          "type": "p",
-          "text": "Andrew Katz, one of Munoz's teachers, says hundreds of students participated in letter-writing campaigns to ask members of Parliament to delay or cancel the deportation."
-        },
-        {
-          "type": "p",
-          "text": "He says it's \"absurd\" to send away a family that has integrated so well into their community, and to prevent Munoz from obtaining her hard-earned degree."
-        },
-        {
-          "type": "p",
-          "text": "\"This is not the kind of person that I think most Canadians would want to prioritize deporting,\" he says."
-        },
-        {
-          "type": "p",
-          "text": "\"If you use an axe instead of a scalpel, there are going to be very tragic, avoidable and unnecessary cases of family separation, or situations like my student's.\""
-        },
-        {
-          "type": "p",
-          "text": "The director general of Dawson College, Toby Harper-Merrett, also sent the government a letter requesting Munoz be allowed to stay on humanitarian grounds."
-        },
-        {
-          "type": "p",
-          "text": "Signs for 18-year-old student Juliana Chaves Munoz are seen in Dawson College in Montreal, on Wednesday, Nov. 25, 2026. (Christopher Katsarov/The Canadian Press)"
-        },
-        {
-          "type": "p",
-          "text": "\"She is an exceptional student at Dawson, with excellent grades,\" wrote Harper-Merrett."
-        },
-        {
-          "type": "p",
-          "text": "\"Given the significant investment she has made in her education at the college, it would be deeply regrettable to deport her so close to completing her program of study.\""
-        },
-        {
-          "type": "p",
-          "text": "Munoz says she has been deeply touched to see that her community has rallied behind her. Alexandra Mendès, the Liberal MP representing the Brossard-Saint-Lambert riding, has also been helping the family with their immigration file."
-        },
-        {
-          "type": "p",
-          "text": "\"This whole thing, it feels like a fever dream,\" Munoz says."
-        },
-        {
-          "type": "p",
-          "text": "\"All the help that I'm receiving, I'm so grateful, but at the same time, it just makes it worse. How do I realize that I have all these people behind me when I'm just about to leave?\""
-        },
-        {
-          "type": "p",
-          "text": "Stories like Munoz's are familiar to Maryse Poisson, a director of social intervention at the Welcome Collective. The Montreal-based immigration support non-profit organization has noticed an acceleration in deportations from Quebec in 2026."
-        },
-        {
-          "type": "list",
-          "ordered": false,
-          "items": [
-            "PEQ program will not have 2nd phase of applications, Quebec immigration minister says"
-          ]
-        },
-        {
-          "type": "p",
-          "text": "\"We're seeing a real crackdown,\" she says."
-        },
-        {
-          "type": "p",
-          "text": "Along with the increase in removals, Poisson is noticing that requests for a stay are being refused at higher rates than just a few years ago."
-        },
-        {
-          "type": "p",
-          "text": "Asked about Munoz's case, Poisson says it makes no sense \"from a purely humanitarian and social standpoint.\""
-        },
-        {
-          "type": "p",
-          "text": "\"It's incredibly cruel,\" says Poisson. \"But that's just one of the examples we see every day of the agency's refusal to grant extensions.\""
-        },
-        {
-          "type": "p",
-          "text": "With just weeks to go before the removal order is enforced, Munoz and her family are hoping for a Christmas miracle to allow them to stay."
         }
       ],
       "truncated": false,
