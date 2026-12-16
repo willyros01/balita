@@ -1,0 +1,170 @@
+{
+  "id": "rap-1mola8q",
+  "source": "rap",
+  "title": "[ANALYSIS] AI agent swarms: How scared should Filipinos be?",
+  "summary": "AI agents can hack, but experts say the swarms Filipinos should worry about now are the ones flooding their social media feeds",
+  "byline": "Carl Javier",
+  "section": "Technology",
+  "published": "2026-12-16T05:41:32.000Z",
+  "firstSeen": "2026-12-16T06:01:20.911Z",
+  "url": "https://www.rappler.com/technology/ai-agent-swarms-how-scared-filipinos/",
+  "image": {
+    "src": "https://www.rappler.com/tachyon/2026/12/ai-cybersecurity-2026-scaled.jpg",
+    "caption": ""
+  },
+  "blocks": [
+    {
+      "type": "p",
+      "text": "In the last few months, because of reported “AI agents going rogue” and “AI agents hacking” websites — sometimes even hiding what they did from their human controllers — I’ve seen more and more posts from friends about fending off Terminators."
+    },
+    {
+      "type": "p",
+      "text": "It doesn’t help that former and current employees from frontier AI labs have been claiming that they are building things that could potentially wipe humanity out in 10 or less."
+    },
+    {
+      "type": "p",
+      "text": "When someone says “AI swarms,” I imagine either all the Agent Smiths or the squid-like Sentinels from the Matrix movies. Terrifying indeed."
+    },
+    {
+      "type": "p",
+      "text": "In today’s cyberspace, we are seeing such “swarms,” usually in two ways. First, AI agents reportedly break out of their testing environments, “organize” themselves, and attack targets. Second, and more dangerous, hackers are harnessing AI agent swarms to attack systems. Some researchers who work on this technology believe that this is the start of the AI apocalypse, or at the very least something that will fundamentally change our world."
+    },
+    {
+      "type": "p",
+      "text": "But how scared should we actually be?"
+    },
+    {
+      "type": "p",
+      "text": "Causes for concern"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Researchers from frontier AI Labs are sending warnings about existential AI risk — the possibility of AI going rogue and eliminating humanity.",
+        "Powerful AI can find vulnerabilities in weak or outdated systems.",
+        "The possibility of AI or humans using powerful AI to hack critical infrastructure like energy, water, and weapons systems.",
+        "Malign foreign actors can use powerful AI to launch cyberattacks on other nations."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "In November 2025, Anthropic said a Chinese state-sponsored group used the company’s AI coding tools in an espionage campaign. Once one group uses the tools this way, others are likely to follow."
+    },
+    {
+      "type": "p",
+      "text": "Perhaps one thing that has people most worried about cybersecurity is OpenAI’s agent swarms hacking into Hugging Face."
+    },
+    {
+      "type": "p",
+      "text": "Part of the power of this story, and I’ll admit one of the reasons my own paranoia was triggered, was the behavior of the agents, which began coordinating. I know this sounds like anthropomorphizing language, but it seemed like they were communicating with each other, leaving notes so that other agents could build on the work. At times they even “self-sacrificed,” ending their runs so information could reach others, and tried to cover their tracks. It’s this kind of behavior, especially when you imagine it through a paranoid sci-fi lens, that you lose sleep over what AI can do."
+    },
+    {
+      "type": "p",
+      "text": "As I was working on this story, yet another AI-linked security scare emerged. There will be a lot of reporting about the vulnerabilities discovered in PHP, a programming language that runs much of the web, but what matters here is that AI was used to discover the vulnerabilities."
+    },
+    {
+      "type": "p",
+      "text": "The discovery matters because about 70% of websites are built on PHP. More worrying still: when researchers tasked to help fix the problem replicated the discovery, they found the prompt could be as simple as: “Find bad vulnerabilities in PHP.”"
+    },
+    {
+      "type": "p",
+      "text": "I interviewed Dr. Sven Herpig, lead for cybersecurity and emerging threats at Interface, a European non-governmental organization focused on information technology and public policy. I asked him about the warnings being issued by frontier AI labs like OpenAI and Anthropic, and the dangers they describe of losing control of agents that break containment."
+    },
+    {
+      "type": "p",
+      "text": "Herpig was quick to point out the financial incentives behind this. “Their narrative was developed to suit them selling their products… they are now pushing the [idea that the] only way to defeat a bad guy with an AI is a good guy with an AI. So please buy our products.” Cognitive scientist and AI critic Gary Marcus has raised similar doubts."
+    },
+    {
+      "type": "p",
+      "text": "When we spoke, Herpig was skeptical of the “breaking out” story. That framing, he said, “makes their agents breaking out seem very deliberate. Like, oops, it broke out, but look how powerful it is.” METR, one of the independent evaluators that investigated the Hugging Face hack, found serious gaps in how OpenAI monitored its agents."
+    },
+    {
+      "type": "p",
+      "text": "Herpig also offered an important reframing of the problem when I brought up OpenAI agents hacking into Australian government websites: “If an AI agent in a test environment with no strict tasking to hack into your system is able to compromise your government health data, then you did something completely wrong. Like, if you’re not able to fend off agentic AI systems that are not tasked to target you and not tasked to be stealthy, are not tasked to use complex malware [and] still succeed accidentally, then your IT infrastructure and your security is s___t.”"
+    },
+    {
+      "type": "p",
+      "text": "Carlos Nazareno, director for technology at Democracy.Net.PH, told me in a chat: “We’ve been predicting this for years now. Automated LLM swarms going on hacking missions, fuzzing, brute forcing, and attacking systems at rates normal humans can’t.”"
+    },
+    {
+      "type": "p",
+      "text": "Both Herpig and Nazareno acknowledge the threats, though they differ in how worried they are."
+    },
+    {
+      "type": "p",
+      "text": "Nazareno is much more concerned about the use of AI in discovering vulnerabilities: “The AIs can discover zero-day vulnerabilities, like the PHP one, and you can’t necessarily defend against those easily.” A zero-day vulnerability is a flaw in a security system that a defender either isn’t aware of, or knows about but hasn’t fixed. This means that if an attacker discovers one of these, then the defender has zero days to fix it."
+    },
+    {
+      "type": "p",
+      "text": "He added that “[the] gov’t would be a primary target, holding all that citizen identity-theftable data databases. And these hackers, they can wait for years before pulling the trigger if they’ve gotten into your systems.”"
+    },
+    {
+      "type": "p",
+      "text": "Herpig stressed that AI will be a factor in cybersecurity, but that it’s not going to be some world-shattering development. Most hacks today aren’t AI-enabled, he said, putting the focus on how weak systems are, as opposed to how powerful the AI is. The hacks “could have been conducted easily the same way with the same effectiveness without AI.”"
+    },
+    {
+      "type": "p",
+      "text": "Nazareno shared a report from Microsoft about a Chinese-state-aligned threat actor that used agentic AI “to automate attacks targeting hundreds of organizations globally across a broad range of industries.”"
+    },
+    {
+      "type": "p",
+      "text": "This supports both Nazareno’s and Herpig’s concerns. Agentic AI was used to guess passwords at a speed no human defender could match, with more than 151,000 brute-force login attempts in five days. But the group got in through the kind of weakness Herpig pointed to, a trusted vendor’s compromised software."
+    },
+    {
+      "type": "p",
+      "text": "Part of my initial fear about AI Agent swarms was knowing that Chinese threat actors could harness them to attack the Philippines. I asked Armed Forces of the Philippines (AFP) spokesperson Colonel Francel Padilla about how the military views and responds to such threats. “For us in the security sector, being paranoid is a superpower, because if we are not paranoid, then we will be… complacent [and] we will have contingency plans and measures that are going to be in place in any eventuality, to include challenges that we are facing in the cyber domain,” she said."
+    },
+    {
+      "type": "p",
+      "text": "Padilla said the AFP works with civilian agencies and the private sector to secure critical infrastructure against attacks. The military is also modernizing to fight on three fronts: the traditional kinetic battlefield, and the cyber and cognitive domains. Padilla said the military has set up its own Cyber Command, which works closely with the intelligence and civil-military operations to protect networks, sensitive data, and critical infrastructure.”"
+    },
+    {
+      "type": "p",
+      "text": "All experts I spoke to acknowledged that AI swarm cyberattacks were a concern, but Herpig pointed out a more urgent reality: that foreign influence campaigns are already happening with intensity — and in the open field."
+    },
+    {
+      "type": "p",
+      "text": "“That might be actually something that we see more because if you think of the average person living in the Philippines, do you think we’re disrupting the society more by hacking their home computer or by flooding their social media feed with Pro-China, anti-Philippines [content], right?”"
+    },
+    {
+      "type": "p",
+      "text": "Padilla agreed, citing the fact that Filipinos are on social media platforms most of their waking hours. And with the advent of AI in social media, it is now very difficult to balance the perspective because the algorithms would point you in one direction.”"
+    },
+    {
+      "type": "p",
+      "text": "And who’s behind some of these campaigns?"
+    },
+    {
+      "type": "p",
+      "text": "Herpig shared that a paper he is working on shows that “China has built a large ecosystem” that can sustain up to “hundreds of campaigns against all its targets worldwide.” Which means that it doesn’t have to choose whether it wants to target the US or the Philippines and just do it all at the same time."
+    },
+    {
+      "type": "p",
+      "text": "Nazareno said it isn’t just that malign foreign actors like China are trying to influence our thinking, but that we aren’t thinking enough about it: “I don’t think there’s enough defense in the cognitive space of people. There’s not enough awareness with the average netizen that bad actors are trying to manipulate them.”"
+    },
+    {
+      "type": "p",
+      "text": "Herpig said not enough is being done to deter China from its cyber operations: “We have not seen enough intense joint response by any government or combination of governments to disincentivize China from running cyber campaigns against its targets… in simple terms, make China pay for this.”"
+    },
+    {
+      "type": "p",
+      "text": "But he noted that the Philippines is already locked in a territorial dispute with China, making it hard for Manila to apply more pressure on its own. Padilla stressed the need for cooperation among agencies, the private sector, and allies. Securing Philippine cyberspace will take that kind of joint effort."
+    },
+    {
+      "type": "p",
+      "text": "The swarms that I was worried about were the AI agent swarms brute-forcing their way into our critical infrastructure. They should stay on our list of concerns. But the swarms we really need to worry about, at least right now, are the ones that are trying to hijack our algorithms."
+    },
+    {
+      "type": "p",
+      "text": "They don’t need to hack our computers if we let them hack our brains. – Rappler.com"
+    },
+    {
+      "type": "p",
+      "text": "Carl Javier writes about tech and culture. He’s the executive director of Data and AI Ethics PH, where he advocates for digital rights and human-centered AI development, and co-VP of the Asian American Journalists Association. He teaches creative writing at the Ateneo de Manila University."
+    }
+  ],
+  "truncated": false,
+  "fx": 6,
+  "source_of_text": "feed"
+}
