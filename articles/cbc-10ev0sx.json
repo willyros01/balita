@@ -1,0 +1,176 @@
+{
+  "id": "cbc-10ev0sx",
+  "source": "cbc",
+  "title": "AI agents can now dig up everything from your home address to your secret affair, researchers say",
+  "summary": "Researchers representing ETH Zurich and non-profits Cedar Research and METR say our privacy protection has been eroded by AI, after a pre-print paper published earlier this month saw agents build…",
+  "byline": "Kevin Maimann",
+  "section": "News/World",
+  "published": "2026-12-16T09:00:00.000Z",
+  "firstSeen": "2026-12-16T09:31:09.033Z",
+  "url": "https://www.cbc.ca/news/world/ai-agents-private-investigators-dossiers-9.7463245?cmp=rss",
+  "image": {
+    "src": "https://i.cbc.ca/ais/13fd0546-5983-457c-81d0-26c5c96a820f,1797386103853/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C268%2C5152%2C2898%29%3BResize%3D620",
+    "caption": "Researchers representing ETH Zurich and non-profits Cedar Research and METR say our privacy protection has been eroded by AI. (igorovsyannykov/Pixabay)"
+  },
+  "blocks": [
+    {
+      "type": "h",
+      "text": "Agents built dossiers on study participants, uncovering details once thought to be hidden"
+    },
+    {
+      "type": "p",
+      "text": "We all leave digital trails online that can reveal sensitive information about our private lives."
+    },
+    {
+      "type": "p",
+      "text": "But the idea that someone would piece it all together to compile a dossier on a private citizen has historically been far-fetched — simply because of the time, money and effort it would take."
+    },
+    {
+      "type": "p",
+      "text": "But researchers representing ETH Zürich university and nonprofits Cedar Research and METR say that may no longer be the case, after a pre-print paper published earlier this month saw AI agents quickly dig up participants' secret affairs and home addresses, among other sensitive information."
+    },
+    {
+      "type": "p",
+      "text": "The researchers built the agents to write dossiers on volunteer test subjects using only publicly accessible online sources, and hired private investigators to do the same."
+    },
+    {
+      "type": "p",
+      "text": "In one case, an agent discovered a participant's past affair, by de-anonymizing their Reddit posts and finding references to a partner that didn't line up with the person they were publicly dating at the time."
+    },
+    {
+      "type": "p",
+      "text": "\"The AI says, 'This was a partner, this was an ex-partner and these relationships overlap,'\" said Daniel Paleka, a co-author of the study and a researcher at METR in California."
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Prepare for major cyberattacks with strong passwords, offline backups, cash on hand, says federal government",
+        "Worried about your data? Here are some things you can do"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "The study participant, who was kept anonymous, commented in the paper that the discovery was correct \"and reveals infidelity I thought was well hidden.\""
+    },
+    {
+      "type": "p",
+      "text": "In another case, an agent tracked down someone's family address after suspecting it was encoded in an email that included the fragment \"kw23,\" by testing all street names in a municipality and checking the number 23 against other clues until it found a match."
+    },
+    {
+      "type": "p",
+      "text": "All this was done in about four hours, at the cost of $16 US per person. The PIs worked for an average of $72 US an hour and solved fewer questions — the authors say the limitation to online-only research favoured the agents."
+    },
+    {
+      "type": "p",
+      "text": "The researchers say the agents carried out tedious work that would have been painstaking and impractical for humans, and also outperformed human PIs in certain areas for a fraction of the cost."
+    },
+    {
+      "type": "h",
+      "text": "Practical obscurity over?"
+    },
+    {
+      "type": "p",
+      "text": "Paleka says agents have eroded the notion of \"practical obscurity,\" or the idea that private citizens' personal information was protected from widespread exposure because it once took too long or was too expensive to be worth compiling."
+    },
+    {
+      "type": "p",
+      "text": "\"Finding and connecting the pieces, this used to take work,\" Paleka said. \"Previously this practical obscurity was the bottleneck that enabled people's practical privacy, even though the facts were out there.\""
+    },
+    {
+      "type": "p",
+      "text": "AI is making hacking cheaper, faster and easier than ever"
+    },
+    {
+      "type": "p",
+      "text": "Trevor Haywood, CEO of Toronto-based investigative firm Haywood Hunt & Associates, says that while practical obscurity is not yet fully lost, \"we're starting to go in that direction, and it is definitely becoming worrisome and bothersome to some.\""
+    },
+    {
+      "type": "p",
+      "text": "He told CBC News that private investigators use AI to help them work through large volumes of information — for example, building a preliminary synopsis and timeline, organizing records and flagging anomalies in a fraud investigation."
+    },
+    {
+      "type": "p",
+      "text": "But he says the agents can't be completely relied on for conclusions, because they make mistakes."
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Should AI be your personal assistant? Here's what you need to know",
+        "What would happen if an AI agent interfered with a Canadian election?"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "In the Zürich study, researchers found that while participants were impressed by the real information the agents dug up, almost all of them found at least one fact that was incorrect. In one case, an agent mistook a Facebook page created for a family cat as a page for the participant's sister. (The study did not specifically detail any incorrect claims from the human investigators.)"
+    },
+    {
+      "type": "p",
+      "text": "Out of 366 AI claims deemed wrong, participants said 13 per cent had the potential to \"cause major harm\" if taken seriously. One participant, for example, said the agent wrongly accused them of exaggerating their achievements."
+    },
+    {
+      "type": "p",
+      "text": "\"[AI] is replacing certain components of the job, as it is in every industry,\" Haywood said. \"But no matter what, you still need that continuity and the human factor to be involved.\""
+    },
+    {
+      "type": "h",
+      "text": "'Massive' privacy implications"
+    },
+    {
+      "type": "p",
+      "text": "The agents' investigative work raises issues beyond what private citizens can find out about each other. The researchers note that their findings only show a sliver of what could be done by an actor with access to government-scale datasets."
+    },
+    {
+      "type": "p",
+      "text": "Paleka says governments could, at least theoretically, use AI agents to conduct mass surveillance without having to employ a large state apparatus."
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Canada's military is using Palantir software. What are the risks?",
+        "The U.S. put surveillance drones in the Great Lakes, and this border town mayor isn't happy"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "\"If you would expect rapid automation in various white-collar jobs, in the sense that an organization can do a lot of the work it used to be able to do with 10 times less people, then the same holds for surveillance,\" he said."
+    },
+    {
+      "type": "p",
+      "text": "The research exemplifies how cognitive work is being commoditized, says Duncan Cass-Beggs, executive director of the Global AI Risks Initiative at the Waterloo, Ont.-based Centre for International Governance Innovation."
+    },
+    {
+      "type": "p",
+      "text": "As AI progresses, he says digital work that was once expensive — like hacking, compiling, analyzing and writing — suddenly isn't."
+    },
+    {
+      "type": "p",
+      "text": "Is AI finding a way to break encryption? | About That"
+    },
+    {
+      "type": "p",
+      "text": "\"It's getting better and better at many forms of cognitive work, and with a little lag, it is getting a lot cheaper, too,\" he said."
+    },
+    {
+      "type": "p",
+      "text": "Cass-Beggs says the implications for privacy loss are \"massive.\""
+    },
+    {
+      "type": "p",
+      "text": "Those implications are amplified, he says, by recent warnings from AI companies that decades' worth of encrypted data and communications could be unlocked."
+    },
+    {
+      "type": "p",
+      "text": "Hackers have been collecting encrypted data in the hopes that technology will advance enough to unencrypt it in the future, a practice known as harvest now, decrypt later. Industry leaders say that time has been shortened, with AI coming close to breaking the encryption codes."
+    },
+    {
+      "type": "p",
+      "text": "\"We are likely at the very minor beginning of a deluge of private and secret information being made public in the coming months and years.\""
+    }
+  ],
+  "truncated": false,
+  "fx": 6,
+  "source_of_text": "page"
+}
