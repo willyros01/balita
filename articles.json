@@ -1,6 +1,6 @@
 {
   "version": "0.17.20",
-  "updated": "2026-12-16T22:01:40.287Z",
+  "updated": "2026-12-16T22:10:54.765Z",
   "sources": [
     {
       "id": "inq",
@@ -183,7 +183,7 @@
       "truncated": true,
       "fx": 6,
       "source_of_text": "summary",
-      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
+      "why": "doorway HTTP 403; direct HTTP 403"
     },
     {
       "id": "inq-1iamqdh",
@@ -13194,7 +13194,7 @@
       "byline": "dlejano",
       "section": "Asia",
       "published": "2026-12-16T10:52:22.000Z",
-      "firstSeen": "2026-12-16T22:01:07.908Z",
+      "firstSeen": "2026-12-16T22:10:18.811Z",
       "url": "https://globalnation.inquirer.net/352954/shanghai-vice-mayor-visits-taiwan-for-annual-city-forum",
       "image": {
         "src": "https://globalnation.inquirer.net/files/2026/12/Shanghai-vice-mayor-visits-Taiwan-for-annual-city-forum-scaled.jpg",
@@ -23621,7 +23621,7 @@
       "truncated": true,
       "fx": 6,
       "source_of_text": "summary",
-      "why": "doorway HTTP 403; direct HTTP 403"
+      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
     },
     {
       "id": "inqn-12lu7qj",
