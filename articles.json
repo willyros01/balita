@@ -1,6 +1,6 @@
 {
   "version": "0.17.20",
-  "updated": "2026-12-17T09:31:29.927Z",
+  "updated": "2026-12-17T09:40:18.078Z",
   "sources": [
     {
       "id": "inq",
@@ -52,6 +52,31 @@
     }
   ],
   "articles": [
+    {
+      "id": "grd-qboo5j",
+      "source": "grd",
+      "title": "Philippine senate convicts Sara Duterte in move that ends her 2028 presidential bid",
+      "summary": "<p>Thousands of riot police deployed as opposing groups of demonstrators gather for verdict against daughter of Rodrigo Duterte</p><p></p><p>Philippine senators have found vice-president Sara Duterte…",
+      "byline": "Oliver Holmes and agencies",
+      "section": "Philippines",
+      "published": "2026-12-17T09:29:10.000Z",
+      "firstSeen": "2026-12-17T09:39:47.531Z",
+      "url": "https://www.theguardian.com/world/2026/dec/17/philippines-senate-convicts-sara-duterte-ends-her-2028-presidential-bid",
+      "image": {
+        "src": "https://i.guim.co.uk/img/media/e3bb48988f9abd919ff2ba6e2c7926319236c979/500_0_5000_4000/master/5000.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=464ce98e0bdd2128264ff315987480fc",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "<p>Thousands of riot police deployed as opposing groups of demonstrators gather for verdict against daughter of Rodrigo Duterte</p><p></p><p>Philippine senators have found vice-president Sara Duterte guilty of accumulating unexplained wealth, in a move that will remove her from office and disqualify her from running to become the country’s next leader.</p><p>After a drama-filled ​23-week trial, 14 of 20 senators present at the verdict voted against Duterte, who was accused of <a href=\"https://www.theguardian.com/world/2026/may/11/philippine-vice-president-sara-duterte-impeached-ferdinand-marcos-jr-wife\">amassing unexplained wealth</a> as vice-president, based on what prosecutors said were clear discrepancies in her financial records and asset declarations. The Senate impeachment court said Duterte was guilty of unexplained wealth and that the penalty of “removal from office and disqualification to hold any office under the Republic of the Philippines is hereby imposed”.</p> <a href=\"https://www.theguardian.com/world/2026/dec/17/philippines-senate-convicts-sara-duterte-ends-her-2028-presidential-bid\">Continue reading...</a>"
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "direct circuit open after repeated HTTP 403"
+    },
     {
       "id": "abs-ijdp1e",
       "source": "abs",
@@ -119,54 +144,29 @@
       "why": "headline only by design — this outlet blocks article pages"
     },
     {
-      "id": "inq-dzephh",
-      "source": "inq",
-      "title": "WATCH: Vicente Sotto III votes ‘guilty’ in VP Duterte trial",
-      "summary": "MANILA, Philippines — Senator-Judge Vincente Sotto III votes “guilty” in Vice President Sara Duterte’s impeachment trial, saying that the court was waiting for explanations from her but all it got…",
-      "byline": "",
-      "section": "",
-      "published": "2026-12-17T09:17:08.000Z",
-      "firstSeen": "2026-12-17T09:31:04.750Z",
-      "url": "https://newsinfo.inquirer.net/2359482/watch-vicente-sotto-iii-votes-guilty-in-vp-duterte-trial",
+      "id": "grd-nl8jiq",
+      "source": "grd",
+      "title": "Tobacco group Imperial Brands rejects £28.8bn offer from US and Japanese rivals",
+      "summary": "<p>FTSE 100 firm tells investors that bid from Altria and Japan Tobacco ‘significantly undervalues’ company</p><p>Imperial Brands has rejected a £28.8bn cash takeover offer from its rivals <a…",
+      "byline": "Lauren Almeida",
+      "section": "Imperial Brands",
+      "published": "2026-12-17T09:21:13.000Z",
+      "firstSeen": "2026-12-17T09:39:47.543Z",
+      "url": "https://www.theguardian.com/business/2026/dec/17/tobacco-group-imperial-brands-rejects-offer-from-us-and-japanese-rivals",
       "image": {
-        "src": "https://newsinfo.inquirer.net/files/2026/12/VicenteSottoIII-VPTrial-17Dec2026-620x322.jpg",
+        "src": "https://i.guim.co.uk/img/media/f2be95fd2a9225524bf5490a3d90ea70d774ce60/333_0_3334_2668/master/3334.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=7ad73db5e41e7cefa5242e94f1ab3101",
         "caption": ""
       },
       "blocks": [
         {
           "type": "p",
-          "text": "MANILA, Philippines — Senator-Judge Vincente Sotto III votes “guilty” in Vice President Sara Duterte’s impeachment trial, saying that the court was waiting for explanations from her but all it got were denials of the allegation against her.... Keep on reading: WATCH: Vicente Sotto III votes ‘guilty’ in VP Duterte trial"
+          "text": "<p>FTSE 100 firm tells investors that bid from Altria and Japan Tobacco ‘significantly undervalues’ company</p><p>Imperial Brands has rejected a £28.8bn cash takeover offer from its rivals <a href=\"https://www.theguardian.com/business/2026/nov/26/marlboro-maker-altria-considering-takeover-bid-for-imperial-brands\">Altria and Japan Tobacco</a>, telling its investors that the bid “significantly undervalues” the cigarette maker.</p><p>The FTSE 100 company, which owns Davidoff cigarettes and Blu vapes, said it was “willing to consider any further proposal”, as it confirmed that it had already rejected two prior offers from its rivals.</p> <a href=\"https://www.theguardian.com/business/2026/dec/17/tobacco-group-imperial-brands-rejects-offer-from-us-and-japanese-rivals\">Continue reading...</a>"
         }
       ],
       "truncated": true,
       "fx": 6,
       "source_of_text": "summary",
-      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
-    },
-    {
-      "id": "inq-17ypfy9",
-      "source": "inq",
-      "title": "Sara Duterte convicted",
-      "summary": "MANILA, Philippines — Guilty. This was the final verdict of the Senate impeachment court as at least two-thirds of the qualified senator-judges voted to convict Vice President Sara Duterte on…",
-      "byline": "",
-      "section": "",
-      "published": "2026-12-17T09:16:21.000Z",
-      "firstSeen": "2026-12-17T09:31:04.812Z",
-      "url": "https://newsinfo.inquirer.net/2358384/sara-duterte-ousted-disqualified-from-running-in-2028",
-      "image": {
-        "src": "https://newsinfo.inquirer.net/files/2026/12/1-Could-Sara-Duterte-lose-her-office-but-still-run-in-2028_-620x349.png",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "MANILA, Philippines — Guilty. This was the final verdict of the Senate impeachment court as at least two-thirds of the qualified senator-judges voted to convict Vice President Sara Duterte on Thursday, Dec. 17. The conviction removes Duterte from office and disqualifies her from holding any public office, effectively barring her from running for president in the 2028 elections. In a 15-4 vote, the senator-judges found Duterte guilty under Article II, the sole remaining impeachment charge, involving allegations that she had amassed P817 million in unexplained wealth. READ: LOOK: How senator-judges voted on Sara Duterte’s impeachment case Article II alleges that Duterte [&hellip;]... Keep on reading: Sara Duterte convicted"
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
+      "why": "direct circuit open after repeated HTTP 403"
     },
     {
       "id": "gma-1bjbpa0",
@@ -259,7 +259,7 @@
       "truncated": true,
       "fx": 6,
       "source_of_text": "summary",
-      "why": "direct circuit open after repeated HTTP 403"
+      "why": "direct HTTP 403"
     },
     {
       "id": "dw-sb6c6f",
@@ -358,31 +358,6 @@
       "source_of_text": "page"
     },
     {
-      "id": "inq-ffwqgi",
-      "source": "inq",
-      "title": "Villar siblings split votes: Camille acquits, Mark convicts Sara Duterte",
-      "summary": "MANILA, Philippines – Senator-judges and siblings Camille and Mark Villar cast opposing votes in the impeachment trial of Vice President Sara Duterte, with Camille voting to acquit and Mark voting to…",
-      "byline": "",
-      "section": "",
-      "published": "2026-12-17T09:10:02.000Z",
-      "firstSeen": "2026-12-17T09:31:05.774Z",
-      "url": "https://newsinfo.inquirer.net/2359479/villar-siblings-split-votes-camille-acquits-mark-convicts-sara-duterte",
-      "image": {
-        "src": "https://newsinfo.inquirer.net/files/2026/09/24sept2026-markvi-620x413.jpg",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "MANILA, Philippines – Senator-judges and siblings Camille and Mark Villar cast opposing votes in the impeachment trial of Vice President Sara Duterte, with Camille voting to acquit and Mark voting to convict. Explaining her vote, Camille said that after the impeachment proceedings, she found that “the evidence is not sufficient.” “Because suspicion is not proof. Outrage is not proof. Inferences and assumptions are not proof,” she emphasized. “Hindi maaaring palitan ng hinala at haka-haka ang ebidensya at sabihing sapat na. Hindi maaaring ibatay ang isang hatol na ganitong kabigat ang epekto sa mga konklusyong hindi sapat na pinagtibay ng ebidensya at [&hellip;]... Keep on reading: Villar siblings split votes: Camille acquits, Mark convicts Sara Duterte"
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
-    },
-    {
       "id": "gma-541wvm",
       "source": "gma",
       "title": "Migz Zubiri's vote: Convict Sara Duterte",
@@ -424,148 +399,6 @@
         {
           "type": "p",
           "text": "He said he knew that many in Mindanao were hoping for his vote, but maintained that he needed to do his duty. —LDF, GMA News"
-        }
-      ],
-      "truncated": false,
-      "fx": 6,
-      "source_of_text": "page"
-    },
-    {
-      "id": "inq-62m3bc",
-      "source": "inq",
-      "title": "Fire razes 10 houses in Antipolo City",
-      "summary": "LUCENA CITY &#8211; A fire of unknown origin broke out in Antipolo City, Rizal, and razed 10 houses on Tuesday night. In a belated report released on Thursday, the Calabarzon police said the fire…",
-      "byline": "",
-      "section": "",
-      "published": "2026-12-17T09:08:43.000Z",
-      "firstSeen": "2026-12-17T09:31:06.706Z",
-      "url": "https://newsinfo.inquirer.net/2359476/fire-razes-10-houses-in-antipolo-city",
-      "image": {
-        "src": "https://newsinfo.inquirer.net/files/2023/10/Antipolo-Rizal-map-filephoto-100323-300x169.png",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "LUCENA CITY &#8211; A fire of unknown origin broke out in Antipolo City, Rizal, and razed 10 houses on Tuesday night. In a belated report released on Thursday, the Calabarzon police said the fire started around 7:30 p.m. in Barangay Sta. Cruz. The fire gutted 10 homes and rendered 12 families composed of 50 individuals aho were left homeless and are now being taken cared of by social workers. READ: Police probe into fire that razed 5 houses in Antipolo City Saturday No injuries were reported, according to police, but they did not state the estimated property damage. Authorities are still [&hellip;]... Keep on reading: Fire razes 10 houses in Antipolo City"
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
-    },
-    {
-      "id": "inq-1nmwa7z",
-      "source": "inq",
-      "title": "NBA expected to add expansion teams in Vegas and Seattle",
-      "summary": "NBA team owners are expected to award expansion teams to Las Vegas and Seattle after hearing presentations from prospective ownership groups from those cities, ESPN reported on Wednesday. Citing…",
-      "byline": "Agence France-Presse",
-      "section": "",
-      "published": "2026-12-17T09:07:42.000Z",
-      "firstSeen": "2026-12-17T09:31:08.494Z",
-      "url": "https://sports.inquirer.net/711822/nba-expected-to-add-expansion-teams-in-vegas-and-seattle",
-      "image": {
-        "src": "https://sports.inquirer.net/files/2026/12/AFP__20120619__146567383__v3__HighRes__OklahomaCityThunderVMiamiHeatGameFour-620x499.jpg",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "FILE–: Fans of the former NBA franchise Seattle SuperSonics which moved and became the Oklahoma City Thunder, show support for the Miami Heat to beat the Thunder in Game Four of the 2012 NBA Finals. Ronald Martinez/Getty Images/AFP"
-        },
-        {
-          "type": "p",
-          "text": "NBA team owners are expected to award expansion teams to Las Vegas and Seattle after hearing presentations from prospective ownership groups from those cities, ESPN reported on Wednesday."
-        },
-        {
-          "type": "p",
-          "text": "Citing unnamed sources, the report said the Las Vegas team is expected to go to Walmart heiress Nancy Walton Laurie and her husband Bill Laurie for $13 billion, $10.5 billion for the club plus $2.5 billion for a new arena."
-        },
-        {
-          "type": "p",
-          "text": "The Seattle team is expected to be awarded for $8 billion to Samantha Holloway, owner of the NHL Seattle Kraken, and play in the same new arena the hockey team calls home."
-        },
-        {
-          "type": "p",
-          "text": "NBA owners will vote next week to approve to the Las Vegas team with the league working to finalize the Seattle deal into early next year, according to the report."
-        },
-        {
-          "type": "p",
-          "text": "NBA commissioner Adam Silver said at last Friday’s NBA Cup final that “we have made tremendous progress with both Las Vegas and Seattle… and I’m hopeful that we’re ultimately going to be expanding to both of those cities.”"
-        },
-        {
-          "type": "p",
-          "text": "Silver said the Seattle arena was “essentially NBA ready” while he had been looking last week at potential NBA arena sites in Las Vegas for the “multi-year project” of site selection, arena design, legal approvals and the start of construction."
-        },
-        {
-          "type": "p",
-          "text": "The teams would be targeted to join the NBA for the 2029-30 campaign, Silver said."
-        },
-        {
-          "type": "p",
-          "text": "That would give the NBA a total of 32 teams and, with both new teams in the western United States, would require some measure of realignment for balance, with either Memphis or Minnesota moving to the Eastern Conference to have 16 clubs in each conference."
-        },
-        {
-          "type": "image",
-          "src": "https://sports.inquirer.net/files/2026/12/AP26334778132982.jpg",
-          "caption": "NBA Commissioner Adam Silver Miami All-Star 2028"
-        },
-        {
-          "type": "p",
-          "text": "NBA Commissioner Adam Silver speaks after announcing that Miami will host the 2028 NBA All-Star Game and related events during a news conference in Miami, Monday, Nov. 30, 2026. (AP Photo/Marta Lavandier)"
-        },
-        {
-          "type": "p",
-          "text": "Silver, however, did not rule out a greater shakeup of NBA divisions."
-        },
-        {
-          "type": "p",
-          "text": "“It’s an opportunity to take a step back and really think about what the best way is to present the competition,” Silver said."
-        },
-        {
-          "type": "p",
-          "text": "The Seattle SuperSonics were added as an NBA expansion team in 1967 and won an NBA title in 1979. They returned to the NBA Finals in 1996 but lost to the Michael Jordan-led Chicago Bulls."
-        },
-        {
-          "type": "p",
-          "text": "In 2006, after being unable to obtain assurances of renovation for their home arena, the Sonics’ owners sold the club to Oklahoma businessman Clay Bennett for $350 million."
-        },
-        {
-          "type": "p",
-          "text": "The same arena, with renovations, would be the club’s new home after being reworked for the expansion NHL Kraken’s debut in 2021."
-        },
-        {
-          "type": "p",
-          "text": "In April 2008, club owners approved moving the team to Oklahoma City, where it was renamed the Thunder."
-        },
-        {
-          "type": "p",
-          "text": "In 2013, a Seattle group made a pitch to relocate the Sacramento Kings to Seattle, but team owners voted against the move and Indian-born businessman Vivek Ranadive saved the club for the California capital."
-        },
-        {
-          "type": "h",
-          "text": "Unique opportunity"
-        },
-        {
-          "type": "p",
-          "text": "Silver has said the new Seattle team would take the SuperSonics name and history of the former club with the blessings of Bennett and the Thunder."
-        },
-        {
-          "type": "p",
-          "text": "“I don’t think there’s any opportunity in the history of sports quite like this where you have a multi-generational fan base that already exists. We can all even picture the green and yellow, the SuperSonics name is out there,” Silver said."
-        },
-        {
-          "type": "p",
-          "text": "“I’ve talked directly to Clay Bennett and Oklahoma City, which is more than willing to return that history to the community and knows that, and strongly feels that, would be the right thing to do,” Silver said."
-        },
-        {
-          "type": "p",
-          "text": "“I’m looking at my basketball operations folks to understand exactly how that works. But yes, the notion is and I’ve said (Bennett) wants to make that contribution. I think it’s important for him as well that the Sonic heritage be kept together.”"
-        },
-        {
-          "type": "p",
-          "text": "Las Vegas has been a hotbed for clubs with the NHL arriving in 2017, the NFL Raiders relocating from Oakland in 2020 and Major League Baseball’s former Oakland A’s awaiting the opening of a new Vegas ballpark in 2028."
         }
       ],
       "truncated": false,
@@ -623,31 +456,6 @@
       "truncated": false,
       "fx": 6,
       "source_of_text": "page"
-    },
-    {
-      "id": "inq-1q2quwf",
-      "source": "inq",
-      "title": "Zubiri casts 14th guilty vote, reaching Duterte’s conviction threshold",
-      "summary": "MANILA, Philippines — Senator-judge Juan Miguel &#8220;Migz&#8221; Zubiri is the 14th senator-judge to render a &#8216;guilty&#8217; vote on the verdict day of Vice President Sara Duterte&#8217;s…",
-      "byline": "",
-      "section": "",
-      "published": "2026-12-17T09:06:31.000Z",
-      "firstSeen": "2026-12-17T09:31:08.698Z",
-      "url": "https://newsinfo.inquirer.net/2359478/zubiri-14th-guilty-vote-in-duterte-trial-conviction-threshold-reached",
-      "image": {
-        "src": "https://newsinfo.inquirer.net/files/2026/08/zubiri-impeachment-04august2026-620x403.jpg",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "MANILA, Philippines — Senator-judge Juan Miguel &#8220;Migz&#8221; Zubiri is the 14th senator-judge to render a &#8216;guilty&#8217; vote on the verdict day of Vice President Sara Duterte&#8217;s impeachment trial Thursday, Dec. 17. His vote effectively reached the voting threshold needed to convict the vice president, with Senate President Win Gatchalian still to vote after him. At least 14 guilty votes are needed to secure a conviction of the vice president. READ: LOOK: How senator-judges voted on Sara Duterte&#8217;s impeachment case As a Mindanaoan like Duterte, Zubiri clarified that his vote does not erase his love for Mindanao./dp... Keep on reading: Zubiri casts 14th guilty vote, reaching Duterte’s conviction threshold"
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
     },
     {
       "id": "gma-1q5ew7f",
@@ -1546,7 +1354,7 @@
       "truncated": true,
       "fx": 6,
       "source_of_text": "summary",
-      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
+      "why": "doorway HTTP 403; direct HTTP 403"
     },
     {
       "id": "inq-1vi3cq",
@@ -3958,6 +3766,90 @@
       "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
     },
     {
+      "id": "inq-8yx31t",
+      "source": "inq",
+      "title": "Sara guilty, Lito Lapid says: ‘Wala pong personalan’",
+      "summary": "MANILA, Philippines — Saying his decision was based on evidence of alleged misdeclarations in her Statement of Assets, Liabilities and Net Worth (SALN), not political alliances, Senator-judge Lito…",
+      "byline": "jbaguia",
+      "section": "",
+      "published": "2026-12-17T08:15:00.000Z",
+      "firstSeen": "2026-12-17T09:40:01.923Z",
+      "url": "https://cebudailynews.inquirer.net/795119/sara-guilty-lito-lapid-says-wala-pong-personalan",
+      "image": {
+        "src": "https://cebudailynews.inquirer.net/files/2026/12/WhatsApp-Image-2026-09-15-at-16.57.35-2048x1364-1-620x413.jpg",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "MANILA, Philippines — Saying his decision was based on evidence of alleged misdeclarations in her Statement of Assets, Liabilities and Net Worth (SALN), not political alliances, Senator-judge Lito Lapid on Thursday voted to convict Vice President Sara Duterte on Article II of the Articles of Impeachment."
+        },
+        {
+          "type": "p",
+          "text": "Explaining his vote, Lapid stressed that government officials are required by law to truthfully declare their assets, noting that violations of SALN rules had led to the removal of former Supreme Court chief justices Renato Corona and Maria Lourdes Sereno."
+        },
+        {
+          "type": "p",
+          "text": "According to Lapid, since Duterte admitted that she has been wed to her husband Manases Carpio, and that they do not have a prenuptial agreement on their assets, their properties must be declared under the vice president’s SALN."
+        },
+        {
+          "type": "p",
+          "text": "“Tama po ba ‘yon sa batas? Dapat po ang lahat ng ari-arian ng mag-asawa ay ma-deklara sa SALN. Mabigat po ang parusa ng SALN (law), wala pong mataas na pwesto tulad ng presidente, vice president, mga senador na kasama ko dito, congressman, gobernador, mayor, SK, kapitan, hanggang kagawad, ang (hindi) mananagot kapag mali ang SALN,” Lapid said."
+        },
+        {
+          "type": "p",
+          "text": "(Is that correct under the law? All the properties of couples should be declared under the SALN. The SALN (law) prescribes stiff penalties, nobody in high positions in the government like presidents, vice presidents, senators, congressmen, governors, mayors, SK, barangay captains, up to barangay council can escape accountability when there are SALN errors.)"
+        },
+        {
+          "type": "h",
+          "text": "Reference to Corona impeachment"
+        },
+        {
+          "type": "p",
+          "text": "“Ngayon kung naalala niyo po si Chief Justice Corona, natanggal po dahil sa SALN. Naaalala niyo rin po si Justice Sereno, natanggal din po bilang chief justice ng Supreme Court dahil sa SALN. Kaya ako po ay nagsasabi lang ng totoo dahil sa nakita ko dito at ebidensya,” he added."
+        },
+        {
+          "type": "p",
+          "text": "(If you remember Chief Justice Corona, he was removed due to a SALN. You can remember Justice Sereno, she was also removed as a chief justice of the Supreme Court because of the SALN. I am only telling the truth here based on what I saw and the evidence.)"
+        },
+        {
+          "type": "p",
+          "text": "He clarified that he was not accusing the vice president of anything, saying his decision was based on her own statements and the evidence presented before the court."
+        },
+        {
+          "type": "p",
+          "text": "“Wala pong personalan, wala pong Marcos, walang Duterte, ang hatol ko ay guilty,” Lapid said."
+        },
+        {
+          "type": "h",
+          "text": "‘She did herself in’"
+        },
+        {
+          "type": "p",
+          "text": "According to Lapid, he is not accusing Duterte of anything, but the statements that led to his vote came from the vice president herself, when she testified before the impeachment court last December 4."
+        },
+        {
+          "type": "p",
+          "text": "“Hindi ko po pinaparatangan ang ating vice president […] siya po mismo ang nagsasabi, ang sa kasabihan po ng matatanda, nahuhuli raw ang isda sa sariling bibig,” he said."
+        },
+        {
+          "type": "p",
+          "text": "(I am not accusing our vice president […] she herself said these things, as the elderly used to say, fishes are caught through their mouths.)"
+        },
+        {
+          "type": "p",
+          "text": "“Konsensiya po para sa sambayanang Pilipino. Wala pong personalan, wala pong Marcos, walang Duterte, ang hatol ko, ay guilty,” he added."
+        },
+        {
+          "type": "p",
+          "text": "(This is based on my conscience for the Filipino people. There is nothing personalan, this is not about Marcos nor Duterte, my verdict is guilty.)"
+        }
+      ],
+      "truncated": false,
+      "fx": 6,
+      "source_of_text": "page"
+    },
+    {
       "id": "rap-w1dbn8",
       "source": "rap",
       "title": "RESULTS: December 2026 Professional Mechanical Engineers Oral Examination/Technical Evaluation",
@@ -4197,6 +4089,56 @@
       "why": "direct circuit open after repeated HTTP 403"
     },
     {
+      "id": "inq-p4wrog",
+      "source": "inq",
+      "title": "Romblon sea turtle deaths reach 194; Magdiwang tally rises to 81",
+      "summary": "CALAPAN CITY, Oriental Mindoro — The number of dead sea turtles recorded in Romblon has climbed to 194, with Magdiwang town accounting for the highest number of reported deaths at 81, according to…",
+      "byline": "",
+      "section": "",
+      "published": "2026-12-17T08:05:11.000Z",
+      "firstSeen": "2026-12-17T09:40:03.674Z",
+      "url": "https://newsinfo.inquirer.net/2359416/romblon-sea-turtle-deaths-reach-194-magdiwang-tally-rises-to-81",
+      "image": {
+        "src": "https://newsinfo.inquirer.net/files/2026/12/Romblon-seeks-probe-into-rising-sea-turtle-deaths--620x349.jpg",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "CALAPAN CITY, Oriental Mindoro — The number of dead sea turtles recorded in Romblon has climbed to 194, with Magdiwang town accounting for the highest number of reported deaths at 81, according to the latest provincial government tally on Thursday. The Romblon Provincial Information Office said the cumulative figure as of noon was based on reports consolidated from responders and submitted through the municipal agriculture offices. Romblon town had the second-highest number at 66, followed by Cajidiocan with 24. READ: UPLB conservation group urges probe into Romblon turtle deaths The other reported deaths were in the towns of San Fernando (six), [&hellip;]... Keep on reading: Romblon sea turtle deaths reach 194; Magdiwang tally rises to 81"
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
+    },
+    {
+      "id": "inq-ej4202",
+      "source": "inq",
+      "title": "WATCH: Imee Marcos votes ‘not guilty’ in VP Duterte trial",
+      "summary": "MANILA, Philippines — Senator-Judge Imee Marcos votes “not guilty” in Vice President Sara Duterte’s impeachment trial due to insufficient evidence.... Keep on reading: WATCH: Imee Marcos votes ‘not…",
+      "byline": "",
+      "section": "",
+      "published": "2026-12-17T08:04:30.000Z",
+      "firstSeen": "2026-12-17T09:40:03.679Z",
+      "url": "https://newsinfo.inquirer.net/2359423/watch-imee-marcos-votes-not-guilty-in-vp-duterte-trial",
+      "image": {
+        "src": "https://newsinfo.inquirer.net/files/2026/12/ImeeMarcos-VPTrial-17Dec2026-620x330.jpg",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "MANILA, Philippines — Senator-Judge Imee Marcos votes “not guilty” in Vice President Sara Duterte’s impeachment trial due to insufficient evidence.... Keep on reading: WATCH: Imee Marcos votes ‘not guilty’ in VP Duterte trial"
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
+    },
+    {
       "id": "mb-1bm45ni",
       "source": "mb",
       "title": "Senate Impeachment Court counts Alan Cayetano’s ‘mistrial’ as abstention",
@@ -4358,6 +4300,50 @@
       "fx": 6,
       "source_of_text": "summary",
       "why": "headline only by design — this outlet blocks article pages"
+    },
+    {
+      "id": "inq-vuniyd",
+      "source": "inq",
+      "title": "Cebu supporters react as senators vote on Sara Duterte impeachment case",
+      "summary": "CEBU CITY, Philippines — Supporters of Vice President Sara Duterte gathered at a watch party in Mambaling Gym in Cebu City on Thursday, December 17, to monitor the Senate impeachment court…",
+      "byline": "nnasol",
+      "section": "",
+      "published": "2026-12-17T08:00:00.000Z",
+      "firstSeen": "2026-12-17T09:40:03.682Z",
+      "url": "https://cebudailynews.inquirer.net/795092/cebu-supporters-react-as-senators-vote-on-sara-duterte-impeachment-case",
+      "image": {
+        "src": "https://cebudailynews.inquirer.net/files/2026/12/952283788_2067631270576121_359481628658189779_n-620x465.jpg",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "CEBU CITY, Philippines — Supporters of Vice President Sara Duterte gathered at a watch party in Mambaling Gym in Cebu City on Thursday, December 17, to monitor the Senate impeachment court proceedings and await the outcome of her impeachment case."
+        },
+        {
+          "type": "p",
+          "text": "Members of the Acquit Sara Cebu Movement watched as senator-judges delivered their votes on whether to convict or acquit Duterte, with reactions from the crowd following the announcements."
+        },
+        {
+          "type": "p",
+          "text": "Sen. Chiz Escudero drew a response from supporters after voting guilty to convict the vice president as the impeachment court proceeded with its final vote."
+        },
+        {
+          "type": "p",
+          "text": "Another vote that drew attention was that of Sen. Bong Go, who voted to acquit Duterte, saying the evidence presented was insufficient to impeach her."
+        },
+        {
+          "type": "p",
+          "text": "“The respondent is not guilty. I vote to acquit,” Go said."
+        },
+        {
+          "type": "p",
+          "text": "As of this writing, the voting remains ongoing.Eight of the 20 senators had cast their votes, with six voting to convict, one voting to acquit and one abstaining. Four senators were listed as excluded in the tally.///"
+        }
+      ],
+      "truncated": false,
+      "fx": 6,
+      "source_of_text": "page"
     },
     {
       "id": "dw-6pe51s",
@@ -4598,6 +4584,82 @@
       "source_of_text": "page"
     },
     {
+      "id": "inq-yte9hw",
+      "source": "inq",
+      "title": "Cup of Joe named No. 1 artist at Billboard PH Off the Charts 2026",
+      "summary": "Baguio pop-rock band Cup of Joe was named the No. 1 artist for the second consecutive year at Billboard Philippines’ Off the Charts 2026 gathering in Makati City on Wednesday, Dec. 16, with vocalist…",
+      "byline": "Chloe Galapate",
+      "section": "",
+      "published": "2026-12-17T07:58:30.000Z",
+      "firstSeen": "2026-12-17T09:40:05.472Z",
+      "url": "https://entertainment.inquirer.net/694547/cup-of-joe-named-no-1-artist-on-billboard-ph-off-the-charts-2026",
+      "image": {
+        "src": "https://entertainment.inquirer.net/files/2026/12/20261217-Cup-of-Joe-named-no.-1-artist-on-Billboard-PH-Off-the-Charts-2026-700x450.png",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Baguio pop-rock band Cup of Joe was named the No. 1 artist for the second consecutive year at Billboard Philippines’ Off the Charts 2026 gathering in Makati City on Wednesday, Dec. 16, with vocalist Gian Bernardino and bandmate CJ Fernandez accepting the award."
+        },
+        {
+          "type": "p",
+          "text": "The milestone follows Cup of Joe’s chart momentum and earlier top placement on Billboard Philippines’ year-end list in 2025, with Bernardino framing the moment as an occasion to reflect on Original Pilipino Music (OPM)."
+        },
+        {
+          "type": "p",
+          "text": "In his acceptance speech, Bernardino reflected on the band’s journey over the past two years, contrasting their past ambitions with where they are now. He noted that while the group felt they were “reaching for the stars” the previous year, now they are “reaching for the grass.”"
+        },
+        {
+          "type": "p",
+          "text": "Bernardino stressed that staying grounded matters for everyone, not only musicians. “I think it’s very important for everyone, not only artists, to remind themselves that it’s okay to be human. And that kailangan niyong tandaan na it’s exactly what made the people love your music. It’s because you’re human and that ang nararamdaman niyo ay valid” (And that you need to remember that it’s exactly what made the people love your music. It’s because you’re human and that what you feel is valid)."
+        },
+        {
+          "type": "h",
+          "text": "Call to record labels and independent artists"
+        },
+        {
+          "type": "p",
+          "text": "After thanking fans, fellow OPM acts, and Billboard Philippines for bringing local artists together, Bernardino addressed labels and independent musicians directly, expressing hope that independent artists will receive greater opportunities in the coming year and congratulating them for thriving."
+        },
+        {
+          "type": "p",
+          "text": "Pointing out that the artists’ well-beings — both physical and mental — are often overlooked, Bernardino urged record labels to prioritize artists’ health and create more space for independent acts."
+        },
+        {
+          "type": "h",
+          "text": "Top 10 artists on Billboard PH 2026"
+        },
+        {
+          "type": "p",
+          "text": "Artists recognized in the top 10 lineup of Billboard Philippines Off the Charts 2026 were listed in the following order:"
+        },
+        {
+          "type": "list",
+          "ordered": true,
+          "items": [
+            "Cup of Joe",
+            "Arthur Nery",
+            "Fitterkarma",
+            "Ben & Ben",
+            "Skusta Clee",
+            "SB19",
+            "IV of Spades",
+            "December Avenue",
+            "BINI",
+            "Shanti Dope"
+          ]
+        },
+        {
+          "type": "p",
+          "text": "/ra"
+        }
+      ],
+      "truncated": false,
+      "fx": 6,
+      "source_of_text": "page"
+    },
+    {
       "id": "dw-vw5eco",
       "source": "dw",
       "title": "Germany news: Government seeks to revoke protections for Syrians",
@@ -4750,6 +4812,43 @@
         {
           "type": "p",
           "text": "—AOL, GMA News"
+        }
+      ],
+      "truncated": false,
+      "fx": 6,
+      "source_of_text": "page"
+    },
+    {
+      "id": "inq-cqhrjo",
+      "source": "inq",
+      "title": "Best Employers: Recognizing companies that put people first",
+      "summary": "The initiative culminated in the Best Employers Awards, held following the What Works at Work Summit last November 2026. The full list of recognized companies was published on October 21, 2026, in…",
+      "byline": "Philippine Daily Inquirer",
+      "section": "",
+      "published": "2026-12-17T07:53:58.000Z",
+      "firstSeen": "2026-12-17T09:40:05.870Z",
+      "url": "https://business.inquirer.net/626957/best-employers-recognizing-companies-that-put-people-first-2",
+      "image": {
+        "src": "https://www.inquirer.net/wp-content/uploads/2016/08/inquirer_def_img.jpg",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "The initiative culminated in the Best Employers Awards, held following the What Works at Work Summit last November 2026. The full list of recognized companies was published on October 21, 2026, in the Philippine Daily Inquirer and on Inquirer.net and may be accessed at https://inqnews.net/BestEmployers2027."
+        },
+        {
+          "type": "image",
+          "src": "https://business.inquirer.net/files/2026/12/IMG_9972.jpeg",
+          "caption": ""
+        },
+        {
+          "type": "p",
+          "text": "The recognition is based on an independent study conducted by Statista, drawing on employee feedback and evaluations. Participants assess their own employers as well as other organizations they know or have worked for, providing insights into workplace satisfaction, organizational culture and employer reputation."
+        },
+        {
+          "type": "p",
+          "text": "A notable highlight this year is the 92 companies that have earned a place on the Best Employers list for five consecutive years. Their sustained recognition reflects a long-term commitment to fostering positive employee experiences, strengthening workplace culture and maintaining high standards as employers."
         }
       ],
       "truncated": false,
@@ -11003,6 +11102,223 @@
       "why": "headline only by design — this outlet blocks article pages"
     },
     {
+      "id": "cbc-1kq94do",
+      "source": "cbc",
+      "title": "Nunavut community brings youth together through dance | The Moment",
+      "summary": "Sila Rainbow co-founder Melinda Kaviok tells The National about the moment the Triple Besties won annual dance competition held in Arviat, Nunavut, to raise awareness about youth mental health and…",
+      "byline": "",
+      "section": "",
+      "published": "2026-12-17T03:15:36.000Z",
+      "firstSeen": "2026-12-17T09:39:47.531Z",
+      "url": "https://www.cbc.ca/player/play/9.7465033?cmp=rss",
+      "image": {
+        "src": "https://i.cbc.ca/ais/183b7079-5844-49cb-8218-6ecdfbb7aa3b,1797470030419/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Skip to Main ContentAccessibility Help"
+        },
+        {
+          "type": "p",
+          "text": "MenuCBC GemCBC Listen"
+        },
+        {
+          "type": "p",
+          "text": "Search"
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "News",
+            "Sports",
+            "Radio",
+            "Music",
+            "Listen Live",
+            "TV"
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "news",
+            "Top Stories",
+            "Local",
+            "Climate",
+            "World",
+            "Canada",
+            "Politics",
+            "Indigenous",
+            "Business",
+            "The National",
+            "Health",
+            "Entertainment",
+            "Science",
+            "CBC News Investigates",
+            "Disability Life",
+            "Go Public",
+            "About CBC News",
+            "Being Black in Canada"
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Video"
+        },
+        {
+          "type": "p",
+          "text": "Nunavut community brings youth together through dance | The Moment | CBC.ca Loaded"
+        },
+        {
+          "type": "p",
+          "text": "Nunavut community brings youth together through dance | The Moment"
+        },
+        {
+          "type": "p",
+          "text": "6 hours ago|"
+        },
+        {
+          "type": "p",
+          "text": "Duration"
+        },
+        {
+          "type": "p",
+          "text": "1:17"
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "6 hours ago",
+            "News",
+            "Duration 1:17",
+            "closed caption"
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Sila Rainbow co-founder Melinda Kaviok tells The National about the moment the Triple Besties won annual dance competition held in Arviat, Nunavut, to raise awareness about youth mental health and suicide prevention."
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "Teen drum group opens Assembly of First Nations meeting in Ottawa",
+            "Visit from Olympic medallists leaves local skaters abuzz in Dawson City, Yukon",
+            "Inuit youth leader opens up about HIV diagnosis",
+            "2 First Nations partner to teach urban youth boxing alongside Anishinaabe language and culture",
+            "Resolute Bay’s arena was closed last season. Kids couldn’t wait to skate once it re-opened"
+          ]
+        },
+        {
+          "type": "p",
+          "text": "2:41"
+        },
+        {
+          "type": "h",
+          "text": "This town smelled bad for a generation. Now, St. Mary’s is free from stink"
+        },
+        {
+          "type": "p",
+          "text": "9 minutes ago"
+        },
+        {
+          "type": "p",
+          "text": "1:52"
+        },
+        {
+          "type": "h",
+          "text": "Grand Falls-Windsor holds the line on taxes for 2027"
+        },
+        {
+          "type": "p",
+          "text": "2:29"
+        },
+        {
+          "type": "h",
+          "text": "How much will it cost for Christmas dinner?"
+        },
+        {
+          "type": "p",
+          "text": "4:38"
+        },
+        {
+          "type": "h",
+          "text": "Are there enough firefighters at Canada's airports to deal with runway crashes? Some say no"
+        },
+        {
+          "type": "p",
+          "text": "39 minutes ago"
+        },
+        {
+          "type": "p",
+          "text": "1:37"
+        },
+        {
+          "type": "h",
+          "text": "Thunder Bay, Ont., students participate in gingerbread house competition for a sweet cause"
+        },
+        {
+          "type": "p",
+          "text": "5:12"
+        },
+        {
+          "type": "h",
+          "text": "'Let me speak directly to President Putin': Carney condemns Russian invasion of Ukraine"
+        },
+        {
+          "type": "p",
+          "text": "December 14"
+        },
+        {
+          "type": "p",
+          "text": "2:02"
+        },
+        {
+          "type": "h",
+          "text": "Canadians urged to keep emergency cash as cyberattacks rise"
+        },
+        {
+          "type": "p",
+          "text": "The National December 16"
+        },
+        {
+          "type": "p",
+          "text": "2:13"
+        },
+        {
+          "type": "h",
+          "text": "Carney promotes diversifying trade partners at G20"
+        },
+        {
+          "type": "p",
+          "text": "The National December 15"
+        },
+        {
+          "type": "p",
+          "text": "2:59"
+        },
+        {
+          "type": "h",
+          "text": "World leaders at G20 denounce Russia's invasion of Ukraine"
+        },
+        {
+          "type": "p",
+          "text": "4:47"
+        },
+        {
+          "type": "h",
+          "text": "Blinded by bright headlights? What actually helps (and what doesn't)"
+        }
+      ],
+      "truncated": false,
+      "fx": 6,
+      "source_of_text": "page"
+    },
+    {
       "id": "cbc-1nt5o3e",
       "source": "cbc",
       "title": "Union says Porter pilots have struck a deal with the airline, averting a holiday travel strike",
@@ -15169,110 +15485,6 @@
       "source_of_text": "page"
     },
     {
-      "id": "cbc-qlyiw5",
-      "source": "cbc",
-      "title": "Jimmy Kimmel takes jabs at snoozing Donald Trump in latest roast",
-      "summary": "Donald Trump appeared to take a nap, mocked other world leaders and accepted \"highest state\" honours from a handful of countries over two days at the G20 summit of world leaders in Florida. You…",
-      "byline": "Philip Drost",
-      "section": "News/Entertainment",
-      "published": "2026-12-16T20:37:32.000Z",
-      "firstSeen": "2026-12-16T21:01:11.291Z",
-      "url": "https://www.cbc.ca/news/entertainment/jimmy-kimmel-roasts-trump-9.7464492?cmp=rss",
-      "image": {
-        "src": "https://i.cbc.ca/ais/4528a4ec-983f-4293-97b7-e4bf4fab3333,1797451789355/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C137%2C5941%2C3341%29%3BResize%3D620",
-        "caption": "Jimmy Kimmel says U.S. President Donald Trump was sleeping during a plenary session at the G20 summit on Dec. 15, in Doral, Fla. (Getty Images)"
-      },
-      "blocks": [
-        {
-          "type": "h",
-          "text": "'Trump was very well rested,' said the late-night comedian Tuesday night"
-        },
-        {
-          "type": "p",
-          "text": "Donald Trump appeared to take a nap, mocked other world leaders and accepted \"highest state\" honours from a handful of countries over two days at the G20 summit of world leaders in Florida."
-        },
-        {
-          "type": "p",
-          "text": "You really couldn't expect late-night show host Jimmy Kimmel not to poke fun."
-        },
-        {
-          "type": "p",
-          "text": "\"Trump was very well rested for his one-on-one with [Chinese] President Xi [Jinping],\" said Kimmel, who then showed videos of Trump — eyes closed — as world leaders spoke around him."
-        },
-        {
-          "type": "p",
-          "text": "It wasn't just Kimmel taking shots. Kimmel pointed out that during one speech Trump took aim at other world leaders."
-        },
-        {
-          "type": "p",
-          "text": "\"They're generally speaking great people … a few of them I do not like, I must be honest with you. There are a few I don't respect even in the slightest,\" said Trump on Monday night."
-        },
-        {
-          "type": "p",
-          "text": "Kimmel responded, \"That's a toast he typically reserves for his children.\""
-        },
-        {
-          "type": "h",
-          "text": "The comedy of compilations"
-        },
-        {
-          "type": "p",
-          "text": "At the summit, Donald Trump talked about his admiration for China and its leader."
-        },
-        {
-          "type": "p",
-          "text": "\"I love China,\" said Trump in that same Monday night speech. \"President Xi is here of China and he's an amazing man.\""
-        },
-        {
-          "type": "p",
-          "text": "Kimmel aired that on his show, followed by a long compilation of clips of the president saying negative things about the country, such as, \"there has been nobody that has ripped off the United States like China\" and, \"China is killing us.\""
-        },
-        {
-          "type": "p",
-          "text": "Then, there were the state honours. Representatives from Azerbaijan, Kazakhstan, Uzbekistan and Armenia gave Trump what they called \"highest state\" honours."
-        },
-        {
-          "type": "p",
-          "text": "What followed was a string of clips of Trump accepting awards made just for Trump, such as a peace prize from FIFA, the America First award, and even accepting Maria Corina Machado's Nobel Peace Prize."
-        },
-        {
-          "type": "p",
-          "text": "\"No president, American or otherwise, has ever taken home more prestigious, made-up awards,\" said Kimmel."
-        },
-        {
-          "type": "p",
-          "text": "Donald Trump has repeatedly said that Jimmy Kimmel isn't talented and should be fired. (Amy Sussman/Getty Images)"
-        },
-        {
-          "type": "h",
-          "text": "Kimmel vs. Trump"
-        },
-        {
-          "type": "p",
-          "text": "It's safe to say there's no love lost between Trump and Kimmel."
-        },
-        {
-          "type": "p",
-          "text": "Kimmel was temporarily taken off the air in 2025 after comments about the man accused of killing prominent Trump supporter Charlie Kirk. The decision came after repeated calls by Trump that Kimmel should be fired."
-        },
-        {
-          "type": "p",
-          "text": "Trump has yet to respond to Kimmel's most recent jabs."
-        },
-        {
-          "type": "h",
-          "text": "ABOUT THE AUTHOR"
-        },
-        {
-          "type": "p",
-          "text": "Philip Drost is a network senior writer for CBC News based in Fredericton. You can reach him at philip.drost@cbc.ca."
-        }
-      ],
-      "truncated": false,
-      "fx": 6,
-      "source_of_text": "page"
-    },
-    {
       "id": "dw-nc1q77",
       "source": "dw",
       "title": "Ukraine wants to boost mobilization despite war fatigue",
@@ -15900,96 +16112,6 @@
         {
           "type": "p",
           "text": "In October, Good's family announced two lawsuits against the US government and members of the Trump administration over her death."
-        }
-      ],
-      "truncated": false,
-      "fx": 6,
-      "source_of_text": "page"
-    },
-    {
-      "id": "grd-67qycv",
-      "source": "grd",
-      "title": "What the 500m-year-old ‘penis worm’ reveals about the tree of life",
-      "summary": "<p>Research brings fresh insights into Priapulus caudatus, which have kept their ancestral blueprint since the Cambrian explosion</p><p>Lurking in the mud at the bottom of the sea, a handful of…",
-      "byline": "Patrick Barkham",
-      "section": "Evolution",
-      "published": "2026-12-16T19:11:48.000Z",
-      "firstSeen": "2026-12-16T19:31:12.123Z",
-      "url": "https://www.theguardian.com/science/2026/dec/16/what-the-500m-year-old-penis-worm-reveals-about-tree-of-life-research",
-      "image": {
-        "src": "https://i.guim.co.uk/img/media/cb94d8ccfa69b9aef6573f2e8da0888a243f3669/70_0_1396_1117/master/1396.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=503247bb0900968d669bc963df510e46",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "Lurking in the mud at the bottom of the sea, a handful of species of marine worm were named “penis worms” by early taxonomists because of their unmistakable appearance."
-        },
-        {
-          "type": "p",
-          "text": "Now the aesthetically challenged worms are helping to redraw the tree of life, revealing new secrets within 500m years of evolution. The first complete chromosome-level sequencing of genomes of two priapulid species – originally named by the Swedish biologist Carl Linnaeus after the Greek god of fertility – has revealed remarkable continuity in the worms’ evolution."
-        },
-        {
-          "type": "image",
-          "src": "https://i.guim.co.uk/img/media/8702f774880247792974817c171a23bd55b852f5/0_0_2629_1253/master/2629.jpg?width=445&dpr=1&s=none&crop=none",
-          "caption": "Priapulus caudatus, a relatively large penis worm at 10-12cm long. Photograph: Lucia Isla Cabello"
-        },
-        {
-          "type": "p",
-          "text": "Priapulus caudatus, a relatively large penis worm at 10-12cm long which lives on the seabed around British coasts, was retrieved from the mud at the bottom of a 60-metre-deep fjord off the west coast of Sweden. The second species studied, Halicryptus spinulosus, is spiny and smaller and found off Sweden’s east coast near Stockholm."
-        },
-        {
-          "type": "p",
-          "text": "Research led by Dr Ferdinand Marlétaz of University College London discovered that both species, which are similar to penis worms found in 540m-year-old fossils from Finland, Namibia and China, clung on to their ancestral genes and chromosome blocks for millions of years."
-        },
-        {
-          "type": "p",
-          "text": "They also found a surprise in the penis worm genome: about 525m years ago, the penis worm ancestors copied their entire genome, effectively doubling their number of genes overnight."
-        },
-        {
-          "type": "p",
-          "text": "Our vertebrate ancestors did something similar at the same time, and these extra genes are credited with producing a spectacular diversity of vertebrates and the invention of the vertebrate head."
-        },
-        {
-          "type": "p",
-          "text": "The penis worms got the same “upgrade” but did very little with it, remaining strikingly similar for half-a-billion years."
-        },
-        {
-          "type": "p",
-          "text": "Marlétaz, the lead author of the paper published in Nature, said: “These worms doubled their entire genome as the Cambrian explosion kicked off, then spent the next 500m years staying almost exactly the same. A genome duplication is no guarantee of an evolutionary revolution.”"
-        },
-        {
-          "type": "image",
-          "src": "https://i.guim.co.uk/img/media/92f2f3129c650255614c35dcb7efac9394b8fdd9/254_167_1405_1124/master/1405.jpg?width=445&dpr=1&s=none&crop=none",
-          "caption": "Priapulus caudatus, which is also called cactus worm. Photograph: Alamy"
-        },
-        {
-          "type": "p",
-          "text": "Although there are only 22 known species of priapulid, they belong to the Ecdysozoa, a group of moulting animals which contains most of the animal species on the planet, including insects, crabs, spiders, nematodes and tardigrades."
-        },
-        {
-          "type": "p",
-          "text": "The Ecdysozoa include two ubiquitous laboratory animals, the fruit fly and the nematode worm. Both flies and nematodes have discarded thousands of genes that other animals kept, and their chromosomes have become badly scrambled."
-        },
-        {
-          "type": "p",
-          "text": "Scientists assumed this happened once, in deep history, but according to the study’s co-author Max Telford, a professor of zoology at University College London, the baseline provided by the priapulid genomes suggests that arthropod and nematode predecessors mixed up their genetic inheritance completely independently and repeatedly."
-        },
-        {
-          "type": "p",
-          "text": "“Flies and nematodes are brilliant models, but they’re evolutionary oddballs,” said Telford. “Priapulids have quietly kept the ancestral blueprint. They reveal that insects and nematodes didn’t scramble their genomes in one go. They did it over and over again.”"
-        },
-        {
-          "type": "p",
-          "text": "Of the unchanging character of the penis worms over millions of years, Telford said that living at the bottom of the sea, which provides a more stable environment than the land, may have reduced the drivers of evolutionary change."
-        },
-        {
-          "type": "p",
-          "text": "He said: “They’ve carved out a niche sitting on the bottom of the sea not doing very much. It’s obviously a life that works and a body that functions perfectly adequately. The opportunity for change was there and they ignored it because they were doing OK.”"
-        },
-        {
-          "type": "p",
-          "text": "Telford said the study shed more light on the earliest days of animal evolution and that it had been a pleasure to undertake the fieldwork. “One of the biggest joys is going to Sweden to collect them. You trawl them up from the bottom of the fjord. You drag lots of mud up and most of the time it’s a big disappointment. Spotting one of these ugly-looking worms in your sample is a big thrill.”"
         }
       ],
       "truncated": false,
@@ -18660,6 +18782,31 @@
       "source_of_text": "page"
     },
     {
+      "id": "grd-1friakh",
+      "source": "grd",
+      "title": "Family of Kurdish film-maker Yılmaz Güney fight for retrial over 1974 murder conviction",
+      "summary": "<p>Application to European court of human rights claims actor and director killed judge in self-defence in Adana motel</p><p>In the late afternoon of 13 September 1974, at the end of a day’s filming,…",
+      "byline": "Kaya Genç",
+      "section": "Turkey",
+      "published": "2026-12-16T13:25:17.000Z",
+      "firstSeen": "2026-12-17T09:39:47.551Z",
+      "url": "https://www.theguardian.com/film/2026/dec/16/kurdish-film-maker-ylmaz-guney-retrial-1974-conviction",
+      "image": {
+        "src": "https://i.guim.co.uk/img/media/ed32bc82626f8ffc4eca61f84daac8834e15bcdb/48_0_4308_3448/master/4308.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=36c7e4810386985b9fd4f330fca4de5b",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "<p>Application to European court of human rights claims actor and director killed judge in self-defence in Adana motel</p><p>In the late afternoon of 13 September 1974, at the end of a day’s filming, the Kurdish film-maker Yılmaz Güney walked into the restaurant section of the Municipality Coastal motel in the Yumurtalık district of Adana. He was carrying a Beretta handgun that he had brought along to record a realistic-sounding shot for his latest arthouse film <em><a href=\"https://www.imdb.com/title/tt0071466/\">Endişe</a></em> (Anxiety), about the exploitation of Anatolian peasants at the hands of feudal landlords in his home town.</p><p>Sefa Mutlu, a local district judge who was at the same venue for pre-dinner drinks with his wife, got wind of Güney’s plans to use a live firearm in the restaurant. He warned the film-maker of the legal consequences and then left. Walking away from the motel, the judge heard a gunshot and turned around.</p> <a href=\"https://www.theguardian.com/film/2026/dec/16/kurdish-film-maker-ylmaz-guney-retrial-1974-conviction\">Continue reading...</a>"
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "direct circuit open after repeated HTTP 403"
+    },
+    {
       "id": "abs-mqqpt5",
       "source": "abs",
       "title": "UAAP: Pasaol fires 31 as FEU forces all-or-nothing against UP",
@@ -20784,102 +20931,6 @@
       "source_of_text": "page"
     },
     {
-      "id": "bbc-1vhy1no",
-      "source": "bbc",
-      "title": "Unrest challenges Lebanese government's pledge to disarm Hezbollah",
-      "summary": "At the heart of the standoff is an issue that has long divided the country: Hezbollah's arsenal, and the question of who has the right to keep weapons.",
-      "byline": "Hugo Bachega",
-      "section": "",
-      "published": "2026-12-16T06:09:13.000Z",
-      "firstSeen": "2026-12-16T14:01:19.885Z",
-      "url": "https://www.bbc.co.uk/news/articles/c3rrgyz9gj4qo?at_medium=RSS&at_campaign=rss",
-      "image": {
-        "src": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d537/live/1a5f1900-f917-11f1-a177-cdd300155b36.jpg",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "For more than two weeks, Hezbollah, the Lebanese Shia Muslim militia and political party, has been mobilising its supporters in Beirut. Night after night, and even during the day, they block roads with barricades and burning tyres, and organise motorcades through parts of the city. Tensions with the government had been on the rise for months, and an escalation was, perhaps, inevitable."
-        },
-        {
-          "type": "p",
-          "text": "The protests were sparked by a case involving the smuggling of explosives for the group. But at the heart of the standoff is an issue that has long divided this country: Hezbollah's arsenal, and the question of who has the right to keep weapons."
-        },
-        {
-          "type": "p",
-          "text": "After two devastating conflicts with Israel, Hezbollah is weakened and increasingly isolated, and the authorities have vowed to disarm it. Critics say the group has taken Lebanon into unnecessary wars, and that it defends the positions of its main supporter, Iran. The unrest is the worst confrontation between Hezbollah and the state in almost two decades, and has become a test of the government's determination to crack down on the group."
-        },
-        {
-          "type": "p",
-          "text": "But Hezbollah, which still enjoys significant support among Lebanon's Shia, rejects laying down its weapons and accuses the government of acting in the interests of the United States and Israel, framing this moment as \"existential\"."
-        },
-        {
-          "type": "p",
-          "text": "Last Friday, I joined a group of dozens of protesters near the government headquarters, the Grand Serail, in central Beirut. The men, mostly young and almost all of them with their faces covered, launched fireworks towards security forces, who responded with tear gas. For almost two hours, the crowd retreated, regrouped, and attacked again."
-        },
-        {
-          "type": "p",
-          "text": "One protester told me their goal was to topple the government led by Prime Minister Nawaf Salam. Another said: \"They think we're terrorists here, but that's not true. We're here to defend our rights... We're the people sacrificing our lives, defending this country and this land. Without us, there is no Lebanon.\""
-        },
-        {
-          "type": "p",
-          "text": "The demonstrations started after the Lebanese cabinet decided to refer a case involving the seizure of hundreds of pounds of explosives being sent to Hezbollah to a special tribunal for security matters. Prosecutors have charged 13 people, including Hezbollah members."
-        },
-        {
-          "type": "p",
-          "text": "The group said the explosives were intended for use against Israel, which occupies parts of southern Lebanon invaded in this year's war. But the government says the authority to defend the country is limited to the state. In March, it banned Hezbollah's military activities and demanded it surrender its weapons after the group fired rockets into Israel at the start of the US-Israeli war against Iran, dragging Lebanon into another deadly conflict. (The authorities, however, have not been able to enforce this decision.)"
-        },
-        {
-          "type": "p",
-          "text": "Hezbollah, or Party of God in Arabic, was created in the 1980s during Israel's occupation of Lebanon in the Lebanese civil war. It has been designated a terrorist organisation by countries including the UK and the US. Before the recent wars, it was considered more powerful than the country's chronically underfunded national army."
-        },
-        {
-          "type": "p",
-          "text": "But in Lebanon, Hezbollah is more than a militia. It is also a political party represented in parliament and in the government, although its influence over state decisions has waned, and a social movement that runs services including schools and hospitals. For many, it is an essential part of the identity of a community historically marginalised."
-        },
-        {
-          "type": "p",
-          "text": "Since coming to office almost two years ago, President Joseph Aoun has defended what he calls the \"state monopoly on arms\", a policy that includes disarming Hezbollah. The government has targeted the group's smuggling and financial activities, actions that were almost unthinkable not so long ago, given Hezbollah's position. Aoun, however, has ruled out using force, over fears that this could lead to violence, as he told me last year."
-        },
-        {
-          "type": "p",
-          "text": "Most in Lebanon appear to support these efforts. Last December, a Gallup poll suggested that nearly four in five Lebanese were in favour of only the national army being able to keep weapons. Responses reflected the country's divisions. There was overwhelming support among Christians, Druze and Sunnis; more than two thirds of Shia disagreed."
-        },
-        {
-          "type": "p",
-          "text": "In the southern suburbs of Beirut, known as Dahieh, Hezbollah holds sway. Posters remember fighters who died in battle and pay tribute to Hassan Nasrallah, the group's popular former leader killed by Israel in an air strike during the war in 2024. Its flag - bright yellow, with a hand holding an assault rifle – hangs from walls and windows. Supporters, who refer to it as the \"resistance\", say the group is their only protection against Israel, which they see as an enemy intent on capturing Lebanese territory."
-        },
-        {
-          "type": "p",
-          "text": "\"[Hezbollah] is a symbol of sacrifice, loyalty and defence of the land. It represents everything we live for,\" a woman called Zeynab told me. \"We'll be [protesting] where we're needed. This is our duty towards our land and our very right to exist. We won't concede.\""
-        },
-        {
-          "type": "p",
-          "text": "Naim Qassem, who succeeded Nasrallah as Hezbollah's secretary general, described the protests as a \"campaign to defend our existence\", accusing the government of pursuing a path aimed at criminalising and eliminating the group. But, he added, Hezbollah had no intention of clashing with the army. The group, meanwhile, continues to be targeted by Israel, with air strikes a near-daily occurrence in the south of the country and the eastern Bekaa Valley."
-        },
-        {
-          "type": "p",
-          "text": "On the other side of Beirut, an Israeli air strike in April hit a building in the neighbourhood of Ain al-Mreisseh, near the iconic Corniche, killing more than 20 people. It was the first time ever that the area had been hit by Israel. Across the street, a man called Ahmed, looking at the destruction, told me Hezbollah's weapons had brought destruction, not protection, to Lebanon. \"They must disarm,\" he added, because \"people can't live [like this]\"."
-        },
-        {
-          "type": "p",
-          "text": "A prominent Hezbollah critic, Makram Rabah, assistant professor of history at the American University of Beirut, said: \"Ultimately, anyone who tries to reason with Hezbollah will be met with the harsh reality that [the group] only understands violence... [So far] it's a controlled escalation.\""
-        },
-        {
-          "type": "p",
-          "text": "For now, the standoff continues, without a clear way out. The protests risk bringing more disruption to a country already struggling from the effects of the wars and its economic collapse. In a televised address last week, the prime minister acknowledged the \"anxiety\" and \"fear\" caused by the protests but said officials would not back down. \"Your government has decided that the authority to declare war or peace must rest solely with the state's institutions,\" Salam said. \"Our position is firm.\""
-        },
-        {
-          "type": "p",
-          "text": "Additional reporting by Angie Mrad, Samantha Granville and Neha Sharma"
-        }
-      ],
-      "truncated": false,
-      "fx": 6,
-      "source_of_text": "page"
-    },
-    {
       "id": "bbc-azgszy",
       "source": "bbc",
       "title": "Five dead after eating anthrax-infected hippo meat in Kenya",
@@ -21338,340 +21389,6 @@
         {
           "type": "p",
           "text": "Read the latest on the G20 summit."
-        }
-      ],
-      "truncated": false,
-      "fx": 6,
-      "source_of_text": "page"
-    },
-    {
-      "id": "bbc-pjuvbi",
-      "source": "bbc",
-      "title": "Ballet helps children in Nairobi's biggest slum leap towards their dreams",
-      "summary": "Crime, teenage pregnancy and a lack of safe spaces for children are among the challenges facing families in Kibera slum.",
-      "byline": "Basma El Atti, Carolyne Jotham",
-      "section": "",
-      "published": "2026-12-16T00:25:42.000Z",
-      "firstSeen": "2026-12-16T01:01:10.076Z",
-      "url": "https://www.bbc.co.uk/news/articles/cqvg25dxv73eo?at_medium=RSS&at_campaign=rss",
-      "image": {
-        "src": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1f83/live/ca107440-f889-11f1-9640-53a78e398cb4.jpg",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "h",
-          "text": "Ballet helps children in Nairobi's biggest slum leap towards their dreams"
-        },
-        {
-          "type": "image",
-          "src": "https://ichef.bbci.co.uk/ace/standard/1536/cpsprodpb/d2f0/live/0fef0d00-f4a2-11f1-9cf6-916ee17e48f6.png",
-          "caption": "Four girls wearing white dresses performing a ballet dance."
-        },
-        {
-          "type": "p",
-          "text": "Image source, Vijay Maitri, Kathputli Colony"
-        },
-        {
-          "type": "p",
-          "text": "ByBasma El Atti and Carolyne JothamReporting fromNairobi"
-        },
-        {
-          "type": "p",
-          "text": "In the crowded streets of Nairobi's largest slum, Kibera, where many families struggle to make ends meet, classical ballet offers an unlikely escape."
-        },
-        {
-          "type": "p",
-          "text": "Behind the turquoise gates of a small dance school in Kenya's capital, Lydia Akoth, 14, is learning to pirouette, leap and dream of a different future."
-        },
-        {
-          "type": "p",
-          "text": "\"When I'm dancing, I feel joyful. I feel free. I feel that I am showing people who I am on the inside,\" she tells the BBC."
-        },
-        {
-          "type": "p",
-          "text": "Every Saturday, after finishing her household chores, Akoth makes her way through Kibera's bustling streets to attend classes at Project Elimu, a community organisation using dance and education to support young people."
-        },
-        {
-          "type": "p",
-          "text": "She has been going there for more than five years. During a difficult financial period when her parents could not afford her school fees, the dance school became a place of refuge."
-        },
-        {
-          "type": "p",
-          "text": "\"Ballet was a place for me to feel at home,\" she says."
-        },
-        {
-          "type": "p",
-          "text": "Without it, she believes she might have spent her time getting involved in things that would not benefit her in life."
-        },
-        {
-          "type": "p",
-          "text": "\"I get to do something constructive.\""
-        },
-        {
-          "type": "image",
-          "src": "https://ichef.bbci.co.uk/ace/standard/1920/cpsprodpb/d49c/live/ef6319b0-f4a0-11f1-a177-cdd300155b36.png",
-          "caption": "Image caption, Mike Wamaya believes the arts can help children recognise their potential"
-        },
-        {
-          "type": "p",
-          "text": "Image source, Simon Mbai/BBC"
-        },
-        {
-          "type": "p",
-          "text": "Mike Wamaya believes the arts can help children recognise their potential"
-        },
-        {
-          "type": "p",
-          "text": "Project Elimu, which means education in Kiswahili, was founded by Kenyan dancer Mike Wamaya, who believes the arts can help children achieve their potential and find a different path in life."
-        },
-        {
-          "type": "p",
-          "text": "Kibera is densely packed with homes spread across about 2.5 sq km (1 sq mile). Its population is unclear, with estimates ranging from 250,000 to more than a million people."
-        },
-        {
-          "type": "p",
-          "text": "Crime, teenage pregnancy and a lack of safe spaces for children are among the challenges facing families there, Wamaya says."
-        },
-        {
-          "type": "p",
-          "text": "The organisation offers ballet classes alongside academic support and meals, funded by charities and well-wishers."
-        },
-        {
-          "type": "p",
-          "text": "At the school, children line up with colourful cups for porridge. Some quietly fill plastic bottles to take home before joining the queue again."
-        },
-        {
-          "type": "p",
-          "text": "Wamaya says many parents struggle to look after their children as they're spending their days looking for work. He believes the lessons children learn through dance can help them long after they leave the studio."
-        },
-        {
-          "type": "p",
-          "text": "\"If a child gets [persistence] in them at a very early age, it actually defines your confidence level. Then it also trains the child that persistence leads to something else.\""
-        },
-        {
-          "type": "p",
-          "text": "Wamaya's belief in ballet as a tool for change comes from his own experience."
-        },
-        {
-          "type": "image",
-          "src": "https://ichef.bbci.co.uk/ace/standard/1800/cpsprodpb/013e/live/260ea7d0-f4a2-11f1-9cf6-916ee17e48f6.png",
-          "caption": "Image caption, Mike Wamaya chose Kibera for his ballet school partly because of its diverse population"
-        },
-        {
-          "type": "p",
-          "text": "Mike Wamaya chose Kibera for his ballet school partly because of its diverse population"
-        },
-        {
-          "type": "p",
-          "text": "He grew up in Mathare, another informal settlement in eastern Nairobi, and admired his great-grandmother, a traditional dancer."
-        },
-        {
-          "type": "p",
-          "text": "But a lack of money forced him to leave school and take a job in a garage."
-        },
-        {
-          "type": "p",
-          "text": "Then, one Sunday, while walking to work, he spotted a poster advertising auditions for a dance school."
-        },
-        {
-          "type": "p",
-          "text": "At 17, he did not have the clothes required for training. When those auditioning were told to change, he had little choice but to dance in his underwear."
-        },
-        {
-          "type": "p",
-          "text": "Despite the awkward start, he was invited back and eventually secured a place."
-        },
-        {
-          "type": "p",
-          "text": "It was there that he first encountered ballet."
-        },
-        {
-          "type": "p",
-          "text": "Training was demanding, sometimes lasting from eight in the morning until eight at night. He was rarely the strongest dancer in his group, but learnt to keep going and ended up touring Europe with several dance groups."
-        },
-        {
-          "type": "p",
-          "text": "He says he faced stereotypes about African dancers."
-        },
-        {
-          "type": "p",
-          "text": "\"The dance directors would always treat you differently. 'You need to show muscles, you came from Africa. You need to do an African dance.'\""
-        },
-        {
-          "type": "p",
-          "text": "\"You just want to be treated just as a normal human being.\""
-        },
-        {
-          "type": "p",
-          "text": "After about four years performing with dance companies in Europe, Wamaya decided to return to Kenya."
-        },
-        {
-          "type": "p",
-          "text": "The country was recovering from the violence that followed the disputed 2007 presidential election."
-        },
-        {
-          "type": "p",
-          "text": "\"I felt Kenya needed rebuilding and that I could use what I had learnt to help young people.\""
-        },
-        {
-          "type": "p",
-          "text": "He chose Kibera partly because of its diverse population and says he wants to change how people view the area."
-        },
-        {
-          "type": "image",
-          "src": "https://ichef.bbci.co.uk/ace/standard/1920/cpsprodpb/18fa/live/30048d40-f4a2-11f1-a177-cdd300155b36.png",
-          "caption": "Image caption, Flaviaane Otieno says she managed to finish high school and go to university thanks to the discipline ballet instilled in her"
-        },
-        {
-          "type": "p",
-          "text": "Flaviaane Otieno says she managed to finish high school and go to university thanks to the discipline ballet instilled in her"
-        },
-        {
-          "type": "p",
-          "text": "Among his earliest students was Flaviaane Otieno, who was seven when she first joined him."
-        },
-        {
-          "type": "p",
-          "text": "Growing up, she struggled with poverty and an abusive home environment."
-        },
-        {
-          "type": "p",
-          "text": "\"There are no lights, your neighbour is there fighting the wife, you are trying to study, you cannot study,\" she recalls."
-        },
-        {
-          "type": "p",
-          "text": "Ballet gave her a chance to step away from the struggles at home, even if only for a few hours."
-        },
-        {
-          "type": "p",
-          "text": "\"The next day, I'm waking up, I get a chance to dance ballet and you just feel like you've let it out.\""
-        },
-        {
-          "type": "p",
-          "text": "With help from a scholarship secured through Wamaya, Otieno completed high school and went on to university."
-        },
-        {
-          "type": "p",
-          "text": "\"It doesn't matter where you come from. You can bloom from whatever place, you just have to have that mindset,\" she says."
-        },
-        {
-          "type": "p",
-          "text": "For Wamaya, her progress is proof that dance can contribute to something far beyond a career on stage."
-        },
-        {
-          "type": "p",
-          "text": "He believes the confidence and discipline children develop through ballet can help them pursue whatever profession they choose."
-        },
-        {
-          "type": "p",
-          "text": "Not everyone finds it easy to embrace the art form."
-        },
-        {
-          "type": "image",
-          "src": "https://ichef.bbci.co.uk/ace/standard/3840/cpsprodpb/39af/live/19f7ae40-f85f-11f1-9530-a1ac7bb3bb16.jpg",
-          "caption": "Image caption, Dustine Akinyi hopes to become a professional dancer and eventually teach boys ballet"
-        },
-        {
-          "type": "p",
-          "text": "Dustine Akinyi hopes to become a professional dancer and eventually teach boys ballet"
-        },
-        {
-          "type": "p",
-          "text": "Dustine Akinyi,18, says he initially felt uncomfortable being the only boy in the class. People told him ballet was for girls."
-        },
-        {
-          "type": "p",
-          "text": "\"At first when I started dancing ballet it was awkward. It was traumatising,\" he tells the BBC."
-        },
-        {
-          "type": "p",
-          "text": "His sister encouraged him to continue, and gradually he learnt new techniques and grew more confident."
-        },
-        {
-          "type": "p",
-          "text": "But some of his siblings still question whether dancing will take him anywhere."
-        },
-        {
-          "type": "p",
-          "text": "Wamaya, who faced similar challenges as a young male dancer, understands the pressure. One uncle suggested he should fix cars or buy and sell spare parts instead of ballet."
-        },
-        {
-          "type": "p",
-          "text": "Akinyi hopes to become a professional dancer and eventually teach younger children, particularly boys."
-        },
-        {
-          "type": "p",
-          "text": "\"I want to show them that dance is something for everyone.\""
-        },
-        {
-          "type": "image",
-          "src": "https://ichef.bbci.co.uk/ace/standard/1440/cpsprodpb/0092/live/d502dd10-f4a2-11f1-9cf6-916ee17e48f6.jpg",
-          "caption": "Image caption, Lydia Akoth wants to become a ballerina, who is also a cardiologist, swims, and who is a helpful person"
-        },
-        {
-          "type": "p",
-          "text": "Lydia Akoth wants to become a ballerina, who is also a cardiologist, swims, and who is a helpful person"
-        },
-        {
-          "type": "p",
-          "text": "For years, Wamaya has invited audiences to watch his pupils perform in Kibera."
-        },
-        {
-          "type": "p",
-          "text": "But he wanted to set them a bigger challenge: performing at Kenya's National Theatre, a prestigious venue dating back to the colonial era."
-        },
-        {
-          "type": "p",
-          "text": "Dressed in second-hand costumes, sewn with help from their families, the children buzzed with excitement as they prepared to take to the stage before an audience of about 200 people."
-        },
-        {
-          "type": "p",
-          "text": "Their routines blended classical ballet with African and contemporary dance, showcasing the skills they had spent years developing."
-        },
-        {
-          "type": "p",
-          "text": "Among those watching was Otieno."
-        },
-        {
-          "type": "p",
-          "text": "\"I'm seeing dreams. I'm seeing doctors, I'm seeing engineers in the future, but I'm also seeing great ballerinas.\""
-        },
-        {
-          "type": "p",
-          "text": "Akoth's mother, Caroline, had initially planned to miss the performance. She needed to sell fried fish to earn a living and could not afford the bus fare."
-        },
-        {
-          "type": "p",
-          "text": "But with Wamaya's help, she managed to make it to her daughter's big moment."
-        },
-        {
-          "type": "p",
-          "text": "\"She is good. She dances well,\" Caroline says, visibly emotional as she watches her daughter perform."
-        },
-        {
-          "type": "p",
-          "text": "For Wamaya, the point has never been to turn every child into a professional dancer."
-        },
-        {
-          "type": "p",
-          "text": "\"Ballet reminds you of your beauty from within.\""
-        },
-        {
-          "type": "p",
-          "text": "And for Akoth, it has already given her a place where she feels free to imagine who she might become."
-        },
-        {
-          "type": "p",
-          "text": "\"I see myself chasing my dreams - being a ballerina, who is a cardiologist, who also swims, and who is a helpful person.\""
-        },
-        {
-          "type": "h",
-          "text": "You may also be interested in:"
-        },
-        {
-          "type": "h",
-          "text": "BBC Africa podcasts"
         }
       ],
       "truncated": false,
@@ -22153,147 +21870,6 @@
         {
           "type": "p",
           "text": "In regards to AfD overtures to move the Holocaust and Germany's culture of remembrance away from the spotlight, he told DW that Germany cannot lose sight of its past: \"Things that were previously unmentionable have become acceptable to say.\""
-        }
-      ],
-      "truncated": false,
-      "fx": 6,
-      "source_of_text": "page"
-    },
-    {
-      "id": "grd-rpiu9p",
-      "source": "grd",
-      "title": "New Israeli foreign minister promises to crack down on settler violence",
-      "summary": "<p>Yair Lapid hopes to rebuild EU relations even as new government backs settlement expansion across occupied Palestine</p><p>Israel’s new foreign minister promised to crack down on militant Israeli…",
-      "byline": "Jennifer Rankin in Brussels and Emma Graham-Harrison in Jerusalem",
-      "section": "Israel",
-      "published": "2026-12-15T20:31:46.000Z",
-      "firstSeen": "2026-12-16T19:31:29.324Z",
-      "url": "https://www.theguardian.com/world/2026/dec/15/new-israeli-foreign-minister-settler-violence-west-bank-shame",
-      "image": {
-        "src": "https://i.guim.co.uk/img/media/34fdc38faadcdb230eca12430237eff955281981/330_0_5006_4005/master/5006.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=84e3f4a4f88d7aff18a9a0cb29facd26",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "Israel’s new foreign minister promised to crack down on militant Israeli extremists as he sought to rebuild relations with the EU, even as the new government continues to back settlement expansion across occupied Palestine."
-        },
-        {
-          "type": "p",
-          "text": "Yair Lapid, who took up his post as Israel’s foreign minister last week, was speaking alongside the EU’s foreign policy chief, Kaja Kallas, who became the first foreign leader to visit Israel since Gadi Eisenkot’s new government took office with a promise to restore Israel’s international standing."
-        },
-        {
-          "type": "p",
-          "text": "Israel’s new government is pressing Brussels to lift the threat of EU sanctions, which were tabled amid growing alarm about Israeli policy towards Gaza under Benjamin Netanyahu. The EU proposed a part suspension of Israel’s participation in the Horizon Europe research programme and the freezing of preferential trade terms."
-        },
-        {
-          "type": "p",
-          "text": "Israeli media claimed on Tuesday that Kallas had promised to withdraw the threatened sanctions on Israel’s participation in Horizon."
-        },
-        {
-          "type": "p",
-          "text": "An EU spokesperson did not confirm or deny the reports. “It was clear in the talks today, the EU and Israel want to put relations on a new footing across the board,” they said, adding that Kallas would update senior colleagues soon."
-        },
-        {
-          "type": "p",
-          "text": "Any decision to take proposed EU sanctions off the table without consulting member states would be highly controversial. EU foreign ministers did not discuss the issue when they held talks on how to approach Israel’s new government on Monday, two EU sources said."
-        },
-        {
-          "type": "p",
-          "text": "One senior Commission official, Dubravka Šuica, told ministers that the withdrawal of measures would need to be considered by member states."
-        },
-        {
-          "type": "p",
-          "text": "Israel’s far right, supporters of which last Saturday chanted “death to Arabs” at a violent demonstration in Tel Aviv, has vowed to fight any restrictions on settlers, so Lapid is likely to be eager to claim wins for the change in policy where he can."
-        },
-        {
-          "type": "p",
-          "text": "While the EU has been divided on how to approach Israel, it was mostly united in urging the previous government led by Netanyahu to address extremist settler violence in the West Bank and ensure humanitarian supplies into Gaza to alleviate “unimaginable” suffering."
-        },
-        {
-          "type": "p",
-          "text": "Lapid said that criticism was valid: “The answer is you are right. The outgoing government did not do enough to eradicate this phenomenon that brings shame on us. We are going to change this.”"
-        },
-        {
-          "type": "p",
-          "text": "Eisenkot has committed to reducing attacks on Palestinians, while also expanding Israeli settlements in occupied Palestine."
-        },
-        {
-          "type": "p",
-          "text": "Like many in Israel, he sees those objectives as complementary, not contradictory, because extremist violence has fuelled sanctions which threaten the Israeli economy. By tackling individual settlers, Israel hopes to undermine international pressure to stop state-backed land theft and ethnic cleansing."
-        },
-        {
-          "type": "p",
-          "text": "Settlement expansion has continued since the October election that gave opposition parties control of Israel’s Knesset."
-        },
-        {
-          "type": "p",
-          "text": "On Wednesday Israeli planning authorities are expected to approve thousands of illegal new housing units in the occupied West Bank, and give official status to three “outposts” – isolated new settlements that have incubated much of the violence. All settlements are illegal under international law."
-        },
-        {
-          "type": "p",
-          "text": "The government cannot intervene in decisions of the planning council, and activists have called on ministers to delay the meeting."
-        },
-        {
-          "type": "p",
-          "text": "Peace Now, which monitors settlement expansion, said in a statement: “To ensure that the Netanyahu government does not continue to dictate Israel’s policy even after its fall, the Eisenkot government must take urgent steps and stop the moves taking place on the ground these days.”"
-        },
-        {
-          "type": "p",
-          "text": "The ministry of defence, foreign ministry and prime minister’s office did not respond to questions about Wednesday’s meeting."
-        },
-        {
-          "type": "p",
-          "text": "Lapid also said a “terrible human tragedy” was under way in Gaza and “we must address this”, echoing what he said in his first major foreign policy speech on Sunday."
-        },
-        {
-          "type": "p",
-          "text": "Kallas said she welcomed the priorities that Lapid had set out since taking office: implementing the Gaza peace plan, tackling settler violence and restoring diplomatic ties with some EU member states."
-        },
-        {
-          "type": "p",
-          "text": "“There is an opportunity to put EU-Israel relations on a new footing,” she said. “You can count on Europe’s continued commitment to Israel’s security.”"
-        },
-        {
-          "type": "p",
-          "text": "In later meetings with Palestinians in Ramallah, she said the EU would expect concrete action to fulfil those promises. “I welcome the first encouraging signals from the new Israel government on curbing settler violence. What matters now is that the Palestinians also see the difference on the ground.”"
-        },
-        {
-          "type": "p",
-          "text": "Lapid wants to restore diplomatic relations with Ireland and Spain, which were severed by the Netanyahu government over their criticism of Israeli policies and recognition of Palestinian statehood."
-        },
-        {
-          "type": "p",
-          "text": "The EU chief diplomat was frozen out by Lapid’s predecessor, Gideon Sa’ar, who refused to meet her after it was alleged she had compared Israel to apartheid South Africa in a closed-door meeting."
-        },
-        {
-          "type": "image",
-          "src": "https://i.guim.co.uk/img/media/1f6d4323767174286ed6f709311a76d50855c11c/907_0_5600_4480/master/5600.jpg?width=445&dpr=1&s=none&crop=none",
-          "caption": "Burned-out vehicles after Israeli settlers attacked a parking area and set fire to 30 vehicles in the Qurayyat area of Surif town, north-west of Hebron in the West Bank, last month. Photograph: Mamoun Wazwaz/Anadolu/Getty Images"
-        },
-        {
-          "type": "p",
-          "text": "Without any personal reference, Lapid said: “I have a standard response for anyone who believes that Israel is an apartheid state. Come visit us and we will prove to you that you are wrong,” as he promised introductions to Muslim members of the Knesset, Arab supreme court justices and Muslim soldiers in the Israeli military."
-        },
-        {
-          "type": "p",
-          "text": "He also criticised what he called “anyone who repeated the blood libel that Israel has committed genocide in Gaza. Come here and we will show you the actual facts,” referring to the horrors of the 7 October massacre that triggered that war and “how Hamas uses its own children as human shields to garner headlines”."
-        },
-        {
-          "type": "p",
-          "text": "An independent UN commission in 2025 found that Israel was committing genocide in Gaza, citing tens of thousands of civilian deaths in a “scorched-earth military strategy”, restrictions on food and medicines, and the physical destruction of much of the territory."
-        },
-        {
-          "type": "p",
-          "text": "The conclusions do not represent the UN’s official position and a ruling from the international court of justice in a case brought by South Africa on the question is not expected until 2027 or 2028."
-        },
-        {
-          "type": "p",
-          "text": "Lapid said he had invited Kallas to visit Jerusalem as soon as he was sworn in as Israel’s foreign minister to clearly signal “just how important our relationship with Europe is to us”. He said the EU was his country’s largest trading partner – bigger than the US and China."
-        },
-        {
-          "type": "p",
-          "text": "The EU considered suspending free trade arrangements with Israel in response to the dire humanitarian situation in Gaza. While the European Commission found the Netanyahu government in breach of its human rights obligations under the EU-Israel association agreement, member states were divided over suspending preferential trade."
         }
       ],
       "truncated": false,
