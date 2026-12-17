@@ -1,6 +1,6 @@
 {
   "version": "0.17.20",
-  "updated": "2026-12-17T23:01:33.853Z",
+  "updated": "2026-12-17T23:31:45.009Z",
   "sources": [
     {
       "id": "inq",
@@ -59,7 +59,7 @@
       "summary": "Congress votes to ban Chinese vehicles for at least 15 years. It's a boon for US automakers.",
       "byline": "chitoDLV",
       "section": "Headlines",
-      "published": "2026-12-17T23:01:08.681Z",
+      "published": "2026-12-17T23:31:16.120Z",
       "firstSeen": "2026-12-17T23:01:08.681Z",
       "url": "https://globalnation.inquirer.net/353121/us-congress-votes-to-ban-chinese-vehicles-for-at-least-15-years",
       "image": {
@@ -75,7 +75,29 @@
       "truncated": true,
       "fx": 6,
       "source_of_text": "summary",
-      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
+      "why": "doorway circuit open after repeated HTTP 403; direct HTTP 403"
+    },
+    {
+      "id": "abs-rw6zkq",
+      "source": "abs",
+      "title": "P50K halaga ng power tools tinangay ng lalaki sa Pasig",
+      "summary": "Ayon sa may-ari ng mga ninakaw na tools, saglit lang niyang iniwan ang karton dahil may kinuha pang karagdagang gamit sa kalapit na bahay.",
+      "byline": "",
+      "section": "",
+      "published": "2026-12-17T23:24:36.000Z",
+      "firstSeen": "2026-12-17T23:31:16.120Z",
+      "url": "https://www.abs-cbn.com/news/nation/2026/12/18/p50k-halaga-ng-power-tools-tinangay-ng-lalaki-sa-pasig-0724",
+      "image": null,
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Ayon sa may-ari ng mga ninakaw na tools, saglit lang niyang iniwan ang karton dahil may kinuha pang karagdagang gamit sa kalapit na bahay."
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "headline only by design — this outlet blocks article pages"
     },
     {
       "id": "abs-1an3sgj",
@@ -98,6 +120,56 @@
       "fx": 6,
       "source_of_text": "summary",
       "why": "headline only by design — this outlet blocks article pages"
+    },
+    {
+      "id": "inq-dttbmw",
+      "source": "inq",
+      "title": "US Congress votes to ban Chinese vehicles for at least 15 years",
+      "summary": "Congress votes to ban Chinese vehicles for at least 15 years. It's a boon for US automakers. ... Keep on reading: US Congress votes to ban Chinese vehicles for at least 15 years",
+      "byline": "",
+      "section": "",
+      "published": "2026-12-17T22:53:37.000Z",
+      "firstSeen": "2026-12-17T23:31:16.120Z",
+      "url": "https://globalnation.inquirer.net/353121/us-congress-votes-to-ban-chinese-vehicles-for-at-least-15-years",
+      "image": {
+        "src": "https://globalnation.inquirer.net/files/2026/09/76957633_906-620x349.jpg",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Congress votes to ban Chinese vehicles for at least 15 years. It's a boon for US automakers. ... Keep on reading: US Congress votes to ban Chinese vehicles for at least 15 years"
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
+    },
+    {
+      "id": "grd-1twqt64",
+      "source": "grd",
+      "title": "Former US marines pilot Daniel Duggan accused of ‘profound betrayal’ as he is extradited from Australia",
+      "summary": "<p>Duggan, accused by the US of illegally training Chinese military pilots, faces up to 65 years in prison </p><ul><li><p>Get our <a…",
+      "byline": "Josh Butler and Agence France-Presse",
+      "section": "Australian foreign policy",
+      "published": "2026-12-17T22:51:33.000Z",
+      "firstSeen": "2026-12-17T23:31:16.166Z",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/17/daniel-duggan-extradited-australia-us-former-marines-pilot-ntwnfb",
+      "image": {
+        "src": "https://i.guim.co.uk/img/media/fe484715492f218ccb5ce8bee6eec0a36165254b/217_0_2169_1735/master/2169.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=84d9f253cf1a84ee5fc264bf5f2b4962",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "<p>Duggan, accused by the US of illegally training Chinese military pilots, faces up to 65 years in prison </p><ul><li><p>Get our <a href=\"https://www.theguardian.com/email-newsletters?CMP=cvau_sfl\">breaking news email</a>, <a href=\"https://app.adjust.com/w4u7jx3\">free app</a> or <a href=\"https://www.theguardian.com/australia-news/series/full-story?CMP=cvau_sfl\">daily news podcast</a></p></li></ul><p>Daniel Duggan faces up to 65 years in prison and will appear before a US court as soon as Friday, the United States Department of Justice has confirmed, after he was extradited from Australia over charges of allegedly training Chinese fighter pilots.</p><p>Duggan, a former US military pilot who became an Australian citizen in 2012, was taken to the US on Thursday. The US has sought the extradition of Duggan on charges of arms trafficking and money laundering arising from his alleged training of Chinese fighter pilots more than a decade ago.</p> <a href=\"https://www.theguardian.com/australia-news/2026/dec/17/daniel-duggan-extradited-australia-us-former-marines-pilot-ntwnfb\">Continue reading...</a>"
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "direct circuit open after repeated HTTP 403"
     },
     {
       "id": "inq-9hbz8c",
@@ -229,6 +301,110 @@
         {
           "type": "p",
           "text": "To help backyard raisers compete with organized Negros suppliers, the Capitol is currently evaluating the establishment of a centralized hog depot to consolidate local inventory, alongside using its Agrilink platform to match farmers with institutional buyers and offering free bulk transport under its Libreng Sakay sa Baboy program."
+        }
+      ],
+      "truncated": false,
+      "fx": 6,
+      "source_of_text": "page"
+    },
+    {
+      "id": "cbc-12p4gtl",
+      "source": "cbc",
+      "title": "North Atlantic grey whale officially extinct in Canada after a century of no sightings",
+      "summary": "The federal Fisheries Department says populations of two aquatic species that haven’t been seen off Canada’s eastern coastline in more than a century are now extinct: the North Atlantic grey whale…",
+      "byline": "CBC",
+      "section": "News/Science",
+      "published": "2026-12-17T22:41:48.000Z",
+      "firstSeen": "2026-12-17T23:31:16.166Z",
+      "url": "https://www.cbc.ca/news/science/atlantic-grey-whale-walrus-extinct-9.7466413?cmp=rss",
+      "image": {
+        "src": "https://i.cbc.ca/ais/d50284f7-c97b-4bae-8ae5-675e39a1c016,1797544335027/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C8%2C2132%2C1199%29%3BResize%3D620",
+        "caption": "A grey whale emerges from the waters of the Ojo de Liebre Lagoon in Baja California Sur state, Mexico, on March 3, 2015. The North Atlantic population of this whale has officially been declared extinct after not being seen for a century. (Omar Torres/AFP via Getty Images)"
+      },
+      "blocks": [
+        {
+          "type": "h",
+          "text": "The federal Fisheries Department says the Atlantic walrus is also officially extinct"
+        },
+        {
+          "type": "p",
+          "text": "The federal Fisheries Department says populations of two aquatic species that haven’t been seen off Canada’s eastern coastline in more than a century are now extinct."
+        },
+        {
+          "type": "p",
+          "text": "The department announced Wednesday that the northwest Atlantic population of the Atlantic walrus and the Atlantic population of the grey whale have been removed from the federal Species at Risk Act (SARA), which means they no longer require legal protection."
+        },
+        {
+          "type": "p",
+          "text": "The Atlantic population of the grey whale was declared extinct in 2022 by an independent scientific advisory body known as the Committee on the Status of Endangered Wildlife in Canada (COSEWIC)."
+        },
+        {
+          "type": "p",
+          "text": "The committee said grey whales used to frequent the North Atlantic but disappeared before the end of the 1700s, presumably as a result of whaling."
+        },
+        {
+          "type": "p",
+          "text": "As for the Atlantic walrus, the committee said the northwest Atlantic population used to be found near the Atlantic provinces and Quebec, but its demise was primarily caused by excessive hunting."
+        },
+        {
+          "type": "p",
+          "text": "A grey whale calf plays with sea plants in the Ojo de Liebre Lagoon in Guerrero Negro, Mexico, on Jan. 27, 2010. (Omar Torres/AFP via Getty Images)"
+        },
+        {
+          "type": "p",
+          "text": "Although this population of walruses has disappeared from the northwest Atlantic, the Mackenzie Delta and the St. Lawrence River, walruses can still be found from the polar ice-sheet in the Arctic Ocean to the Bering Sea, James Bay and the Labrador coast."
+        },
+        {
+          "type": "p",
+          "text": "As well, lone walruses from the Far North have been known to make their way as far south as Newfoundland."
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "Canadian bird declared extinct for 1st time in 100 years",
+            "A surprise baby right whale spotted near Quebec is bringing 'a lot of hope' for the species"
+          ]
+        },
+        {
+          "type": "p",
+          "text": "In the same notice, the federal government added that Ontario's West Lake population of the Eastern Sand Darter, a small freshwater fish, as well as a freshwater mussel called a Purple Wartyback, are now both listed as threatened under SARA. More than 600 species are listed under the legislation."
+        },
+        {
+          "type": "p",
+          "text": "Although Pacific grey whales narrowly avoided being hunted to extinction like the North Atlantic population in the 18th century, their current numbers are far from secure. At least 11 dead grey whales had been recorded off the coast of B.C. by late July, tying 2019 for the highest annual total ever recorded in the province, and experts believe more are dying out of sight."
+        },
+        {
+          "type": "p",
+          "text": "What’s killing West Coast grey whales?"
+        },
+        {
+          "type": "p",
+          "text": "The official declaration of extinction for two species comes as the government's handling of at risk species is under scrutiny."
+        },
+        {
+          "type": "p",
+          "text": "In October, experts flagged that a serious gap in SARA can leave endangered species without legal protection for years."
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "How a loophole in Canada's species-at-risk law can leave wildlife in limbo",
+            "Liberals remove layer of review process for energy projects, backing off bypassing at-risk species protections"
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Canada's Bill C-39, which speeds up the approval of major development projects, also came under fire earlier this year for a proposed provision exempting certain projects from the requirement to ensure construction wouldn't risk an endangered species. After serious backlash from scientists, who warned in an open letter that this would render SARA \"meaningless,\" this proposal was removed."
+        },
+        {
+          "type": "p",
+          "text": "However, the final version of Bill C-39, which passed the Senate this week, still contains amendments to SARA and other environmental acts that experts and wildlife advocates warn will dilute protections."
+        },
+        {
+          "type": "p",
+          "text": "With files from CBC News's Alexandra Mae Jones"
         }
       ],
       "truncated": false,
@@ -608,7 +784,293 @@
       "truncated": true,
       "fx": 6,
       "source_of_text": "summary",
-      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
+      "why": "doorway HTTP 403; direct HTTP 403"
+    },
+    {
+      "id": "cbc-1nz2fdb",
+      "source": "cbc",
+      "title": "Roméo Dallaire wants the feds to settle with veterans ordered to take controversial malaria drug",
+      "summary": "Retired general and senator Roméo Dallaire is calling on the Canadian government to settle lawsuits with him and thousands of other veterans who were ordered to take an anti-malaria drug they say…",
+      "byline": "Sheena Goodyear",
+      "section": "Radio/As It Happens",
+      "published": "2026-12-17T22:28:18.000Z",
+      "firstSeen": "2026-12-17T23:31:16.182Z",
+      "url": "https://www.cbc.ca/radio/asithappens/romeo-dallaire-mefloquine-lawsuits-9.7466331?cmp=rss",
+      "image": {
+        "src": "https://i.cbc.ca/ais/4c025154-a142-406a-a893-45ea5b1f954a,1797451159297/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C312%2C6000%2C3375%29%3BResize%3D620",
+        "caption": "Retired lieutenant-general Roméo Dallaire is a plaintiff in one of several lawsuits against the federal government over the use of a controversial anti-malarial drug for Canadian soldiers deployed overseas. (Darryl Dick/The Canadian Press)"
+      },
+      "blocks": [
+        {
+          "type": "h",
+          "text": "Former soldiers say mefloquine gave them debilitating psychiatric side-effects, but the science is still out"
+        },
+        {
+          "type": "p",
+          "text": "Roméo Dallaire is calling on the Canadian government to settle lawsuits with him and thousands of other veterans who were ordered to take an anti-malaria drug they say left them with debilitating psychiatric side-effects."
+        },
+        {
+          "type": "p",
+          "text": "The retired lieutenant-general and senator is one of thousands of people who were prescribed mefloquine to prevent malaria while deployed overseas with the Canadian Armed Forces starting in 1992."
+        },
+        {
+          "type": "p",
+          "text": "He is among roughly 2,200 lawsuit plaintiffs who say they have suffered long-term impacts from the drug, ranging from nightmares and insomnia to severe depression, hallucinations and suicidal ideation."
+        },
+        {
+          "type": "p",
+          "text": "Many of them have been fighting for compensation for decades to no avail. Now, the federal government is now trying to have a new wave of lawsuits dismissed."
+        },
+        {
+          "type": "p",
+          "text": "Dallaire, best known for heading the UN peacekeeping mission during the Rwandan genocide, says he's tired of the red tape and has a message for the government."
+        },
+        {
+          "type": "p",
+          "text": "\"Sign the goddamn document and get it done,\" he said in an interview with As It Happens host Nil Köksal."
+        },
+        {
+          "type": "p",
+          "text": "The Department of National Defence says the Canadian government can not comment on matters before the court."
+        },
+        {
+          "type": "p",
+          "text": "LISTEN | Roméo Dallaire on mefloquine lawsuits :"
+        },
+        {
+          "type": "p",
+          "text": "As It Happens6:31Roméo Dallaire calls on government to settle anti-malarial drug lawsuits with veterans"
+        },
+        {
+          "type": "h",
+          "text": "Is mefloquine dangerous?"
+        },
+        {
+          "type": "p",
+          "text": "Mefloquine hydrochloride is a weekly tablet that both treats and prevent malaria, a potentially deadly mosquito-borne disease. It's part of a class of drugs known as quinolines, which have been used in medicine for centuries."
+        },
+        {
+          "type": "p",
+          "text": "It is well documented that mefloquine and other quinolines cause neuropsychiatric side effects in a small percentage of patients, most commonly anxiety, depression and vivid dreams, says Dr. Michael Libman, head of the Centre for Tropical Medicine at McGill University in Montreal."
+        },
+        {
+          "type": "p",
+          "text": "\"There's no debate about that,\" Libman said. \"What is the question of debate: Did those symptoms continue when you stop the drug? And that's tough to tease out.\""
+        },
+        {
+          "type": "p",
+          "text": "He says there is no study that proves a direct causal link between mefloquine and long-term neuropsychiatric effects."
+        },
+        {
+          "type": "p",
+          "text": "\"I think what we can say is that if there is long-lasting neuropsychiatric disturbance, it is very rare,\" Libman said."
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "Alberta soldiers who took 'distressing' malaria drug sought for lawsuit",
+            "'25 years I struggled': Sask. veteran pushing Ottawa to help soldiers affected by anti-malaria drug"
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Still, many veterans who used the drug have reported life-long symptoms, including paranoia and behavioural changes."
+        },
+        {
+          "type": "p",
+          "text": "Some Canadian veterans and their families have blamed the drug for violent criminal behaviour, including the beating death of a teenager in Somalia at the hands of Canadian soldiers in 1993."
+        },
+        {
+          "type": "p",
+          "text": "A 2017 report by the Canadian Armed Force's surgeon-general acknowledged short-term effects of the drug, but said it could find no conclusive evidence of long-term impacts."
+        },
+        {
+          "type": "p",
+          "text": "After that report came out, CAF stopped using mefloquine as its first-line anti-malarial."
+        },
+        {
+          "type": "p",
+          "text": "Libman says most doctors today prescribe newer anti-malarial drugs that don't carry the same risks. Patients who opt for mefloquine are advised to test it at home before travelling to malaria-endemic areas."
+        },
+        {
+          "type": "p",
+          "text": "Health Canada also updated its guidelines to warn of possible \"psychiatric symptoms ranging from anxiety, paranoia and depression to hallucinations and psychotic behaviour.\""
+        },
+        {
+          "type": "p",
+          "text": "Both Health Canada and the drug's manufacturer warn patients to stop taking the drug immediately and seek medical help if they experience any psychiatric symptoms."
+        },
+        {
+          "type": "h",
+          "text": "Dallaire says he was threatened with court martial"
+        },
+        {
+          "type": "p",
+          "text": "Dallaire, however, says he never had that option."
+        },
+        {
+          "type": "p",
+          "text": "He was first given mefloquine ahead of his Rwanda deployment and says he began experiencing side effects immediately."
+        },
+        {
+          "type": "p",
+          "text": "\"It was affecting my sense of feeling normal and decision-making,\" he said. \"It was throwing me off — on top of the stomach pains and headaches.\""
+        },
+        {
+          "type": "p",
+          "text": "Greg Janes on his experience with mefloquine"
+        },
+        {
+          "type": "p",
+          "text": "After six months, he says, he reported his symptoms to the National Defence headquarters and asked to stop taking the pills."
+        },
+        {
+          "type": "p",
+          "text": "\"They said, no, you have to take it, and if you didn't take it, and you got sick, then that would be called a self-inflicted wound, and I could be held accountable for that,\" he said."
+        },
+        {
+          "type": "p",
+          "text": "According to Dallaire's lawsuit, he would have faced a court martial if he disobeyed orders, so he kept taking the pills for a year."
+        },
+        {
+          "type": "p",
+          "text": "\"The military gives you an order; you follow the order,\" said lawyer Paul Miller of Howie, Sacks & Henry, which is representing the mefloquine plaintiffs."
+        },
+        {
+          "type": "h",
+          "text": "A long and winding legal road"
+        },
+        {
+          "type": "p",
+          "text": "In 2000, veterans launched a class-action lawsuit against the government over mefloquine, but it was thrown out in 2018 over procedural delays."
+        },
+        {
+          "type": "p",
+          "text": "Miller's law firm picked up the case in 2019 and conducted town halls across the country with veterans who took the drug. Many described violent hallucinations and nightmares, he said."
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "Mefloquine and 'Somalia Affair' raised as part of Saskatoon sexual assault trial",
+            "'A horror movie in a pill': Make mefloquine last resort for Alberta travellers, critics say"
+          ]
+        },
+        {
+          "type": "p",
+          "text": "The law firm decided to pursue the case as a mass tort, a group of lawsuits that allege similar injuries, filed collectively."
+        },
+        {
+          "type": "p",
+          "text": "One of the 13 suits in the tort centres on veterans deployed to Somalia in 1992 who took the drug before it was licensed in Canada."
+        },
+        {
+          "type": "p",
+          "text": "\"We shouldn't be abusing our military men and women for experimentation of drugs,\" Miller said. \"Because the majority of us would never even think about putting a uniform on.\""
+        },
+        {
+          "type": "h",
+          "text": "Symptoms intertwined with PTSD"
+        },
+        {
+          "type": "p",
+          "text": "One of the complicating factors in studying mefloquine's long-term effects is the overlap between the drug's reported side-effects and those of post-traumatic stress disorder."
+        },
+        {
+          "type": "p",
+          "text": "In the years since the Rwandan genocide, Dallaire has been outspoken about his struggles with PTSD and what he calls \"moral injury\" from the horrors he witnessed and the acts he committed in the military."
+        },
+        {
+          "type": "p",
+          "text": "\"I've had suicide attempts, and I've had people who who caught me in time,\" he said. \"Others, well? Not so lucky.\""
+        },
+        {
+          "type": "p",
+          "text": "PTSD animated: Roméo Dallaire on dealing with the trauma of witnessing genocide"
+        },
+        {
+          "type": "p",
+          "text": "He says it's hard to disentangle his PTSD from the effects of mefloquine."
+        },
+        {
+          "type": "p",
+          "text": "\"You can't put a number on that. This is not cutting an arm. This is not gangrene,\" he said."
+        },
+        {
+          "type": "p",
+          "text": "But those complexities, he says, should not be used against the plaintiffs."
+        },
+        {
+          "type": "p",
+          "text": "\"We should not .. try to quantify it to the extent that all who were hurting get no compensation or no satisfaction of being heard.\""
+        },
+        {
+          "type": "quote",
+          "text": "There's a covenant between the people of Canada and the veterans.Roméo Dallaire, retired general and senator"
+        },
+        {
+          "type": "p",
+          "text": "Dr. Remington Nevin, a U.S. epidemiologist who consulted with Miller on the lawsuits, acknowledges the overlap between mefloquine's reported effects and those of PTSD or traumatic brain injuries, both common among military vets."
+        },
+        {
+          "type": "p",
+          "text": "One way to differentiate, he says, is to establish whether the symptoms began before or after the traumatic event."
+        },
+        {
+          "type": "p",
+          "text": "Nevin frequently testifies on behalf of plaintiffs in mefloquine lawsuits. While he says there's no \"smoking gun\" study that proves the veterans' claims, he says he and others have published individual case studies showing brain damage in some patients."
+        },
+        {
+          "type": "p",
+          "text": "\"What we know is that this drug is neurotoxic for those people that are susceptible,\" he said"
+        },
+        {
+          "type": "h",
+          "text": "Other defence departments have settled"
+        },
+        {
+          "type": "p",
+          "text": "Each lawsuit in the tort is seeking damages of up to $10 million, as well as an acknowledgement that plaintiffs' Charter right to life, liberty and freedom were violated."
+        },
+        {
+          "type": "p",
+          "text": "In June, lawyers for the federal government asked a judge to dismiss the mass tort, arguing the plaintiffs should have pursued the matter internally through the Canadian Armed Forces, and that they should not be allowed to double-dip by seeking damages while also being eligible for disability payments through Veterans Affairs."
+        },
+        {
+          "type": "p",
+          "text": "Meanwhile, defence ministries in the United Kingdom and Ireland have both settled lawsuits over the drug's use."
+        },
+        {
+          "type": "p",
+          "text": "Daillare called on Canada's to do the same."
+        },
+        {
+          "type": "p",
+          "text": "\"The vast majority who are coming forward with this, is because they and their families are living the experiences that have been caused by duty overseas. And there's a covenant between the people of Canada and the veterans when we commit our lives to that,\" he said."
+        },
+        {
+          "type": "p",
+          "text": "\"If somebody's trying to abuse the system, one or two or whatever, so be it.\""
+        },
+        {
+          "type": "p",
+          "text": "If you or someone you know is struggling, here's where to look for help:"
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "Canada's Suicide Crisis Helpline: Call or text 988.",
+            "Provincial and territorial mental health support.",
+            "Kids Help Phone: 1-800-668-6868. Text 686868. Live chat counselling on the website.",
+            "This guide from the Centre for Addiction and Mental Health outlines how to talk about suicide with someone you're worried about."
+          ]
+        }
+      ],
+      "truncated": false,
+      "fx": 6,
+      "source_of_text": "page"
     },
     {
       "id": "inq-1t0dr9g",
@@ -1002,7 +1464,7 @@
       "truncated": true,
       "fx": 6,
       "source_of_text": "summary",
-      "why": "doorway circuit open after repeated HTTP 403; direct HTTP 403"
+      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
     },
     {
       "id": "grd-n0o76v",
@@ -2069,90 +2531,6 @@
         {
           "type": "p",
           "text": "Herndon scored 15 points on three triples, showing that he can also contribute other than providing the experience of having two titles with Magnolia in the 2018 Governors’ Cup and San Miguel Beer in the 2022 Philippine Cup."
-        }
-      ],
-      "truncated": false,
-      "fx": 6,
-      "source_of_text": "page"
-    },
-    {
-      "id": "inq-1vuk810",
-      "source": "inq",
-      "title": "Gilas not making Qatar World Cup could have Tim stepping down",
-      "summary": "Coach Tim Cone was an unexpected visitor during Game 1 of the PBA Governors’ Cup Finals between NLEX and TNT on Wednesday at Philsports Arena in Pasig City. He was there to serve as a guest analyst…",
-      "byline": "Jonas Terrado",
-      "section": "",
-      "published": "2026-12-17T21:20:18.000Z",
-      "firstSeen": "2026-12-17T21:31:33.968Z",
-      "url": "https://sports.inquirer.net/711842/gilas-not-making-qatar-world-cup-could-have-tim-stepping-down",
-      "image": {
-        "src": "https://sports.inquirer.net/files/2026/08/IMG_0252_FIBA-World-Cup-Asian-Qualifiers-4th-Window-Philippines-Jordan_Coach-Tim-Cone-620x413.jpg",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "FILE–Gilas Pilipinas coach Tim Cone during the Fiba World Cup Asian Qualifiers.–MARLO CUETO/INQUIRER.net"
-        },
-        {
-          "type": "p",
-          "text": "Coach Tim Cone was an unexpected visitor during Game 1 of the PBA Governors’ Cup Finals between NLEX and TNT on Wednesday at Philsports Arena in Pasig City."
-        },
-        {
-          "type": "p",
-          "text": "He was there to serve as a guest analyst in the broadcast booth with Charlie Cuna and Andy Jao, providing insights during the contest that ended with NLEX winning, 97-86."
-        },
-        {
-          "type": "p",
-          "text": "He later got to chat with reporters, expressing how he sees Barangay Ginebra’s elimination from the PBA Governors’ Cup semifinals as a chance to relax and recharge, especially with his family set to visit and see his first grandson."
-        },
-        {
-          "type": "p",
-          "text": "That will come in handy for Cone, who will later buckle down to work not just for Ginebra, but for Gilas Pilipinas in the sixth window of the Fiba World Cup Asian Qualifiers."
-        },
-        {
-          "type": "p",
-          "text": "The window is set for February, which could be the last for Cone if Gilas ends up failing to secure a spot in the World Cup."
-        },
-        {
-          "type": "p",
-          "text": "“This could be my last window as a Gilas coach. Hopefully not,” he told reporters. “Hopefully, it continues on to the World Cup.”"
-        },
-        {
-          "type": "p",
-          "text": "“But it’s always been my mandate to get us to the World Cup. But if I don’t get us to the World Cup, then I didn’t do my job.”"
-        },
-        {
-          "type": "p",
-          "text": "Gilas currently sits fourth in Group E with a 5-5 record going into the last window of qualification in Cebu City."
-        },
-        {
-          "type": "p",
-          "text": "The Nationals take on Jordan on Feb. 26 and Syria on March 1 at SM Seaside Arena, and might need to win both games to compete in Fiba’s global showpiece in Doha, Qatar."
-        },
-        {
-          "type": "p",
-          "text": "The World Cup also serves as a qualifier for the 2028 Los Angeles Olympics, with Gilas needing to be the best Asian team of the tournament."
-        },
-        {
-          "type": "p",
-          "text": "Cone has been Gilas’ coach since steering the country to the Asian Games gold three years ago."
-        },
-        {
-          "type": "p",
-          "text": "“We have outs in the contract either way. I can leave at the end of the year. They can let me go at the end of the year,” said Cone. “But really, the mandate has been I was supposed to take over from the Asian Games and then bring the team to the World Cup."
-        },
-        {
-          "type": "p",
-          "text": "“I guess it would end at the World Cup unless we qualify for the Olympics; then maybe I can be extended and continue on with that,” he continued. “We will see. But if we don’t make it to the World Cup, then I think it’s time for someone else to step in.”"
-        },
-        {
-          "type": "p",
-          "text": "Also on Cone’s mind starting next year are Ginebra’s offseason plans, with the team set to pick third or possibly second in the Jan. 17, 2027, Rookie Draft depending on the resolution of the PBA’s decision to revoke the franchise of Titan Ultra."
-        },
-        {
-          "type": "p",
-          "text": "For now, Cone gets to enjoy some R and R."
         }
       ],
       "truncated": false,
@@ -8807,118 +9185,6 @@
         {
           "type": "p",
           "text": "Follow facebook.com/gmanewsonline for real-time news and developments in the Philippines and around the world."
-        }
-      ],
-      "truncated": false,
-      "fx": 6,
-      "source_of_text": "page"
-    },
-    {
-      "id": "cbc-128f3gf",
-      "source": "cbc",
-      "title": "U.K. will abolish Parliament's unelected 700-year-old House of Lords: prime minister",
-      "summary": "The U.K. will abolish Parliament's unelected 700-year-old House of Lords under sweeping reforms designed to carry out the \"rewiring\" of the British state and spread power around the country, Prime…",
-      "byline": "CBC",
-      "section": "News/World",
-      "published": "2026-12-17T14:17:15.000Z",
-      "firstSeen": "2026-12-17T14:31:06.485Z",
-      "url": "https://www.cbc.ca/news/world/uk-parliament-house-of-lords-burnham-9.7465237?cmp=rss",
-      "image": {
-        "src": "https://i.cbc.ca/ais/0c1dab0c-9339-4f5b-acda-90225580a662,1797515385524/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C75%2C5901%2C3319%29%3BResize%3D620",
-        "caption": "Britain's Prime Minister Andy Burnham delivers a speech on his 10-year plan for Britain in London on Thursday. (Henry Nicholls/Pool/Reuters)"
-      },
-      "blocks": [
-        {
-          "type": "h",
-          "text": "Move to abolish House of Lords before 2030 part of 10-year national plan"
-        },
-        {
-          "type": "p",
-          "text": "The U.K. will abolish Parliament's unelected 700-year-old House of Lords under sweeping reforms designed to carry out the \"rewiring\" of the British state and spread power around the country, Prime Minister Andy Burnham said on Thursday."
-        },
-        {
-          "type": "p",
-          "text": "Burnham said that the chamber will be replaced with an elected \"Senate of the Nations and Regions\" after the next election, which must be held by 2029."
-        },
-        {
-          "type": "p",
-          "text": "The House of Lords plays an important role in Britain's parliamentary democracy, scrutinizing legislation passed by the elected House of Commons. But critics have long argued that it is unwieldy and undemocratic. With more than 800 members appointed for life, it's one of the largest legislative chambers in the world."
-        },
-        {
-          "type": "p",
-          "text": "Abolition has been talked about for decades, but never attempted."
-        },
-        {
-          "type": "p",
-          "text": "\"At the next election, I want every single vote cast to count toward electing the whole of Parliament, not just one half of it,\" Burnham said as he unveiled a 10-year national plan in the House of Commons."
-        },
-        {
-          "type": "p",
-          "text": "The plan calls for doing \"government differently: rewiring the state, reshaping priorities and changing how public money is spent.\""
-        },
-        {
-          "type": "p",
-          "text": "The Chamber of the House of Lords is seen before the State Opening of Parliament at the Palace of Westminster in London on May 13. (Kirsty Wigglesworth/The Associated Press)"
-        },
-        {
-          "type": "p",
-          "text": "The move to abolish the House of Lords will end centuries of political tradition — and pomp. For most of its history, the chamber was composed of noblemen, and very few women, who inherited their seats, alongside a smattering of bishops."
-        },
-        {
-          "type": "p",
-          "text": "In the 1950s, these were joined by \"life peers\" — retired politicians, civic leaders and other notables appointed by the government. Most of the hereditary peers were kicked out in 1999, and the rest were finally evicted this year after fighting a rearguard action to stay."
-        },
-        {
-          "type": "p",
-          "text": "Burnham didn't say what will become of the ermine-trimmed red robes and other ornate trappings that help give occasions like the State Opening of Parliament their visual splendor."
-        },
-        {
-          "type": "h",
-          "text": "Proposed reform part of decadelong plan"
-        },
-        {
-          "type": "p",
-          "text": "The move was announced as part of the 10-year plan, labeled \"Hope for Britain,\" that aims to reindustrialize the economy, build more social housing, provide better care for the elderly, decentralize power, get closer to the European Union and harness artificial intelligence."
-        },
-        {
-          "type": "p",
-          "text": "Burnham said measures in the 202-page document will shift power from central government in London to regions and communities and make the country \"fairer, more secure and more hopeful\" a decade from now."
-        },
-        {
-          "type": "p",
-          "text": "\"It is a plan to turn Britain around,\" Burnham said in a speech at V&A East Storehouse, a new art and design museum on the former site of the 2012 London Olympics. \"A plan to give the country what it's crying out for more than anything else: a clear direction.\""
-        },
-        {
-          "type": "p",
-          "text": "Burnham recalled London 2012 as a time when the U.K. felt confident and \"at ease with itself\" — and pledged to rekindle that sense of optimism."
-        },
-        {
-          "type": "list",
-          "ordered": false,
-          "items": [
-            "'Brexit means Brexit' no more? Why the U.K. now wants closer ties with the EU",
-            "U.K. 'almost certain' Russia behind energy cyberattack, Burnham says"
-          ]
-        },
-        {
-          "type": "p",
-          "text": "Burnham has spoken of undoing what he calls 40 years of damage inflicted since Conservative prime minister Margaret Thatcher's 1980s policies of deregulation and privatization. He argues that economic power in Britain has shifted from the public to the private sphere, while political power has drained from local communities."
-        },
-        {
-          "type": "p",
-          "text": "Burnham says the 2008 global financial crisis, public spending cuts by previous Conservative governments, Britain's exit from the EU, the COVID-19 pandemic and the Iran war have all made things tougher for millions of people. But fixing things won't come cheap."
-        },
-        {
-          "type": "p",
-          "text": "Burnham has conceded that a gloomy economic backdrop, with growth of just over one per cent this year and inflation at almost double the Bank of England's two per cent target, means \"the room for manoeuvre is not what it once was.\" He says that the plan will require spending cuts in some areas to pay for priorities in others."
-        },
-        {
-          "type": "p",
-          "text": "One way Burnham hopes to grow the economy is to remove some of the barriers to trade with the EU erected by Britain's departure from the bloc in 2020."
-        },
-        {
-          "type": "p",
-          "text": "Burnham says Brexit hasn't worked and pledged to rebuild bridges with the EU — though how close he wants to get remains an open question."
         }
       ],
       "truncated": false,
@@ -19463,28 +19729,6 @@
         {
           "type": "p",
           "text": "Defense lead counsel Atty. Shiela Sison expressed hope for the best outcome as the Senate Impeachment Court prepares to deliver its verdict on Vice President Sara Duterte’s impeachment case on Thursday."
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "headline only by design — this outlet blocks article pages"
-    },
-    {
-      "id": "abs-11gn4bu",
-      "source": "abs",
-      "title": "DMW says arrests made related to alleged Russian military recruitment",
-      "summary": "Department of Migrant Workers (DMW) officials on Thursday said arrests have been made related to the alleged illegal recruitment and human trafficking tied to deployments to the Russian Armed Forces.",
-      "byline": "",
-      "section": "",
-      "published": "2026-12-17T04:14:03.000Z",
-      "firstSeen": "2026-12-17T04:31:14.803Z",
-      "url": "https://www.abs-cbn.com/news/nation/2026/12/17/dmw-says-arrests-made-related-to-alleged-russian-military-recruitment-1214",
-      "image": null,
-      "blocks": [
-        {
-          "type": "p",
-          "text": "Department of Migrant Workers (DMW) officials on Thursday said arrests have been made related to the alleged illegal recruitment and human trafficking tied to deployments to the Russian Armed Forces."
         }
       ],
       "truncated": true,
