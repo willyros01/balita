@@ -1,6 +1,6 @@
 {
   "version": "0.17.20",
-  "updated": "2026-12-18T06:31:36.615Z",
+  "updated": "2026-12-18T07:01:27.421Z",
   "sources": [
     {
       "id": "inq",
@@ -53,38 +53,13 @@
   ],
   "articles": [
     {
-      "id": "inqg-15zgk7j",
-      "source": "inqg",
-      "title": "US Congress votes to ban Chinese vehicles for at least 15 years",
-      "summary": "Congress votes to ban Chinese vehicles for at least 15 years. It's a boon for US automakers.",
-      "byline": "chitoDLV",
-      "section": "Headlines",
-      "published": "2026-12-18T06:31:22.779Z",
-      "firstSeen": "2026-12-17T23:01:08.681Z",
-      "url": "https://globalnation.inquirer.net/353121/us-congress-votes-to-ban-chinese-vehicles-for-at-least-15-years",
-      "image": {
-        "src": "https://globalnation.inquirer.net/files/2026/09/76957633_906.jpg",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "Congress votes to ban Chinese vehicles for at least 15 years. It's a boon for US automakers."
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
-    },
-    {
       "id": "inqg-8hqeac",
       "source": "inqg",
       "title": "Vietnam’s rice revolution: What the Philippines can learn",
       "summary": "While the Philippines continues to spend billions of pesos helping rice farmers acquire agricultural inputs, Vietnam is pursuing a different approach: helping farmers use fewer inputs while earning…",
       "byline": "Dennis Maliwanag",
       "section": "Asia & Pacific",
-      "published": "2026-12-18T06:31:22.276Z",
+      "published": "2026-12-18T07:01:13.008Z",
       "firstSeen": "2026-12-18T01:01:14.422Z",
       "url": "https://globalnation.inquirer.net/353129/vietnams-rice-revolution-what-the-philippines-can-learn",
       "image": {
@@ -109,7 +84,7 @@
       "summary": "MANILA, Philippines — The Bureau of Immigration (BI) has once again warned Filipinos against deceptive job offers overseas amid a recent series of human trafficking incidents in various ports in the…",
       "byline": "mesarangay",
       "section": "Latest Global Nation Stories",
-      "published": "2026-12-18T06:31:22.207Z",
+      "published": "2026-12-18T07:01:12.965Z",
       "firstSeen": "2026-12-18T06:31:22.207Z",
       "url": "https://globalnation.inquirer.net/353141/bi-warns-public-against-human-trafficking-anew",
       "image": {
@@ -125,7 +100,1004 @@
       "truncated": true,
       "fx": 6,
       "source_of_text": "summary",
+      "why": "doorway circuit open after repeated HTTP 403; direct HTTP 403"
+    },
+    {
+      "id": "abs-145kjnv",
+      "source": "abs",
+      "title": "Sara Duterte reacts to Pia Cayetano’s ‘guilty’ vote: ‘Hindi naman kami magkasama sa pulitika’",
+      "summary": "Sara Duterte on Friday said she was puzzled over some supporters’ “frustration” with Sen. Pia Cayetano’s vote to convict the former vice president in her impeachment trial.",
+      "byline": "",
+      "section": "",
+      "published": "2026-12-18T06:59:49.000Z",
+      "firstSeen": "2026-12-18T07:01:12.965Z",
+      "url": "https://www.abs-cbn.com/news/nation/2026/12/18/sara-duterte-reacts-to-pia-cayetano-s-guilty-vote-hindi-naman-kami-magkasama-sa-pulitika-1459",
+      "image": null,
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Sara Duterte on Friday said she was puzzled over some supporters’ “frustration” with Sen. Pia Cayetano’s vote to convict the former vice president in her impeachment trial."
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "headline only by design — this outlet blocks article pages"
+    },
+    {
+      "id": "abs-kuatpn",
+      "source": "abs",
+      "title": "PAF vows to keep defending PH skies after leadership change",
+      "summary": "Newly installed Philippine Air Force (PAF) commanding general Major General Alvin Hate on Friday vowed to sustain the service’s commitment to defending the country’s sovereignty and territorial…",
+      "byline": "",
+      "section": "",
+      "published": "2026-12-18T06:54:01.000Z",
+      "firstSeen": "2026-12-18T07:01:13.008Z",
+      "url": "https://www.abs-cbn.com/news/nation/2026/12/18/paf-says-to-keep-defending-ph-skies-after-leadership-change-1454",
+      "image": null,
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Newly installed Philippine Air Force (PAF) commanding general Major General Alvin Hate on Friday vowed to sustain the service’s commitment to defending the country’s sovereignty and territorial integrity, saying its mandate remains unchanged despite changes in leadership."
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "headline only by design — this outlet blocks article pages"
+    },
+    {
+      "id": "inqg-15zgk7j",
+      "source": "inqg",
+      "title": "US Congress votes to ban Chinese vehicles for at least 15 years",
+      "summary": "Congress votes to ban Chinese vehicles for at least 15 years. It's a boon for US automakers.",
+      "byline": "chitoDLV",
+      "section": "Headlines",
+      "published": "2026-12-18T06:53:37.000Z",
+      "firstSeen": "2026-12-17T23:01:08.681Z",
+      "url": "https://globalnation.inquirer.net/353121/us-congress-votes-to-ban-chinese-vehicles-for-at-least-15-years",
+      "image": {
+        "src": "https://globalnation.inquirer.net/files/2026/09/76957633_906.jpg",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Congress votes to ban Chinese vehicles for at least 15 years. It's a boon for US automakers."
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
       "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
+    },
+    {
+      "id": "inq-114n2m5",
+      "source": "inq",
+      "title": "Bottling Filipino ingenuity: Dominic Rubio’s fragrances embody the creative potential championed by Medical Solutions PH’s Lumagui",
+      "summary": "Filipino visual artist Dominic Rubio is bringing his signature nostalgic imagery into the world of perfumery, exploring how Filipino cultural heritage can find new commercial expression through…",
+      "byline": "",
+      "section": "",
+      "published": "2026-12-18T06:51:17.000Z",
+      "firstSeen": "2026-12-18T07:01:12.964Z",
+      "url": "https://globalnation.inquirer.net/353145/bottling-filipino-ingenuity-dominic-rubios-fragrances-embody-the-creative-potential-championed-by-medical-solutions-phs-lumagui",
+      "image": {
+        "src": "https://globalnation.inquirer.net/files/2026/12/f55009ca-6e4c-46e9-b123-7a8f1dda925e-620x413.jpeg",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Filipino visual artist Dominic Rubio is bringing his signature nostalgic imagery into the world of perfumery, exploring how Filipino cultural heritage can find new commercial expression through collaborations across creative industries. His latest undertaking brings together visual art, perfumery and craftsmanship, offering a glimpse of what healthcare leader, restaurateur and art collector Rosita Lara Lumagui sees as a broader opportunity for the Philippines: turning homegrown creativity and expertise into intellectual property, products and services that can compete internationally. “We should move beyond being recognized primarily for the quality of our workforce and become known for what Filipinos can conceptualize, develop, and [&hellip;]... Keep on reading: Bottling Filipino ingenuity: Dominic Rubio’s fragrances embody the creative potential championed by Medical Solutions PH’s Lumagui"
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
+    },
+    {
+      "id": "mb-zdtqcq",
+      "source": "mb",
+      "title": "DOJ to seek reconsideration of bail grant to Teves, 5 others in Degamo killing cases",
+      "summary": "The Department of Justice (DOJ) on Friday, Dec. 18, said it is preparing to seek the reversal of a Manila court’s ruling granting bail to former Negros Oriental representative Arnolfo Teves Jr. and…",
+      "byline": "",
+      "section": "",
+      "published": "2026-12-18T06:47:00.000Z",
+      "firstSeen": "2026-12-18T07:01:12.965Z",
+      "url": "https://mb.com.ph/article/10949056/philippines/national/doj-to-seek-reconsideration-of-bail-grant-to-teves-5-others-in-degamo-killing-cases",
+      "image": {
+        "src": "https://mb.com.ph/manilabulletin/uploads/images/2026/12/18/154851.webp",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "The Department of Justice (DOJ) on Friday, Dec. 18, said it is preparing to seek the reversal of a Manila court’s ruling granting bail to former Negros Oriental representative Arnolfo Teves Jr. and five other accused in the criminal cases arising from the killing of then Negros Oriental governor Roel Degamo and several others. In a statement, the DOJ said the Manila Regional Trial Court (RTC) Branch 17, in a joint resolution dated Thursday, Dec. 17, granted the respective petitions for bail of Teves, Rommel Pattaguan, Marvin Miranda, Nigel Electona, Angelu Valiente, and Jay Ann Valiente. “The DOJ panel of prosecutors is currently preparing a Motion for Reconsideration of the Court’s ruling granting bail,” it said. Per the justice department , the court fixed bail for the provisional liberty of each of the six accused at P300,000 for every count of murder, P200,000 for every count of frustrated murder, and P120,000 for every count of attempted murder. Meanwhile, it noted that the court denied the petitions for bail of four other accused, namely Rogelio Antipolo Jr., Dahniel Lora, Joven Javier, and Jhudiel Rivero, also known as Osmundo Rivero. Despite the granting of bail to six of the accused, the DOJ reaffirmed its commitment to prosecuting the cases and pursuing justice for the victims and their families. “The Department of Justice respects the ruling of the Court and remains steadfast in its commitment to prosecuting these cases and pursuing justice for the victims and their families,” it said."
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "direct circuit open after repeated HTTP 403"
+    },
+    {
+      "id": "inq-1iu6zqz",
+      "source": "inq",
+      "title": "Cebu groups cheer VP Duterte’s conviction, seek further accountability",
+      "summary": "CEBU CITY, Philippines — Cause-oriented groups in Cebu expressed joy and relief after the Senate Impeachment Court convicted Vice President Sara Duterte on unexplained wealth allegations. In a watch…",
+      "byline": "nnasol",
+      "section": "",
+      "published": "2026-12-18T06:45:00.000Z",
+      "firstSeen": "2026-12-18T07:01:13.008Z",
+      "url": "https://cebudailynews.inquirer.net/795356/various-cebu-groups-cheer-vp-sara-dutertes-conviction",
+      "image": {
+        "src": "https://cebudailynews.inquirer.net/files/2026/12/IMG_0349-620x349.jpg",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "CEBU CITY, Philippines — Cause-oriented groups in Cebu expressed joy and relief after the Senate Impeachment Court convicted Vice President Sara Duterte on unexplained wealth allegations."
+        },
+        {
+          "type": "p",
+          "text": "In a watch party organized by the Bagong Alyansang Makabayan (Bayan) Central Visayas on December 17 in Lahug, Cebu City, viewers erupted in cheers after Senator-judge Juan Miguel “Migs” Zubiri cast the 14th “Guilty” vote for Duterte’s impeachment, making the conviction official."
+        },
+        {
+          "type": "p",
+          "text": "Jaime Paglinawan, chairperson of Bayan Central Visayas, said that Filipinos should continue demanding accountability from public officials beyond the vice president’s impeachment."
+        },
+        {
+          "type": "p",
+          "text": "He also said the public should hold the Vice President responsible for alleged misuse of confidential funds and grave threats."
+        },
+        {
+          "type": "p",
+          "text": "“Kini karong nahitabo nga desisyon sa Senado. Mahimo ni siyang sumbanan sa mga politiko nato nga dili sila above sa balaod,” he emphasized, as he called on politicians to be transparent and follow the law."
+        },
+        {
+          "type": "p",
+          "text": "(This recent development in the Senate can set a precedent for our politicians that they are not above the law.)"
+        },
+        {
+          "type": "p",
+          "text": "Speaking on behalf of his group, Paglinawan said they will continue doing their part by holding other political figures accountable and speaking for those gravely affected by corruption."
+        },
+        {
+          "type": "h",
+          "text": "Urban poor celebrate Sara Duterte conviction"
+        },
+        {
+          "type": "p",
+          "text": "Belinda Allere, 60, chairperson of Panaghugpong-Kadamay Cebu, said that she and other members were happy with the Senate’s verdict."
+        },
+        {
+          "type": "p",
+          "text": "She added that the vice president’s conviction gave them hope that the public can demand that officials redirect their alleged ill-gotten wealth into projects that serve the community, such as housing and employment opportunities."
+        },
+        {
+          "type": "p",
+          "text": "“Ang amo gyung panawagan, mohimo ang gobyerno og manufacturing company para makatrabaho ang katawhan; dili mobakwit ngadto sa lain nasud,” Allere said, emphasizing that this would create more opportunities for people to earn livable wages locally."
+        },
+        {
+          "type": "p",
+          "text": "(Our appeal is for the government to establish a manufacturing company so that people can have jobs and won’t need to leave for another country.)"
+        },
+        {
+          "type": "h",
+          "text": "Marcos, next"
+        },
+        {
+          "type": "p",
+          "text": "Furthermore, Allere added that after Duterte’s conviction, the next official to be held accountable must be the President, Ferdinand “Bongbong” Marcos Jr."
+        },
+        {
+          "type": "p",
+          "text": "“President Marcos, among hangyoon ikaw na kanang mga gihakot nga mga minerales sa atong nasud padulong didto sa laing nasud, ato nang himoon diring manufacturing company aron kita ang maka benepisyo; ang mga kabos maka benepisyo niana,” she said in a statement directed to the president."
+        },
+        {
+          "type": "p",
+          "text": "(President Marcos, we ask you that those minerals from our country being sent to other countries — let us turn them into a manufacturing company here so we can benefit and the poor can benefit from it.)"
+        },
+        {
+          "type": "p",
+          "text": "Moreover, she stressed agriculture’s importance for Philippine society and called for the government to support farmers."
+        },
+        {
+          "type": "p",
+          "text": "“Ang problema ron kay ang mga kayutaan gihatag sa mga dagkong negosyante, ug wala na sila nibati natong mga pobre,” she added."
+        },
+        {
+          "type": "p",
+          "text": "(The current problem is that land is being given to big businesses, and they have not been feeling for the poor.)"
+        },
+        {
+          "type": "p",
+          "text": "Allere further stressed the wealth disparity between the poor and alleged corrupt officials, and urged the government to serve those who are in need, not those who are already wealthy."
+        },
+        {
+          "type": "p",
+          "text": "“Sakit paminawon nga nagbaha ang ilang pondo; kami pud gabaha pud sa tubig sa lunop,” she added."
+        },
+        {
+          "type": "p",
+          "text": "(It hurts to hear that they are flooded with money, while we are flooded with floodwater in our homes.)"
+        },
+        {
+          "type": "h",
+          "text": "First time"
+        },
+        {
+          "type": "p",
+          "text": "Salvacion Hequillo, 70, said that she was very happy with the Senate’s verdict, noting it was her first time witnessing the impeachment of a high-ranking government official."
+        },
+        {
+          "type": "p",
+          "text": "She added that Duterte’s impeachment is a win against corruption, which she said has been preventing the proper use of funds in ways that aid the poor, such as through government compensation of medicine and hospital bills."
+        },
+        {
+          "type": "p",
+          "text": "Furthermore, Hequillo said she would also be happy if former president Rodrigo Duterte, who is currently at the International Criminal Court (ICC), were convicted of crimes against humanity."
+        },
+        {
+          "type": "p",
+          "text": "After the vice president’s conviction, Hequillo said that President Marcos must also be held accountable for alleged ill-gotten wealth."
+        },
+        {
+          "type": "p",
+          "text": "“Kinahanglan pud siya nga paninglon, patubagon,” she added."
+        },
+        {
+          "type": "p",
+          "text": "(He needs to be held accountable and made to answer.)"
+        },
+        {
+          "type": "p",
+          "text": "Hequillo expressed hope for a future where the government provides free education for all youth, basic services for the urban poor, and fair law enforcement. //"
+        }
+      ],
+      "truncated": false,
+      "fx": 6,
+      "source_of_text": "page"
+    },
+    {
+      "id": "abs-aabp94",
+      "source": "abs",
+      "title": "Bea Borres, Meray Yamada celebrate first birthday of daughter Hope",
+      "summary": "Bea Borres and Meray Yamada mark the first birthday of their daughter, Victoria Hope.",
+      "byline": "",
+      "section": "",
+      "published": "2026-12-18T06:44:47.000Z",
+      "firstSeen": "2026-12-18T07:01:13.023Z",
+      "url": "https://www.abs-cbn.com/entertainment/showbiz/celebrities/2026/12/18/bea-borres-meray-yamada-celebrate-first-birthday-of-daughter-hope-1444",
+      "image": null,
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Bea Borres and Meray Yamada mark the first birthday of their daughter, Victoria Hope."
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "headline only by design — this outlet blocks article pages"
+    },
+    {
+      "id": "inq-h01gk9",
+      "source": "inq",
+      "title": "Marcos tells new PAF chief: Make Air Force more agile, credible",
+      "summary": "MANILA, Philippines — President Ferdinand Marcos Jr. on Friday urged newly appointed Philippine Air Force (PAF) chief Maj. Gen. Alvin Melicado Hate to make the service more agile, credible, and…",
+      "byline": "",
+      "section": "",
+      "published": "2026-12-18T06:44:08.000Z",
+      "firstSeen": "2026-12-18T07:01:13.019Z",
+      "url": "https://newsinfo.inquirer.net/2359969/marcos-tells-new-paf-chief-make-air-force-more-agile-credible",
+      "image": {
+        "src": "https://newsinfo.inquirer.net/files/2024/07/marcos-speech-1-300x169.png",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "MANILA, Philippines — President Ferdinand Marcos Jr. on Friday urged newly appointed Philippine Air Force (PAF) chief Maj. Gen. Alvin Melicado Hate to make the service more agile, credible, and responsive to evolving security challenges. He made the remarks during the change of command and retirement ceremony for outgoing PAF Commanding General Lt. Gen. Arthur Cordura at Villamor Air Base in Pasay City. READ: Marcos names Alvin Melicado Hate as next Air Force chief In his speech, Marcos expressed confidence in Hate&#8217;s ability to lead the PAF effectively and carry forward the legacy, history, and knowledge passed on by his predecessors. “I [&hellip;]... Keep on reading: Marcos tells new PAF chief: Make Air Force more agile, credible"
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
+    },
+    {
+      "id": "inq-1btwuvs",
+      "source": "inq",
+      "title": "Make your 13th-month pay count with these vivo devices this Christmas",
+      "summary": "For many Filipinos, receiving their 13th-month pay is one of the most anticipated moments of the holiday season. Beyond covering Christmas expenses and gifts for loved ones, it also presents an…",
+      "byline": "INQUIRER.net",
+      "section": "",
+      "published": "2026-12-18T06:42:50.000Z",
+      "firstSeen": "2026-12-18T07:01:14.866Z",
+      "url": "https://technology.inquirer.net/151145/make-your-13th-month-pay-count-with-these-vivo-devices-this-christmas",
+      "image": {
+        "src": "https://technology.inquirer.net/files/2026/12/vivo-2026-Christmas-Shopping-List-470x246.jpg",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "For many Filipinos, receiving their 13th-month pay is one of the most anticipated moments of the holiday season. Beyond covering Christmas expenses and gifts for loved ones, it also presents an opportunity to reward themselves for a year of hard work, upgrade their everyday essentials, or finally invest in something they’ve been wanting."
+        },
+        {
+          "type": "p",
+          "text": "If a smartphone upgrade or a new tech accessory is on your Christmas wishlist, this could be the perfect time to make that purchase count. With its lineup of premium smartphones and thoughtfully designed accessories, vivo offers options for Filipinos looking to get more out of their 13th-month pay, whether they are passionate about photography, creating content, or simply looking for reliable technology that can keep up with their daily lives."
+        },
+        {
+          "type": "p",
+          "text": "If you want to spend your 13th-month pay on a premium device for yourself or share the joy through a thoughtful Christmas gift, here are some vivo smartphones and accessories worth considering."
+        },
+        {
+          "type": "p",
+          "text": "For photography and filmmaking enthusiasts: vivo X500 Pro Max and X500"
+        },
+        {
+          "type": "p",
+          "text": "For those who love capturing life’s moments through photos and videos, the vivo X500 Series offers advanced imaging capabilities designed for creative flexibility."
+        },
+        {
+          "type": "image",
+          "src": "https://technology.inquirer.net/files/2026/12/vivo-2026-Christmas-Shopping-List-1-scaled.jpg",
+          "caption": ""
+        },
+        {
+          "type": "p",
+          "text": "The vivo X500 Pro Max, available in Sunset Orange and Starry Gray for Php 109,999, features a 200MP ZEISS APO Telephoto Camera and a 50MP TrueDynamic main camera with up to 17EV dynamic range. Its professional video capabilities include 4K 240fps Cinematic Slow-Mo and 8K Native Live, making it a compelling choice for photography enthusiasts and filmmakers."
+        },
+        {
+          "type": "p",
+          "text": "Meanwhile, the vivo X500, available in Dusk Black and Sunny White for Php 89,999, combines a 50MP ZEISS Pro-Level Ultra-Sensing main camera powered by the Sony LYTIA 828 sensor with a 64MP ZEISS APO Telephoto Camera. It also supports 4K 120fps video recording, offering plenty of creative possibilities for everyday creators."
+        },
+        {
+          "type": "p",
+          "text": "For portrait lovers on a budget: vivo V80 and V80 FE"
+        },
+        {
+          "type": "p",
+          "text": "Beautiful portraits and memorable holiday photos need not require a flagship budget. The vivo V80 and V80 FE bring ZEISS imaging technology and creative photography features to a more accessible price range."
+        },
+        {
+          "type": "image",
+          "src": "https://technology.inquirer.net/files/2026/12/vivo-2026-Christmas-Shopping-List-2-scaled.jpg",
+          "caption": ""
+        },
+        {
+          "type": "p",
+          "text": "The vivo V80, starting at Php 42,999, features a 50MP ZEISS OIS main camera, a 50MP ZEISS Super Telephoto Camera, and an ultrawide camera. Its creative tools include CCD Flash Portrait, AI Creative Camera, and Creative Sticker Collage, while its 4K 60fps video recording supports both front and rear cameras. It comes in Starwish Purple and Wander Green."
+        },
+        {
+          "type": "p",
+          "text": "For those who enjoy experimenting with different photography styles, the vivo V80 FE, starting at a discounted price of Php 34,999, features a triple 50MP ZEISS camera system covering its main, ultrawide, and front cameras. It also offers ZEISS-inspired portrait effects, AI Creative Camera, and a Fisheye mode with a Crystal Ball effect. It comes in Sparkling Gold and Chill Green."
+        },
+        {
+          "type": "p",
+          "text": "The Php 2,000 discount on the vivo V80 FE runs from December 15, 2026 to January 17, 2027. This limited-time holiday promotion gives photography enthusiasts another reason to upgrade and enjoy premium ZEISS imaging at a more accessible price."
+        },
+        {
+          "type": "p",
+          "text": "Meanwhile, for someone whose work keeps them constantly on the move, battery life can make all the difference. The vivo V80 Lite is built around its 10000mAh BlueVolt Battery, a Guinness World Records-recognized battery capacity that provides extended power for demanding days."
+        },
+        {
+          "type": "p",
+          "text": "With up to 32 hours of video playback, IP68 and IP69 dust and water resistance, and a high-brightness display, it is a practical companion for professionals who spend much of their day outside. Its price is below Php 25,000."
+        },
+        {
+          "type": "p",
+          "text": "Complete the gift with vivo accessories"
+        },
+        {
+          "type": "p",
+          "text": "A smartphone upgrade can also be complemented by accessories that make everyday experiences more convenient and creative."
+        },
+        {
+          "type": "image",
+          "src": "https://technology.inquirer.net/files/2026/12/vivo-2026-Christmas-Shopping-List-3-scaled.jpg",
+          "caption": ""
+        },
+        {
+          "type": "p",
+          "text": "The vivo ZEISS Telephoto Extender Lens Kit Gen 2 (Php 13,999) is designed for X500 Series users who want to explore long-range photography and filmmaking. Meanwhile, the vivo PGYTECH Imaging Grip Kit (Php 8,999) offers an additional shooting accessory for more convenient content creation."
+        },
+        {
+          "type": "image",
+          "src": "https://technology.inquirer.net/files/2026/12/vivo-2026-Christmas-Shopping-List-4-scaled.jpg",
+          "caption": ""
+        },
+        {
+          "type": "p",
+          "text": "For everyday listening, the vivo Buds Clip (Php 7,299) and vivo Headphones Studio (Php 8,299) offer additional audio options for music lovers and those who enjoy immersive listening experiences. The vivo Powerbank (Php 1,699) is another practical gift for anyone who needs extra 10000mAh power while on the go."
+        },
+        {
+          "type": "p",
+          "text": "Make your 13th-month pay go further this Christmas"
+        },
+        {
+          "type": "p",
+          "text": "After a year of hard work, investing in quality technology can be one way to reward yourself while getting something useful for the days ahead. Whether it’s a premium smartphone for capturing life’s best moments, an accessory for pursuing creative interests, or a reliable device for everyday productivity, vivo offers options to match different needs and budgets."
+        },
+        {
+          "type": "p",
+          "text": "For a more rewarding shopping experience, visit the official vivo E-Store at www.shop.vivo.com to explore the latest devices and accessories, along with exclusive online freebies and promotional offers. You can also visit the nearest vivo concept store, kiosk, and authorized dealer store to buy now."
+        },
+        {
+          "type": "p",
+          "text": "This Christmas, make your hard-earned 13th-month pay count with technology that brings more value to every day."
+        },
+        {
+          "type": "p",
+          "text": "ADVT."
+        },
+        {
+          "type": "p",
+          "text": "This article is brought to you by vivo."
+        }
+      ],
+      "truncated": false,
+      "fx": 6,
+      "source_of_text": "page"
+    },
+    {
+      "id": "abs-1lgjexx",
+      "source": "abs",
+      "title": "P396M jackpot, P1M settlement? Online gambling winners nagsumbong sa NBI",
+      "summary": "Tatlong manlalaro ang humingi ng tulong sa National Bureau of Investigation–National Capital Region matapos umano nilang hindi matanggap ang buong halagang lumabas bilang panalo sa isang online…",
+      "byline": "",
+      "section": "",
+      "published": "2026-12-18T06:40:08.000Z",
+      "firstSeen": "2026-12-18T07:01:16.130Z",
+      "url": "https://www.abs-cbn.com/news/nation/2026/12/18/p396m-jackpot-p1m-settlement-online-gambling-winners-nagsumbong-sa-nbi-1440",
+      "image": null,
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Tatlong manlalaro ang humingi ng tulong sa National Bureau of Investigation–National Capital Region matapos umano nilang hindi matanggap ang buong halagang lumabas bilang panalo sa isang online gambling platform."
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "headline only by design — this outlet blocks article pages"
+    },
+    {
+      "id": "mb-1mxxxf",
+      "source": "mb",
+      "title": "Discover Nuvali's must-visit spots, where relaxation, adventure, and festive fun await",
+      "summary": "There are plenty of places in the Philippines where you can spend the holiday season with your loved ones. From bustling shopping districts to scenic countryside destinations, the country offers…",
+      "byline": "",
+      "section": "",
+      "published": "2026-12-18T06:40:00.000Z",
+      "firstSeen": "2026-12-18T07:01:13.008Z",
+      "url": "https://mb.com.ph/article/10949055/lifestyle/luminaries-and-life/discover-nuvalis-must-visit-spots-where-relaxation-adventure-and-festive-fun-await",
+      "image": {
+        "src": "https://mb.com.ph/manilabulletin/uploads/images/2026/12/18/154850.webp",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "There are plenty of places in the Philippines where you can spend the holiday season with your loved ones. From bustling shopping districts to scenic countryside destinations, the country offers countless ways to make the most of the festive season. But if you're looking for a refreshing escape in Luzon without having to travel too far from the city, one destination down south is gaining renewed attention: Nuvali in Santa Rosa, Laguna. Whether you're looking for a quick weekend getaway, a fun-filled family day, or a relaxing place to catch up with friends, Nuvali offers something for everyone. Its open spaces, scenic lakeside views, and wide selection of restaurants and shops make it an ideal destination for those who want to enjoy the holidays without traveling too far from Metro Manila. 1. Nuvali Park Want to touch some grass? This outdoor destination is perfect for leisurely walks, biking, or simply lounging and enjoying the lush green surroundings. 2. Lakeside Nuvali An afternoon by the lake is, for many, the perfect setting for bonding moments. Aside from watching the sunset, visitors can also try the popular fish-feeding activity and enjoy a boat ride. Here’s where you can watch Fountain of Lights 2026. 3. Ayala Malls Nuvali With its expanded shopping and dining options, visitors can enjoy everything from retail therapy to food trips at this newly unveiled mall. 4. Rain Garden Evozone Combining environmental sustainability with outdoor recreation, this destination demonstrates how green spaces can make a modern community more environmentally responsible and enjoyable. 5. Seda Nuvali If you're planning a staycation, this hotel offers guests quality accommodations, delicious food, recreational facilities, and convenient access to various attractions. 6. Pangea: Earth's Living Legacy Discover a world where prehistoric creatures once roamed the Earth at this educational attraction. Explore fossils and geological specimens that offer fascinating insights into the country's prehistoric past. 7. Nuvali Greenway Connecting the different buildings of Ayala Malls Nuvali, this one-kilometer outdoor pedestrian walkway is more than just a passage between shopping areas. It also serves as a scenic photo spot, featuring an installation of 5,000 yellow pinwheels. 8. Nuvali Technohub Located along Evozone Avenue near the Lakeside area, it offers sustainable, LEED-certified office areas and events spaces for weekend gigs and night markets. A must-see there is Midcentury Manila’s exhibitions (check out The Wanderlist). 10. ‘The Community of Creation’ Unveiled in August 2013, this soldered brass plate assemblage was created by renowned Filipino modernist sculptor Eduardo Castrillo."
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "direct circuit open after repeated HTTP 403"
+    },
+    {
+      "id": "dw-122ult2",
+      "source": "dw",
+      "title": "A reset of diplomatic ties between the EU and the AES?",
+      "summary": "After several years of diplomatic tension, the EU appears to be making an effort to resume ties with the countries of the Alliance of Sahel States (AES). But can Europe succeed in its attempt at…",
+      "byline": "Nikolas Fischer",
+      "section": "",
+      "published": "2026-12-18T06:39:00.000Z",
+      "firstSeen": "2026-12-18T07:01:13.008Z",
+      "url": "https://www.dw.com/en/a-reset-of-diplomatic-ties-between-the-eu-and-the-aes/a-80230135?maca=en-rss-en-all-1573-rdf",
+      "image": {
+        "src": "https://static.dw.com/image/56909238_6.jpg",
+        "caption": "Is it unethical for the EU to approach the three Sahel nations where military juntas rule with an iron fist?Image: Ludovic Marin/AFP/Getty Images"
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Since the military coups in Mali, Burkina Faso, and Niger between 2020 and 2023, relations between these Sahel countries and the EU have deteriorated significantly."
+        },
+        {
+          "type": "p",
+          "text": "The military leaderships have terminated their defense agreements with France, while the EU has suspended — or severely curtailed — security cooperation."
+        },
+        {
+          "type": "p",
+          "text": "Forming the Alliance of Sahel States (AES) bloc, the three juntas quickly distanced from the European Union as well as from the regional partners."
+        },
+        {
+          "type": "p",
+          "text": "Brussels reacted in kind, however citing Europe's unwillingness to cooperate with Russian mercenaries active in the region as its primary reason."
+        },
+        {
+          "type": "p",
+          "text": "However, the overall balance of power in region appears to be more complicated than just that."
+        },
+        {
+          "type": "h",
+          "text": "How Mali's big bet on Russia is backfiring"
+        },
+        {
+          "type": "h",
+          "text": "Europe's waning influence"
+        },
+        {
+          "type": "p",
+          "text": "Russia has expanded its military presence in the region, and massively so. At the same time, China is becoming increasingly important to the region, especially in the areas of infrastructure and trade, with an apparent interest in natural resources."
+        },
+        {
+          "type": "p",
+          "text": "Meanwhile Turkey, too, has joined the stage, ramping up its security and economic cooperation with the Sahel states. Old alliances have been replaced by new ones — or so it would appear."
+        },
+        {
+          "type": "p",
+          "text": "For Malian journalist Guimabayara Tiambel, these developments proof that we are living in a changing world, in which EU countries believe they have been supplanted by other powers.\""
+        },
+        {
+          "type": "p",
+          "text": "\"The Ankara-Moscow-Beijing axis has left its mark,\" the editor of La Voix du Mali radio told DW."
+        },
+        {
+          "type": "h",
+          "text": "Division over €200 million for the Sahel"
+        },
+        {
+          "type": "p",
+          "text": "In early December, nine EU member states penned a letter to the European Commission, asking to resume cooperation with the regional rulers in Bamako, Ouagadougou, and Niamey."
+        },
+        {
+          "type": "p",
+          "text": "In that document, Germany, Austria, Belgium, Spain, Italy, Ireland, Malta, Portugal, and Slovenia advocated the resumption of aid as well as development programs for the population."
+        },
+        {
+          "type": "p",
+          "text": "They asked for just shy of €200 million to be mobilized and paid out — funds that had already been earmarked for the Sahel region but had not been spent."
+        },
+        {
+          "type": "h",
+          "text": "Can the EU's new Sahel strategy win back trust?"
+        },
+        {
+          "type": "p",
+          "text": "However, France rejects this initiative by the nine other EU states; following the withdrawal of its armed forces, France's relations with the military rulers of the countries are particularly strained."
+        },
+        {
+          "type": "p",
+          "text": "This dichotomy highlights difficulties between Paris and Brussels in defining a common policy toward the AES."
+        },
+        {
+          "type": "h",
+          "text": "A \"renewed approach\" led by compromise"
+        },
+        {
+          "type": "p",
+          "text": "There are three camps within the EU, says Kars de Bruijne, head of the Sahel program at the Clingendael Institute: the pragmatists, the hardliners, and a compromising group in between."
+        },
+        {
+          "type": "p",
+          "text": "\"For some, this is very humanitarian, others are much more security-oriented or migration-oriented,\" de Bruijne told DW."
+        },
+        {
+          "type": "p",
+          "text": "In the end, the compromise camp appears to won, with a middle-of-the-road commitment to the Sahel region agreed upon, referred to as the \"renewed approach.\""
+        },
+        {
+          "type": "p",
+          "text": "\"This [approach] was meant to focus on human security issues, with any prospect of security collaboration remaining off-limits. Some form of socio-economic development\" was also intended to be part of the deal, de Bruijne said."
+        },
+        {
+          "type": "p",
+          "text": "Later, however, the nine countries ran out of patience, seeking certainty on whether and when this \"renewed approach\" might finally be implemented, according to de Bruijne."
+        },
+        {
+          "type": "image",
+          "src": "https://static.dw.com/image/80195822_$%7BformatId%7D.jpg",
+          "caption": "Ursula von der Leyen, President of the European Commission, received the petition letter from the nine EU leaders as well as a frosty responce from ParisImage: Stephanie Lecocq/REUTERS"
+        },
+        {
+          "type": "h",
+          "text": "Rejection of collective punishment"
+        },
+        {
+          "type": "p",
+          "text": "Lisa Tschörner of the German Institute for International and Security Affairs (SWP) described the \"renewed approach\" initiative as and instance of \"geopolitical pragmatism.\""
+        },
+        {
+          "type": "p",
+          "text": "The told DW that the goal of the EU member states is \"not cooperation at any cost, but rather an attempt to decouple strategic interests from the political recognition or legitimization of military regimes.\""
+        },
+        {
+          "type": "p",
+          "text": "She added that in practise, this would mean \"investing in education, health, or food security, with an explicit focus on supporting the population.\""
+        },
+        {
+          "type": "p",
+          "text": "Benedikt Erforth of the German Institute of Development and Sustainability (IDOS) agrees with pursuing such a pragmatic outlook:"
+        },
+        {
+          "type": "p",
+          "text": "\"People should not be punished for their military governments' policies. The goal is to ensure long-term development and make the region more resilient,\" Erforth told DW."
+        },
+        {
+          "type": "h",
+          "text": "Could the be EU supporting violence and abuse?"
+        },
+        {
+          "type": "p",
+          "text": "However, for Brimaka Abdoul Azizou Garba, a political scientist at the Louvain-Europe Institute in Belgium, the new European initiative is primarily a matter of appeasement."
+        },
+        {
+          "type": "p",
+          "text": "\"These nine countries have just shown us that they are capable of renouncing their principles to pursue their own interests, which I find selfish. This shows a disregard for the welfare towards those Africans,\" Azizou Garba told DW, highlighting how in her view, the \"renewed approach\" removes agency from everyday people."
+        },
+        {
+          "type": "p",
+          "text": "Binta Sidibe-Gascon, chair of the human rights' Kisal Observatory NGO in Burkina Faso, is on the same page, also rejecting the initiative by the nine EU countries — however for slightly different reasons."
+        },
+        {
+          "type": "p",
+          "text": "\"Are European taxpayers and donors willing to finance war, attacks on civilians, abductions, and mass crimes?\" she wonders."
+        },
+        {
+          "type": "h",
+          "text": "Jihadist groups in Africa and their links"
+        },
+        {
+          "type": "p",
+          "text": "The residents of Mali, Burkina Faso, and Niger continue to face violent attacks and human rights abuses by armed jihadist groups almost daily, resulting in their populations being repeatedly displaced and their soldiers continuously killed in ambush attacks — regardless of whom the AES states appear to wish to partner up with."
+        },
+        {
+          "type": "h",
+          "text": "Turning towards the opposition: a dangerous game"
+        },
+        {
+          "type": "p",
+          "text": "Erforth disagrees with this assessment, highlighting the fact that the EU has no choice but to approach the junta regimes if people on the ground are to benefit:"
+        },
+        {
+          "type": "p",
+          "text": "\"The separation between the state and civil society is not always clear or feasible,\" Erforth explained. \"Especially in authoritarian states, civil society has only limited independence.\""
+        },
+        {
+          "type": "p",
+          "text": "He also told DW that, if in a bid to indeed achieve favorable conditions for itself, the EU were to instead \"support groups considered to be part of the opposition,\" this could actually worsen relations with the AES countries, resulting in further distance and isolation while \"putting such groups at a disadvantage.\""
+        },
+        {
+          "type": "p",
+          "text": "Supporting the opposition could also inadvertently mean partnering up with groups, which might be sympathetic or close to insurgents."
+        },
+        {
+          "type": "h",
+          "text": "Detente against backdrop of human rights abuses?"
+        },
+        {
+          "type": "p",
+          "text": "Various NGOs meanwhile have strongly criticized this state of affairs in the Sahel; groups including Human Rights Watch and the International Federation for Human Rights (FIDH) recently issued a statement condemning the human rights records of the military governments."
+        },
+        {
+          "type": "p",
+          "text": "The Kisal Observatory also signed this petition to fundamentally change the realities on the ground."
+        },
+        {
+          "type": "image",
+          "src": "https://static.dw.com/image/76933407_$%7BformatId%7D.jpg",
+          "caption": "The three strongmen of the Sahel: Assimi Goita (Mali), Abdourahamane Tiani (Niger), and Ibrahim Traore (Burkina Faso) founded the Alliance of Sahel States (AES) in 2024, further distancing themselves from the WestImage: Mahamadou Hamidou/REUTERS"
+        },
+        {
+          "type": "p",
+          "text": "The extent of rights abuses by the juntas is perhaps most evident in the arbitrary detention of individuals seen even as marginally critical of the three regimes."
+        },
+        {
+          "type": "p",
+          "text": "Etienne Fakaba Sissoko, a member of the opposition group \"Coalition of Forces for the Republic\" (CFR) in Mali, called on the EU to make their release and the general respect for individual and collective freedoms an absolute prerequisite for any kind of cooperation."
+        },
+        {
+          "type": "p",
+          "text": "In an interview with the French broadcaster RFI, her said that \"[a]uthoritarian regimes which grant themselves indefinite terms in office, do not tolerate criticism. … And all of this against a backdrop of insecurity and extreme poverty.\""
+        },
+        {
+          "type": "p",
+          "text": "As competition among foreign powers is intensifying in the region, the European Union could end up being one of several voices competing for influence."
+        },
+        {
+          "type": "p",
+          "text": "Regardless of whatever approach and outcome, the main question that meanwhile remains is whether the EU's cautious approach towards the Sahel will even be accepted by the junta authorities in Bamako, Ouagadougou, and Niamey."
+        },
+        {
+          "type": "image",
+          "src": "https://static.dw.com/image/66435086_$%7BformatId%7D.jpg",
+          "caption": "Many Africans support the Sahel military regimes (pictured here: crowds in suppoort of junta in Niamey, Niger), while many others remain staunchly opposed — and usually in hidingImage: Mahamadou Hamidou/REUTERS"
+        },
+        {
+          "type": "p",
+          "text": "Abdoulaye Sadio Diallo, Mahamadou Kane and Eric Topona contributed to this article which, originally, was written and published in German."
+        }
+      ],
+      "truncated": false,
+      "fx": 6,
+      "source_of_text": "page"
+    },
+    {
+      "id": "abs-1y56f69",
+      "source": "abs",
+      "title": "CinePanalo’s Dec. 20 deadline approaches",
+      "summary": "Time is running out for Filipino filmmakers to be part of what promises to be the boldest edition of the Puregold CinePanalo Film Festival yet.",
+      "byline": "",
+      "section": "",
+      "published": "2026-12-18T06:38:21.000Z",
+      "firstSeen": "2026-12-18T07:01:16.608Z",
+      "url": "https://www.abs-cbn.com/entertainment/showbiz/events/2026/12/18/cinepanalo-s-dec-20-deadline-approaches-1438",
+      "image": null,
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Time is running out for Filipino filmmakers to be part of what promises to be the boldest edition of the Puregold CinePanalo Film Festival yet."
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "headline only by design — this outlet blocks article pages"
+    },
+    {
+      "id": "abs-8r6nr5",
+      "source": "abs",
+      "title": "Oil prices seen falling on Christmas week",
+      "summary": "Merry Christmas, mga motorista.",
+      "byline": "",
+      "section": "",
+      "published": "2026-12-18T06:38:10.000Z",
+      "firstSeen": "2026-12-18T07:01:18.408Z",
+      "url": "https://www.abs-cbn.com/news/business/2026/12/18/oil-prices-seen-falling-on-christmas-week-1438",
+      "image": null,
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Merry Christmas, mga motorista."
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "headline only by design — this outlet blocks article pages"
+    },
+    {
+      "id": "inq-1orxqnt",
+      "source": "inq",
+      "title": "LOOK BACK: How PH filled vacancies in the vice presidency",
+      "summary": "MANILA, Philippines — With the conviction and removal from office of former Vice President Sara Duterte, attention has turned to how the Philippines will fill the country&#8217;s second-highest…",
+      "byline": "",
+      "section": "",
+      "published": "2026-12-18T06:34:18.000Z",
+      "firstSeen": "2026-12-18T07:01:16.135Z",
+      "url": "https://newsinfo.inquirer.net/2359949/look-back-how-ph-filled-vacancies-in-the-vice-presidency",
+      "image": {
+        "src": "https://newsinfo.inquirer.net/files/2026/12/How-PH-filled-vacancies-in-the-vice-presidency-18december2026-620x349.jpeg",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "MANILA, Philippines — With the conviction and removal from office of former Vice President Sara Duterte, attention has turned to how the Philippines will fill the country&#8217;s second-highest elective office. Throughout its history, the Philippines has experienced several vacancies in the vice presidency following the succession of incumbents to the presidency. From the Commonwealth era to the post-Edsa administration, these vacancies were either left unfilled until the next national elections or filled through presidential nomination and congressional confirmation, depending on the constitutional provisions in effect at the time. READ: Sara Duterte convicted, ousted, barred from gov’t posts The Office of the [&hellip;]... Keep on reading: LOOK BACK: How PH filled vacancies in the vice presidency"
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
+    },
+    {
+      "id": "inq-1884bkx",
+      "source": "inq",
+      "title": "NBA: 76ers' Joel Embiid tries to shut down swirling trade rumors",
+      "summary": "PHILADELPHIA— Joel Embiid wants to finish his NBA career with the 76ers. That means the 32-year-old two-time NBA scoring champion and a league MVP will have to finish this season with Philadelphia.…",
+      "byline": "",
+      "section": "",
+      "published": "2026-12-18T06:33:56.000Z",
+      "firstSeen": "2026-12-18T07:01:16.614Z",
+      "url": "https://sports.inquirer.net/711891/nba-76ers-joel-embiid-tries-to-shut-down-swirling-trade-rumors",
+      "image": {
+        "src": "https://sports.inquirer.net/files/2026/12/AP26348685289283-620x413.jpg",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "PHILADELPHIA— Joel Embiid wants to finish his NBA career with the 76ers. That means the 32-year-old two-time NBA scoring champion and a league MVP will have to finish this season with Philadelphia. He doesn&#8217;t want to go anywhere — even as his name is mentioned in so-far unfounded trade speculation. READ: NBA: Joel Embiid has season-high 37 points, 76ers beat Nets “Why are you asking me about me getting traded? I&#8217;m not getting traded,&#8221; Embiid said Thursday night. Embiid scored 30 points on 11 of 19 shooting in the 76ers&#8217; 111-108 victory over the Dallas Mavericks on Thursday night. Drafted third [&hellip;]... Keep on reading: NBA: 76ers' Joel Embiid tries to shut down swirling trade rumors"
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
+    },
+    {
+      "id": "mb-1aft54n",
+      "source": "mb",
+      "title": "300-kWh bills fall about ₱567 in Iloilo City after December tariff cut",
+      "summary": "MORE Electric and Power Corp. is cutting electricity rates in Iloilo City by ₱1.93 per kilowatt-hour for December, delivering holiday bill relief after a regulatory freeze on spot reserve-market…",
+      "byline": "",
+      "section": "",
+      "published": "2026-12-18T06:33:00.000Z",
+      "firstSeen": "2026-12-18T07:01:13.023Z",
+      "url": "https://mb.com.ph/article/10949050/business/the-stock-market/300-kwh-bills-fall-about-567-in-iloilo-city-after-december-tariff-cut",
+      "image": {
+        "src": "https://mb.com.ph/manilabulletin/uploads/images/2026/12/18/154843.webp",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "MORE Electric and Power Corp. is cutting electricity rates in Iloilo City by ₱1.93 per kilowatt-hour for December, delivering holiday bill relief after a regulatory freeze on spot reserve-market charges flowed into customer tariffs. The Razon-backed distribution utility lowered its all-in residential rate to ₱13.75 per kWh from ₱15.68 per kWh in November, while commercial rates fell to ₱12.89 per kWh from ₱14.82 per kWh. For a household consuming 300 kWh a month, the reduction—which incorporates applicable taxes—equals about ₱567 in monthly savings. Ancillary services drove most of the adjustment, declining by ₱1.27 per kWh after the Energy Regulatory Commission (ERC) ordered the suspension of commercial dispatch and settlement in the Reserve Market under ERC Case No. 2023-002 RC. The ERC approved the order on Oct. 8, 2026, and issued the directive on Oct. 12, taking effect in mid-October to give regulators room to review reserve procurement and pass-through costs after spot-reserve expenses surged in the Visayas. Generation charges also eased by ₱0.21 per kWh as Wholesale Electricity Spot Market prices cooled. MORE Power’s effective WESM purchase price dropped to ₱9.08 per kWh from ₱10.80 per kWh a month earlier, aided by bilateral power supply contracts that continued to price below spot purchases and cushion customers against volatility. The tariff cut comes as utilities balance near-term relief against broader grid pressures across the Visayas, where market operators have flagged potential supply tightness and price risks heading into the 2027 dry season. Even with lower December billing rates, MORE Power said its staggered payment option remains open to help households manage monthly power outlays. Primelectric Holdings Inc. President and Chief Executive Officer Roel Castro framed the move as part of the group’s push to keep power more affordable during peak holiday spending. “We hope these savings will give Ilonggo families a little more breathing room in their household budgets, allowing them to focus on what matters most and enjoy the Christmas season with their loved ones,” Castro said. MORE Power, a unit of Primelectric Holdings, said it will keep pursuing lower-cost supply portfolios while maintaining service reliability across its Iloilo City franchise area."
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "direct circuit open after repeated HTTP 403"
+    },
+    {
+      "id": "mb-u6r7r",
+      "source": "mb",
+      "title": "CEU invests in ERP for digital transformation",
+      "summary": "CEU president and chief academic officer, Atty. Danilo L. Concepcion acknowledges that while dedication has served the institution in ensuring efficient administrative work, the demands of today…",
+      "byline": "",
+      "section": "",
+      "published": "2026-12-18T06:32:00.000Z",
+      "firstSeen": "2026-12-18T07:01:16.130Z",
+      "url": "https://mb.com.ph/article/10949051/lifestyle/schools-and-universities/ceu-invests-in-erp-for-digital-transformation",
+      "image": {
+        "src": "https://mb.com.ph/manilabulletin/uploads/images/2026/12/18/154846.webp",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "CEU president and chief academic officer, Atty. Danilo L. Concepcion acknowledges that while dedication has served the institution in ensuring efficient administrative work, the demands of today require digital transformation for quicker, more accurate and secure operations. “For many years, our administrative work has depended on separate systems, paper forms and countless spreadsheets. It has worked because of the dedication of our people — the extra hours reconciling figures, the follow-ups on approvals, the reports put together by hand,” he explains, while adding that “a three-campus university in a digital age needs more than dedication.” The digital transformation project is an initiative of the university’s finance group through the leadership of vice president Rona Servitilo with the support of the university’s ICT department. For the university, the ceremonial signing is a major milestone in its digital transformation as Acumatica will not only bring CEU’s main administrative and financial processes together on a single platform, it will also strengthen internal controls and reporting, supporting timely, data-driven decisions across its campuses."
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "direct circuit open after repeated HTTP 403"
+    },
+    {
+      "id": "inq-zi716z",
+      "source": "inq",
+      "title": "NBA: Cooper Flagg gets first career triple-double impresses LeBron",
+      "summary": "PHILADELPHIA — LeBron James sized up the much younger man who tried to guard him just outside the 3-point line and took a step to his left, then zipped off. James blew by 19-year-old Cooper Flagg — a…",
+      "byline": "",
+      "section": "",
+      "published": "2026-12-18T06:30:54.000Z",
+      "firstSeen": "2026-12-18T07:01:18.414Z",
+      "url": "https://sports.inquirer.net/711887/nba-cooper-flagg-gets-first-career-triple-double-impresses-lebron",
+      "image": {
+        "src": "https://sports.inquirer.net/files/2026/12/AP26352108235278-620x413.jpg",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "PHILADELPHIA — LeBron James sized up the much younger man who tried to guard him just outside the 3-point line and took a step to his left, then zipped off. James blew by 19-year-old Cooper Flagg — a teenager for just a few more days — and made an easy layup. READ: NBA: 76ers top Mavericks, spoil Cooper Flagg’s 1st triple-double The old man still has some firepower. The kid? Flagg wasn’t so bad himself, managing a triple-double while still a teenager — one of the few NBA feats that eluded James. Flagg had 19 points, 13 rebounds and 13 assists [&hellip;]... Keep on reading: NBA: Cooper Flagg gets first career triple-double impresses LeBron"
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
+    },
+    {
+      "id": "mb-1t7dsm1",
+      "source": "mb",
+      "title": "PAL to launch Manila flights to Okinawa, Phu Quoc in 2027",
+      "summary": "Flag carrier Philippine Airlines (PAL) is expanding its Asian footprint by mounting flights to Okinawa and Phu Quoc, bringing direct access to two of the region’s most popular island destinations.…",
+      "byline": "",
+      "section": "",
+      "published": "2026-12-18T06:30:00.000Z",
+      "firstSeen": "2026-12-18T07:01:16.608Z",
+      "url": "https://mb.com.ph/article/10949054/business/the-stock-market/pal-to-launch-manila-flights-to-okinawa-phu-quoc-in-2027",
+      "image": {
+        "src": "https://mb.com.ph/manilabulletin/uploads/images/2026/12/18/154836.webp",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Flag carrier Philippine Airlines (PAL) is expanding its Asian footprint by mounting flights to Okinawa and Phu Quoc, bringing direct access to two of the region’s most popular island destinations. PAL announced on Friday, Dec. 18, that it will fly from Manila to Okinawa and Phu Quoc starting in March next year, offering new options for travelers headed to Japan and Vietnam. PAL President Richard Nuttall said the airline is launching direct flights to Okinawa and Phu Quoc to cement its position as a leader in regional connectivity while giving travelers more choices for their summer getaway. “Summer is a time when many Filipinos look forward to traveling with their families and friends, discovering new destinations and creating lasting memories,” Nuttall said. “With the addition of Okinawa and Phu Quoc to our growing network, we are giving our passengers more choices and making some of Asia’s beautiful island destinations more accessible through the convenience of nonstop flights and the warmth of Filipino hospitality,” he added. Subject to Japanese government approval, PAL will launch direct flights between Manila and Okinawa on March 28, 2027, becoming the sole carrier offering nonstop service on the route. PAL will deploy an Airbus A321ceo on the route, operating every Wednesday, Friday and Sunday. Flight PR 416 will depart Manila, while PR 415 will operate the return leg from Okinawa. Known for its white-sand beaches and rich cultural heritage, Okinawa offers a refreshing alternative to Japan’s metropolitan hubs, such as Tokyo. Located in southernmost Japan, Okinawa will become PAL’s seventh destination in the country. The airline currently operates Manila flights to Osaka, Sapporo, Fukuoka, Nagoya, and Tokyo via Haneda and Narita. Meanwhile, PAL will launch direct flights from Manila to Phu Quoc on a seasonal basis from March 30, 2027, through May 29 of the same year. The airline will assign an A321ceo to the route, operating every Tuesday, Thursday and Saturday. Departure from Manila is designated PR 577, while the return service is PR 578. Situated off the southwestern coast of Vietnam, Phu Quoc is an emerging vacation spot for travelers seeking pristine beaches, luxury seaside resorts, vibrant night markets and family-friendly attractions. Phu Quoc will be PAL’s newest route in Vietnam, joining Hanoi, Ho Chi Minh City and Da Nang. PAL said the new routes will open more opportunities for travelers from Japan and Vietnam to discover the Philippines and connect to its domestic and international network. At present, PAL operates flights to nearly 30 domestic destinations and more than 40 routes in Asia, North America, Australia and the Middle East, including seasonal services."
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "direct circuit open after repeated HTTP 403"
+    },
+    {
+      "id": "inq-1qnhyvs",
+      "source": "inq",
+      "title": "NBA: Alexander-Walker scores 32, Hawks rally to beat Nuggets",
+      "summary": "READ: NBA Scores, News, Schedules DENVER— Nickeil Alexander-Walker scored 32 points, rookie Kingston Flemings had 19 points, and the Atlanta Hawks rallied from a 19-point deficit to beat the…",
+      "byline": "",
+      "section": "",
+      "published": "2026-12-18T06:27:25.000Z",
+      "firstSeen": "2026-12-18T07:01:19.572Z",
+      "url": "https://sports.inquirer.net/711884/nba-alexander-walker-scores-32-hawks-rally-to-beat-nuggets",
+      "image": {
+        "src": "https://sports.inquirer.net/files/2026/12/AP26352187564446-620x415.jpg",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "READ: NBA Scores, News, Schedules DENVER— Nickeil Alexander-Walker scored 32 points, rookie Kingston Flemings had 19 points, and the Atlanta Hawks rallied from a 19-point deficit to beat the short-handed Denver Nuggets 122-115 in the NBA on Thursday night. Denver was playing 24 hours after trading Aaron Gordon, Zeke Nnaji and two draft picks to the Los Angeles Clippers. The three players the Nuggets acquired in the Gordon deal — Kris Dunn, Derrick Jones Jr. and Rui Hachimura — weren’t available. Dunn and Jones arrived at Ball Arena before the game and mingled with their new teammates in the locker room. [&hellip;]... Keep on reading: NBA: Alexander-Walker scores 32, Hawks rally to beat Nuggets"
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
+    },
+    {
+      "id": "mb-1atxr9v",
+      "source": "mb",
+      "title": "Grab and Jollibee deliver joy to road heroes and their families through Jolli-Paskong Sama-Sama",
+      "summary": "While millions of Filipinos look forward to gathering around the table for Noche Buena, many delivery-partners spend the holiday season on the road, helping bring food, gifts, and moments of joy to…",
+      "byline": "",
+      "section": "",
+      "published": "2026-12-18T06:27:00.000Z",
+      "firstSeen": "2026-12-18T07:01:18.409Z",
+      "url": "https://mb.com.ph/article/10949048/lifestyle/luminaries-and-life/grab-and-jollibee-deliver-joy-to-road-heroes-and-their-families-through-jolli-paskong-sama-sama",
+      "image": {
+        "src": "https://mb.com.ph/manilabulletin/uploads/images/2026/12/18/154837.webp",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "While millions of Filipinos look forward to gathering around the table for Noche Buena, many delivery-partners spend the holiday season on the road, helping bring food, gifts, and moments of joy to families celebrating at home. This season, Grab Philippines and Jollibee are giving back to these everyday heroes through Grab Jolli-Paskong Sama-Sama, a special holiday initiative that celebrates the people who help deliver joy to Filipino homes every day. Held last Dec. 14 at Jollibee E. Rodriguez branch in Quezon City, the gathering brought together Grab delivery-partners and their families for a morning of festive activities, fun games, shared meals, and quality family time. The event offered Grab delivery-partners a chance to take a well-deserved break from the road and experience the same warmth and togetherness they help make possible for countless Filipino households. “Every day, our delivery-partners work hard to bring convenience and joy to Filipino homes, especially during the holiday season when many families count on them to make their celebrations more special. We wanted to give that joy back by creating an opportunity for our delivery-partners to spend quality time with their families, and make their own Christmas memories. They are an important part of the Grab community, and this is one way we can show our appreciation for everything they do,” said Cams Tuason, commercial director of Grab Philippines. For Grab delivery-partners, the holiday season often means balancing the opportunity to earn with the desire to spend more time with their families. For Tyrone Tiangco, a Grab delivery-partner for six years, the celebration was a meaningful opportunity to share a special moment with his family. “Kapag holidays po, umaga pa lang bumibiyahe na ako. Ganun din po yung mga kapwa ko delivery-riders. Kaya malaking opportunity po ito sa amin dahil nagkaroon po kami ng chance na makapag-pahinga sandali at mag-enjoy kasama ang mga mahal namin sa buhay. Salamat Jollibee at Grab dahil kami naman pong mga delivery-riders at pamilya namin ang napasaya niyo ngayong araw,” he said. As an iconic homegrown brand committed to spreading joy, Jollibee shares Grab's belief in the importance of bringing people together through food and meaningful experiences, especially during the Christmas season. Delivery-partners and their families were treated to a festive feast featuring Jollibee’s limited-edition Salu-Salo Bucket—a holiday spread of Chickenjoy, Jolly Spaghetti, Peach Mango Pies, and rice, complete with a collectible Christmas plate. “At Jollibee, we believe that every salu-salo is an opportunity to create happy memories with the people who matter most. We are happy to partner with Grab in celebrating these delivery-partners and their families, and to share the joy of the season. After all, everyone deserves a seat at the table and a chance to experience the happiness of being together this Christmas.” said Cha Sumulong, marketing director of Jollibee Philippines. Through initiatives like this, Grab continues to recognize the dedication of its delivery-partners and create opportunities for them to enjoy meaningful moments beyond their daily work. Together with Jollibee, the initiative brings to life the true spirit of a Filipino Christmas—one rooted in generosity, appreciation, and the simple joy of being together."
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "direct circuit open after repeated HTTP 403"
+    },
+    {
+      "id": "inq-bwxyeq",
+      "source": "inq",
+      "title": "BDO, SM celebrate 15 years of Pamaskong Handog, bringing Filipino families closer this Christmas",
+      "summary": "BDO and SM marked the 15th anniversary of Pamaskong Handog with a special celebration at the SM Mall of Asia Music Hall, honoring overseas Filipinos and their families and highlighting the importance…",
+      "byline": "",
+      "section": "",
+      "published": "2026-12-18T06:26:41.000Z",
+      "firstSeen": "2026-12-18T07:01:20.219Z",
+      "url": "https://pop.inquirer.net/385999/bdo-sm-celebrate-15-years-of-pamaskong-handog-bringing-filipino-families-closer-this-christmas",
+      "image": {
+        "src": "https://pop.inquirer.net/files/2026/12/sm-supermalls-bdo-5-620x473.png",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "BDO and SM marked the 15th anniversary of Pamaskong Handog with a special celebration at the SM Mall of Asia Music Hall, honoring overseas Filipinos and their families and highlighting the importance of staying connected despite the distance. For 15 years, Pamaskong Handog has served as a celebration of family, togetherness, and the enduring bond between Filipinos working abroad and their loved ones back home. The milestone event recognized overseas Filipinos whose efforts and sacrifices continue to support their families and communities in the Philippines. The celebration brought together well-known personalities and entertainment figures, including Piolo Pascual, Small Laude, Belle Mariano, [&hellip;]... Keep on reading: BDO, SM celebrate 15 years of Pamaskong Handog, bringing Filipino families closer this Christmas"
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "direct circuit open after repeated HTTP 403"
     },
     {
       "id": "abs-nf8elp",
@@ -150,6 +1122,102 @@
       "why": "headline only by design — this outlet blocks article pages"
     },
     {
+      "id": "inq-8410s2",
+      "source": "inq",
+      "title": "Chinese researcher chips away at web encryption with AI",
+      "summary": "TOKYO, Japan —A researcher at China&#8217;s top university says artificial intelligence helped him find a new way to attack encryption that underpins everything from online banking to bitcoin. Kaiyi…",
+      "byline": "dsingson",
+      "section": "",
+      "published": "2026-12-18T06:24:02.000Z",
+      "firstSeen": "2026-12-18T07:01:21.269Z",
+      "url": "https://cebudailynews.inquirer.net/795349/chinese-researcher-chips-away-at-web-encryption-with-ai",
+      "image": {
+        "src": "https://cebudailynews.inquirer.net/files/2026/12/AFP__20260610__B6KY9T3__v1__HighRes__BelgiumTechnologyIa-620x413.jpg",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "TOKYO, Japan —A researcher at China’s top university says artificial intelligence helped him find a new way to attack encryption that underpins everything from online banking to bitcoin."
+        },
+        {
+          "type": "p",
+          "text": "Kaiyi Zhang’s findings are theoretical and do not pose an immediate threat — but the computer scientist told AFP he is “genuinely worried” that cutting-edge AI may have the power to wreak online havoc."
+        },
+        {
+          "type": "p",
+          "text": "“What concerns me most is how little it took to obtain my result,” said Zhang, a postdoctoral researcher at Tsinghua University in Beijing."
+        },
+        {
+          "type": "p",
+          "text": "“I used only publicly available AI models and consumed the equivalent of roughly nine weekly usage quotas”, he said, at a cost of “probably less than $1,000”."
+        },
+        {
+          "type": "p",
+          "text": "The US National Security Agency in early December urged organisations to switch more quickly to encryption designed to withstand increasingly substantial threats from AI and, further down the line, quantum computing."
+        },
+        {
+          "type": "p",
+          "text": "Bitcoin has shed around 30 percent of its value in the past month as fears grow that AI could break encryption protecting online data and communications, including cryptocurrencies."
+        },
+        {
+          "type": "p",
+          "text": "Zhang said he deployed the mathematics skills of 6.3 Astra, the latest model from ChatGPT-maker OpenAI, to target an algebra puzzle behind elliptic curve cryptography (ECC), a widely used encryption method."
+        },
+        {
+          "type": "p",
+          "text": "In just 10 hours, Astra had come up with a “completely new algorithm” for the problem, taking Zhang by surprise, he said in a blog post this week detailing his findings."
+        },
+        {
+          "type": "p",
+          "text": "The results “give me good reason to believe that frontier AI companies such as OpenAI and Anthropic have long since found more efficient ways to attack cryptographic schemes in use today” but are keeping them secret, Zhang wrote."
+        },
+        {
+          "type": "h",
+          "text": "‘Breakthrough‘"
+        },
+        {
+          "type": "p",
+          "text": "Encryption experts raced to dissect Zhang’s work, which Eike Kiltz, a computer science professor at Germany’s Ruhr University Bochum, described as a “major breakthrough”."
+        },
+        {
+          "type": "p",
+          "text": "“Actually breaking cryptography is still a long way off,” but Zhang has slashed “the theoretical running time with entirely new mathematical methods”, Kiltz told AFP."
+        },
+        {
+          "type": "p",
+          "text": "Companies should take the US government’s recent warning very seriously, said Kiltz, who has built on Zhang’s work this week with his own new algorithm."
+        },
+        {
+          "type": "p",
+          "text": "“We may have considerably less time than we thought.”"
+        },
+        {
+          "type": "p",
+          "text": "Alfred Menezes, a distinguished professor emeritus of Canada’s University of Waterloo who has authored books on cryptography, said Zhang’s work had been verified using computers, but not yet manually."
+        },
+        {
+          "type": "p",
+          "text": "The programming language Lean “can check mathematical proofs with an extremely high degree of accuracy”, he said."
+        },
+        {
+          "type": "p",
+          "text": "“It will take longer for humans to verify and understand the paper.”"
+        },
+        {
+          "type": "p",
+          "text": "ECC encryption works because known methods to solve the maths problem behind it “take an extraordinary amount of computing resources and time”, explained Steve Kerrison, senior lecturer in cybersecurity at the Singapore campus of James Cook University."
+        },
+        {
+          "type": "p",
+          "text": "“Any new method that reduces those resources and time is very interesting to the cryptography and cybersecurity communities, because it means solving ECC is not as hard as we thought,” Kerrison told AFP."
+        }
+      ],
+      "truncated": false,
+      "fx": 6,
+      "source_of_text": "page"
+    },
+    {
       "id": "mb-g4bf4x",
       "source": "mb",
       "title": "BIR extends documentary stamp tax deadline to Jan. 8",
@@ -167,6 +1235,31 @@
         {
           "type": "p",
           "text": "Taxpayers have until Jan. 8 next year to file and pay documentary stamp tax (DST) liabilities without penalties, as the Bureau of Internal Revenue (BIR) moves to ease year-end compliance while coordinating with local finance officials on a broader overhaul of property valuation rules. Under Revenue Memorandum Circular No. 122-2026, dated Dec. 2, the agency pushed the deadline back by three days from Jan. 5, 2027. The extension applies to BIR Form No. 2000 for monthly returns and Form No. 2000-OT for one-time transactions, covering taxable instruments executed in December such as deeds of sale, loan agreements and lease contracts. For property developers, buyers, sellers and corporate borrowers, the filing relief arrives alongside a more consequential regulatory push to align tax bases with market conditions. The BIR and the Bureau of Local Government Finance have agreed to tighten data sharing between revenue district offices and local assessors so that revised property valuations reflect actual transaction realities rather than outdated or uneven benchmarks. BIR Commissioner Rolando “Jon” Ligon Jr. met with Finance Undersecretary Krystal Lyn Uy and Bureau of Local Government Finance Executive Director Wryan Martin Te on Dec. 9 at the BIR National Office to review the rollout. Discussions centered on proposed Schedules of Market Values under Republic Act No. 12001, the Real Property Valuation and Assessment Reform Act, as well as local validation protocols. Regional directors and revenue district officers from Metro Manila, Bulacan, Rizal and Palawan flagged concerns over the underlying data sets and outlined how updated valuations could affect collection performance across high-activity markets. Once approved, an SMV will serve as the single government reference for real property tax and will also govern DST on property transfers, capital gains, estate and donor’s taxes, unless the actual selling price is higher. Statutory guardrails remain a focal point for taxpayers bracing for reassessment. The law caps any first-year real property tax increase at six percent after an SMV takes effect, a cushion meant to temper shock for households and commercial owners while municipalities modernize records. Still, implementation faces bottlenecks. While all 233 covered local government units submitted proposed SMVs, none had secured approval as of a Nov. 10 House hearing. On Dec. 9, the House of Representatives approved House Bill No. 12123 on second reading, a measure that would grant local governments additional preparation time."
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "direct circuit open after repeated HTTP 403"
+    },
+    {
+      "id": "mb-1t1u0hs",
+      "source": "mb",
+      "title": "World Bank sees ‘meaningful progress’ in $300-million ‘Big One’ earthquake preparedness project, but building retrofitting yet to start",
+      "summary": "The World Bank has reported “meaningful progress” in the implementation of its long-delayed $300-million loan-funded project aimed at protecting Metro Manila from a potentially devastating “The Big…",
+      "byline": "",
+      "section": "",
+      "published": "2026-12-18T06:24:00.000Z",
+      "firstSeen": "2026-12-18T07:01:19.568Z",
+      "url": "https://mb.com.ph/article/10949053/business/banking-finance/world-bank-sees-meaningful-progress-in-300-million-big-one-earthquake-preparedness-project-but-building-retrofitting-yet-to-start",
+      "image": {
+        "src": "https://mb.com.ph/manilabulletin/uploads/images/2026/12/18/154844.webp",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "The World Bank has reported “meaningful progress” in the implementation of its long-delayed $300-million loan-funded project aimed at protecting Metro Manila from a potentially devastating “The Big One” earthquake, although actual construction works have yet to commence and less than a fourth of the financing has been disbursed. In an implementation status and results report (ISR) disclosed last Wednesday, Dec. 16, the Washington-based multilateral lender said the Philippines Seismic Risk Reduction and Resilience Project being implemented by the Department of Public Works and Highways (DPWH) had largely accomplished the critical action plan agreed upon during a World Bank mission last April. However, the World Bank retained its “moderately unsatisfactory” ratings for both the overall implementation progress (IP) and progress toward achieving the project development objectives (PDOs), while the overall risk rating remained “substantial.” The latest ISR showed that $71.34 million, or 23.78 percent, of the $300-million investment project financing (IPF) had been disbursed more than five years since the World Bank approved the loan in June 2021. This was only slightly higher than the $69.6 million, or 23.2 percent, in loan disbursements that Manila Bulletin reported last October. To recall, the World Bank granted a second extension to the project’s loan closing date to May 31, 2028, from Dec. 31, 2026, following years of budgetary, administrative, as well as design approval setbacks that pushed implementation about two years behind schedule. The two extensions gave the Philippine government an additional 23 months to complete the project, whose original loan closing date was June 30, 2026. The latest World Bank ISR showed that the designs for all 234 priority buildings had been approved, while the first four contract packages (CPs) covering 67 school buildings had already been awarded. Bids for CPs five to 11 were under evaluation, while CPs 12 to 15 had been bid out, with bidding for CPs 16 to 25 scheduled for launch before the end of January 2027. “The mission noted with concern that no civil works have yet started, despite the first four civil works contracts (total of 67 school buildings), being awarded in the first half of May, and notice to proceed was issued in end-July and early August 2026,” the World Bank said. The multilateral lender described the delay in mobilization as a “major concern,” citing the absence of construction permits from local governments as well as delays in the issuance of Philippine Contractors Accreditation Board (PCAB) licenses to contractors. While the licensing issue had already been resolved, the World Bank noted that the process took more than three months, preventing the project from making advance payments to contractors. The lender also held a workshop with contractors and supervision engineers to discuss construction implementation plans, environmental and social risk management, as well as the alignment of learning continuity plans with civil works. As Manila Bulletin reported last October, the project restructuring, which the latest ISR said was completed last Oct. 5, reduced the target number of buildings to be retrofitted by 45 percent to 234 from 425 originally due to rising retrofitting costs. The target number of direct beneficiaries was likewise reduced to 250,000 from 290,000 previously, although detailed engineering designs (DEDs) would still be prepared for all 425 buildings. However, the latest ISR showed that as of October this year, none of the targeted public buildings had been retrofitted, while none of the targeted beneficiaries had been reported as enjoying increased safety from retrofitted structures. The number of DEDs incorporating multi-hazard resilience measures nonetheless increased to 196 as of October from 68 last June, against the end-project target of 425. Of the $300-million World Bank loan, $245 million is earmarked for improving the multi-hazard resilience of public buildings and facilities, $52 million for strengthening emergency preparedness and response in public works, and $3 million for project management. Under the emergency preparedness and response component, 124 units of equipment for restoring transportation and mobility were already operational as of October, unchanged from June and against the revised target of 289 units. However, the World Bank had yet to record any of the targeted five operational mobile emergency operation centers, four developed and tested emergency response plans, as well as 600 DPWH personnel trained in emergency response operations. The project’s contingent emergency response component (CERC), which provides access to financing in the event of an eligible crisis or emergency, was already established and ready for activation, according to the ISR. As Manila Bulletin previously reported, the World Bank estimated that a magnitude-7.2 earthquake striking Metro Manila could result in about 48,000 deaths and $48 billion in economic losses. According to the World Bank, Greater Metro Manila is home to about 32 million people and accounts for 63 percent of the Philippines’ gross domestic product (GDP). (John Exekiel De Guzman)"
         }
       ],
       "truncated": true,
@@ -495,6 +1588,31 @@
         {
           "type": "p",
           "text": "TOKYO (Jiji Press) — Japanese Defense Minister Shinjiro Koizumi said Thursday that he received a report also in October over the Ground SelfDefense Force second lieutenant who died after participating in a \"private training\" session. He previously said that he was informed of the incident twice in September. \"I haven't answer (regarding the third report) because it was important information related to (police) investigation,\" Koizumi told a meeting of the Senate Committee on Foreign Affairs and Defense on Thursday. Opposition parties asked Koizumi whether he intends to resign over the incident. In response, the minister said, \"I will make my own decision.\" The second lieutenant in his 20s died on Sept. 24 after participating in the private training session, which was led by a former GSDF member and four active members and held in a mountainous area of the city of Matsumoto, Nagano Prefecture, central Japan. The five former and active GSDF members were arrested Thursday on suspicion of assaulting the second lieutenant. Koizumi had stated that he received a report on the second lieutenant's death Sept. 25 and on the cause of the death Sept. 27. The minister told a press conference Tuesday that he had not known at all what was shared with the public through Dec. 8 media reports on the incident. At Thursday's Senate committee meeting, Koizumi said that he received a third report on Oct. 19 that police conducted searches and seizures. The minister said that he is slated to receive an initial report next week on a special defense inspection over the incident. Some suspect a systematic attempt to cover up the incident. Kiyomi Tsujimoto of the opposition Constitutional Democratic Party of Japan asked Koizumi if he is \"ready to resign to take responsibility depending on the situation.\" \"I have no intention of evading my responsibility,\" Koizumi replied. \"I will face the special defense inspection with that determination.\" Koizumi said that he takes the arrests of the five former and active GSDF members \"seriously and with the greatest sense of crisis,\" indicating that he will fully cooperate with the investigation and take strict measures. Meanwhile, a National Police Agency official told the Senate committee meeting, \"After we became aware of the incident, we received reports from relevant police departments and reported it to National Public Safety Commission chief Yasuhiro Hanashi.\" Chief Cabinet Secretary Minoru Kihara said at a press conference Thursday that Hanashi received the report on Dec. 8. The arrests of the former and active GSDF members are \"extremely regrettable,\" Kihara said, stressing the need to uncover the truth promptly, take strict action and put in place thorough measures to prevent a recurrence. On the responsibility of Koizumi, the top government spokesman said, \"The full picture of the incident has yet to be clarified, so we are not at the stage of making an assessment.\""
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "direct circuit open after repeated HTTP 403"
+    },
+    {
+      "id": "mb-6boach",
+      "source": "mb",
+      "title": "San Juan City earns 9 DILG awards for good governance",
+      "summary": "The San Juan City government received nine awards during the 2026 DILG Urban Governance Exemplar Awards, recognizing the accomplishments of its various offices and local councils in promoting…",
+      "byline": "",
+      "section": "",
+      "published": "2026-12-18T06:08:00.000Z",
+      "firstSeen": "2026-12-18T07:01:22.103Z",
+      "url": "https://mb.com.ph/article/10949052/philippines/metro-manila/san-juan-city-earns-9-dilg-awards-for-good-governance",
+      "image": {
+        "src": "https://mb.com.ph/manilabulletin/uploads/images/2026/12/18/154825.webp",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "The San Juan City government received nine awards during the 2026 DILG Urban Governance Exemplar Awards, recognizing the accomplishments of its various offices and local councils in promoting responsive, accountable, and effective public service. San Juan City Mayor Francis Zamora received the awards given by Assistant Regional Director Atty. Ana Lyn R. Baltazar-Cortez, CESO IV, in recognition of the city's performance in key areas of local governance during the city's flag-raising ceremony. San Juan received nine awards in seven areas of local governance: * Local Council for the Protection of Children (LCPC) – Ideal Functionality and Top Performer * Child-Friendly Local Governance Audit (CFLGA) 2025 – Regional Passer * Local Committee on Anti-Trafficking and Violence Against Women and Their Children (LCAT-VAWC) – Highly Functional * Manila Bay Conservation and Rehabilitation Program (MBCRP) – Moderate Compliance and Most Improved SWM Cluster * Full Disclosure Policy Portal – Fully Compliant * Peace and Order Council (POC) – High Performing * Anti-Drug Abuse Council (ADAC) – High Performing “These recognitions reflect the collective efforts and dedication of the city’s departments, local councils, partner agencies, and stakeholders in strengthening governance and ensuring that public services remain responsive to the needs of San Juaneños,” the local government said. It added that the awards underscore the city’s continued commitment to transparency, accountability, public safety, environmental protection, and the welfare of children and other vulnerable sectors."
         }
       ],
       "truncated": true,
@@ -1349,7 +2467,7 @@
       "byline": "",
       "section": "",
       "published": "2026-12-18T06:00:00.000Z",
-      "firstSeen": "2026-12-18T06:31:25.871Z",
+      "firstSeen": "2026-12-18T07:01:22.107Z",
       "url": "https://mb.com.ph/article/10949043/philippines/span-styletext-align-start-display-inline-importantmarcos-welcomes-vp-sara-conviction-says-constitution-has-triumphedspan",
       "image": null,
       "blocks": [],
@@ -1453,7 +2571,7 @@
       "truncated": true,
       "fx": 6,
       "source_of_text": "summary",
-      "why": "doorway HTTP 403; direct HTTP 403"
+      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
     },
     {
       "id": "grd-1dc8dp5",
@@ -2110,31 +3228,6 @@
       "source_of_text": "page"
     },
     {
-      "id": "inq-1dygkqj",
-      "source": "inq",
-      "title": "'Avengers: Doomsday' review: Through the lens of a comic book collector and reader",
-      "summary": "Let’s be brutally honest here, folks: ever since Avengers: Endgame wrapped up the Infinity Saga back in 2019, the Marvel Cinematic Universe has felt like a ship sailing without a compass. For seven…",
-      "byline": "",
-      "section": "",
-      "published": "2026-12-18T05:32:09.000Z",
-      "firstSeen": "2026-12-18T05:53:02.606Z",
-      "url": "https://entertainment.inquirer.net/694657/avengers-doomsday-review-through-the-lens-of-a-comic-book-collector-and-reader",
-      "image": {
-        "src": "https://entertainment.inquirer.net/files/2026/12/49AE4C2C-CB00-4303-877E-014DBF26583D-700x435.jpeg",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "Let’s be brutally honest here, folks: ever since Avengers: Endgame wrapped up the Infinity Saga back in 2019, the Marvel Cinematic Universe has felt like a ship sailing without a compass. For seven long years, we watched Kevin Feige and company throw everything at the wall—introducing dozens of new heroes, flooding Disney+ with endless spin-offs, and scrambling to pivot after their original Kang-centric endgame fell apart right before our eyes. So, when Marvel backed up a $400-million Brinks truck to bring back directors Anthony and Joe Russo alongside writers Stephen McFeely and Michael Waldron for &#8220;Avengers: Doomsday,&#8221; the pressure wasn’t just high—it was suffocating. [&hellip;]... Keep on reading: 'Avengers: Doomsday' review: Through the lens of a comic book collector and reader"
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "doorway HTTP 403; direct HTTP 403"
-    },
-    {
       "id": "abs-10ify9e",
       "source": "abs",
       "title": "WeTV unveils 2027 slate of C-dramas, BL, GL series",
@@ -2155,31 +3248,6 @@
       "fx": 6,
       "source_of_text": "summary",
       "why": "headline only by design — this outlet blocks article pages"
-    },
-    {
-      "id": "inq-1oqk8bx",
-      "source": "inq",
-      "title": "Iloilo City power rates drop by P1.93/kWh for December",
-      "summary": "MANILA, Philippines — Power consumers in Iloilo City can spend a little more for the Holidays displays as More Electric and Power Corp. (More Power) implements a significant P1.93-per-kilowatt-hour…",
-      "byline": "",
-      "section": "",
-      "published": "2026-12-18T05:26:07.000Z",
-      "firstSeen": "2026-12-18T05:53:04.102Z",
-      "url": "https://business.inquirer.net/627107/iloilo-city-power-rates-drop-by-p1-93-kwh-for-december",
-      "image": {
-        "src": "https://business.inquirer.net/files/2023/03/MORE-Electric-and-Power-Corp-stock-03082023-300x169.jpg",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "MANILA, Philippines — Power consumers in Iloilo City can spend a little more for the Holidays displays as More Electric and Power Corp. (More Power) implements a significant P1.93-per-kilowatt-hour (kWh) rate reduction for December. The Razon-led distribution utility said it slashed its residential rate to P13.75 per kWh this month from P15.68 per kWh in November. READ: MORE Power invests P115 million to improve power services Commercial rates also dropped to P12.89 per kWh from P14.82 per kWh. This means that those households consuming 300 kWh would see a reduction of around P567 in their electricity bills. The company said it [&hellip;]... Keep on reading: Iloilo City power rates drop by P1.93/kWh for December"
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "doorway HTTP 403; direct HTTP 403"
     },
     {
       "id": "mb-15cnd6l",
@@ -2358,54 +3426,29 @@
       "why": "direct circuit open after repeated HTTP 403"
     },
     {
-      "id": "inq-183z7i0",
-      "source": "inq",
-      "title": "LRT 2 trips delayed by technical glitch at J. Ruiz Station",
-      "summary": "MANILA, Philippines — Train operations on the Light Rail Transit Line 2 (LRT 2) were temporarily disrupted on Friday due to a technical problem involving a train at J. Ruiz Station. In a message sent…",
+      "id": "mb-1rzvh9i",
+      "source": "mb",
+      "title": "Heads up: Filipinos can visit China's Hainan visa-free for up to 30 days",
+      "summary": "Filipinos can visit China's Hainan province without securing a visa and stay for up to 30 days, as Beijing expands its visa-free entry arrangements for foreign nationals visiting the island. The…",
       "byline": "",
       "section": "",
-      "published": "2026-12-18T05:19:15.000Z",
-      "firstSeen": "2026-12-18T05:31:10.781Z",
-      "url": "https://newsinfo.inquirer.net/2359916/lrt-2-trips-delayed-by-technical-glitch-at-j-ruiz-station",
+      "published": "2026-12-18T05:12:00.000Z",
+      "firstSeen": "2026-12-18T05:31:12.671Z",
+      "url": "https://mb.com.ph/article/10949031/philippines/national/heads-up-filipinos-can-visit-chinas-hainan-visa-free-for-up-to-30-days",
       "image": {
-        "src": "https://newsinfo.inquirer.net/files/2026/10/lrt-2-trains-12oct2026-620x371.jpg",
+        "src": "https://mb.com.ph/manilabulletin/uploads/images/2026/12/18/154803.webp",
         "caption": ""
       },
       "blocks": [
         {
           "type": "p",
-          "text": "MANILA, Philippines — Train operations on the Light Rail Transit Line 2 (LRT 2) were temporarily disrupted on Friday due to a technical problem involving a train at J. Ruiz Station. In a message sent to the Inquirer, the LRT 2 management said its technical team was working to repair the affected train to restore normal operations as soon as possible. Passengers were advised to allot additional travel time and consider alternative routes if necessary. READ: DOTr offers ’12 days of Christmas’ free train rides from Dec. 14 to 25 “We apologize for the inconvenience this has caused. Thank you for [&hellip;]... Keep on reading: LRT 2 trips delayed by technical glitch at J. Ruiz Station"
+          "text": "Filipinos can visit China's Hainan province without securing a visa and stay for up to 30 days, as Beijing expands its visa-free entry arrangements for foreign nationals visiting the island. The Chinese Embassy in Manila announced the development in a Facebook post on Friday, Dec. 18, welcoming Filipinos to visit the Hainan Free Trade Port following the introduction of six new immigration policy measures by China's National Immigration Administration (NIA). The Philippines is among the 81 countries whose nationals are eligible for Hainan's visa-free entry policy, which covers short-term visits for tourism, business, family visits, medical treatment, conferences and exhibitions, and sporting events. The expanded list took effect on Dec. 18, after adding 20 countries, according to the NIA. However, the Philippines was already covered by the regional visa-free policy before the latest expansion, which increased the number of eligible countries from 61 to 81. The visa exemption applies to foreign nationals holding ordinary passports and does not cover those intending to work or study in Hainan, who must secure the appropriate visas. New entry arrangement through Guangzhou In a related development, China will allow eligible foreign travelers to use Guangzhou Baiyun International Airport as an entry and departure point for visa-free trips to Hainan starting Feb. 1, 2027. Under the arrangement, travelers can complete immigration procedures upon arrival at Guangzhou Baiyun International Airport and take a domestic flight to Hainan within 24 hours. They can stay in Hainan for up to 30 days without a visa and either depart directly from the island or transit through Guangzhou Baiyun International Airport when leaving China. Those transiting through Guangzhou must leave China within 24 hours, with their activities during the transit period limited to Guangzhou Municipality. The new arrangement is one of six immigration policy measures China introduced to support the development of the Hainan Free Trade Port and facilitate international travel to the island."
         }
       ],
       "truncated": true,
       "fx": 6,
       "source_of_text": "summary",
-      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
-    },
-    {
-      "id": "inq-by09jg",
-      "source": "inq",
-      "title": "LOOK: Ex-VP Sara Duterte hears high noon Mass",
-      "summary": "DAVAO CITY, Philippines — A day after being booted out of office by a 15-4-1 vote of the Senate impeachment court, former vice president Sara Duterte attended the high noon Mass at San Pedro…",
-      "byline": "",
-      "section": "",
-      "published": "2026-12-18T05:15:18.000Z",
-      "firstSeen": "2026-12-18T05:31:10.848Z",
-      "url": "https://newsinfo.inquirer.net/2359906/look-ex-vp-sara-duterte-hears-high-noon-mass",
-      "image": {
-        "src": "https://newsinfo.inquirer.net/files/2026/12/Messenger_creation_3628E338-5FF1-4E8B-8904-E98CD31A4153-620x465.jpeg",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "DAVAO CITY, Philippines — A day after being booted out of office by a 15-4-1 vote of the Senate impeachment court, former vice president Sara Duterte attended the high noon Mass at San Pedro Cathedral here. It was Duterte&#8217;s first public appearance following the Senate impeachment vote, which also permanently disqualified her from holding public office. Duterte wore a black shirt with a fist-bump symbol in white and the name DUTERTE on the back. READ: Sara Duterte convicted, ousted, barred from gov&#8217;t posts The presiding priest began his homily by acknowledging Duterte&#8217;s presence. She once served as the city mayor and [&hellip;]... Keep on reading: LOOK: Ex-VP Sara Duterte hears high noon Mass"
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
+      "why": "direct circuit open after repeated HTTP 403"
     },
     {
       "id": "mb-1vpm4t3",
@@ -2433,117 +3476,29 @@
       "why": "direct circuit open after repeated HTTP 403"
     },
     {
-      "id": "mb-1rzvh9i",
+      "id": "mb-1wc6t6",
       "source": "mb",
-      "title": "Heads up: Filipinos can visit China's Hainan visa-free for up to 30 days",
-      "summary": "Filipinos can visit China's Hainan province without securing a visa and stay for up to 30 days, as Beijing expands its visa-free entry arrangements for foreign nationals visiting the island. The…",
+      "title": "Rizal towns showcase local talent, products in Christmas showdown",
+      "summary": "Christmas celebrations in Rizal took a colorful turn as 11 local government units (LGUs) showcased their talents, creativity, and local products in a festive competition organized by the provincial…",
       "byline": "",
       "section": "",
-      "published": "2026-12-18T05:12:00.000Z",
-      "firstSeen": "2026-12-18T05:31:12.671Z",
-      "url": "https://mb.com.ph/article/10949031/philippines/national/heads-up-filipinos-can-visit-chinas-hainan-visa-free-for-up-to-30-days",
+      "published": "2026-12-18T05:10:00.000Z",
+      "firstSeen": "2026-12-18T07:01:22.133Z",
+      "url": "https://mb.com.ph/article/10949049/philippines/metro-manila/rizal-towns-showcase-local-talent-products-in-christmas-showdown",
       "image": {
-        "src": "https://mb.com.ph/manilabulletin/uploads/images/2026/12/18/154803.webp",
+        "src": "https://mb.com.ph/manilabulletin/uploads/images/2026/12/18/154797.webp",
         "caption": ""
       },
       "blocks": [
         {
           "type": "p",
-          "text": "Filipinos can visit China's Hainan province without securing a visa and stay for up to 30 days, as Beijing expands its visa-free entry arrangements for foreign nationals visiting the island. The Chinese Embassy in Manila announced the development in a Facebook post on Friday, Dec. 18, welcoming Filipinos to visit the Hainan Free Trade Port following the introduction of six new immigration policy measures by China's National Immigration Administration (NIA). The Philippines is among the 81 countries whose nationals are eligible for Hainan's visa-free entry policy, which covers short-term visits for tourism, business, family visits, medical treatment, conferences and exhibitions, and sporting events. The expanded list took effect on Dec. 18, after adding 20 countries, according to the NIA. However, the Philippines was already covered by the regional visa-free policy before the latest expansion, which increased the number of eligible countries from 61 to 81. The visa exemption applies to foreign nationals holding ordinary passports and does not cover those intending to work or study in Hainan, who must secure the appropriate visas. New entry arrangement through Guangzhou In a related development, China will allow eligible foreign travelers to use Guangzhou Baiyun International Airport as an entry and departure point for visa-free trips to Hainan starting Feb. 1, 2027. Under the arrangement, travelers can complete immigration procedures upon arrival at Guangzhou Baiyun International Airport and take a domestic flight to Hainan within 24 hours. They can stay in Hainan for up to 30 days without a visa and either depart directly from the island or transit through Guangzhou Baiyun International Airport when leaving China. Those transiting through Guangzhou must leave China within 24 hours, with their activities during the transit period limited to Guangzhou Municipality. The new arrangement is one of six immigration policy measures China introduced to support the development of the Hainan Free Trade Port and facilitate international travel to the island."
+          "text": "Christmas celebrations in Rizal took a colorful turn as 11 local government units (LGUs) showcased their talents, creativity, and local products in a festive competition organized by the provincial government. The event, dubbed “YES sa Maningning at Maligayang Paskong Rizalenyo,” was held at the Rizal Provincial Capitol grounds on Dec. 16, featuring musical performances, traditional Christmas carols, theatrical presentations, and bazaars highlighting locally made products and delicacies. Rizal Gov. Nina Ricci Ynares said the participating LGUs were Antipolo City, Baras, Binangonan, Cainta, Cardona, Morong, Montalban, San Mateo, Tanay, Teresa, and Taytay. Each delegation presented colorful performances and festive bazaar displays showcasing the artistic talents, local products, and cultural traditions of their respective communities. The competition aims to celebrate the Christmas season while promoting local businesses, encouraging creativity, and strengthening ties among communities across the province. Ynares said the initiative also provides Rizaleños an opportunity to showcase their talents and promote homegrown products while celebrating the Filipino Christmas spirit. The provincial government announced that the winners of the competition will be revealed before Christmas Day. Meanwhile, Ynares said residents and visitors who missed the event at the provincial capitol can still enjoy local delicacies and specialty food products at Christmas bazaars set up at municipal government grounds across Rizal throughout the holiday season."
         }
       ],
       "truncated": true,
       "fx": 6,
       "source_of_text": "summary",
       "why": "direct circuit open after repeated HTTP 403"
-    },
-    {
-      "id": "inq-1ys3y4u",
-      "source": "inq",
-      "title": "New PAF chief vows stronger air defense amid West PH Sea tensions",
-      "summary": "MANILA, Philippines — Newly installed Philippine Air Force (PAF) chief Maj. Gen. Alvin Hate vowed on Friday to strengthen the country’s air defense capabilities and help deter aggression amid…",
-      "byline": "Alexander Magno",
-      "section": "",
-      "published": "2026-12-18T05:11:54.000Z",
-      "firstSeen": "2026-12-18T05:31:11.185Z",
-      "url": "https://www.inquirer.net/499538/new-paf-chief-vows-stronger-air-defense-amid-west-ph-sea-tensions/",
-      "image": {
-        "src": "https://www.inquirer.net/wp-content/uploads/2026/12/AlvinHate-18Dec2026-620x348.png",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "New Philippine Air Force chief Maj. Gen. Alvin Hate delivers his assumption speech during the change of command ceremony at Villamor Air Base in Pasay City on Friday, Dec. 18, 2026. —Screenshot from an RTVM livestream"
-        },
-        {
-          "type": "p",
-          "text": "MANILA, Philippines — Newly installed Philippine Air Force (PAF) chief Maj. Gen. Alvin Hate vowed on Friday to strengthen the country’s air defense capabilities and help deter aggression amid continuing tensions in the West Philippine Sea."
-        },
-        {
-          "type": "p",
-          "text": "Hate outlined his priorities during the change-of-command ceremony, presided over by President Ferdinand Marcos Jr., at Villamor Air Base in Pasay City."
-        },
-        {
-          "type": "p",
-          "text": "“The developments in the West Philippine Sea call for a strong, resolute, and responsible action to uphold our sovereignty, sovereign rights, territorial integrity, and national interests consistent with national policy and international law,” Hate said in his assumption speech."
-        },
-        {
-          "type": "p",
-          "text": "He said the country’s archipelagic geography, evolving security challenges and emerging threats in cyberspace require an Air Force capable of operating across multiple domains in peacetime, crisis and conflict."
-        },
-        {
-          "type": "p",
-          "text": "“We must defend our nation by advancing our integrated air defense capabilities, strengthening our contribution to the comprehensive archipelagic defense concept, and fulfilling our role in the AFP joint fight,” he said."
-        },
-        {
-          "type": "p",
-          "text": "The Comprehensive Archipelagic Defense Concept seeks to strengthen the military’s capabilities to protect the country’s territory and maritime interests, including its exclusive economic zone."
-        },
-        {
-          "type": "p",
-          "text": "Hate pledged to advance the PAF’s modernization efforts, improve aircraft maintenance and aviation safety, and strengthen interoperability among the branches of the Armed Forces of the Philippines (AFP)."
-        },
-        {
-          "type": "p",
-          "text": "He also underscored the need to deepen cooperation with the country’s allies and partners."
-        },
-        {
-          "type": "p",
-          "text": "Hate said the PAF Flight Plan 2040, the service’s long-term strategic roadmap, would remain the basis of its development under his leadership."
-        },
-        {
-          "type": "p",
-          "text": "Hate assumed command two days after Malacañang announced his appointment by Marcos as the 41st commanding general of the PAF."
-        },
-        {
-          "type": "p",
-          "text": "He succeeded Lt. Gen. Arthur Cordura, who retired on Friday after leading the Air Force since December 2024."
-        },
-        {
-          "type": "p",
-          "text": "Before his appointment, Hate served as chief of air staff and previously commanded the 250th Presidential Airlift Wing and the 205th Tactical Helicopter Wing."
-        },
-        {
-          "type": "p",
-          "text": "A member of the Philippine Military Academy Marilag Class of 1995, Hate has more than three decades of military service."
-        },
-        {
-          "type": "p",
-          "text": "The new Air Force chief also directed commanders and staff to act decisively, report honestly and manage resources responsibly."
-        },
-        {
-          "type": "p",
-          "text": "“Let us value professional integrity more than the appearance of success. No urgency shall justify compromising safety, legality, or integrity,” he said. /atm"
-        },
-        {
-          "type": "p",
-          "text": "For comprehensive coverage, in-depth analysis, visit our special page for West Philippine Sea updates. Stay informed with articles, videos, and expert opinions."
-        }
-      ],
-      "truncated": false,
-      "fx": 6,
-      "source_of_text": "page"
     },
     {
       "id": "mb-1lihpna",
@@ -2569,118 +3524,6 @@
       "fx": 6,
       "source_of_text": "summary",
       "why": "direct circuit open after repeated HTTP 403"
-    },
-    {
-      "id": "inq-dxpx9r",
-      "source": "inq",
-      "title": "Fire strikes uptown hospital in Cebu City; damaged pegged at ₱320K",
-      "summary": "CEBU CITY— A fire broke out at a hospital on Osmeña Boulevard in Barangay Capitol Site, Cebu City Thursday evening, Dec. 17, 2026, leaving an estimated P320,000 in damage. According to the Cebu City…",
-      "byline": "jbaguia",
-      "section": "",
-      "published": "2026-12-18T05:05:00.000Z",
-      "firstSeen": "2026-12-18T05:31:12.989Z",
-      "url": "https://cebudailynews.inquirer.net/795328/fire-strikes-uptown-hospital-in-cebu-city-damaged-pegged-at-%e2%82%b1320k",
-      "image": {
-        "src": "https://cebudailynews.inquirer.net/files/2026/12/957156103_1164903702909871_2097295047380444655_n-620x353.jpg",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "CEBU CITY— A fire broke out at a hospital on Osmeña Boulevard in Barangay Capitol Site, Cebu City Thursday evening, Dec. 17, 2026, leaving an estimated P320,000 in damage."
-        },
-        {
-          "type": "p",
-          "text": "According to the Cebu City Fire Station, the blaze was reported at 7:58 p.m."
-        },
-        {
-          "type": "p",
-          "text": "Fire engines departed a minute later at 7:59 p.m. and arrived at the scene at 8:05 p.m., logging a six-minute response time over a three-kilometer distance."
-        },
-        {
-          "type": "p",
-          "text": "The incident was raised to first alarm at 8:35 p.m."
-        },
-        {
-          "type": "h",
-          "text": "Origin: Generator set"
-        },
-        {
-          "type": "p",
-          "text": "All units of the Bureau of Fire Protection in the city responded, backed by 34 ambulances and 10 auxiliary units. Firefighters declared the fire out at 9:17 p.m."
-        },
-        {
-          "type": "p",
-          "text": "Initial investigation revealed that the fire was involving the hospital’s generator set."
-        },
-        {
-          "type": "p",
-          "text": "The hospital had 1,600 employees, 229 admitted patients, and eight emergency room patients at the time of the incident."
-        },
-        {
-          "type": "p",
-          "text": "The fire damaged one structure, covering a floor area of four square meters. No fatalities or injuries were reported in the initial dispatch."
-        },
-        {
-          "type": "p",
-          "text": "Fire Supt. Tito Purgatorio served as the incident commander at the scene. Fire Arson Investigator FO1 Mc Dowell T. Maglangit and FO2 Ronald Toring of the Fire Control Operation Section are handling the probe to determine the cause of the blaze."
-        }
-      ],
-      "truncated": false,
-      "fx": 6,
-      "source_of_text": "page"
-    },
-    {
-      "id": "inq-9qu4q6",
-      "source": "inq",
-      "title": "13th month pay: Dole urges firms to release it before Dec. 24 deadline",
-      "summary": "MANILA, Philippines – Department of Labor and Employment (DOLE) Secretary Francis Tolentino on Thursday urged employers to release their workers’ 13th-month pay on time to help them prepare for the…",
-      "byline": "dsingson",
-      "section": "",
-      "published": "2026-12-18T05:04:01.000Z",
-      "firstSeen": "2026-12-18T05:31:14.422Z",
-      "url": "https://cebudailynews.inquirer.net/795335/13th-month-pay-dole-urges-firms-to-release-it-before-dec-24-deadline",
-      "image": {
-        "src": "https://cebudailynews.inquirer.net/files/2026/12/VesRExV2nVjR87CvWN5Hax3FqgciOfUBSCGxm8U2-620x388.jpg",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "MANILA, Philippines – Department of Labor and Employment (DOLE) Secretary Francis Tolentino on Thursday urged employers to release their workers’ 13th-month pay on time to help them prepare for the Christmas season."
-        },
-        {
-          "type": "p",
-          "text": "“We encourage to do it early—not necessarily on the 23rd or 24th itself,” he said in a statement."
-        },
-        {
-          "type": "p",
-          "text": "Tolentino said the early release of the benefit will give workers more time to prepare for the Christmas season and enjoy a meaningful Noche Buena (Christmas Eve dinner) with their loved ones."
-        },
-        {
-          "type": "p",
-          "text": "Under Presidential Decree No. 851 and Labor Advisory No. 21, Series of 2026, all covered employers must pay their employees’ 13th-month pay no later than Dec. 24."
-        },
-        {
-          "type": "p",
-          "text": "Employees who have worked for at least one month in 2026 are entitled to the benefit, equivalent to one-twelfth of their total basic salary earned during the year."
-        },
-        {
-          "type": "p",
-          "text": "Companies are also required to submit their 13th-month pay compliance reports by Jan. 15, 2027 through the DOLE online compliance portal at https://reports.dole.gov.ph/."
-        },
-        {
-          "type": "p",
-          "text": "Workers who have not received their 13th-month pay by the December 24 deadline may call the DOLE Hotline 1530, which is open 24/7 and handles labor complaints through digital channels, including online hearings."
-        },
-        {
-          "type": "p",
-          "text": "Aside from the hotline, workers may use the mediation-conciliation services of the National Conciliation and Mediation Board (NCMB), which can facilitate discussions and call employers to conferences to address unresolved concerns. (PNA)"
-        }
-      ],
-      "truncated": false,
-      "fx": 6,
-      "source_of_text": "page"
     },
     {
       "id": "mb-2slpc3",
@@ -3030,31 +3873,6 @@
       "why": "headline only by design — this outlet blocks article pages"
     },
     {
-      "id": "inq-1wqn3ec",
-      "source": "inq",
-      "title": "Carlos Yulo, Chloe San Jose make marriage public after six months",
-      "summary": "MANILA, Philippines–Double gold Olympic medalist Carlos Yulo has tied the knot with longtime girlfriend and social media personality Chloe San Jose. In separate social media posts on Friday, the…",
-      "byline": "",
-      "section": "",
-      "published": "2026-12-18T04:56:39.000Z",
-      "firstSeen": "2026-12-18T05:01:10.245Z",
-      "url": "https://sports.inquirer.net/711867/carlos-yulo-chloe-san-jose-make-marriage-public-after-six-months",
-      "image": {
-        "src": "https://sports.inquirer.net/files/2026/12/938308162_29998540033103388_454188868098314500_n-620x409.jpg",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "MANILA, Philippines–Double gold Olympic medalist Carlos Yulo has tied the knot with longtime girlfriend and social media personality Chloe San Jose. In separate social media posts on Friday, the couple revealed that they had been married since June 28, keeping their union private for the past six months. READ: Carlos Yulo savors ‘miracle’ second Asian Games gymnastics gold &#8220;After keeping this special chapter of our lives for half a year, we&#8217;re finally ready to share it with the whole world… WE&#8217;RE MARRIED!&#8221; Yulo said in the caption. The wedding ceremony was held in Australia and attended by friends and family. Yulo&#8217;s [&hellip;]... Keep on reading: Carlos Yulo, Chloe San Jose make marriage public after six months"
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
-    },
-    {
       "id": "grd-f6jhyf",
       "source": "grd",
       "title": "Victoria police investigating new Liberal MP over allegations he groomed a teenager",
@@ -3321,31 +4139,6 @@
       "source_of_text": "page"
     },
     {
-      "id": "inq-1dve1zd",
-      "source": "inq",
-      "title": "Carlos Yulo, Chloe San Jose reveal they got married in June",
-      "summary": "Carlos Yulo and Chloe San Jose surprised fans after revealing that they had already tied the knot back in June in an intimate ceremony witnessed by their loved ones. The couple showed moments from…",
-      "byline": "",
-      "section": "",
-      "published": "2026-12-18T04:51:37.000Z",
-      "firstSeen": "2026-12-18T05:01:10.350Z",
-      "url": "https://entertainment.inquirer.net/694649/carlos-yulo-chloe-san-jose-reveal-they-got-married-in-june",
-      "image": {
-        "src": "https://entertainment.inquirer.net/files/2026/12/carlos-yulo-chloe-san-jose-wedding-18dec2026-700x466.jpeg",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "Carlos Yulo and Chloe San Jose surprised fans after revealing that they had already tied the knot back in June in an intimate ceremony witnessed by their loved ones. The couple showed moments from their special day held on June 28, through their respective Instagram pages on Friday, Dec. 18. &#8220;After keeping this special chapter of our lives for half a year, we&#8217;re finally ready to share it with the whole world… WE&#8217;RE MARRIED!&#8221; the Olympic gold medalist said. &#8220;Matawag kang ASAWA KO really hits different.&#8221; Addressing his wife, he continued, &#8220;Mahal ko, kung may isang bagay man akong sigurado, iyon [&hellip;]... Keep on reading: Carlos Yulo, Chloe San Jose reveal they got married in June"
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
-    },
-    {
       "id": "star-wqcvuc",
       "source": "star",
       "title": "Marcos orders new Air Force chief to make PAF more agile, responsive",
@@ -3415,168 +4208,6 @@
         {
           "type": "p",
           "text": "Marcos also cited new Black Hawk and Bell helicopters, a long-range patrol aircraft, and upgraded facilities for personnel on Pag-asa Island in the Spratlys and on Balabac Island off southern Palawan."
-        }
-      ],
-      "truncated": false,
-      "fx": 6,
-      "source_of_text": "page"
-    },
-    {
-      "id": "inq-7fhxgx",
-      "source": "inq",
-      "title": "Under their wing: Human 'mothers' who led an ibis odyssey",
-      "summary": "VEJER DE LA FRONTERA, Spain — The aviary door opened and 15 northern bald ibises flew off into the wild of a Spanish sky leaving their two adopted mothers behind in tears. The two young Austrians had…",
-      "byline": "dsingson",
-      "section": "",
-      "published": "2026-12-18T04:46:59.000Z",
-      "firstSeen": "2026-12-18T05:01:10.430Z",
-      "url": "https://cebudailynews.inquirer.net/795319/under-their-wing-human-mothers-who-led-an-ibis-odyssey",
-      "image": {
-        "src": "https://cebudailynews.inquirer.net/files/2026/12/AFP__20261218__D33M6BL__v2__HighRes__TopshotSpainGermanyFranceNatureBirdsMigrationRe-620x413.jpg",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "VEJER DE LA FRONTERA, Spain — The aviary door opened and 15 northern bald ibises flew off into the wild of a Spanish sky leaving their two adopted mothers behind in tears."
-        },
-        {
-          "type": "p",
-          "text": "The two young Austrians had spent nine months living and sleeping alongside the endangered birds knowing this moment would come."
-        },
-        {
-          "type": "p",
-          "text": "“We raised them from when they were little chicks… they’re like our children,” said Eszter Bajka, 25."
-        },
-        {
-          "type": "p",
-          "text": "In the crucial first two weeks after they hatched “we fed them by hand, played with them, cuddled them, talked to them” to forge a “parental imprint”, the zoology graduate told AFP."
-        },
-        {
-          "type": "p",
-          "text": "The young women later guided them on their first flights until they could be shepherded with an ultralight aircraft to southern Spain this month on their maiden migration."
-        },
-        {
-          "type": "image",
-          "src": "https://cebudailynews.inquirer.net/files/2026/12/AFP__20261218__E24C2WH__v1__HighRes__SpainGermanyFranceNatureBirdsMigrationReportage-1200x740.jpg",
-          "caption": "A bald ibis looks on after being released in the wild in Vejer de la Frontera, southern Spain, on December 4, 2026.  (Photo by SEBASTIEN BOZON / AFP)"
-        },
-        {
-          "type": "p",
-          "text": "The chicks quickly came to see Bajka and ecologist Fabienne Tilg, 26, as their parents."
-        },
-        {
-          "type": "p",
-          "text": "That deep attachment began to form in a bubble of isolation more than 2,000 kilometres away at the Rosegg Animal Park in Austria in April, with the birds seeing no other humans."
-        },
-        {
-          "type": "p",
-          "text": "Northern bald ibises were hunted to extinction in Europe more than 300 years ago for their fine flesh and iridescent black plumes."
-        },
-        {
-          "type": "p",
-          "text": "But the Waldrappteam wildlife group is trying to right that wrong by reintroducing the gregarious, long-billed birds."
-        },
-        {
-          "type": "h",
-          "text": "Getting a snuggle"
-        },
-        {
-          "type": "p",
-          "text": "It took only four or five days for the chicks to begin “to recognise us”, Bajka told AFP, who like Tilg, always wore yellow T-shirts around them. “They responded to our voices, came up and snuggled up against us, climbed onto our shoulders, our heads and our backs.”"
-        },
-        {
-          "type": "p",
-          "text": "What made it all the more touching was it was the birds who “seek out contact”, she said."
-        },
-        {
-          "type": "p",
-          "text": "They also began to discover that the birds had their own distinct personalities, said Tilg."
-        },
-        {
-          "type": "p",
-          "text": "When they later moved on for training in southern Germany, they taught the birds to follow their voices, as well as the lights, sounds and a song that would be used to lead them on their long migration."
-        },
-        {
-          "type": "p",
-          "text": "After starting in a large aviary, they then took them outside and got them used to the sound of the aircraft."
-        },
-        {
-          "type": "p",
-          "text": "Yet despite all the meticulous preparation, the flight was chaotic, with the birds going in all directions."
-        },
-        {
-          "type": "p",
-          "text": "Cut off from friends and family, and sleeping in a tent or caravan, Bajka and Tilg felt they were in a prolonged lockdown, seeing almost no one from the outside other than an AFP photographer following their story."
-        },
-        {
-          "type": "image",
-          "src": "https://cebudailynews.inquirer.net/files/2026/12/AFP__20261218__E24C2NQ__v1__HighRes__SpainGermanyFranceNatureBirdsMigrationReportage-1200x740.jpg",
-          "caption": "A bald ibis flies after being released in the wild in Vejer de la Frontera, southern Spain, on December 4, 2026. Young bald ibises based in Germany have travelled the 1,800 kilometres of their winter migration to Spain, guided by humans on their first leg of the journey. For over 20 years, the Wa…"
-        },
-        {
-          "type": "h",
-          "text": "Another kind of bird song"
-        },
-        {
-          "type": "p",
-          "text": "But by mid-August, the ibises were ready for the big journey to Andalusia."
-        },
-        {
-          "type": "p",
-          "text": "Bajka and Tilg took turns to guide the birds in the air, sitting behind the pilot with a megaphone in hand, singing: “Komm, Waldi, komm” (“Come, Waldi”), a German pet name for the ibises."
-        },
-        {
-          "type": "p",
-          "text": "At night, they would bed the birds down together in a portable aviary."
-        },
-        {
-          "type": "p",
-          "text": "All did not go exactly to plan on their six-week odyssey, with the birds covering between 100 to 180 kilometres a day, depending on their mood."
-        },
-        {
-          "type": "p",
-          "text": "Sometimes a few would refuse to follow, or even turn back, leaving whichever of the pair was following the flock on the ground to have to go off in search of the strays. All had been fitted with GPS trackers."
-        },
-        {
-          "type": "p",
-          "text": "One night in the Cévennes mountains in southern France, the trackers were badly needed. Four birds went missing, with Bajka eventually finding them in a tree. Unable to get to them, and feeling all the anguish “a parent feels”, she slept as close to them as she could."
-        },
-        {
-          "type": "p",
-          "text": "In the morning, the runaways rejoined the group. And on the following leg, the birds flew “in perfect formation” so close to Bajka that she could “almost touch them”."
-        },
-        {
-          "type": "h",
-          "text": "I missed them"
-        },
-        {
-          "type": "p",
-          "text": "It was “like a gift from them — after all the effort to find them. It was as if they were showing me that all that work had a purpose.”"
-        },
-        {
-          "type": "p",
-          "text": "By the time they arrived in southern Spain in early December, the birds were ready to become independent and return on their own to northern Europe in the spring."
-        },
-        {
-          "type": "p",
-          "text": "When it was time to say goodbye, the pair felt proud, both of themselves “and of the birds”."
-        },
-        {
-          "type": "p",
-          "text": "But then empty nest syndrome hit."
-        },
-        {
-          "type": "p",
-          "text": "“I really missed them,” said Tilg, the way they would come “and sit everywhere on us, poking us with their beaks in our hair and faces… like them greeting us.”"
-        },
-        {
-          "type": "p",
-          "text": "Despite all the sacrifices, she would do it again."
-        },
-        {
-          "type": "p",
-          "text": "“It’s wonderful to help restore something that humanity once destroyed.”"
         }
       ],
       "truncated": false,
@@ -6606,56 +7237,6 @@
       "source_of_text": "page"
     },
     {
-      "id": "mb-py5092",
-      "source": "mb",
-      "title": "Aboitiz Cleanergy Park in Davao sees pawikan return to nest, shows success in habitat protection efforts",
-      "summary": "A hawksbill sea turtle, or pawikan, has returned to the Aboitiz Cleanergy Park in Punta Dumalag, Davao City, nesting twice between November and December 2026, said Davao Light and Power Company.…",
-      "byline": "",
-      "section": "",
-      "published": "2026-12-18T02:12:00.000Z",
-      "firstSeen": "2026-12-18T03:01:15.348Z",
-      "url": "https://mb.com.ph/article/10949001/environment-and-sustainability/aboitiz-cleanergy-park-in-davao-sees-pawikan-return-to-nest-shows-success-in-habitat-protection-efforts",
-      "image": {
-        "src": "https://mb.com.ph/manilabulletin/uploads/images/2026/12/18/154746.webp",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "A hawksbill sea turtle, or pawikan, has returned to the Aboitiz Cleanergy Park in Punta Dumalag, Davao City, nesting twice between November and December 2026, said Davao Light and Power Company. Tagged as “PH 1402-B”, the turtle was first spotted at the park in October 2024, measuring 68 centimeters in length and 80 centimeters in width. Its five previous nests at the site led to the successful release of 564 hatchlings. This season, its first clutch is expected to hatch between the second and third weeks of January 2027, while the second is expected to hatch between the fourth week of January and the first week of February. “The return of PH 1402-B highlights the value of long-term habitat protection and monitoring in helping endangered marine species reproduce and thrive,” said Davao Light Community Relations Department Head Fermin Edillon. “Amid reports of sea turtle deaths in other parts of the country, it is also an encouraging reminder that protecting marine wildlife is a shared responsibility.” Based on its roughly two-week nesting interval, the turtle may still return to lay its third nest of the season. Park personnel will continue to monitor the site for further nesting activity, Edillon said. Aligned with the United Nations Sustainable Development Goals 14 (Life Below Water), 13 (Climate Action), and 17 (Partnerships for the Goals), the Aboitiz Cleanergy Park serves primarily as a hatchery and rescue center facility for marine turtles. Davao Light, a distribution utility of Aboitiz Power Corporation (AboitizPower), manages the eight-hectare outdoor biodiversity learning center, ecological preserve, and Pawikan Center. Since 2014, a total of 110 turtle nests have been secured, and 11,975 turtle hatchlings have been released. Meanwhile, GNPower Dinginin and GNPower Mariveles Energy Center conducted marine turtle conservation training for local journalists at Sitio Fuerte, Barangay Poblacion in Morong, Bataan. “PawiKwentuhan: Marine Turtle Conservation Training for Journalists” was organized in partnership with the Central Luzon Media Association Zambales-Olongapo Chapter to help raise public awareness and encourage responsible environmental action in protecting Bataan’s sea turtles and coastal habitats. Members of the Sagip Pawikan Junior Patrollers also joined the activity. The Philippines is home to five of the seven sea turtle species, three of which—the green, hawksbill, and olive ridley turtles—nest on Bataan's shores. Early this year, GNPower Dinginin also concluded its three-year sea turtle protection and conservation program with the Provincial Government of Bataan called “SagiPaWeCan”. The program was created to provide safe nesting environments, promote conservation awareness, and foster a deeper culture of environmental responsibility in Bataan. In its run, the program transplanted 37,021 olive ridley eggs and released 35,632 hatchlings. This is equivalent to a 96.25% hatching rate, which can otherwise decline to 25% or less if the hatchlings are left to disturbances and predators."
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "direct circuit open after repeated HTTP 403"
-    },
-    {
-      "id": "mb-158gcvs",
-      "source": "mb",
-      "title": "Pay&Go brings UnionBank’s nextgen banking to over 5,000 nationwide kiosk network",
-      "summary": "UnionBank of the Philippines (UnionBank) and Pay&Go, operated by BTI Payments Philippines Inc., have partnered to give UnionBank customers another convenient way to deposit and withdraw cash from…",
-      "byline": "",
-      "section": "",
-      "published": "2026-12-18T02:11:00.000Z",
-      "firstSeen": "2026-12-18T02:31:11.215Z",
-      "url": "https://mb.com.ph/article/10948993/technews/paygo-brings-unionbanks-nextgen-banking-to-over-5000-nationwide-kiosk-network",
-      "image": {
-        "src": "https://mb.com.ph/manilabulletin/uploads/images/2026/12/18/154742.webp",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "UnionBank of the Philippines (UnionBank) and Pay&Go, operated by BTI Payments Philippines Inc., have partnered to give UnionBank customers another convenient way to deposit and withdraw cash from their accounts. The new service is available through Pay&Go’s network of over 5,000+ kiosks, located across the Philippines. “UnionBank continues to develop banking experiences that respond to how Filipinos manage their finances today. Our partnership with Pay&Go gives our customers better flexibility by extending deposit and withdrawal services to more convenient locations across the country,” said Albert Raymond C. Cuadrante, Chief Marketing & Experience Officer of UnionBank. Pay&Go kiosks are located in convenience stores, pharmacies, supermarkets, gasoline stations, malls, and other establishments that people regularly visit. This allows customers to complete quick transactions as part of their usual routines. “We admire UnionBank’s vision for NextGen banking and are proud to support it and bring it directly into Filipino communities,” said Dan Ibarra, President and CEO of BTI Payments. “With Pay&Go’s growing network of over 5,000+ machines, our intent is to provide better access, better convenience, and better banking to all,” he added. To celebrate the partnership, Pay&Go and UnionBank will launch Bank On Big Rewards in January 2027, a promotional campaign designed to encourage customers to experience UnionBank’s services now available on Pay&Go machines while making their transactions more rewarding, giving qualified users a chance to win an Apple MacBook Air and exclusive giveaways. The collaboration brings together UnionBank’s technology-driven banking experience and Pay&Go’s extensive physical network, meant to complement UnionBank’s touchpoints and digital banking platforms."
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "direct circuit open after repeated HTTP 403"
-    },
-    {
       "id": "star-104qc8j",
       "source": "star",
       "title": "US State Department official behind Pax Silica to step down Jan. 5",
@@ -7046,31 +7627,6 @@
       "source_of_text": "page"
     },
     {
-      "id": "mb-1xjf0vp",
-      "source": "mb",
-      "title": "Maya Business powers cashless checkout at Alfamart",
-      "summary": "Maya and Alfamart Philippines have completed the deployment of Maya Terminals across Alfamart's network of more than 2,400 neighborhood stores in Metro Manila and Luzon, making cashless payments more…",
-      "byline": "",
-      "section": "",
-      "published": "2026-12-18T01:54:00.000Z",
-      "firstSeen": "2026-12-18T02:31:11.271Z",
-      "url": "https://mb.com.ph/article/10948992/technews/maya-business-powers-cashless-checkout-at-alfamart",
-      "image": {
-        "src": "https://mb.com.ph/manilabulletin/uploads/images/2026/12/18/154740.webp",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "Maya and Alfamart Philippines have completed the deployment of Maya Terminals across Alfamart's network of more than 2,400 neighborhood stores in Metro Manila and Luzon, making cashless payments more accessible for everyday purchases. Building on their existing collaboration through Maya Business, the rollout reflects both companies' commitment to making everyday transactions easier and more convenient for Filipino communities. Customers can now enjoy greater flexibility when shopping for groceries, fresh and frozen products, ready-to-eat meals, household essentials, and other daily needs at their neighborhood Alfamart. Maya Terminals support a wide range of payment options, including credit and debit cards, QR Ph payments from participating banks and e-wallets, and contactless payments through NFC-enabled cards, Apple Pay and Google Pay. Beyond giving customers more payment choices, the rollout also supports a smoother checkout experience and greater operational efficiency across Alfamart stores. “Convenience has always been central to Alfamart's neighborhood retail model. Working with Maya allows us to offer customers more payment options across our stores, making everyday shopping easier and more convenient for the communities we serve,” said Harvey Ong, chief operating officer, Alfamart Philippines. Alfamart Philippines, a joint venture between SM and Indonesia's Alfamart, operates neighborhood minimarts that provide convenient access to groceries and everyday essentials. Maya Business provides payment acceptance and financial solutions to businesses of all sizes, from neighborhood merchants to large retail chains. Its merchant acquiring capabilities support cashless payments across physical stores and digital channels. “Cashless payments become part of everyday life when people can use them in the stores they visit regularly. Our continued collaboration with Alfamart gives customers more convenient ways to pay while helping retailers simplify payment acceptance and store operations,” said Shailesh Baidwan, Maya Group president and Maya Bank co-Founder. Maya is the Philippines' leading digital financial services platform, integrating payments, savings, credit and merchant services. Through Maya Business, Maya held a 53% market share of point-of-sale (POS) terminals as of December 2025, based on Bangko Sentral ng Pilipinas data."
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "direct circuit open after repeated HTTP 403"
-    },
-    {
       "id": "dw-1jpezr6",
       "source": "dw",
       "title": "New York: 15-year-old girl bailed in Jacky Liang murder case",
@@ -7187,31 +7743,6 @@
       "truncated": false,
       "fx": 6,
       "source_of_text": "page"
-    },
-    {
-      "id": "mb-gx9ovw",
-      "source": "mb",
-      "title": "‘He’s very worried’: Kitty says ex-President Duterte knows of VP Sara’s impeachment conviction",
-      "summary": "Former president Rodrigo Duterte is “very worried” after learning that his daughter, Vice President Sara Duterte, was convicted in her impeachment trial, his youngest daughter, Veronica “Kitty”…",
-      "byline": "",
-      "section": "",
-      "published": "2026-12-18T01:48:00.000Z",
-      "firstSeen": "2026-12-18T02:31:12.373Z",
-      "url": "https://mb.com.ph/article/10948991/philippines/national/hes-very-worried-kitty-says-ex-president-duterte-knows-of-vp-saras-impeachment-conviction",
-      "image": {
-        "src": "https://mb.com.ph/manilabulletin/uploads/images/2026/12/18/154736.webp",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "Former president Rodrigo Duterte is “very worried” after learning that his daughter, Vice President Sara Duterte, was convicted in her impeachment trial, his youngest daughter, Veronica “Kitty” Duterte, said. Kitty said she and her mother, Honeylet Avanceña, visited the former president at the International Criminal Court (ICC) detention center in The Hague, Netherlands, where he had apparently learned of Sara’s conviction through international news broadcasts. “Parang iba ‘yung pakiramdam niya (He felt different somehow). He’s very worried,” Kitty said in a video posted on Alvin and Tourism’s Facebook page on Dec. 17. “Siyempre, we were trying to console him, pero sabi niya, ano siya eh, ‘Hindi, anak ko ‘yan.’ Siyempre, iba ‘yun as a father (Of course, we were trying to console him, but he said, ‘No, that’s my child.’ Of course, it’s different for him as a father),” Kitty said. She said the family would give VP Sara the opportunity to personally tell her father about the Senate impeachment court’s decision. “But eventually, we will give VP the chance to talk to him about it herself,” she added. Support for VP Sara Kitty also expressed support for her sister, saying Sara remained steadfast despite the guilty verdict. “No reaction ako sa Senate kasi wala na tayong magawa (I have no reaction to the Senate because there’s nothing more we can do),” Kitty said. The Vice President was convicted by the Senate, sitting as an impeachment court, on Dec. 17, with 15 senators voting guilty, four voting not guilty, and one abstaining. “I know that VP Inday will remain faithful and steadfast with the same ideals for the people, and her dignity intact, of course,” Kitty said of her older sister. “She stood her ground, she will continue to do so. She put up a good fight,” she added. Sad day for Filipinos While acknowledging that the verdict was a “sad day” for many Filipinos, Kitty maintained the family’s position that the impeachment proceedings were part of what they described as “political persecution” against the Dutertes. “I understand that this is a sad day for a lot of Filipinos, but that's why she was, she is being politically persecuted, like our Papa, because both of them fought for their country and their people at the expense of everything and everyone that they have,” she added. VP Sara’s conviction stemmed from allegations involving unexplained wealth, failure to fully disclose assets in her Statements of Assets, Liabilities, and Net Worth (SALNs), and business interests that allegedly posed conflicts of interest. The verdict made VP Duterte the first elected official in the Philippines to be removed from office through impeachment. Meanwhile, her father, Rodrigo Duterte, remains in ICC detention in The Hague, Netherlands, where he is facing charges of crimes against humanity in connection with his administration’s war on drugs. RELATED STORY: https://mb.com.ph/2026/12/17/what-happens-next-after-vp-saras-impeachment-conviction"
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "direct circuit open after repeated HTTP 403"
     },
     {
       "id": "rap-1p5w0yu",
@@ -7433,31 +7964,6 @@
       "truncated": false,
       "fx": 6,
       "source_of_text": "page"
-    },
-    {
-      "id": "mb-1d0avfv",
-      "source": "mb",
-      "title": "Raptors' Leonard undergoes knee surgery, faces extended absence",
-      "summary": "Toronto forward Kawhi Leonard is not expected to play until at least the All-Star break in mid-February and quite possibly even later, with the Raptors announcing Thursday, Dec. 17, that the…",
-      "byline": "",
-      "section": "",
-      "published": "2026-12-18T01:33:00.000Z",
-      "firstSeen": "2026-12-18T02:01:14.044Z",
-      "url": "https://mb.com.ph/article/10948989/sports/basketball/raptors-leonard-undergoes-knee-surgery-faces-extended-absence",
-      "image": {
-        "src": "https://mb.com.ph/manilabulletin/uploads/images/2026/12/18/154731.webp",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "Toronto forward Kawhi Leonard is not expected to play until at least the All-Star break in mid-February and quite possibly even later, with the Raptors announcing Thursday, Dec. 17, that the seven-time All-Star had surgery to address swelling in his left knee. Leonard, who returned to the Raptors last summer after a trade with the Los Angeles Clippers, has appeared in only two games this season. With the Raptors — who do not believe his season is over — saying that an “update on his recovery” will be provided again after the All-Star break, that means Leonard is now expected to miss a total of at least 57 games this season. Even if he does come back some time after the All-Star break, this season will represent the highest number of games he has missed since knee problems kept him out of 73 games in the 2017-18 season — his last as part of the San Antonio Spurs. “The decision to proceed with surgery followed a period of more conservative treatment to address swelling within the knee joint,” the Raptors said in a release. Leonard has been dealing with swelling in his knee since late October, the team said. After a course of treatment ended in November, he took part in six weeks of basketball workouts before the swelling came back. The 35-year-old Leonard led the Raptors to the 2019 NBA title and signed a two-year, $115 million extension through the 2028-29 season before this season began. He was coming off the highest-scoring season of his career, averaging 27.9 points for the Clippers in 65 games a year ago. But issues with both knees have dogged him throughout much of his career. Persistent inflammation in his right knee kept him from making the 2024 U.S. Olympic basketball team that won gold at the Paris Games. Leonard has missed almost 40% of his team's games — a figure that's going to keep rising — since the start of the 2018-19 season, spanning the end of his time with San Antonio, his first stint with Toronto, his time with the Clippers and now the return to the Raptors. Leonard is making just over $50 million this season. The Raptors and Clippers agreed to a trade in late June but didn’t complete it until much closer to the season, delaying the process because of the NBA’s investigation into whether the Clippers circumvented salary cap rules on Leonard’s behalf. The NBA found four deals that ran afoul of league rules, leading to a one-year suspension of Clippers owner Steve Ballmer, the forfeiture of five first-round draft picks, suspensions of other team personnel and a $30 million fine. Leonard was fined $700,000 by the league but was not suspended. The Raptors entered Thursday with a 10-16 record, good for only 11th place in the Eastern Conference."
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "direct circuit open after repeated HTTP 403"
     },
     {
       "id": "cbc-1d7jwg4",
@@ -7697,56 +8203,6 @@
       "source_of_text": "page"
     },
     {
-      "id": "mb-6hi8n4",
-      "source": "mb",
-      "title": "Khonghun raises toast to Zambales fishermen as VP Duterte is declared guilty",
-      "summary": "House Deputy Speaker Zambales 1st district Rep. Jay Khonghun couldn't help but raise a toast to his province's fishermen following Vice President Sara Duterte's conviction in her high-profile Senate…",
-      "byline": "",
-      "section": "",
-      "published": "2026-12-18T01:28:00.000Z",
-      "firstSeen": "2026-12-18T02:01:14.772Z",
-      "url": "https://mb.com.ph/article/10948987/philippines/national/khonghun-raises-toast-to-zambales-fishermen-as-vp-duterte-is-declared-guilty",
-      "image": {
-        "src": "https://mb.com.ph/manilabulletin/uploads/images/2026/12/18/154727.webp",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "House Deputy Speaker Zambales 1st district Rep. Jay Khonghun couldn't help but raise a toast to his province's fishermen following Vice President Sara Duterte's conviction in her high-profile Senate impeachment trial. Khonghun suggested that the verdict on Thursday afternoon, Dec. 17 vindicated the stand taken by those who had been seeking answers over alleged China money transfers linked to the Vice President's family. Respondent Duterte was declared guilty of the impeachment article of unexplained wealth after 15 out of 20 senator-judges voted to convict her. “Para sa mga mangingisda ng Zambales na nagtatanong tungkol sa remittances ng Tsina sa bank account ni Sara Duterte —- tayo po ay nanindigan.” (To the fishermen of Zambales who have been asking about the Chinese remittances to Sara Duterte's bank account—we stood our ground.) The \"Young Guns\" bloc member said the impeachment proceedings struck a chord with Zambales residents, particularly fisherfolk who continue to face challenges in protecting their livelihoods and the country's rights in the West Philippine Sea (WPS). He pointed to evidence presented during the trial concerning substantial remittances from China and Hong Kong to a company linked to the Vice President's family. “Hindi po ito naipaliwanag ng depensa (The defense was unable to explain this),\" underscored the House leader. Khonghun stressed that public officials have a constitutional obligation to disclose their assets and financial interests truthfully and completely through their statements of assets, liabilities, and net worth (SALNs). He said discrepancies between declared wealth and actual financial records, including bank accounts, investments and business interests, strike at the heart of public trust. The Luzon lawmaker welcomed the Senate impeachment court's decision to convict Duterte, and said that Filipinos deserve transparency and accountability from those occupying the country's highest public offices. “We welcome the decision of the impeachment court. The Vice President is convicted,” he said."
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "direct circuit open after repeated HTTP 403"
-    },
-    {
-      "id": "mb-h61hjs",
-      "source": "mb",
-      "title": "Cobblestones to feature on Women's Tour de France for the first time in 2028",
-      "summary": "LILLE, France (AP) — The 2028 Women's Tour de France will feature a cobblestone section for the first time in the race. The race will begin on Aug. 5 in the northern town of Arras with some steep…",
-      "byline": "",
-      "section": "",
-      "published": "2026-12-18T01:27:00.000Z",
-      "firstSeen": "2026-12-18T02:01:15.951Z",
-      "url": "https://mb.com.ph/article/10948988/sports/cobblestones-to-feature-on-womens-tour-de-france-for-the-first-time-in-2028",
-      "image": {
-        "src": "https://mb.com.ph/manilabulletin/uploads/images/2026/12/18/154728.webp",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "LILLE, France (AP) — The 2028 Women's Tour de France will feature a cobblestone section for the first time in the race. The race will begin on Aug. 5 in the northern town of Arras with some steep climbs on Stage 1. The following day, riders face 16.5 kilometers of unpaved road during the second half of Stage 2. Cobblestone sections have long been part of the Paris-Roubaix classic — one of the hardest in cycling — and featured in the men's Tour. Stage 3 begins next to the Belgian border in Maubeuge, but the end of the stage has not been revealed. “Every grand départ of the Tour de France Femmes is a huge source of pride, but this one is particularly special,” race director Marion Rousse said on Thursday in Lille. Dutch rider Demi Vollering won it for the second time last year, in a thrilling victory decided on the ninth and final stage. The 2028 race was expected to again have nine stages."
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "direct circuit open after repeated HTTP 403"
-    },
-    {
       "id": "gma-fa9a2f",
       "source": "gma",
       "title": "PNP shifts focus to holiday, Traslacion security",
@@ -7813,56 +8269,6 @@
       "truncated": false,
       "fx": 6,
       "source_of_text": "page"
-    },
-    {
-      "id": "mb-qqms6z",
-      "source": "mb",
-      "title": "NBA strikes Doha deal with PSG owner amid European league push",
-      "summary": "LONDON (AP) — The NBA has announced plans to hold an annual preseason game in Doha as part of a collaboration with Qatar Sports Investments that could have a wider impact on a proposed European…",
-      "byline": "",
-      "section": "",
-      "published": "2026-12-18T01:22:00.000Z",
-      "firstSeen": "2026-12-18T01:31:03.457Z",
-      "url": "https://mb.com.ph/article/10948986/sports/basketball/nba-strikes-doha-deal-with-psg-owner-amid-european-league-push",
-      "image": {
-        "src": "https://mb.com.ph/manilabulletin/uploads/images/2026/12/18/154724.webp",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "LONDON (AP) — The NBA has announced plans to hold an annual preseason game in Doha as part of a collaboration with Qatar Sports Investments that could have a wider impact on a proposed European league. The NBA hopes to launch a league in Europe next fall and wants a team in Paris, where QSI is the majority owner of soccer powerhouse Paris Saint-Germain. PSG added NBA star Kevin Durant as a minority investor in 2025, when it expressed interest in expanding into basketball. Thursday’s announcement between the NBA and QSI outlined “a multiyear collaboration to grow basketball in Qatar” including an annual preseason game at Lusail Sports Arena in Doha starting in 2027. Teams will be announced later, they said. “We look forward to working together with QSI to create new opportunities for youth and fans to learn and experience the game at a time when there is incredible momentum around basketball in the region as we continue to explore new ways to grow the game globally, including launching a new league in Europe,” said Mark Tatum, NBA deputy commissioner and chief operating officer. Nasser Al-Khelaifi, the QSI chairman who is president of PSG, said the deal will strengthen Qatar’s standing “as a leading global sports hub.” Doha is set to host FIBA’s Basketball World Cup next summer. The NBA has staged preseason games nearby in Abu Dhabi, capital of the United Arab Emirates. NBA Europe plans The NBA had been trying to persuade the EuroLeague — Europe’s top basketball competition — to merge into a single entity. At an October meeting of the EuroLeague’s shareholder clubs, the league rejected a formal offer from the NBA. The NBA, in partnership with FIBA, has discussed a 16-team league that would include 12 permanent members plus a pathway for four other teams to qualify annually. It had been targeting a fall 2027 launch and has reportedly received bids between $500 million and $1 billion for franchises. The target countries for its plans are: Britain (London and Manchester likely host cities); France (Paris and Lyon); Germany (Munich and Berlin); Spain (Madrid and Barcelona); Italy (Rome and Milan); Greece (Athens) and Turkey (Istanbul). The NBA is holding two regular-season games in Europe next month. The San Antonio Spurs will play the New Orleans Pelicans in Paris on Jan. 14 and in Manchester on Jan. 17. The 20-team EuroLeague boasts high-profile names including Real Madrid, Barcelona, Bayern Munich, and Greek archrivals Panathinaikos and Olympiakos. It also has a team in the French capital — Paris Basketball. Olympiakos beat Real Madrid in last season's title game with Giannis Antetokounmpo in attendance. In 2025, Dubai Basketball joined EuroLeague on a five-year license. Tatum, speaking at a Sportico conference last month, described the likely composition of the NBA's league for Europe. “Some will be some of the big football clubs who have existing basketball teams today. Some will be football clubs that don’t have a basketball team today but want to invest in basketball,” he said. “And some will be some completely independent high-net-worth individuals who may have operated other franchises in other sports or maybe even basketball teams who see this opportunity and want to invest in a new brand and building a new brand in these markets.”"
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "direct circuit open after repeated HTTP 403"
-    },
-    {
-      "id": "mb-1sz9bh6",
-      "source": "mb",
-      "title": "'A time to stand firm': Zubiri, the Mindanaoan who sealed VP Duterte's fate",
-      "summary": "The vote that brought Vice President Sara Duterte's impeachment trial conviction within reach came from a senator who understood the political weight of voting against her: Senator-judge Juan Miguel…",
-      "byline": "",
-      "section": "",
-      "published": "2026-12-18T01:19:00.000Z",
-      "firstSeen": "2026-12-18T02:01:17.358Z",
-      "url": "https://mb.com.ph/article/10948990/philippines/national/a-time-to-stand-firm-zubiri-the-mindanaoan-who-sealed-vp-dutertes-fate",
-      "image": {
-        "src": "https://mb.com.ph/manilabulletin/uploads/images/2026/12/18/154730.webp",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "The vote that brought Vice President Sara Duterte's impeachment trial conviction within reach came from a senator who understood the political weight of voting against her: Senator-judge Juan Miguel \"Migz\" Zubiri, a fellow Mindanaoan, who had been urged to spare her, all because they hail from the same region. Instead, Zubiri cast the 14th guilty vote on Thursday, Dec. 17, giving the Senate impeachment court the constitutionally required number to convict Duterte and setting in motion the removal of the country's vice president from office. The moment carried significance beyond the arithmetic of the impeachment proceedings. Duterte, like Zubiri, is from down south, where regional identity and political loyalties figured into the expectations surrounding the trial. Zubiri, who represents Bukidnon, acknowledged that many people in the region were counting on him to spare the vice president. \"Marami ang umaasa na boboto ako para ipawalang-sala ang kapwa kong taga-Mindanao\" he said in his explanation of vote. Many were hoping he would vote to acquit a fellow Mindanaoan. But he said regional solidarity could not take precedence over his constitutional responsibilities. \"Ngunit hindi ibig sabihin na dahil mahal ko ang Mindanao ay dapat ko na ring talikuran ang aking tungkulin na itaguyod ang batas at ang ating Konstitusyon (But loving Mindanao does not mean I should abandon my duty to uphold the law and our Constitution),\" Zubiri said. His vote made him the senator who crossed the critical threshold of 14 votes, even as another senator-judge, Senate President Win Gatchalian, was still to cast his ballot. Zubiri's decision rested primarily on what he considered unanswered questions about Duterte's wealth, her financial disclosures and business interests involving her family. He said he had initially been prepared to acquit the vice president on two other impeachment articles involving bribery and grave threats and sedition, had the Senate proceeded to vote on them. He considered the evidence on those allegations insufficient. But the remaining charge of unexplained wealth presented a different case, he said. Zubiri questioned discrepancies between Duterte's Statements of Assets, Liabilities and Net Worth (SALN) and financial statements submitted by her and her husband, lawyer Manases Carpio, to the Bureau of Internal Revenue. He noted that Duterte declared a combined P28 million in cash and personal effects in her 2022 and 2023 SALNs, while their financial statements to the BIR showed approximately P50 million in cash on hand and in banks over the same period. He also questioned Duterte's business interests in GenCorp Industries Inc., including her admission that she held a 15 percent stake in a Jollibee branch operated by the company and received P2.14 million from it between 2022 and 2025. During that period, her brother, Davao City Mayor Sebastian Duterte, awarded the company 19 city government contracts worth P33.26 million, Zubiri said. But his most serious concerns involved CALE88 Foods Corp., a banana chips exporter owned by Carpio. Citing Bureau of Customs (BOC) records, Zubiri said the company declared exports worth P238 million. Records from the Anti-Money Laundering Council (AMLC), however, showed that P776 million had flowed into the company between 2022 and 2025 — a discrepancy of more than P538 million that he said the defense had failed to explain. He also raised questions about payments from several countries, including China, particularly as Filipino fishermen and Philippine security personnel faced tensions in the West Philippine Sea. For Zubiri, the questions surrounding the company's transactions were especially troubling because of the money coming from what he described as the country's \"not-so-friendly neighbor.\" The vice president's repeated assertion that she did not concern herself with her husband's finances also failed to persuade him. Zubiri pointed to the couple's absolute community of property regime, saying their shared assets had to be declared truthfully. \"The Vice President cannot hide behind not knowing,\" he said. \"One cannot benefit from the money that their spouse brings to their family and then wash their hands of it when their shared assets come into question.\" Yet the political implications of his decision were not lost on Zubiri. He acknowledged that his vote could cost him politically, particularly among constituents who expected him to stand with Duterte because of their shared regional identity. He said he was also aware of the possibility that the decision could affect his political career. But he was nearing the end of his legislative term and had no intention of seeking another public office. \"I refuse to let ambition dictate my decision. It is the least I can do for those who elected me,\" Zubiri said. His declaration offered a glimpse into the competing considerations facing a senator whose vote carried consequences for both the impeachment court and the political ties that bind Mindanao's leaders. He rejected the suggestion that voting to convict Duterte amounted to abandoning his home region. \"Ang aking boto ay hindi pagtalikod sa Mindanao. Ang totoo niyan, ang aking boto ay pagsasabuhay sa aking pagiging taga-Mindanao, dahil ang taga-Mindanao ay matapang at walang takot na titindig para sa tama (My vote is not a betrayal of Mindanao. On the contrary, my vote is an affirmation of my identity as a Mindanaoan, because the people of Mindanao are brave and unafraid to stand up for what is right),\" he said. The trial, he added, was not a contest against Mindanaoans but a proceeding about truth, accountability, corruption and the abuse of power. \"There is a time for compromise. There is a time to stand firm by one's conscience and principles,\" Zubiri said. \"As I have always said, I will vote for what is right and what is just, not what is popular.\" He then cast his vote of guilty on Article II, accusing Duterte of culpable violation of the Constitution and betrayal of public trust. The Senate ultimately voted 15-4, with one abstention, to convict the vice president."
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "direct circuit open after repeated HTTP 403"
     },
     {
       "id": "star-fnzkag",
@@ -17666,50 +18072,6 @@
       "why": "headline only by design — this outlet blocks article pages"
     },
     {
-      "id": "abs-c466l0",
-      "source": "abs",
-      "title": "With Sara Duterte trial done, Senate dissolves impeachment court",
-      "summary": "The Senate impeachment court that convicted Sara Duterte will be dissolved and its verdict deemed effective immediately, spokesperson Atty. Reginald Tongol said Thursday.",
-      "byline": "",
-      "section": "",
-      "published": "2026-12-17T11:33:48.000Z",
-      "firstSeen": "2026-12-17T12:01:20.323Z",
-      "url": "https://www.abs-cbn.com/news/nation/2026/12/17/with-sara-duterte-trial-done-senate-dissolves-impeachment-court-1933",
-      "image": null,
-      "blocks": [
-        {
-          "type": "p",
-          "text": "The Senate impeachment court that convicted Sara Duterte will be dissolved and its verdict deemed effective immediately, spokesperson Atty. Reginald Tongol said Thursday."
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "headline only by design — this outlet blocks article pages"
-    },
-    {
-      "id": "abs-s4ze5e",
-      "source": "abs",
-      "title": "FULL TEXT: JV Ejercito explains guilty vote in Duterte impeachment case",
-      "summary": "Sen. JV Ejercito voted guilty in the impeachment trial against Vice President Sara Duterte.",
-      "byline": "",
-      "section": "",
-      "published": "2026-12-17T11:33:37.000Z",
-      "firstSeen": "2026-12-17T12:01:20.535Z",
-      "url": "https://www.abs-cbn.com/news/nation/2026/12/17/full-text-jv-ejercito-explains-guilty-vote-in-duterte-impeachment-case-1933",
-      "image": null,
-      "blocks": [
-        {
-          "type": "p",
-          "text": "Sen. JV Ejercito voted guilty in the impeachment trial against Vice President Sara Duterte."
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "headline only by design — this outlet blocks article pages"
-    },
-    {
       "id": "bbc-1ovh7uo",
       "source": "bbc",
       "title": "Seven missing after fire breaks out on tanker off Djibouti's coast",
@@ -17926,50 +18288,6 @@
       "source_of_text": "page"
     },
     {
-      "id": "abs-nzzols",
-      "source": "abs",
-      "title": "Marcos to 'address the nation’ after Duterte conviction",
-      "summary": "President Ferdinand Marcos Jr. is set to deliver a statement after the impeachment court convicted Vice President Sara Duterte, Communications Secretary Lino Cayetano said Thursday.",
-      "byline": "",
-      "section": "",
-      "published": "2026-12-17T11:15:37.000Z",
-      "firstSeen": "2026-12-17T11:31:11.410Z",
-      "url": "https://www.abs-cbn.com/news/2026/12/17/marcos-to-address-the-nation-after-duterte-conviction-1915",
-      "image": null,
-      "blocks": [
-        {
-          "type": "p",
-          "text": "President Ferdinand Marcos Jr. is set to deliver a statement after the impeachment court convicted Vice President Sara Duterte, Communications Secretary Lino Cayetano said Thursday."
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "headline only by design — this outlet blocks article pages"
-    },
-    {
-      "id": "abs-cf1mve",
-      "source": "abs",
-      "title": "Acquit or convict: How senators voted in the impeachment trial of Sara Duterte",
-      "summary": "The Senate impeachment court will reach a verdict Thursday on the impeachment case of Vice President Sara Duterte, who faces allegation of accumulating unexplained wealth that she denies.",
-      "byline": "",
-      "section": "",
-      "published": "2026-12-17T11:08:31.000Z",
-      "firstSeen": "2026-12-18T06:31:29.445Z",
-      "url": "https://www.abs-cbn.com/news/nation/2026/12/17/how-senators-voted-in-the-impeachment-trial-of-sara-duterte-1339",
-      "image": null,
-      "blocks": [
-        {
-          "type": "p",
-          "text": "The Senate impeachment court will reach a verdict Thursday on the impeachment case of Vice President Sara Duterte, who faces allegation of accumulating unexplained wealth that she denies."
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "headline only by design — this outlet blocks article pages"
-    },
-    {
       "id": "dw-g89yij",
       "source": "dw",
       "title": "Is China's AI boom starting to show signs of being a bubble?",
@@ -18142,50 +18460,6 @@
       "truncated": false,
       "fx": 6,
       "source_of_text": "page"
-    },
-    {
-      "id": "abs-15z7mhr",
-      "source": "abs",
-      "title": "Constitutional law expert: 'No legal remedy' from Senate Impeachment Court verdict",
-      "summary": "President Ferdinand Marcos Jr. is expected to nominate a replacement for Vice President Sara Duterte following her conviction by the Senate impeachment court, although her legal team may still…",
-      "byline": "",
-      "section": "",
-      "published": "2026-12-17T11:02:14.000Z",
-      "firstSeen": "2026-12-17T11:31:11.493Z",
-      "url": "https://www.abs-cbn.com/news/nation/2026/12/17/constitutional-law-expert-no-legal-remedy-from-senate-impeachment-court-verdict-1902",
-      "image": null,
-      "blocks": [
-        {
-          "type": "p",
-          "text": "President Ferdinand Marcos Jr. is expected to nominate a replacement for Vice President Sara Duterte following her conviction by the Senate impeachment court, although her legal team may still attempt to challenge the ruling before the Supreme Court, a law expert said."
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "headline only by design — this outlet blocks article pages"
-    },
-    {
-      "id": "abs-almlh6",
-      "source": "abs",
-      "title": "'One of the darkest days of our democracy,' PDP-Laban says of Sara Duterte ouster",
-      "summary": "Partido ng Demokratikong Pilipino (PDP) - Laban blasted the Senate Impeachment Court's ruling conviction against now former Vice President Sara Duterte, claiming that the verdict is \"genetically and…",
-      "byline": "",
-      "section": "",
-      "published": "2026-12-17T11:01:54.000Z",
-      "firstSeen": "2026-12-17T11:31:12.098Z",
-      "url": "https://www.abs-cbn.com/news/nation/2026/12/17/-one-of-the-darkest-days-of-our-democracy-pdp-laban-says-of-sara-duterte-ouster-1901",
-      "image": null,
-      "blocks": [
-        {
-          "type": "p",
-          "text": "Partido ng Demokratikong Pilipino (PDP) - Laban blasted the Senate Impeachment Court's ruling conviction against now former Vice President Sara Duterte, claiming that the verdict is \"genetically and fatally flawed.\""
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "headline only by design — this outlet blocks article pages"
     },
     {
       "id": "grd-12yc5z",
@@ -22171,128 +22445,6 @@
         {
           "type": "p",
           "text": "The UAE said it denied “providing military support to any warring party in Sudan since the outbreak of the conflict” and the UAE-based private military company had not been involved in any mercenary activity in Sudan or had links to mercenaries in Sudan."
-        }
-      ],
-      "truncated": false,
-      "fx": 6,
-      "source_of_text": "page"
-    },
-    {
-      "id": "dw-1y4klpj",
-      "source": "dw",
-      "title": "Cricket: Why IPL players are being poached by Pakistan",
-      "summary": "Since its inception, the Indian Premier League (IPL) has been the preferred destination for the world's best T20 cricketers. But now the rival Pakistan Super League is luring top foreign talent away…",
-      "byline": "Matt Pearson",
-      "section": "",
-      "published": "2026-12-16T14:03:00.000Z",
-      "firstSeen": "2026-12-16T14:31:22.635Z",
-      "url": "https://www.dw.com/en/cricket-why-ipl-players-are-being-poached-by-pakistan/a-80239545?maca=en-rss-en-all-1573-rdf",
-      "image": {
-        "src": "https://static.dw.com/image/80240071_6.jpg",
-        "caption": "Mitchell Marsh has become one of the world's highest paid cricketers after leaving the IPL to sign in the PSLImage: AP Photo/picture alliance"
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "The IPL has changed cricket dramatically in the last 18 years. Players who once prioritized their countries and long-form Test cricket have increasingly started pitching up at leagues from South Africa and Australia to England and Afghanistan."
-        },
-        {
-          "type": "p",
-          "text": "The league's capture of the vast and lucrative Indian market has seen it dominate the landscape of Twenty20 cricket and India cement its place as the sport's powerbase. But in recent days, the IPL's supremacy has taken a hit, with several high-profile players spurning it to sign for franchises in the rival Pakistan Super League."
-        },
-        {
-          "type": "p",
-          "text": "The most prominent so far is Australia's T20 captain, Mitchell Marsh. The 35-year-old announced on Monday that he was retiring from the IPL, where he was contracted to Lucknow Super Giants, to sign for Hyderabad Kingsmen for a reported $8.4 million (€7.8 million)."
-        },
-        {
-          "type": "p",
-          "text": "The fee makes him easily the highest paid player in PSL history, one of the best paid players in the sport and is about seven times what he would have earned in the IPL. Indeed the whole Kingsmen franchise was bought at auction for $6.5 million last year."
-        },
-        {
-          "type": "h",
-          "text": "Which players are going to the PSL and why?"
-        },
-        {
-          "type": "p",
-          "text": "While the financial element is clearly a major factor, Marsh is among several defectors to have cited the PSL's shorter, five week, duration as a draw."
-        },
-        {
-          "type": "h",
-          "text": "Kashmir's cricket bat industry faces willow shortage crisis"
-        },
-        {
-          "type": "p",
-          "text": "\"My decision was made for family reasons. It allows me to spend more time at home with my wife and my young daughters. The 11 weeks of the IPL has become too much for me to commit to at this stage of my career, and as such, it's in the best interest of Lucknow and myself to move in a different direction,\" he said."
-        },
-        {
-          "type": "p",
-          "text": "South African allrounder Marco Jansen, who also retired from the IPL citing the time commitment, is expected to follow Marsh. Elsewhere, New Zealanders Michael Bracewell and Daryl Mitchell, Liam Livingstone (England), Kusal Mendis, Wanindu Hasaranga and Pathum Nissanka (Sri Lanka) and Marsh's compatriot Jake Fraser-McGurk have all signed with PSL outfits having previously signed up to the IPL auction or been attached to clubs."
-        },
-        {
-          "type": "p",
-          "text": "Both tournaments begin in March but it may be possible for a few players to join teams for the end of the IPL after the PSL finishes on May 2."
-        },
-        {
-          "type": "h",
-          "text": "Where is the PSL money coming from?"
-        },
-        {
-          "type": "p",
-          "text": "The sudden escalation in the contracts offered in the PSL is seemingly mostly driven by the Pakistan Cricket Board (PCB). Like the IPL, the PSL predominantly attaches players to clubs through an auction, but it also allows franchises to make 'direct signings' outside the auction process. A second window for these direct signings was recently opened, which is when many of these players signed up."
-        },
-        {
-          "type": "image",
-          "src": "https://static.dw.com/image/80240094_$%7BformatId%7D.jpg",
-          "caption": "Indian stars such as Shreyas Iyer are key to the IPL's domestic appealImage: Bikas Das/AP Photo/picture alliance"
-        },
-        {
-          "type": "p",
-          "text": "The PSL has reportedly been encouraged by its organizers, the PCB, to be more aggressive in its pursuit of players that were either signed by, or likely to end up in, the IPL. Reports suggest that the PCB offered grants of up $100,000 for the first direct signing a franchise makes, and further financial support for second and third signings in the new window, should the player be poached from the IPL or be of sufficiently high profile."
-        },
-        {
-          "type": "p",
-          "text": "The PCB has not directly confirmed the poaching strategy, nor its level of funding, but did confirm it opened a new direct signing window on December 8."
-        },
-        {
-          "type": "p",
-          "text": "For many outside of Pakistan, the lack of clarity about where the ability to offer such extravagant deals comes from is a worrying sign. While the PSL signed a record $93 million TV deal earlier this year, some of the rise can be explained by an increase in the number of matches and a deal of that size would be quickly swallowed by the marquee players' pay packets. The PCB have traditionally been much less rich than their Indian counterparts."
-        },
-        {
-          "type": "h",
-          "text": "What does this mean for Indian and Pakistani players?"
-        },
-        {
-          "type": "p",
-          "text": "Pakistani players, with a couple of historic exceptions, have never been allowed to play in the IPL due to political tensions between the countries. The pair have not faced each other in any format of men's matches outside global tournaments since 2007. Indian players are forbidden by the Board of Control for Cricket in India (BCCI) to play in foreign leagues."
-        },
-        {
-          "type": "p",
-          "text": "While a clutch of foreign stars are among the best paid IPL players each year, Indian stars are also richly rewarded with 13 of the 20 top earners in Wednesday's auction from India. The same does not yet appear to be true for Pakistan players in the PSL. Allrounder Saim Ayub is currently the top paid domestic PSL player for 2027 and will earn about $457,000 — less than a sixth of what Marsh will get."
-        },
-        {
-          "type": "image",
-          "src": "https://static.dw.com/image/80239984_$%7BformatId%7D.jpg",
-          "caption": "Saim Ayub is the highest paid Pakistani player in the PSL but earns a fraction of Australian Mitchell Marsh's dealImage: Murtaza Ali/NurPhoto/picture alliance"
-        },
-        {
-          "type": "h",
-          "text": "What does this mean for the IPL?"
-        },
-        {
-          "type": "p",
-          "text": "While the PSL's new approach has made waves, the IPL is undoubtedly still the main draw. More than $24 million was spent in Wednesday's draw, with most of the world's top talent on offer. Its chairman, Arun Dhumal, has been keen to play down potential confrontation with Pakistan and the PSL and dismissed claims that the IPL's long season makes its remuneration packages less appealing than they once were."
-        },
-        {
-          "type": "p",
-          "text": "\"Players not getting enough salaries is not an issue. Who's saying that? No one is getting more pay than those who play in the IPL,\" he said."
-        },
-        {
-          "type": "p",
-          "text": "\"Over the years, the IPL has been a launchpad not just for Indian talent but for overseas cricketers too, several of whom first found recognition on its stage. Players coming and going is nothing new, and the call is theirs to make,\" he said. \"A few familiar faces leave, and new ones emerge. Stars come and go. The IPL keeps making new ones.\""
-        },
-        {
-          "type": "p",
-          "text": "For others, the PSL's spending spree, if sustained, could force changes in the IPL. \"Players in the IPL are underpaid… It's not saying they are not well paid, it's just that their pay is not in line with the revenue it creates… The next big auction will prove that, as players' wages will go up hugely because of the PSL threat now,\" wrote former England captain Michael Vaughan on social media."
         }
       ],
       "truncated": false,

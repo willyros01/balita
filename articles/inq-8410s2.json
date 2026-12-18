@@ -1,0 +1,96 @@
+{
+  "id": "inq-8410s2",
+  "source": "inq",
+  "title": "Chinese researcher chips away at web encryption with AI",
+  "summary": "TOKYO, Japan —A researcher at China&#8217;s top university says artificial intelligence helped him find a new way to attack encryption that underpins everything from online banking to bitcoin. Kaiyi…",
+  "byline": "dsingson",
+  "section": "",
+  "published": "2026-12-18T06:24:02.000Z",
+  "firstSeen": "2026-12-18T07:01:21.269Z",
+  "url": "https://cebudailynews.inquirer.net/795349/chinese-researcher-chips-away-at-web-encryption-with-ai",
+  "image": {
+    "src": "https://cebudailynews.inquirer.net/files/2026/12/AFP__20260610__B6KY9T3__v1__HighRes__BelgiumTechnologyIa-620x413.jpg",
+    "caption": ""
+  },
+  "blocks": [
+    {
+      "type": "p",
+      "text": "TOKYO, Japan —A researcher at China’s top university says artificial intelligence helped him find a new way to attack encryption that underpins everything from online banking to bitcoin."
+    },
+    {
+      "type": "p",
+      "text": "Kaiyi Zhang’s findings are theoretical and do not pose an immediate threat — but the computer scientist told AFP he is “genuinely worried” that cutting-edge AI may have the power to wreak online havoc."
+    },
+    {
+      "type": "p",
+      "text": "“What concerns me most is how little it took to obtain my result,” said Zhang, a postdoctoral researcher at Tsinghua University in Beijing."
+    },
+    {
+      "type": "p",
+      "text": "“I used only publicly available AI models and consumed the equivalent of roughly nine weekly usage quotas”, he said, at a cost of “probably less than $1,000”."
+    },
+    {
+      "type": "p",
+      "text": "The US National Security Agency in early December urged organisations to switch more quickly to encryption designed to withstand increasingly substantial threats from AI and, further down the line, quantum computing."
+    },
+    {
+      "type": "p",
+      "text": "Bitcoin has shed around 30 percent of its value in the past month as fears grow that AI could break encryption protecting online data and communications, including cryptocurrencies."
+    },
+    {
+      "type": "p",
+      "text": "Zhang said he deployed the mathematics skills of 6.3 Astra, the latest model from ChatGPT-maker OpenAI, to target an algebra puzzle behind elliptic curve cryptography (ECC), a widely used encryption method."
+    },
+    {
+      "type": "p",
+      "text": "In just 10 hours, Astra had come up with a “completely new algorithm” for the problem, taking Zhang by surprise, he said in a blog post this week detailing his findings."
+    },
+    {
+      "type": "p",
+      "text": "The results “give me good reason to believe that frontier AI companies such as OpenAI and Anthropic have long since found more efficient ways to attack cryptographic schemes in use today” but are keeping them secret, Zhang wrote."
+    },
+    {
+      "type": "h",
+      "text": "‘Breakthrough‘"
+    },
+    {
+      "type": "p",
+      "text": "Encryption experts raced to dissect Zhang’s work, which Eike Kiltz, a computer science professor at Germany’s Ruhr University Bochum, described as a “major breakthrough”."
+    },
+    {
+      "type": "p",
+      "text": "“Actually breaking cryptography is still a long way off,” but Zhang has slashed “the theoretical running time with entirely new mathematical methods”, Kiltz told AFP."
+    },
+    {
+      "type": "p",
+      "text": "Companies should take the US government’s recent warning very seriously, said Kiltz, who has built on Zhang’s work this week with his own new algorithm."
+    },
+    {
+      "type": "p",
+      "text": "“We may have considerably less time than we thought.”"
+    },
+    {
+      "type": "p",
+      "text": "Alfred Menezes, a distinguished professor emeritus of Canada’s University of Waterloo who has authored books on cryptography, said Zhang’s work had been verified using computers, but not yet manually."
+    },
+    {
+      "type": "p",
+      "text": "The programming language Lean “can check mathematical proofs with an extremely high degree of accuracy”, he said."
+    },
+    {
+      "type": "p",
+      "text": "“It will take longer for humans to verify and understand the paper.”"
+    },
+    {
+      "type": "p",
+      "text": "ECC encryption works because known methods to solve the maths problem behind it “take an extraordinary amount of computing resources and time”, explained Steve Kerrison, senior lecturer in cybersecurity at the Singapore campus of James Cook University."
+    },
+    {
+      "type": "p",
+      "text": "“Any new method that reduces those resources and time is very interesting to the cryptography and cybersecurity communities, because it means solving ECC is not as hard as we thought,” Kerrison told AFP."
+    }
+  ],
+  "truncated": false,
+  "fx": 6,
+  "source_of_text": "page"
+}
