@@ -1,6 +1,6 @@
 {
   "version": "0.17.20",
-  "updated": "2026-12-18T12:32:47.799Z",
+  "updated": "2026-12-18T13:01:29.818Z",
   "sources": [
     {
       "id": "inq",
@@ -59,7 +59,7 @@
       "summary": "MANILA, Philippines — The Bureau of Immigration (BI) has once again warned Filipinos against deceptive job offers overseas amid a recent series of human trafficking incidents in various ports in the…",
       "byline": "mesarangay",
       "section": "Latest Global Nation Stories",
-      "published": "2026-12-18T12:32:31.624Z",
+      "published": "2026-12-18T13:01:11.646Z",
       "firstSeen": "2026-12-18T06:31:22.207Z",
       "url": "https://globalnation.inquirer.net/353141/bi-warns-public-against-human-trafficking-anew",
       "image": {
@@ -75,7 +75,870 @@
       "truncated": true,
       "fx": 6,
       "source_of_text": "summary",
-      "why": "doorway HTTP 403; direct HTTP 403"
+      "why": "doorway circuit open after repeated HTTP 403; direct HTTP 403"
+    },
+    {
+      "id": "inqg-faxe8b",
+      "source": "inqg",
+      "title": "South Korea honors PCG, responders for rescuing missing mother, son",
+      "summary": "LUCENA CITY – The South Korean government on Friday, December 18, expressed its gratitude to the Philippine Coast Guard (PCG) and other responders for their successful rescue of a Korean mother and…",
+      "byline": "clopez",
+      "section": "Latest Global Nation Stories",
+      "published": "2026-12-18T13:01:11.591Z",
+      "firstSeen": "2026-12-18T13:01:11.591Z",
+      "url": "https://globalnation.inquirer.net/353151/south-korea-honors-pcg-responders-for-rescuing-missing-mother-son",
+      "image": {
+        "src": "https://globalnation.inquirer.net/files/2026/12/South-Korea-honors-PCG.jpg",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "LUCENA CITY – The South Korean government on Friday, December 18, expressed its gratitude to the Philippine Coast Guard (PCG) and other responders for their successful rescue of a Korean mother and her son who went missing in the waters off the town of Mabini in Batangas on December 11. South Korean Consul General Lee"
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
+    },
+    {
+      "id": "abs-1inqy9a",
+      "source": "abs",
+      "title": "Pops Fernandez to hold repeat concert in January",
+      "summary": "Pops Fernandez brings back her milestone concert with 'POPS: the Repeat' on January 29.",
+      "byline": "",
+      "section": "",
+      "published": "2026-12-18T12:56:38.000Z",
+      "firstSeen": "2026-12-18T13:01:11.591Z",
+      "url": "https://www.abs-cbn.com/entertainment/showbiz/music/2026/12/18/pops-fernandez-to-hold-repeat-concert-in-january-2056",
+      "image": null,
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Pops Fernandez brings back her milestone concert with 'POPS: the Repeat' on January 29."
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "headline only by design — this outlet blocks article pages"
+    },
+    {
+      "id": "abs-13pnne5",
+      "source": "abs",
+      "title": "TV PATROL: Palaboy patay matapos masagasaan sa Pasig City",
+      "summary": "Patay ang isang babaeng palaboy matapos ma-hit-and-run sa bahagi ng Ortigas Avenue Extension sa Barangay Rosario, Pasig City, Huwebes ng gabi.",
+      "byline": "",
+      "section": "",
+      "published": "2026-12-18T12:51:16.000Z",
+      "firstSeen": "2026-12-18T13:01:11.648Z",
+      "url": "https://www.abs-cbn.com/news/nation/2026/12/18/tv-patrol-palaboy-patay-matapos-masagasaan-sa-pasig-city-2051",
+      "image": null,
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Patay ang isang babaeng palaboy matapos ma-hit-and-run sa bahagi ng Ortigas Avenue Extension sa Barangay Rosario, Pasig City, Huwebes ng gabi."
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "headline only by design — this outlet blocks article pages"
+    },
+    {
+      "id": "abs-33ax6d",
+      "source": "abs",
+      "title": "TV PATROL: Ilang pasahero sa PITX naubusan na ng ticket sa bus patungong probinsya",
+      "summary": "Hirap nang makakuha ng ticket papuntang probinsya ang ilang pasahero sa Parañaque Integrated Terminal Exchange ilang araw bago magpasko.",
+      "byline": "",
+      "section": "",
+      "published": "2026-12-18T12:49:45.000Z",
+      "firstSeen": "2026-12-18T13:01:13.757Z",
+      "url": "https://www.abs-cbn.com/news/nation/2026/12/18/tv-patrol-ilang-pasahero-sa-pitx-naubusan-na-ng-ticket-sa-bus-patungong-probinsya-2049",
+      "image": null,
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Hirap nang makakuha ng ticket papuntang probinsya ang ilang pasahero sa Parañaque Integrated Terminal Exchange ilang araw bago magpasko."
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "headline only by design — this outlet blocks article pages"
+    },
+    {
+      "id": "abs-1f2czuk",
+      "source": "abs",
+      "title": "TV PATROL: EXCLUSIVE: Carlos Yulo, Chloe San Jose ibinahagi ang detalye ng kasal",
+      "summary": "Eksklusibong ikiniwento nina Carlos Yulo at Chloe San Jose kung paano nila pinlano ang kanilang intimate wedding na ginanap noong June 28, 2026 sa Melbourne, Australia.",
+      "byline": "",
+      "section": "",
+      "published": "2026-12-18T12:48:51.000Z",
+      "firstSeen": "2026-12-18T13:01:13.935Z",
+      "url": "https://www.abs-cbn.com/lifestyle/people-culture-events/2026/12/18/tv-patrol-exclusive-carlos-yulo-chloe-san-jose-ibinahagi-ang-detalye-ng-kasal-2048",
+      "image": null,
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Eksklusibong ikiniwento nina Carlos Yulo at Chloe San Jose kung paano nila pinlano ang kanilang intimate wedding na ginanap noong June 28, 2026 sa Melbourne, Australia."
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "headline only by design — this outlet blocks article pages"
+    },
+    {
+      "id": "inq-l2nxfp",
+      "source": "inq",
+      "title": "What makes a workplace worth growing with? It starts with purpose",
+      "summary": "What makes a workplace somewhere people want to grow? Beyond compensation, titles, and recognition, meaningful work can come from having the opportunity to learn, discover one’s potential, and…",
+      "byline": "",
+      "section": "",
+      "published": "2026-12-18T12:47:25.000Z",
+      "firstSeen": "2026-12-18T13:01:11.591Z",
+      "url": "https://business.inquirer.net/627151/what-makes-a-workplace-worth-growing-with-it-starts-with-purpose",
+      "image": {
+        "src": "https://www.inquirer.net/wp-content/uploads/2016/08/inquirer_def_img.jpg",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "What makes a workplace somewhere people want to grow? Beyond compensation, titles, and recognition, meaningful work can come from having the opportunity to learn, discover one’s potential, and contribute to something bigger. At Nestlé Philippines, that idea begins with purpose: unlocking the power of food to enhance quality of life today and for generations to come. From developing nutritious and delicious products while ensuring quality and safety, to supporting Filipino farmers and communities and caring for the environment, employees have different ways to bring that purpose to life. It is also reflected in Nestlé’s Choose Good philosophy, the belief that everyday [&hellip;]... Keep on reading: What makes a workplace worth growing with? It starts with purpose"
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
+    },
+    {
+      "id": "cbc-ptm5ph",
+      "source": "cbc",
+      "title": "Cinemas are 'Dunesday' prepping for what could be the biggest box office weekend ever",
+      "summary": "",
+      "byline": "Philip Drost",
+      "section": "News",
+      "published": "2026-12-18T12:46:17.000Z",
+      "firstSeen": "2026-12-18T13:01:12.291Z",
+      "url": "https://www.cbc.ca/news/entertainment/avengers-doomsday-dune-prep-9.7461292?cmp=rss",
+      "image": {
+        "src": "https://i.cbc.ca/ais/50166c3b-c41a-438b-b8cd-cd0a49a898a8,1797279840773/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1600%2C900%29%3BResize%3D620",
+        "caption": "LEFT: This image released by Warner Bros. Pictures shows Anya Taylor-Joy, left, and Timothee Chalamet in a scene from \"Dune: Part Three.\" (Warner Bros. Pictures via AP) RIGHT: Dr. Doom played by Robert Downey Jr. (Warner Bros Pictures/Marvel Studios)"
+      },
+      "blocks": [
+        {
+          "type": "h",
+          "text": "Avengers: Doomsday, Dune: Part Three have made $20M in presales for Cineplex"
+        },
+        {
+          "type": "p",
+          "text": "The \"Dunesday\" prep has begun for what could be the most successful weekend in box office history, with theatre companies already reporting record sales for the dual release of Avengers: Doomsday and Dune: Part Three."
+        },
+        {
+          "type": "p",
+          "text": "\"Hollywood's term for a big blockbuster supporting the whole industry for a weekend is a tentpole movie,\" said Paul Moore, a sociology professor at Toronto Metropolitan University who studies moviegoing."
+        },
+        {
+          "type": "p",
+          "text": "\"This is a three-ring circus, with more than one tent pole holding up the apparatus.\""
+        },
+        {
+          "type": "p",
+          "text": "The two movies both come out on Friday, with preview screenings for the films happening on Thursday."
+        },
+        {
+          "type": "p",
+          "text": "Cineplex said it had already made $20 million in advance box office sales from the two movies, in a report for November published on Dec. 10."
+        },
+        {
+          "type": "p",
+          "text": "\"We expect this holiday season to be one of the best we've ever had,\" said Kevin Watts, Cineplex executive vice-president of exhibition and location-based entertainment."
+        },
+        {
+          "type": "p",
+          "text": "The U.S.-based AMC Theatres, which operates theatres globally, has made $100 million US in advanced ticket sales, it announced on Monday morning."
+        },
+        {
+          "type": "p",
+          "text": "Landmark Cinemas, which operates over 30 theatres in Canada, says the dual release has drawn the largest presale tickets in its history."
+        },
+        {
+          "type": "p",
+          "text": "\"I'm going to call it and say it'll be the No. 1 picture of all time, I think, for Avengers: Doomsday,\" said operations president Ryan Dion. \"The projections for the film are astronomical right now, so I think it's going to be a record-breaking weekend.\""
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "Final Avengers: Doomsday trailer racks up over 500 million views in 1st day"
+          ]
+        },
+        {
+          "type": "h",
+          "text": "'All hands on deck'"
+        },
+        {
+          "type": "p",
+          "text": "At Cineplex, which operates over 150 theatres across Canada, preparations are well underway."
+        },
+        {
+          "type": "p",
+          "text": "Hours have been extended to accommodate more show times. Additional staff have been hired across the country. And those staff are making sure there are enough popcorn kernels ready for a very busy weekend."
+        },
+        {
+          "type": "p",
+          "text": "Similar preparations are underway at Landmark."
+        },
+        {
+          "type": "p",
+          "text": "\"We need every till open. We need as many people to clean the theaters. We have to make sure that there's people greeting the guests,\" said Dion. \"We need all hands on deck.\""
+        },
+        {
+          "type": "p",
+          "text": "So far, the Avengers seem to be winning the early battle for screen time."
+        },
+        {
+          "type": "p",
+          "text": "Avengers: Doomsday is getting more showtimes across Canada on the opening weekend of it and Dune: Part Three. (Marvel)"
+        },
+        {
+          "type": "p",
+          "text": "For Cineplex's Scotiabank Theatre in downtown Toronto, 16 showings are listed for the Marvel movie, with nine for the third Dune movie. Cineplex has dedicated about 70 per cent of its screens to showing both films over the weekend."
+        },
+        {
+          "type": "p",
+          "text": "At Landmark Cinemas' theatre in Whitby, Ont., there were 41 showings listed for Avengers: Doomsday at the time of publication, with eight showings for Dune: Part Three for Thursday."
+        },
+        {
+          "type": "p",
+          "text": "\"That's really the challenge is to just make sure that you're coming up with a show schedule that's trying to service both of those audiences,\" said Dion."
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "Dune: Part Three has a Zendaya problem",
+            "You Can See Everything crosses $100M US worldwide at the box office"
+          ]
+        },
+        {
+          "type": "h",
+          "text": "The new Barbenheimer?"
+        },
+        {
+          "type": "p",
+          "text": "Analysts forecast combined ticket sales could beat the $437.4 million US domestic weekend record set in July earlier this year, driven by the release of Spider-Man: Brand New Day as well as The Odyssey, which had come out two weeks prior. A string of other hits like Michael and Toy Story 5 has made 2026 the strongest year at the domestic box office since before the COVID-19 pandemic, grossing more than $9 billion US so far, according to Box Office Mojo."
+        },
+        {
+          "type": "p",
+          "text": "In fact, Avengers: Doomsday could make over $400 million US on its own, with Dune: Part Three projected to make over $100 million US, according to Daniel Loria, a senior vice-president at ​the BoxOffice Company, an analytics firm for the cinema industry."
+        },
+        {
+          "type": "p",
+          "text": "While it may seem a little crowded, putting two major releases together, Moore says there can be a major benefit for theatres and studios."
+        },
+        {
+          "type": "p",
+          "text": "This image released by Warner Bros. Pictures shows Anya Taylor-Joy, left, and Timothée Chalamet in a scene from 'Dune: Part Three.' (Warner Bros. Pictures)"
+        },
+        {
+          "type": "p",
+          "text": "For cinemas, having two big movies at once brings more people into the building. If someone can't get a ticket to Avengers: Doomsday on opening weekend, they may decide to go see Dune: Part Three instead, and see the superhero film later, says Moore."
+        },
+        {
+          "type": "p",
+          "text": "And for movie producers, Moore points to the famed Barbenheimer release in 2023, when Barbie and Oppenheimer came out on the same day. He says that even though Barbie was the clear box-office winner, the two movies each benefited financially from the dual release. It may have also helped Oppenheimer during award season, when it won the Oscar for best picture."
+        },
+        {
+          "type": "p",
+          "text": "\"It is an important symbol that the turn toward streaming and the turn toward staying home and watching things on television that really took hold during the pandemic [has] reversed itself for younger generations, for people who are fans of big franchise movies,\" said Moore."
+        },
+        {
+          "type": "p",
+          "text": "\"At least for the blockbusters, we're going out again and we're going back to the theaters again.\""
+        },
+        {
+          "type": "h",
+          "text": "ABOUT THE AUTHOR"
+        },
+        {
+          "type": "p",
+          "text": "Philip Drost is a network senior writer for CBC News based in Fredericton. You can reach him at philip.drost@cbc.ca."
+        }
+      ],
+      "truncated": false,
+      "fx": 6,
+      "source_of_text": "page"
+    },
+    {
+      "id": "bbc-xyuh6p",
+      "source": "bbc",
+      "title": "German states back commission to assess possible AfD ban",
+      "summary": "Twelve of Germany's 16 states have backed the move to examine whether a ban on the AfD would be possible under the constitution.",
+      "byline": "Paul Kirby",
+      "section": "",
+      "published": "2026-12-18T12:44:35.000Z",
+      "firstSeen": "2026-12-18T13:01:11.640Z",
+      "url": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss",
+      "image": {
+        "src": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/92cd/live/c3fc1920-fad6-11f1-9a3b-5d1eca5dc5f4.jpg",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Germany's upper house of parliament has voted to set up a commission examining whether a ban on the far-right Alternative for Germany (AfD) would be possible."
+        },
+        {
+          "type": "p",
+          "text": "The decision came after the anti-immigrant, Russia-friendly party took control of the government in the eastern state of Saxony-Anhalt under premier Ulrich Siegmund."
+        },
+        {
+          "type": "p",
+          "text": "Twelve of Germany's 16 states backed the move to set up the working group in the Bundesrat, after Siegmund told the upper house the motion was an \"attack on our democracy\"."
+        },
+        {
+          "type": "p",
+          "text": "The AfD branch in his state is classified by domestic intelligence as right-wing extremist. As newly elected state premier, this was Siegmund's first time addressing the chamber."
+        },
+        {
+          "type": "p",
+          "text": "The Bundesrat voted for a working group to be made up of both the federal government and 16 states, including Saxony-Anhalt, with the requirement to decide whether there were legal grounds for a ban as well as considering other measures such as removing state funding. It will be tasked with reporting back by 1 November 2027."
+        },
+        {
+          "type": "p",
+          "text": "If a commission were to decide to push for a ban on the party it would then be up to Germany's federal constitutional court to decide on it."
+        },
+        {
+          "type": "p",
+          "text": "The bar for the federal constitutional court in Karlsruhe to ban a party is very high. The AfD would have to be judged as taking an anti-constitutional attitude and aiming to \"act on that attitude in a militant and aggressive way\", external."
+        },
+        {
+          "type": "p",
+          "text": "Only twice since World War Two have parties been banned in Germany, in 1952 and 1956. Such a step would also be highly controversial, as the AfD regularly tops opinion polls nationally with an estimated 28% of the vote, and it formed a minority government in Saxony-Anhalt earlier this month after a state election in September where it polled 43.8%."
+        },
+        {
+          "type": "p",
+          "text": "Chancellor Friedrich Merz said after the state election he was sceptical that pushing for a ban would succeed."
+        },
+        {
+          "type": "p",
+          "text": "\"I do not believe that banning this party would solve ‌the ⁠problem,\" he said in September, arguing that the priority should be to confront the AfD politically and winning back its voters."
+        },
+        {
+          "type": "p",
+          "text": "Hours before the vote, Interior Minister Alexander Dobrindt proposed an alternative to the Bundesrat motion, for an independent panel of six judges to assess whether individual parties complied with the constitution."
+        },
+        {
+          "type": "p",
+          "text": "Centre-left Social Democrat leaders largely support a ban, and Manuela Schwesig from Mecklenburg-Western Pomerania said there were many indications that the AfD across Germany was \"a danger to our democracy\""
+        },
+        {
+          "type": "p",
+          "text": "Bavaria, along with Saxony-Anhalt, voted against setting up a commission. Its conservative state premier, Markus Söder, has warned that \"you can't simply ban something you don't like\"."
+        },
+        {
+          "type": "p",
+          "text": "Although the conservative head of the big western state of North Rhine-Westphalia, Hendrik Wüst, has backed a review, he has warned against rushing to the constitutional court to apply for a ban."
+        },
+        {
+          "type": "p",
+          "text": "Branches of the AfD are classified as proven right-wing extremist in five states by local domestic intelligence (BfV) but the courts have temporarily barred the BfV nationally from giving it that designation."
+        },
+        {
+          "type": "p",
+          "text": "The AfD needed the support of five non-party members of the state parliament to take office in Saxony-Anhalt, with party officials hailing the end of the \"firewall\" (Brandmauer in German) - a longstanding policy of mainstream parties not to work with the far-right."
+        }
+      ],
+      "truncated": false,
+      "fx": 6,
+      "source_of_text": "page"
+    },
+    {
+      "id": "inq-1i5wqr8",
+      "source": "inq",
+      "title": "Mandaue releases ₱10K Christmas cash aid to over 2,600 DepEd workers",
+      "summary": "MANDAUE CITY, Cebu – More than 2,600 teaching and non-teaching personnel of the Department of Education (DepEd) &#8211; Mandaue City Division received P10,000 each in financial assistance from the…",
+      "byline": "nnasol",
+      "section": "",
+      "published": "2026-12-18T12:40:00.000Z",
+      "firstSeen": "2026-12-18T13:01:11.646Z",
+      "url": "https://cebudailynews.inquirer.net/795476/mandaue-city-releases-peso10k-cash-aid-to-over-26k-deped-workers",
+      "image": {
+        "src": "https://cebudailynews.inquirer.net/files/2026/12/958280200_1062580563533365_3612927742233931721_n-620x465.jpg",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "MANDAUE CITY, Cebu – More than 2,600 teaching and non-teaching personnel of the Department of Education (DepEd) – Mandaue City Division received P10,000 each in financial assistance from the Mandaue City Government during a payout at the Mandaue City Sports Complex on December 18, 2026."
+        },
+        {
+          "type": "p",
+          "text": "Mayor Thadeo Jovito “Jonkie” Ouano and members of the City Council led the distribution of the cash aid, which is provided yearly under they city’s ordinance and traditionally released during the Christmas season."
+        },
+        {
+          "type": "p",
+          "text": "Mayor Ouano said the assistance aims to help ease the employees’ household expenses and provide additional support for their families during the holidays. Recipients also received ham from the city government."
+        },
+        {
+          "type": "p",
+          "text": "“Thank you for everything you do […] Education remains a priority for Mandaue,” Ouano said."
+        },
+        {
+          "type": "h",
+          "text": "Big help"
+        },
+        {
+          "type": "p",
+          "text": "DepEd-Mandaue administrative officer Dr. Edgar Espina said the assistance was a significant help, saying the financial support could help teachers attend to their families’ needs amid the financial demands of the holiday season."
+        },
+        {
+          "type": "p",
+          "text": "“This is a great help for our teachers […] Kay we know nga dili mangyud ingun ana ka daghan og blessings ato teachers in terms of financial,” Espina said. (Because we know that our teachers aren’t really blessed with that much financially.)"
+        },
+        {
+          "type": "p",
+          "text": "Teacher Marvin Quilaquil said he was grateful for the assistance, adding that it would help him pay for his tuition as he pursues a Doctor of Education degree with a major in Educational Leadership and Management."
+        },
+        {
+          "type": "p",
+          "text": "“Dako gyud siya og tabang hilabi na sa teachers nga ang money daghan og kapadulngan. Ako nag-eskwela ko ron og Doctor of Education,” Quilaquil said. (It really is a big help, especially for teachers whose money has to stretch in so many directions. I’m currently studying for my Doctor of Education.)"
+        },
+        {
+          "type": "p",
+          "text": "Quilaquil said the money would also help cover household necessities and support his family members, including his parents, who need expenses for maintenance medicine."
+        },
+        {
+          "type": "p",
+          "text": "The annual financial assistance is among the city government’s initiatives to recognize the contributions of teaching and non-teaching personnel in supporting the education sector."
+        },
+        {
+          "type": "p",
+          "text": "In his message, Ouano thanked teachers for their patience and dedication to students, while also recognizing non-teaching personnel for their work in keeping schools operational."
+        },
+        {
+          "type": "p",
+          "text": "He said the city government would continue working with DepEd to support education workers and improve opportunities for students.///"
+        }
+      ],
+      "truncated": false,
+      "fx": 6,
+      "source_of_text": "page"
+    },
+    {
+      "id": "inq-zcrf5w",
+      "source": "inq",
+      "title": "Over 30,000 passengers flock to Western Visayas ports ahead of Christmas",
+      "summary": "ILOILO CITY — More than 30,000 sea travelers passed through various ports in Western Visayas in just six hours on Friday, Dec. 18, as the Philippine Coast Guard (PCG) intensified maritime security…",
+      "byline": "",
+      "section": "",
+      "published": "2026-12-18T12:39:23.000Z",
+      "firstSeen": "2026-12-18T13:01:13.647Z",
+      "url": "https://newsinfo.inquirer.net/2360035/over-30000-passengers-flock-to-western-visayas-ports-ahead-of-christmas",
+      "image": {
+        "src": "https://newsinfo.inquirer.net/files/2026/04/Western-Visayas-INQUIRER-FILES-2-620x349.png",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "ILOILO CITY — More than 30,000 sea travelers passed through various ports in Western Visayas in just six hours on Friday, Dec. 18, as the Philippine Coast Guard (PCG) intensified maritime security and safety operations a week before Christmas. READ: 9,400 pass Southern Tagalog ports as Christmas rush begins The Coast Guard District Western Visayas (CGDWV) recorded 30,106 passenger movements between noon and 6 p.m., with arrivals outnumbering departures as the holiday travel season got underway. Of the total, 16,686 were inbound passengers while 13,420 were outbound, with arrivals exceeding departures by 3,266. Despite the volume of travelers, no maritime incidents [&hellip;]... Keep on reading: Over 30,000 passengers flock to Western Visayas ports ahead of Christmas"
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
+    },
+    {
+      "id": "bbc-1erllnn",
+      "source": "bbc",
+      "title": "Eight people die as floods hit Tanzanian capital",
+      "summary": "Weather agencies have warned that more rainfall is expected in the country in the coming days.",
+      "byline": "Alfred Lasteck",
+      "section": "",
+      "published": "2026-12-18T12:34:50.000Z",
+      "firstSeen": "2026-12-18T13:01:12.130Z",
+      "url": "https://www.bbc.co.uk/news/articles/ck053336011zo?at_medium=RSS&at_campaign=rss",
+      "image": {
+        "src": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4a37/live/9b0f1030-fae0-11f1-9a3b-5d1eca5dc5f4.jpg",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Police also reported that a road accident, which occurred during the heavy rainfall, had left one person dead and four others injured."
+        },
+        {
+          "type": "p",
+          "text": "One of the most significant disruptions occurred on one of the country's major highways, linking Dar es Salaam to Morogoro, where floodwaters overtopped the Ruvu River Bridge and forced authorities to suspend traffic."
+        },
+        {
+          "type": "p",
+          "text": "The downpours have also affected the neighbouring Coast Region, disrupting businesses, delaying workers' journeys and affecting the movement of goods."
+        },
+        {
+          "type": "p",
+          "text": "Tanzania's meteorological authority has warned that more rainfall is expected in the coming days, urging residents to remain alert and take precautions against possible flooding."
+        },
+        {
+          "type": "p",
+          "text": "An economist, who asked not to be named, told the BBC that the flooding had exposed the challenges facing Dar es Salaam, particularly inadequate drainage systems."
+        },
+        {
+          "type": "p",
+          "text": "He said residents and small-scale traders operating in open-air markets had suffered losses as floodwater swept away their goods."
+        },
+        {
+          "type": "p",
+          "text": "\"Despite a government allocation of 730bn Tanzanian shillings ($263m; £206m) to help the country cope with the effects of El Niño, the latest downpours have again highlighted the vulnerability of infrastructure and communities to severe flooding,\" he told the BBC."
+        },
+        {
+          "type": "p",
+          "text": "Meteorological agencies across East Africa have warned of the possibility of heavier-than-usual rainfall in the coming days, raising concerns about further flooding and disruption in several countries amid the El Niño weather phenomenon."
+        }
+      ],
+      "truncated": false,
+      "fx": 6,
+      "source_of_text": "page"
+    },
+    {
+      "id": "abs-dh6jnr",
+      "source": "abs",
+      "title": "TV PATROL: 'Ikot' jeep, mga makabuluhang mensahe tampok sa UP Lantern Parade",
+      "summary": "Isang linggo bago magpasko, muling bumida ang makukulay na disenyo ng mga parol at float sa taunang Lantern Parade sa University of the Philippines Diliman sa Quezon City.",
+      "byline": "",
+      "section": "",
+      "published": "2026-12-18T12:34:17.000Z",
+      "firstSeen": "2026-12-18T13:01:15.402Z",
+      "url": "https://www.abs-cbn.com/lifestyle/people-culture-events/2026/12/18/tv-patrol-ikot-jeep-mga-makabuluhang-mensahe-atbp-tampok-sa-up-lantern-parade-2034",
+      "image": null,
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Isang linggo bago magpasko, muling bumida ang makukulay na disenyo ng mga parol at float sa taunang Lantern Parade sa University of the Philippines Diliman sa Quezon City."
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "headline only by design — this outlet blocks article pages"
+    },
+    {
+      "id": "abs-1brfvae",
+      "source": "abs",
+      "title": "What Made 2026 a One-for-the-Books Year for Asia's Phoenix, Morissette",
+      "summary": "Morissette looks back on her 16-year journey in the industry, reflecting on the milestones, experiences, and people who have helped shape her along the way.",
+      "byline": "",
+      "section": "",
+      "published": "2026-12-18T12:33:19.000Z",
+      "firstSeen": "2026-12-18T13:01:15.421Z",
+      "url": "https://www.abs-cbn.com/people/2026/12/18/metro-artist-spotlight-the-notebook-the-musical-star-morissette-2030",
+      "image": null,
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Morissette looks back on her 16-year journey in the industry, reflecting on the milestones, experiences, and people who have helped shape her along the way."
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "headline only by design — this outlet blocks article pages"
+    },
+    {
+      "id": "abs-d583g3",
+      "source": "abs",
+      "title": "TV PATROL: Napanalunang milyones ng 3 online bettors hindi umano natanggap nang buo",
+      "summary": "Dumulog sa National Bureau of Investigation ang tatlong mananaya sa online gambling matapos umanong hindi matanggap nang buo ang milyon milyong pisong napanalunan nila.",
+      "byline": "",
+      "section": "",
+      "published": "2026-12-18T12:33:04.000Z",
+      "firstSeen": "2026-12-18T13:01:17.259Z",
+      "url": "https://www.abs-cbn.com/news/nation/2026/12/18/tv-patrol-3-online-bettors-dumulog-sa-nbi-napanalunang-milyones-hindi-umano-natanggap-nang-buo-2033",
+      "image": null,
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Dumulog sa National Bureau of Investigation ang tatlong mananaya sa online gambling matapos umanong hindi matanggap nang buo ang milyon milyong pisong napanalunan nila."
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "headline only by design — this outlet blocks article pages"
+    },
+    {
+      "id": "abs-145tp8r",
+      "source": "abs",
+      "title": "TV PATROL: Marcos hiniling sa publiko na igalang ang hatol kay Sara Duterte",
+      "summary": "Nirerespeto ni Pangulong Ferdinand Marcos, Jr. ang desisyon ng Senate impeachment court na tanggalin sa pwesto si dating Vice President Sara Duterte.",
+      "byline": "",
+      "section": "",
+      "published": "2026-12-18T12:31:59.000Z",
+      "firstSeen": "2026-12-18T13:01:17.291Z",
+      "url": "https://www.abs-cbn.com/news/nation/2026/12/18/tv-patrol-marcos-hiniling-sa-publiko-na-igalang-ang-hatol-kay-sara-duterte-2031",
+      "image": null,
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Nirerespeto ni Pangulong Ferdinand Marcos, Jr. ang desisyon ng Senate impeachment court na tanggalin sa pwesto si dating Vice President Sara Duterte."
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "headline only by design — this outlet blocks article pages"
+    },
+    {
+      "id": "cbc-1673j8v",
+      "source": "cbc",
+      "title": "India coal mine search crews encounter setback as death toll rises to 42",
+      "summary": "The death toll from an explosion at an underground coal mine in eastern India rose to 42 on Friday as rescue teams battled toxic gases and a possible fire, ‌with hopes fading of finding any trapped…",
+      "byline": "CBC",
+      "section": "News/World",
+      "published": "2026-12-18T12:31:46.000Z",
+      "firstSeen": "2026-12-18T13:01:11.640Z",
+      "url": "https://www.cbc.ca/news/world/india-west-bengal-chinakuri-mine-9.7466926?cmp=rss",
+      "image": {
+        "src": "https://i.cbc.ca/ais/5fe0a408-3e45-4902-8544-524e20d0ae45,1797590234584/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C614%2C5899%2C3318%29%3BResize%3D620",
+        "caption": "Relatives of trapped labourers wait during the rescue and search operation on Friday, after an explosion earlier this week at the Chinakuri coal mine on the outskirts of Asansol in India's West Bengal state. (Dibyangshu Sarkar/AFP/Getty Images)"
+      },
+      "blocks": [
+        {
+          "type": "h",
+          "text": "Rescuers say it could take several more days still to reach end of the mine"
+        },
+        {
+          "type": "p",
+          "text": "The death toll from an explosion at an underground coal mine in eastern India rose to 42 on Friday as rescue teams battled toxic gases and a possible fire, ‌with hopes fading of finding any trapped workers alive on the sixth day after the blast."
+        },
+        {
+          "type": "p",
+          "text": "The final stretch of the passage into the mine is proving difficult for rescuers to navigate as they try to reach more than a dozen people still trapped underground, with lethal gases such as carbon monoxide and methane, as well as the risk of further explosions and fires, posing major hazards, authorities said."
+        },
+        {
+          "type": "p",
+          "text": "\"A rescue operation in this mine ​is extremely difficult. Especially following an explosion, everything is destroyed, and the ventilation circuit is completely ​disrupted,\" R.M. Bhattacharjee, who is overseeing rescue operations, told reporters on Thursday evening."
+        },
+        {
+          "type": "p",
+          "text": "\"When the explosion takes place, a huge amount of carbon monoxide is released due to the burning of coal. If people are exposed to that instantaneously, people will die,\" he said, pointing to chances ​of survivors being very low."
+        },
+        {
+          "type": "p",
+          "text": "Reaching the far end of the mine could take up to five more days, members of the ⁠rescue team said."
+        },
+        {
+          "type": "p",
+          "text": "The rescue operation was ⁠briefly paused to repair the mine's damaged ventilation fan, which stopped functioning on Friday."
+        },
+        {
+          "type": "p",
+          "text": "\"The ‌rescuers have to be very careful. They need to first inertise the affected areas\" — meaning, reduce oxygen levels by introducing nitrogen or carbon dioxide — \"to prevent combustion before new areas are ventilated,\" said Parikshit Mehra, a senior official who specializes in rescue operations."
+        },
+        {
+          "type": "p",
+          "text": "An explosion, possibly caused by a buildup of methane, at the underground thermal coal mine, Chinakuri No. 3, killed one person instantly on Sunday. Rescuers have since located 41 bodies, including six ⁠on Friday, with some still being brought to the surface."
+        },
+        {
+          "type": "p",
+          "text": "Rescue workers wait outside the mine as rescue operations stalled for a time Friday due to a mechanical fault. (Bikas Das/The Associated Press)"
+        },
+        {
+          "type": "p",
+          "text": "Efforts are underway to identify the recovered bodies through DNA testing and blood samples, as they were too badly decomposed for visual identification, the authorities said."
+        },
+        {
+          "type": "p",
+          "text": "Nearly 60 workers were initially reported missing after Sunday's explosion."
+        },
+        {
+          "type": "h",
+          "text": "'We don't have any hope'"
+        },
+        {
+          "type": "p",
+          "text": "Emotions ran high ‌at the site, with women and other relatives breaking down in tears as news emerged that more bodies had been found."
+        },
+        {
+          "type": "p",
+          "text": "Sandip Kisku, who was at the site seeking information about his trapped cousin, Suresh Hembram, said his family had given up hope."
+        },
+        {
+          "type": "p",
+          "text": "\"We don't have any hope. When no one is coming out alive, how can we be positive? All we expect now is that his body is recovered and ​handed over to us,\" Kisku said."
+        },
+        {
+          "type": "p",
+          "text": "The Coal Ministry on Friday formed a committee of experts to investigate the causes of the incident, assess safety compliance and recommend preventive measures."
+        },
+        {
+          "type": "p",
+          "text": "Mine deaths in India have almost tripled since 2022, prompting trade unions and experts to call for an end to private operators running state-owned mines."
+        },
+        {
+          "type": "p",
+          "text": "Prime Minister Narendra Modi, who returned to New Delhi on Friday after completing a four-nation tour, chaired a high-level meeting on the incident and reviewed the rescue operations."
+        },
+        {
+          "type": "p",
+          "text": "\"Our solidarity is with ⁠all those affected by this tragedy. Authorities are working to ensure all possible assistance,\" he said."
+        },
+        {
+          "type": "p",
+          "text": "The mine is operated by Innovative Mining Projects Pvt. Ltd. under a revenue-sharing arrangement ⁠with Eastern Coalfields Ltd., a subsidiary of state-run Coal India Ltd., the world's biggest coal miner."
+        },
+        {
+          "type": "p",
+          "text": "Authorities have arrested three employees of Innovative Mining and the accident ⁠has prompted ⁠India to scrutinize safety across all mines in the country, ​Coal Minister Kishan Reddy said."
+        }
+      ],
+      "truncated": false,
+      "fx": 6,
+      "source_of_text": "page"
+    },
+    {
+      "id": "mb-8926wd",
+      "source": "mb",
+      "title": "Anti-graft court denies Jinggoy's bail petition due to ‘strong’ evidence of guilt",
+      "summary": "The Sandiganbayan Fifth Division on Friday, Dec. 18, denied Senator Jinggoy Estrada’s petition for bail, finding that the evidence of his guilt in the plunder case stemming from the alleged…",
+      "byline": "",
+      "section": "",
+      "published": "2026-12-18T12:31:00.000Z",
+      "firstSeen": "2026-12-18T13:01:11.591Z",
+      "url": "https://mb.com.ph/article/10949085/philippines/national/anti-graft-court-denies-jinggoys-bail-petition-due-to-strong-evidence-of-guilt",
+      "image": {
+        "src": "https://mb.com.ph/manilabulletin/uploads/images/2026/12/18/154919.webp",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "The Sandiganbayan Fifth Division on Friday, Dec. 18, denied Senator Jinggoy Estrada’s petition for bail, finding that the evidence of his guilt in the plunder case stemming from the alleged P573.75-million flood control kickback scheme is “strong.” Meanwhile, the anti-graft court granted the respective bail petitions of his three co-accused, Denryl Caesar Sanchez Cortuna, Manny Bumagat Bulusan, and Arturo Lombres Gonzales Jr., who held engineering posts at the Department of Public Works and Highways (DPWH) at the time material to the charges, fixing their cash bonds at P1 million each. “Accordingly, the prosecution has discharged its burden of demonstrating that the evidence of guilt of accused Estrada for the crime of plunder is strong, warranting the denial of his application for bail,” the court said in its 149-page resolution. Sandiganbayan held that the testimonial, documentary, and stipulated evidence presented by the prosecution sufficiently established, for purposes of bail proceedings, the essential elements of plunder. Evidence against Estrada The anti-graft court said that central to the prosecution’s case was the testimony of former DPWH undersecretary Roberto Bernardo, who recounted how Estrada allegedly sought funding for infrastructure projects and agreed to receive kickbacks equivalent to 25 percent of the corresponding project allocations. Per the Sandiganbayan, Bernardo testified that monetary commitments totaling P573.75 million were delivered to Estrada on four separate occasions. Citing Bernardo’s testimony, the anti-graft court said P360 million of the alleged kickbacks corresponded to infrastructure projects in Metro Manila and Occidental Mindoro, while P213.75 million pertained to projects in Bulacan. Sandiganbayan noted that portions of Bernardo’s testimony were substantially corroborated by other prosecution witnesses and official DPWH records. It also found that 16 infrastructure projects attributed to Estrada were included in the 2025 General Appropriations Act (GAA) despite their absence from the corresponding National Expenditure Program (NEP) and regional budget proposals. “The prosecution’s case rests not on isolated allegations or uncorroborated assertions, but on interrelated testimonial, documentary, and stipulated evidence that substantially corroborates the material circumstances of the alleged unlawful transactions and accused Estrada’s participation therein,” the court said. While acknowledging the absence of photographs, video recordings, written acknowledgments, and contemporaneous communication records documenting the alleged monetary deliveries, the anti-graft court said such deficiencies did not render the prosecution’s evidence insufficient for purposes of bail. Likewise, it acknowledged that certain witnesses were unable to personally verify the contents of the bankers’ boxes allegedly used in delivering the money. “Nevertheless, the absence of documentary evidence directly establishing every transfer of money does not, by itself, render the prosecution’s testimonial evidence insufficient,” Sandiganbayan stated. 3 co-accused granted bail As for Cortuna, Bulusan, and Gonzales, the Sandiganbayan found that the prosecution failed to sufficiently establish their conscious and deliberate participation in the alleged conspiracy to amass ill-gotten wealth for Estrada. Although the three DPWH engineers were each alleged to have collected P120 million in kickbacks, the court noted that the prosecution’s evidence lacked material details regarding the circumstances of the supposed collections. “Conspiracy cannot be predicated upon a succession of inferences unsupported by sufficiently established facts, nor may the criminal acts of one accused be imputed to another absent adequate proof of a common criminal design,” it said. As such, the anti-graft court ordered their provisional release upon posting their respective P1-million cash bonds, unless they are being lawfully detained for another cause. The court, however, underscored that its findings were limited to determining the accused’s entitlement to bail and did not prejudge the outcome of the plunder case. “Ultimately, granting bail is not a declaration of innocence, just as denying it is not a pronouncement of guilt. Neither forecloses the outcome of the trial on the merits,” the Sandiganbayan stressed."
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "direct circuit open after repeated HTTP 403"
+    },
+    {
+      "id": "dw-9onp9r",
+      "source": "dw",
+      "title": "Japan embarks on largest postwar military buildup",
+      "summary": "Japan has revamped its security strategy and hiked its defense budget with the government citing \"a strong sense of crisis\" as prompting the move. The shift will allow Japan to fight in a prolonged…",
+      "byline": "Jon Shelton",
+      "section": "",
+      "published": "2026-12-18T12:31:00.000Z",
+      "firstSeen": "2026-12-18T13:01:11.646Z",
+      "url": "https://www.dw.com/en/japan-embarks-on-largest-postwar-military-buildup/a-80261392?maca=en-rss-en-all-1573-rdf",
+      "image": {
+        "src": "https://static.dw.com/image/80261401_6.jpg",
+        "caption": "Changes to Japan's National Security Strategy were approved during an extraordinary Cabinet meeting convened by Prime Minister Sanae Takaichi (c)Image: Masaki Furumaya/The Yomiuri Shimbun/AP Photo/picture alliance"
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "The Japanese government on Friday announced a dramatic overhaul of its national security strategy including a massive hike in defense spending."
+        },
+        {
+          "type": "p",
+          "text": "Long a priority for conservative Prime Minister Sanae Takaichi, her government said the changes were prompted by \"a strong sense of crisis.\""
+        },
+        {
+          "type": "p",
+          "text": "\"As a peace-loving nation, Japan will remain firmly committed to an exclusively defense-oriented policy and will not become a military power that poses a threat to other countries,\" according to the new strategy."
+        },
+        {
+          "type": "h",
+          "text": "Why is Japan considering nuclear-powered subs?"
+        },
+        {
+          "type": "p",
+          "text": "Takaichi had pledged to review three key Japanese defense documents — the National Security Strategy (NSS), National Defense Strategy (NDS) and Defense Build-up Program (DBP) — by year's end and her Cabinet has now approved changes that the government says are aimed at boosting Japan's ability to engage in prolonged regional conflicts."
+        },
+        {
+          "type": "p",
+          "text": "The move maps policy for the next decade and aims for the possible acquisition of three nuclear-powered submarines — a decision that is to be finalized by 2028."
+        },
+        {
+          "type": "h",
+          "text": "Pacifist Japan is rearming — this is why"
+        },
+        {
+          "type": "p",
+          "text": "Other measures outlined in the plan include the ability to switch civilian production capacity to military production in wartime, the stockpiling of arms and the mass production of drones to supplement or even replace manned equipment."
+        },
+        {
+          "type": "p",
+          "text": "\"The defense industrial base is the foundation of military power,\" according to the text of the National Security Strategy."
+        },
+        {
+          "type": "p",
+          "text": "The new strategy also details intergovernmental cooperation at the national and regional levels and tasks local businesses and governments with expanding civilian evacuation shelters, as well as capacity for food, water, fuel and medical storage, and the protection of communications, energy and water infrastructure."
+        },
+        {
+          "type": "p",
+          "text": "\"Ensuring national security is a task for the entire nation,\" said the government's statement on the plan, which encourages \"a love of country and one's local community\" to develop the resolve required to defend the Japanese way of life."
+        },
+        {
+          "type": "h",
+          "text": "Why are China and North Korea criticizing Japan?"
+        },
+        {
+          "type": "p",
+          "text": "The government last week unveiled its 66.3 trillion yen (€383 billion, $410 billion) military budget for the next five years amid concerns over China's potential designs on Taiwan and North Korea's regional ambitions."
+        },
+        {
+          "type": "p",
+          "text": "The 2026 budget represents a 54% increase in defense spending compared to the 2022 budget, which was written and passed the last time Japan conducted a defense review."
+        },
+        {
+          "type": "p",
+          "text": "Nevertheless, military spending only represents 1.9% of the country's overall budget — though when coupled with defense manufacturing and defensive civilian infrastructure projects that percentage rises closer to 3%."
+        },
+        {
+          "type": "p",
+          "text": "Despite the bulk-up and an apparent shift away from its post-war pacifist stance, Japan's government says it will stick with the country's 1967 pledge to refrain from possessing, manufacturing or allowing nuclear weapons on its territory."
+        },
+        {
+          "type": "p",
+          "text": "Takeshi Iwaya, a former defense and foreign minister, on Friday criticized the idea of acquiring nuclear-powered submarines, saying, \"It risks the credibility of Japan, which, as the only country to have suffered atomic bombs in war, has been at the forefront of efforts to prevent the spread of nuclear weapons.\""
+        },
+        {
+          "type": "p",
+          "text": "Prime Minister Takaichi has irked her neighbors of late, first by suggesting Japan could deploy military forces should Beijing move on Taiwan, as well as by stationing long-range missiles to its outlying islands, something China called military expansion under the guise of defensive posturing."
+        },
+        {
+          "type": "h",
+          "text": "Taiwan minister to DW: 'You cannot be naive' with China"
+        },
+        {
+          "type": "p",
+          "text": "North Korea was quick to condemn Tokyo's defensive shift, accusing Japan of seeking to become a \"war state.\""
+        },
+        {
+          "type": "p",
+          "text": "\"Today ​it has emerged as a ​war state and aggressor state in name and reality, steadily ​bolstering up the ‌capability for launching preemptive attack on neighboring countries,\" it said in a commentary."
+        },
+        {
+          "type": "p",
+          "text": "\"The ​more preemptive ⁠attack means Japan deploys, the more areas of Japan will ⁠be put ​on a target list,\" said Pyongyang, echoing previous warnings that Japan's military sites could become targets for North Korea's strategic weapons."
+        },
+        {
+          "type": "p",
+          "text": "North Korea regularly fires nuclear-capable and other missiles over and around Japan and has worked in concert with Moscow to aid Russia's invasion of Ukraine."
+        }
+      ],
+      "truncated": false,
+      "fx": 6,
+      "source_of_text": "page"
     },
     {
       "id": "abs-13jyjqy",
@@ -142,6 +1005,31 @@
       "fx": 6,
       "source_of_text": "summary",
       "why": "headline only by design — this outlet blocks article pages"
+    },
+    {
+      "id": "grd-1qfdvu0",
+      "source": "grd",
+      "title": "Former priest of Sheffield cult-like Christian movement jailed for rape and sexual abuse",
+      "summary": "<p>Chris Brian sentenced to 16 years after using position at Nine O’Clock Service in 1980s and 1990s to attack women</p><p>A former priest who led a cult-like “rave” Christian movement has been…",
+      "byline": "Mark Brown North of England correspondent",
+      "section": "Crime",
+      "published": "2026-12-18T12:23:01.000Z",
+      "firstSeen": "2026-12-18T13:01:11.640Z",
+      "url": "https://www.theguardian.com/society/2026/dec/18/former-priest-chris-brian-sheffield-nine-o-clock-service-christian-movement-jailed",
+      "image": {
+        "src": "https://i.guim.co.uk/img/media/4a2c7bb0b4bb3dfd2830eafa444b7699970665a8/0_382_1024_819/master/1024.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=b4f85cf5ce4caba8c5044acd5aadd5e6",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "<p>Chris Brian sentenced to 16 years after using position at Nine O’Clock Service in 1980s and 1990s to attack women</p><p>A former priest who led a cult-like “rave” Christian movement has been jailed for 16 years for the rape and sexual abuse of women who were gaslit into believing his actions were “ordained by God”.</p><p>Chris Brain, 69, was the leader of the Nine O’Clock Service (NOS) in Sheffield in the 1980s and 1990s, a church designed to attract young people with live music and an atmosphere more like a nightclub than traditional worship.</p> <a href=\"https://www.theguardian.com/society/2026/dec/18/former-priest-chris-brian-sheffield-nine-o-clock-service-christian-movement-jailed\">Continue reading...</a>"
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "direct circuit open after repeated HTTP 403"
     },
     {
       "id": "abs-1dlc2tk",
@@ -713,7 +1601,7 @@
       "truncated": true,
       "fx": 6,
       "source_of_text": "summary",
-      "why": "doorway HTTP 403; direct HTTP 403"
+      "why": "doorway circuit open after repeated HTTP 403; direct HTTP 403"
     },
     {
       "id": "rap-17jlkgu",
@@ -3316,7 +4204,7 @@
       "blocks": [
         {
           "type": "p",
-          "text": "TNT Tropang 5G look to avoid a 0-2 hole against the NLEX Road Warriors in the 2026 PBA Governors&#8217; Cup Finals Game 2. 2026 PBA Governors&#8217; Cup Finals schedule December 16, Wednesday &#8211; Philsports Arena 7pm &#8211; TNT Tropang 5G vs NLEX Road Warriors LIVE UPDATES: 2026 PBA Governors&#8217; Cup Finals Game 2, December 16 &#8211; NLEX vs TNT Oftana with a tough fallaway jumper. NLEX 60, TNT 49. Burton unleashes a 3. NLEX still down, 58-49. It&#8217;s his first 3 of the game. Jordan Heading quick basket to open the third. TNT lead back to 12, 58-46. Deonte Burton, meanwhile, [&hellip;]... Keep on reading: LIVE: 2026 PBA Governors’ Cup Finals Game 2 - NLEX vs TNT"
+          "text": "TNT Tropang 5G look to avoid a 0-2 hole against the NLEX Road Warriors in the 2026 PBA Governors&#8217; Cup Finals Game 2. 2026 PBA Governors&#8217; Cup Finals schedule December 16, Wednesday &#8211; Philsports Arena 7pm &#8211; TNT Tropang 5G vs NLEX Road Warriors LIVE UPDATES: 2026 PBA Governors&#8217; Cup Finals Game 2, December 16 &#8211; NLEX vs TNT END OF THIRD QUARTER: NLEX 78, TNT 77. Another 3 from Burton! And the Road Warriors are now in the lead, 78-75, over a minute left in the third. Burton&#8217;s 3 ties the game at 75-all! Semerad for 3! NLEX down by [&hellip;]... Keep on reading: LIVE: 2026 PBA Governors’ Cup Finals Game 2 - NLEX vs TNT"
         }
       ],
       "truncated": true,
@@ -4345,7 +5233,7 @@
       "truncated": true,
       "fx": 6,
       "source_of_text": "summary",
-      "why": "direct HTTP 403"
+      "why": "direct circuit open after repeated HTTP 403"
     },
     {
       "id": "abs-fgvdu3",
@@ -4387,31 +5275,6 @@
         {
           "type": "p",
           "text": "MANILA, Philippines — “Okay lang ako.” (I’m okay.) This is what former Vice President Sara Duterte had to say a day after she was found guilty by the Senate impeachment court voting 15-4-1 to convict her, effectively removing her from the post and perpetually disqualifying her from holding public office. READ: Sara Duterte convicted “I&#8217;m okay. Nagpapasalamat ako. Okay lang ako,” Duterte told reporters in an ambush interview after attending a thanksgiving mass in Davao City. (I&#8217;m okay. I am thankful. I’m fine.) She even thanked her supporters and her defense team, stating that she “never doubted their decisions and strategies” [&hellip;]... Keep on reading: Former Vice President Sara Duterte after conviction: 'Okay lang ako’"
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
-    },
-    {
-      "id": "inq-1bak7dz",
-      "source": "inq",
-      "title": "Adamson bags another preseason title, rules V-League National Finals",
-      "summary": "MANILA, Philippines — Adamson Lady Falcons made it three for three in the preseason, ending the year with the 2026 V-League National Finals crown. Resting Shaina Nitura and most of the starters all…",
-      "byline": "",
-      "section": "",
-      "published": "2026-12-18T09:46:04.000Z",
-      "firstSeen": "2026-12-18T10:01:07.944Z",
-      "url": "https://sports.inquirer.net/711903/adamson-bags-another-preseason-title-rules-v-league-national-finals",
-      "image": {
-        "src": "https://sports.inquirer.net/files/2026/12/VL-2026-National-Finals-ADU-vs.-CPU-5783-620x413.jpg",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "MANILA, Philippines — Adamson Lady Falcons made it three for three in the preseason, ending the year with the 2026 V-League National Finals crown. Resting Shaina Nitura and most of the starters all tournament long didn’t stop Adamson from soaring to a four-game sweep of the women’s division, beating a gritty Central Philippine University of Iloilo, 25-15, 26-24, 25-22, on Friday at Philsports Arena. READ: Lady Falcons of lesser light key Adamson&#8217;s finals entry In the absence of their main gunner Nitura, a new star was born in Joy Aseo after leading the Lady Falcons as the National Finals Most Valuable [&hellip;]... Keep on reading: Adamson bags another preseason title, rules V-League National Finals"
         }
       ],
       "truncated": true,
@@ -4656,31 +5519,6 @@
       "why": "direct circuit open after repeated HTTP 403"
     },
     {
-      "id": "inq-11erno5",
-      "source": "inq",
-      "title": "DA, DENR chiefs in Romblon to check leads in sea turtle deaths",
-      "summary": "MANILA, Philippines — Agriculture Secretary Francisco P. Tiu Laurel Jr. and Environment Secretary Juan Miguel Cuna visited Romblon on Friday to oversee the investigation into the deaths of dozens of…",
-      "byline": "",
-      "section": "",
-      "published": "2026-12-18T09:32:42.000Z",
-      "firstSeen": "2026-12-18T10:01:07.972Z",
-      "url": "https://newsinfo.inquirer.net/2360001/da-denr-chiefs-in-romblon-to-check-leads-in-sea-turtle-deaths",
-      "image": {
-        "src": "https://newsinfo.inquirer.net/files/2026/12/JuanMiguelCuna-FrancisoTiuLaurelJr-18Dec2026-620x346.jpg",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "MANILA, Philippines — Agriculture Secretary Francisco P. Tiu Laurel Jr. and Environment Secretary Juan Miguel Cuna visited Romblon on Friday to oversee the investigation into the deaths of dozens of sea turtles and coordinate government efforts to establish the cause and prevent further fatalities. According to a joint statement issued by the Department of Agriculture (DA) and the Department of Environment and Natural Resources (DENR), Tiu Laurel and Cuna met with local government leaders and partner agencies to assess the investigation and deploy additional personnel, patrol vessels, divers, marine experts, and laboratory facilities, The death toll, as of 5 p.m. on [&hellip;]... Keep on reading: DA, DENR chiefs in Romblon to check leads in sea turtle deaths"
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
-    },
-    {
       "id": "abs-bzbe20",
       "source": "abs",
       "title": "Chel Diokno says impressed with Lito Lapid: 'He really spoke from his heart'",
@@ -4701,54 +5539,6 @@
       "fx": 6,
       "source_of_text": "summary",
       "why": "headline only by design — this outlet blocks article pages"
-    },
-    {
-      "id": "inq-9metcq",
-      "source": "inq",
-      "title": "Diokno after VP conviction: It is not over yet",
-      "summary": "Cebu City, Philippines — Akbayan party-list Rep. Chel Diokno, who was part of the prosecution panel in former Vice President Sara Duterte’s impeachment proceedings, which ended with her conviction,…",
-      "byline": "nnasol",
-      "section": "",
-      "published": "2026-12-18T09:30:00.000Z",
-      "firstSeen": "2026-12-18T10:01:09.884Z",
-      "url": "https://cebudailynews.inquirer.net/795409/diokno-after-sara-duterte-conviction-it-is-not-over-yet",
-      "image": {
-        "src": "https://cebudailynews.inquirer.net/files/2026/09/21july2026chelDiok-1200x740-1-620x382.jpg",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "Cebu City, Philippines — Akbayan party-list Rep. Chel Diokno, who was part of the prosecution panel in former Vice President Sara Duterte’s impeachment proceedings, which ended with her conviction, said things are not over yet."
-        },
-        {
-          "type": "p",
-          "text": "On his social media page, Diokno wrote, “Hindi pa tayo tapos. Panagutin ang mga sangkot sa flood control scandal. Isapubliko ang SALNs ng lahat ng opisyal. Buksan ang proseso ng paggawa ng national budget. Repormahin ang partylist system. Ipagbawal ang political dynasties!”"
-        },
-        {
-          "type": "p",
-          "text": "(We are not done yet. Hold those involved in the flood control scandal accountable. Make the SALNs of all officials public. Open up the national budget-making process. Reform the party-list system. Ban political dynasties.)"
-        },
-        {
-          "type": "p",
-          "text": "Diokno’s remark came a day after Duterte was found guilty by the Senate impeachment court, in a 15-4-1 vote, which was filled with surprising turns, such as Senator Pia Cayetano’s “guilty” vote."
-        },
-        {
-          "type": "p",
-          "text": "Previously, Diokno quoted his father, the late human rights advocate Sen. Jose W. Diokno, who was known for his fearlessness in going against the Marcos dictatorship:"
-        },
-        {
-          "type": "p",
-          "text": "“’The superior virtue is not to receive justice, it is to fight relentlessly for it.’ Today, we mark a victory in this fight. And we will continue to fight for justice, truth, and accountability.”"
-        },
-        {
-          "type": "p",
-          "text": "Meanwhile, the country awaits President Ferdinand Marcos Jr.’s announcement who’s going to take the post of vice president."
-        }
-      ],
-      "truncated": false,
-      "fx": 6,
-      "source_of_text": "page"
     },
     {
       "id": "gma-1qyjxgi",
@@ -5969,6 +6759,212 @@
       "source_of_text": "page"
     },
     {
+      "id": "cbc-1tahg4p",
+      "source": "cbc",
+      "title": "The Vancouver Whitecaps are a win away from becoming MLS champions. But their future is still in doubt",
+      "summary": "Following a season of sparkling soccer, the Vancouver Whitecaps have the chance to claim their first MLS title in front of a home crowd on Friday. Yet there's also been a persistent cloud hanging…",
+      "byline": "Jan Zeschky",
+      "section": "Sports/Soccer/MLS",
+      "published": "2026-12-18T09:00:00.000Z",
+      "firstSeen": "2026-12-18T11:31:11.470Z",
+      "url": "https://www.cbc.ca/sports/soccer/mls/vancouver-whitecaps-mls-cup-sale-stadium-9.7466261?cmp=rss",
+      "image": {
+        "src": "https://i.cbc.ca/ais/506889f5-5bfd-4387-b3c9-d0fc91747dd8,1797540785289/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C229%2C4200%2C2362%29%3BResize%3D620",
+        "caption": "Vancouver Whitecaps captain Ryan Gauld lifts the MLS Western Conference trophy after Vancouver defeated St. Louis City at B.C. Place on Dec. 12. The Whitecaps now have a chance to claim their first MLS championship. (Jacob Mallari/The Canadian Press)"
+      },
+      "blocks": [
+        {
+          "type": "h",
+          "text": "Club has been up for sale for 2 years, and still no sign of stadium deal that would keep team in city"
+        },
+        {
+          "type": "p",
+          "text": "Excitement in Vancouver is reaching fever pitch as the Whitecaps prepare to host the biggest game in North American club soccer: the MLS Cup final."
+        },
+        {
+          "type": "p",
+          "text": "Vancouver earned the right to play at B.C. Place stadium by virtue of being seeded higher than Friday evening's opponent, the New England Revolution."
+        },
+        {
+          "type": "p",
+          "text": "Most of the up to 55,000 fans will be roaring on the home team as it chases its first Major League Soccer championship."
+        },
+        {
+          "type": "p",
+          "text": "Yet there's a persistent cloud hanging over the franchise, whose future in Vancouver has been in doubt since its owners put the club up for sale in December 2024."
+        },
+        {
+          "type": "p",
+          "text": "That uncertainty stands in stark contrast to the Whitecaps' success on the pitch this season."
+        },
+        {
+          "type": "p",
+          "text": "Anchored by German superstar Thomas Müller and propelled by a lethal attack featuring captain Ryan Gauld, top scorer Brian White and skilled young Ecuadorean winger Bruno Caicedo, the team topped the Western Conference, stormed through the playoffs and is now widely considered the favourite to win the cup."
+        },
+        {
+          "type": "p",
+          "text": "Brian White celebrates scoring in the MLS Western Conference semifinal playoff at B.C. Place on Dec. 6. (Jacob Mallari/The Canadian Press)"
+        },
+        {
+          "type": "p",
+          "text": "But two years after the club was put up for sale, no deal has been reached with a buyer committed to keeping the franchise in Vancouver, despite the Whitecaps saying in April that they'd spoken to more than 100 interested parties."
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "Whitecaps seek redemption as they return to MLS Cup final in search of 1st title",
+            "MLS Cup final: Whitecaps' Muller says team must 'prove' favourite status"
+          ]
+        },
+        {
+          "type": "p",
+          "text": "The main reason the club isn't an attractive buy? The very venue hosting Friday's final."
+        },
+        {
+          "type": "p",
+          "text": "Unlike other MLS clubs, the Whitecaps neither own their stadium nor lease it for a nominal fee. B.C. Place is owned by a provincial Crown corporation that leases the venue to sports teams, including the Whitecaps and the CFL's B.C. Lions, and event promoters."
+        },
+        {
+          "type": "p",
+          "text": "That arrangement leaves a gaping hole in the club's finances — to the tune of $40 million a year, Whitecaps CEO Axel Schuster said in February — that other MLS clubs fill with revenue from stadium naming rights, leasing deals and concessions, among other sources."
+        },
+        {
+          "type": "p",
+          "text": "Despite being among the league's top-performing teams for two years, the club ranks dead last in revenue. That's a concern for potential buyers and the league itself."
+        },
+        {
+          "type": "p",
+          "text": "Fans at B.C. Place for the MLS Western Conference Final between St. Louis City SC and the Vancouver Whitecaps on Dec. 12. The Whitecaps don't own the stadium or lease it for a nominal fee, making them an exception in the MLS. (Jacob Mallari/The Canadian Press)"
+        },
+        {
+          "type": "p",
+          "text": "MLS has all but said that unless the Whitecaps stabilize their finances, including finalizing plans for a soccer-specific stadium, the franchise could move elsewhere."
+        },
+        {
+          "type": "p",
+          "text": "Responding to reports in April that the league was exploring relocation, an MLS spokesperson told CBC News \"we have a responsibility to ensure the long-term health of the league and its clubs\" and that \"stadium economics, scheduling restrictions, and a lack of government and corporate support\" made the Whitecaps' future uncertain."
+        },
+        {
+          "type": "p",
+          "text": "In June, MLS commissioner Don Garber described the Whitecaps as a \"very relevant club that doesn't have a good business model.\""
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "MLS commissioner says Whitecaps still need stadium plan to secure future in Vancouver"
+          ]
+        },
+        {
+          "type": "p",
+          "text": "The prospect of relocation came alarmingly close for Vancouver fans in April, when a U.S. investor group submitted a bid to buy the club and move it to Las Vegas."
+        },
+        {
+          "type": "p",
+          "text": "MLS commissioner Don Garber poses beside the MLS Cup after speaking at a news conference in New York, Monday on Monday. Garber has consistently said the Whitecaps need to stabilize their finances, including developing a plan for their own stadium. (Seth Wenig/The Associated Press)"
+        },
+        {
+          "type": "p",
+          "text": "The province, city, local First Nations and private interests have since been working to avert relocation, but few details of the negotiations have emerged."
+        },
+        {
+          "type": "p",
+          "text": "Several stadium locations have been suggested, notably Hastings Park in the city's northeast. The city signed a memorandum of understanding with the club last year to develop a plan for the site, with a deadline at the end of this month."
+        },
+        {
+          "type": "p",
+          "text": "Vancouver Whitecaps set for 2nd shot at MLS championship, on home turf"
+        },
+        {
+          "type": "p",
+          "text": "Asked for an update on the sale and stadium plans, a Whitecaps spokesperson directed CBC News to a Dec. 2 statement from Schuster."
+        },
+        {
+          "type": "p",
+          "text": "\"We have started discussions with the new provincial government and remain focused on finding a solution that secures the club's long-term future here. Our priority remains addressing the structural challenges that prevent the club from operating sustainably so that we can create a viable path to attracting new ownership that shares our commitment to Vancouver,\" the club CEO said."
+        },
+        {
+          "type": "p",
+          "text": "Vancouver Whitecaps CEO and sporting director Axel Schuster before a game at B.C. Place on Aug. 1. Schuster has been frank about the financial difficulties facing the club. (Darryl Dyck/The Canadian Press)"
+        },
+        {
+          "type": "h",
+          "text": "'This all might turn on its head'"
+        },
+        {
+          "type": "p",
+          "text": "Fans' enjoyment of a season to savour has been soured by the prospect of losing their beloved club if no stadium deal emerges."
+        },
+        {
+          "type": "p",
+          "text": "\"There's always something in the back of your mind that this all might turn on its head. It's a thing that no football fan should have to go through and it's unfortunate it's happening here,\" Ciaran Nicoll, president of the Vancouver Southsiders supporters group, told CBC News."
+        },
+        {
+          "type": "p",
+          "text": "The Southsiders have spearheaded the Save the Caps campaign to raise awareness of the club's plight and demand accountability."
+        },
+        {
+          "type": "p",
+          "text": "\"If a team that is getting these [attendance] numbers and this engagement is not able to be viable, then that is an indictment on MLS, honestly, and more teams should be worried in the next couple of years,\" Nicoll said."
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "How the Vancouver Whitecaps' woes highlight hurdles faced by all of Canada's major-league sports teams"
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Garber sounded slightly more positive about the Whitecaps' situation when he spoke with reporters in New York on Monday, saying he was \"cautiously optimistic\" there's a way forward."
+        },
+        {
+          "type": "p",
+          "text": "\"The excitement in Vancouver and what they've been able to achieve is remarkable. The fans have done everything we could have asked for. The owner's done everything we could have asked for,\" Garber said."
+        },
+        {
+          "type": "p",
+          "text": "He said he hoped the buzz around the Whitecaps would \"wake up the political folks in that community\" and help secure a stadium deal."
+        },
+        {
+          "type": "p",
+          "text": "Thomas Müller, in action against San Diego FC at B.C. Place on Oct. 28, has been integral to the Whitecaps' success these past two seasons. (Darryl Dyck/The Canadian Press)"
+        },
+        {
+          "type": "p",
+          "text": "For fans, that excitement alone is reason enough for the club to stay in Vancouver, a 2026 World Cup host city with a rich soccer culture built on generations of footy-mad expats and the 52-year-old Whitecaps organization itself."
+        },
+        {
+          "type": "p",
+          "text": "While money talks loudest in professional sports, an MLS championship would strengthen the case for keeping the club in Vancouver, Nicoll said."
+        },
+        {
+          "type": "p",
+          "text": "\"I understand that teams have to make money to survive. But when you operate a football team you're operating it on the basis that people have an emotional connection [to it],\" he said."
+        },
+        {
+          "type": "p",
+          "text": "\"You cannot then go and turn that emotional connection into, 'we're going to move one day if we don't make enough money.' You have to work within that. … You need to nurture it and grow it and take the good with the bad.\""
+        },
+        {
+          "type": "h",
+          "text": "ABOUT THE AUTHOR"
+        },
+        {
+          "type": "p",
+          "text": "Jan Zeschky is a copy editor and senior writer with CBC News, based in Vancouver. jan.zeschky@cbc.ca"
+        },
+        {
+          "type": "p",
+          "text": "With files from The Canadian Press"
+        }
+      ],
+      "truncated": false,
+      "fx": 6,
+      "source_of_text": "page"
+    },
+    {
       "id": "cbc-g09zi0",
       "source": "cbc",
       "title": "Ryan Wedding's network linked to more than 100 murders, court told",
@@ -6316,212 +7312,6 @@
         {
           "type": "p",
           "text": "\"This leaves people out of options in many ways,\" he said."
-        }
-      ],
-      "truncated": false,
-      "fx": 6,
-      "source_of_text": "page"
-    },
-    {
-      "id": "cbc-1tahg4p",
-      "source": "cbc",
-      "title": "The Vancouver Whitecaps are a win away from becoming MLS champions. But their future is still in doubt",
-      "summary": "Following a season of sparkling soccer, the Vancouver Whitecaps have the chance to claim their first MLS title in front of a home crowd on Friday. Yet there's also been a persistent cloud hanging…",
-      "byline": "Jan Zeschky",
-      "section": "Sports/Soccer/MLS",
-      "published": "2026-12-18T09:00:00.000Z",
-      "firstSeen": "2026-12-18T11:31:11.470Z",
-      "url": "https://www.cbc.ca/sports/soccer/mls/vancouver-whitecaps-mls-cup-sale-stadium-9.7466261?cmp=rss",
-      "image": {
-        "src": "https://i.cbc.ca/ais/506889f5-5bfd-4387-b3c9-d0fc91747dd8,1797540785289/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C229%2C4200%2C2362%29%3BResize%3D620",
-        "caption": "Vancouver Whitecaps captain Ryan Gauld lifts the MLS Western Conference trophy after Vancouver defeated St. Louis City at B.C. Place on Dec. 12. The Whitecaps now have a chance to claim their first MLS championship. (Jacob Mallari/The Canadian Press)"
-      },
-      "blocks": [
-        {
-          "type": "h",
-          "text": "Club has been up for sale for 2 years, and still no sign of stadium deal that would keep team in city"
-        },
-        {
-          "type": "p",
-          "text": "Excitement in Vancouver is reaching fever pitch as the Whitecaps prepare to host the biggest game in North American club soccer: the MLS Cup final."
-        },
-        {
-          "type": "p",
-          "text": "Vancouver earned the right to play at B.C. Place stadium by virtue of being seeded higher than Friday evening's opponent, the New England Revolution."
-        },
-        {
-          "type": "p",
-          "text": "Most of the up to 55,000 fans will be roaring on the home team as it chases its first Major League Soccer championship."
-        },
-        {
-          "type": "p",
-          "text": "Yet there's a persistent cloud hanging over the franchise, whose future in Vancouver has been in doubt since its owners put the club up for sale in December 2024."
-        },
-        {
-          "type": "p",
-          "text": "That uncertainty stands in stark contrast to the Whitecaps' success on the pitch this season."
-        },
-        {
-          "type": "p",
-          "text": "Anchored by German superstar Thomas Müller and propelled by a lethal attack featuring captain Ryan Gauld, top scorer Brian White and skilled young Ecuadorean winger Bruno Caicedo, the team topped the Western Conference, stormed through the playoffs and is now widely considered the favourite to win the cup."
-        },
-        {
-          "type": "p",
-          "text": "Brian White celebrates scoring in the MLS Western Conference semifinal playoff at B.C. Place on Dec. 6. (Jacob Mallari/The Canadian Press)"
-        },
-        {
-          "type": "p",
-          "text": "But two years after the club was put up for sale, no deal has been reached with a buyer committed to keeping the franchise in Vancouver, despite the Whitecaps saying in April that they'd spoken to more than 100 interested parties."
-        },
-        {
-          "type": "list",
-          "ordered": false,
-          "items": [
-            "Whitecaps seek redemption as they return to MLS Cup final in search of 1st title",
-            "MLS Cup final: Whitecaps' Muller says team must 'prove' favourite status"
-          ]
-        },
-        {
-          "type": "p",
-          "text": "The main reason the club isn't an attractive buy? The very venue hosting Friday's final."
-        },
-        {
-          "type": "p",
-          "text": "Unlike other MLS clubs, the Whitecaps neither own their stadium nor lease it for a nominal fee. B.C. Place is owned by a provincial Crown corporation that leases the venue to sports teams, including the Whitecaps and the CFL's B.C. Lions, and event promoters."
-        },
-        {
-          "type": "p",
-          "text": "That arrangement leaves a gaping hole in the club's finances — to the tune of $40 million a year, Whitecaps CEO Axel Schuster said in February — that other MLS clubs fill with revenue from stadium naming rights, leasing deals and concessions, among other sources."
-        },
-        {
-          "type": "p",
-          "text": "Despite being among the league's top-performing teams for two years, the club ranks dead last in revenue. That's a concern for potential buyers and the league itself."
-        },
-        {
-          "type": "p",
-          "text": "Fans at B.C. Place for the MLS Western Conference Final between St. Louis City SC and the Vancouver Whitecaps on Dec. 12. The Whitecaps don't own the stadium or lease it for a nominal fee, making them an exception in the MLS. (Jacob Mallari/The Canadian Press)"
-        },
-        {
-          "type": "p",
-          "text": "MLS has all but said that unless the Whitecaps stabilize their finances, including finalizing plans for a soccer-specific stadium, the franchise could move elsewhere."
-        },
-        {
-          "type": "p",
-          "text": "Responding to reports in April that the league was exploring relocation, an MLS spokesperson told CBC News \"we have a responsibility to ensure the long-term health of the league and its clubs\" and that \"stadium economics, scheduling restrictions, and a lack of government and corporate support\" made the Whitecaps' future uncertain."
-        },
-        {
-          "type": "p",
-          "text": "In June, MLS commissioner Don Garber described the Whitecaps as a \"very relevant club that doesn't have a good business model.\""
-        },
-        {
-          "type": "list",
-          "ordered": false,
-          "items": [
-            "MLS commissioner says Whitecaps still need stadium plan to secure future in Vancouver"
-          ]
-        },
-        {
-          "type": "p",
-          "text": "The prospect of relocation came alarmingly close for Vancouver fans in April, when a U.S. investor group submitted a bid to buy the club and move it to Las Vegas."
-        },
-        {
-          "type": "p",
-          "text": "MLS commissioner Don Garber poses beside the MLS Cup after speaking at a news conference in New York, Monday on Monday. Garber has consistently said the Whitecaps need to stabilize their finances, including developing a plan for their own stadium. (Seth Wenig/The Associated Press)"
-        },
-        {
-          "type": "p",
-          "text": "The province, city, local First Nations and private interests have since been working to avert relocation, but few details of the negotiations have emerged."
-        },
-        {
-          "type": "p",
-          "text": "Several stadium locations have been suggested, notably Hastings Park in the city's northeast. The city signed a memorandum of understanding with the club last year to develop a plan for the site, with a deadline at the end of this month."
-        },
-        {
-          "type": "p",
-          "text": "Vancouver Whitecaps set for 2nd shot at MLS championship, on home turf"
-        },
-        {
-          "type": "p",
-          "text": "Asked for an update on the sale and stadium plans, a Whitecaps spokesperson directed CBC News to a Dec. 2 statement from Schuster."
-        },
-        {
-          "type": "p",
-          "text": "\"We have started discussions with the new provincial government and remain focused on finding a solution that secures the club's long-term future here. Our priority remains addressing the structural challenges that prevent the club from operating sustainably so that we can create a viable path to attracting new ownership that shares our commitment to Vancouver,\" the club CEO said."
-        },
-        {
-          "type": "p",
-          "text": "Vancouver Whitecaps CEO and sporting director Axel Schuster before a game at B.C. Place on Aug. 1. Schuster has been frank about the financial difficulties facing the club. (Darryl Dyck/The Canadian Press)"
-        },
-        {
-          "type": "h",
-          "text": "'This all might turn on its head'"
-        },
-        {
-          "type": "p",
-          "text": "Fans' enjoyment of a season to savour has been soured by the prospect of losing their beloved club if no stadium deal emerges."
-        },
-        {
-          "type": "p",
-          "text": "\"There's always something in the back of your mind that this all might turn on its head. It's a thing that no football fan should have to go through and it's unfortunate it's happening here,\" Ciaran Nicoll, president of the Vancouver Southsiders supporters group, told CBC News."
-        },
-        {
-          "type": "p",
-          "text": "The Southsiders have spearheaded the Save the Caps campaign to raise awareness of the club's plight and demand accountability."
-        },
-        {
-          "type": "p",
-          "text": "\"If a team that is getting these [attendance] numbers and this engagement is not able to be viable, then that is an indictment on MLS, honestly, and more teams should be worried in the next couple of years,\" Nicoll said."
-        },
-        {
-          "type": "list",
-          "ordered": false,
-          "items": [
-            "How the Vancouver Whitecaps' woes highlight hurdles faced by all of Canada's major-league sports teams"
-          ]
-        },
-        {
-          "type": "p",
-          "text": "Garber sounded slightly more positive about the Whitecaps' situation when he spoke with reporters in New York on Monday, saying he was \"cautiously optimistic\" there's a way forward."
-        },
-        {
-          "type": "p",
-          "text": "\"The excitement in Vancouver and what they've been able to achieve is remarkable. The fans have done everything we could have asked for. The owner's done everything we could have asked for,\" Garber said."
-        },
-        {
-          "type": "p",
-          "text": "He said he hoped the buzz around the Whitecaps would \"wake up the political folks in that community\" and help secure a stadium deal."
-        },
-        {
-          "type": "p",
-          "text": "Thomas Müller, in action against San Diego FC at B.C. Place on Oct. 28, has been integral to the Whitecaps' success these past two seasons. (Darryl Dyck/The Canadian Press)"
-        },
-        {
-          "type": "p",
-          "text": "For fans, that excitement alone is reason enough for the club to stay in Vancouver, a 2026 World Cup host city with a rich soccer culture built on generations of footy-mad expats and the 52-year-old Whitecaps organization itself."
-        },
-        {
-          "type": "p",
-          "text": "While money talks loudest in professional sports, an MLS championship would strengthen the case for keeping the club in Vancouver, Nicoll said."
-        },
-        {
-          "type": "p",
-          "text": "\"I understand that teams have to make money to survive. But when you operate a football team you're operating it on the basis that people have an emotional connection [to it],\" he said."
-        },
-        {
-          "type": "p",
-          "text": "\"You cannot then go and turn that emotional connection into, 'we're going to move one day if we don't make enough money.' You have to work within that. … You need to nurture it and grow it and take the good with the bad.\""
-        },
-        {
-          "type": "h",
-          "text": "ABOUT THE AUTHOR"
-        },
-        {
-          "type": "p",
-          "text": "Jan Zeschky is a copy editor and senior writer with CBC News, based in Vancouver. jan.zeschky@cbc.ca"
-        },
-        {
-          "type": "p",
-          "text": "With files from The Canadian Press"
         }
       ],
       "truncated": false,
@@ -6935,91 +7725,6 @@
       "fx": 6,
       "source_of_text": "summary",
       "why": "direct circuit open after repeated HTTP 403"
-    },
-    {
-      "id": "grd-14cb244",
-      "source": "grd",
-      "title": "UK senate would have 400 members, says PM as he vows to consult King Charles",
-      "summary": "<p>PM says new upper chamber will retain ‘expertise’ of Lords as Tory leader claims plans are ‘half-baked’</p><ul><li><p><a…",
-      "byline": "Kevin Rawlinson",
-      "section": "Lords reform",
-      "published": "2026-12-18T08:52:43.000Z",
-      "firstSeen": "2026-12-18T09:01:27.371Z",
-      "url": "https://www.theguardian.com/politics/2026/dec/18/burnham-proposes-400-member-uk-senate-consult-king-charles-lords",
-      "image": {
-        "src": "https://i.guim.co.uk/img/media/7abc5163e0b46da11e7ec537d83a74954fef18a4/886_0_6880_5504/master/6880.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=6ce3074186d34cdee0bcd65bbd846d5f",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "Parliament’s new upper chamber will have about 400 members, the prime minister has said, as he vowed to work with Buckingham Palace to allay King Charles’s concerns over its formation."
-        },
-        {
-          "type": "p",
-          "text": "A day after announcing his intention to take on one of the greatest constitutional changes in a generation – and the monarch’s extraordinary intervention on a political issue – Andy Burnham said his senate of the nations and regions could retain many of the current House of Lords’ strengths."
-        },
-        {
-          "type": "p",
-          "text": "He told BBC Breakfast he wanted to keep some “expertise” from the crossbench, non-party peers but wanted the chamber to be “at least half the size” of the current Lords which has just under 800 members."
-        },
-        {
-          "type": "p",
-          "text": "“This is a halfway house before a fully elected Lords, carrying forward many of the traditions, the expertise that the Lords offers, but also having a situation where the Lords can’t block and the Lords can’t override the will of the House of Commons,” Burnham said."
-        },
-        {
-          "type": "p",
-          "text": "Speaking to Times Radio at about the same time, the education secretary, Lucy Powell, said: “I think everyone can agree that the House of Lords … is too big at the moment; around 800 [members], which is far bigger than the House of Commons.”"
-        },
-        {
-          "type": "image",
-          "src": "https://i.guim.co.uk/img/media/c0575e23eb746ba75331b68b1c97fe41d20d241d/0_0_6000_4000/master/6000.jpg?width=445&dpr=1&s=none&crop=none",
-          "caption": "Lucy Powell told Times Radio the House of Lords was ‘too big … at around 800 [members], which is far bigger than the House of Commons’. Photograph: Chris Jackson/Reuters"
-        },
-        {
-          "type": "p",
-          "text": "She said the situation was “unsustainable” and that – while the Lords “do a great job in scrutinising and amending and finessing government legislation” – the house takes too long, is outdated and “not reflective of the wider country”."
-        },
-        {
-          "type": "p",
-          "text": "In a highly unusual step, Buckingham Palace released a statement shortly after Burnham had announced his intention to replace the Lords with the new senate on Thursday as part of his 10-year-plan."
-        },
-        {
-          "type": "p",
-          "text": "after newsletter promotion"
-        },
-        {
-          "type": "p",
-          "text": "A palace spokesperson said it was discussing details of the proposal’s “practicalities” with the government and appeared to express concern about protecting the “existing strengths” of the Lords. By longstanding convention, the monarch avoids taking a position on political issues."
-        },
-        {
-          "type": "p",
-          "text": "Details of conversations between the king and the prime minister are usually kept private, but Burnham said that, while respecting that convention, he felt it safe to say he had briefed the monarch on his 10-year plan."
-        },
-        {
-          "type": "p",
-          "text": "He told ITV’s Good Morning Britain: “I wouldn’t ever go into private conversations with his majesty the king, but we do meet regularly”, including earlier this week."
-        },
-        {
-          "type": "p",
-          "text": "“We cover a range of issues that are around,” said the prime minister. “And, of course, I wanted his majesty the king to know about the ‘Plan for Britain’ and everything that’s involved in it. And, without going into discussions, I of course will work with the palace, with other political parties to see if we can build a consensus about the future of the Lords.”"
-        },
-        {
-          "type": "p",
-          "text": "Party appointments to the new chamber would probably be made on the basis of a list system, with the number for each party depending on the general election result. Burnham indicated he may go further towards a fully elected chamber in the future, describing the plan as “the correct first step”."
-        },
-        {
-          "type": "p",
-          "text": "The Conservative party leader, Kemi Badenoch, said it was “highly unusual for the palace to seek public assurances about the implications of a prime minister’s announcement” and that Burnham should be “mindful” of his constitutional responsibilities. “But more importantly, he shouldn’t be coming forward with half-baked plans to scrap the House of Lords. If it ain’t broke, don’t fix it.”"
-        },
-        {
-          "type": "p",
-          "text": "The Liberal Democrat Cabinet Office spokesperson, Lisa Smart, said: “The palace is right to be baffled. Despite being based on plans that have been around for years, Andy Burnham has managed to blindside and blunder with something so utterly half-baked that he is dragging the crown into a row.”"
-        }
-      ],
-      "truncated": false,
-      "fx": 6,
-      "source_of_text": "page"
     },
     {
       "id": "star-13pke5d",
@@ -8060,82 +8765,6 @@
       "why": "headline only by design — this outlet blocks article pages"
     },
     {
-      "id": "bbc-uw4sr0",
-      "source": "bbc",
-      "title": "Japan lifts interest rate again, ending the year with most hikes since 1989",
-      "summary": "The move is the third time the BoJ has lifted borrowing costs this year as it grapples with controlling inflation.",
-      "byline": "Kurumi Mori, Osmond Chia",
-      "section": "",
-      "published": "2026-12-18T08:12:12.000Z",
-      "firstSeen": "2026-12-18T09:01:23.602Z",
-      "url": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss",
-      "image": {
-        "src": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3981/live/a2b240c0-fa98-11f1-b982-b1a5039789b5.jpg",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "The Bank of Japan (BoJ) has raised its interest rate for the third time this year as the nation grapples with controlling inflation."
-        },
-        {
-          "type": "p",
-          "text": "The widely-expected decision marks the first time in 37 years that Japan's central bank has increased borrowing costs three times in a single year following hikes in June and September."
-        },
-        {
-          "type": "p",
-          "text": "The BoJ, which raised its policy rate to 1.5% from 1.25%, is in the midst of moving away from a decades-long strategy of holding ultra low interest rates so it can ease the economic pressure facing the nation."
-        },
-        {
-          "type": "p",
-          "text": "Japan has maintained low borrowing costs since it cut rates in the 1990s to counter the effects of a severe banking and property crisis at the time."
-        },
-        {
-          "type": "p",
-          "text": "Japan's central bank moves have implications on the global economy, as investors have long borrowed yen at low interest rates to invest in higher-yielding currencies and other assets."
-        },
-        {
-          "type": "p",
-          "text": "Tokyo has spent decades trying to get inflation going as a means of breaking out of stagnation, even introducing negative interest rates a decade ago before abandoning them in 2024. It announced in October that the inflation rate had reached its 2% target."
-        },
-        {
-          "type": "p",
-          "text": "But the central bank now faces a very different challenge in keeping inflation under control - it is now consistently hovering above the BoJ's 2% target."
-        },
-        {
-          "type": "p",
-          "text": "It wants to gradually normalise interest rates without slowing Japan's economic recovery too much."
-        },
-        {
-          "type": "p",
-          "text": "The BoJ has been raising the rate since 2024, when it stood at minus 0.1%, and has since hiked rates seven times in an effort to reach a level closer to other major economies."
-        },
-        {
-          "type": "p",
-          "text": "BoJ governor Kazuo Ueda said in a press conference on Friday that the bank would continue to make \"appropriate decisions\" based on conditions including wages, and added that the direction of policy making was to keep increasing interest rates."
-        },
-        {
-          "type": "p",
-          "text": "Ueda added the timing and pace of the hikes were not set in stone."
-        },
-        {
-          "type": "p",
-          "text": "Friday's decision to raise rates was backed by a 7-2 vote by members of the BoJ board."
-        },
-        {
-          "type": "p",
-          "text": "In its policy statement, the BoJ said: \"Japan's economy has recovered moderately, although some weakness has been seen in part, partly due to the impact of the situation in the Middle East.\""
-        },
-        {
-          "type": "p",
-          "text": "The BoJ also highlighted other risks to its economic growth, including global AI-related demand and rising energy and semiconductor prices."
-        }
-      ],
-      "truncated": false,
-      "fx": 6,
-      "source_of_text": "page"
-    },
-    {
       "id": "dw-8g5par",
       "source": "dw",
       "title": "Germany news: States vote on AfD ban review",
@@ -8924,7 +9553,7 @@
       "byline": "",
       "section": "",
       "published": "2026-12-18T07:17:29.000Z",
-      "firstSeen": "2026-12-18T12:32:31.624Z",
+      "firstSeen": "2026-12-18T13:01:17.971Z",
       "url": "https://www.abs-cbn.com/",
       "image": null,
       "blocks": [],
@@ -10336,31 +10965,6 @@
       "why": "headline only by design — this outlet blocks article pages"
     },
     {
-      "id": "mb-g4bf4x",
-      "source": "mb",
-      "title": "BIR extends documentary stamp tax deadline to Jan. 8",
-      "summary": "Taxpayers have until Jan. 8 next year to file and pay documentary stamp tax (DST) liabilities without penalties, as the Bureau of Internal Revenue (BIR) moves to ease year-end compliance while…",
-      "byline": "",
-      "section": "",
-      "published": "2026-12-18T06:24:00.000Z",
-      "firstSeen": "2026-12-18T06:31:22.265Z",
-      "url": "https://mb.com.ph/article/10949047/business/the-economy/bir-extends-documentary-stamp-tax-deadline-to-jan-8",
-      "image": {
-        "src": "https://mb.com.ph/manilabulletin/uploads/images/2026/12/18/154831.webp",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "Taxpayers have until Jan. 8 next year to file and pay documentary stamp tax (DST) liabilities without penalties, as the Bureau of Internal Revenue (BIR) moves to ease year-end compliance while coordinating with local finance officials on a broader overhaul of property valuation rules. Under Revenue Memorandum Circular No. 122-2026, dated Dec. 2, the agency pushed the deadline back by three days from Jan. 5, 2027. The extension applies to BIR Form No. 2000 for monthly returns and Form No. 2000-OT for one-time transactions, covering taxable instruments executed in December such as deeds of sale, loan agreements and lease contracts. For property developers, buyers, sellers and corporate borrowers, the filing relief arrives alongside a more consequential regulatory push to align tax bases with market conditions. The BIR and the Bureau of Local Government Finance have agreed to tighten data sharing between revenue district offices and local assessors so that revised property valuations reflect actual transaction realities rather than outdated or uneven benchmarks. BIR Commissioner Rolando “Jon” Ligon Jr. met with Finance Undersecretary Krystal Lyn Uy and Bureau of Local Government Finance Executive Director Wryan Martin Te on Dec. 9 at the BIR National Office to review the rollout. Discussions centered on proposed Schedules of Market Values under Republic Act No. 12001, the Real Property Valuation and Assessment Reform Act, as well as local validation protocols. Regional directors and revenue district officers from Metro Manila, Bulacan, Rizal and Palawan flagged concerns over the underlying data sets and outlined how updated valuations could affect collection performance across high-activity markets. Once approved, an SMV will serve as the single government reference for real property tax and will also govern DST on property transfers, capital gains, estate and donor’s taxes, unless the actual selling price is higher. Statutory guardrails remain a focal point for taxpayers bracing for reassessment. The law caps any first-year real property tax increase at six percent after an SMV takes effect, a cushion meant to temper shock for households and commercial owners while municipalities modernize records. Still, implementation faces bottlenecks. While all 233 covered local government units submitted proposed SMVs, none had secured approval as of a Nov. 10 House hearing. On Dec. 9, the House of Representatives approved House Bill No. 12123 on second reading, a measure that would grant local governments additional preparation time."
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "direct circuit open after repeated HTTP 403"
-    },
-    {
       "id": "mb-1t1u0hs",
       "source": "mb",
       "title": "World Bank sees ‘meaningful progress’ in $300-million ‘Big One’ earthquake preparedness project, but building retrofitting yet to start",
@@ -10378,6 +10982,31 @@
         {
           "type": "p",
           "text": "The World Bank has reported “meaningful progress” in the implementation of its long-delayed $300-million loan-funded project aimed at protecting Metro Manila from a potentially devastating “The Big One” earthquake, although actual construction works have yet to commence and less than a fourth of the financing has been disbursed. In an implementation status and results report (ISR) disclosed last Wednesday, Dec. 16, the Washington-based multilateral lender said the Philippines Seismic Risk Reduction and Resilience Project being implemented by the Department of Public Works and Highways (DPWH) had largely accomplished the critical action plan agreed upon during a World Bank mission last April. However, the World Bank retained its “moderately unsatisfactory” ratings for both the overall implementation progress (IP) and progress toward achieving the project development objectives (PDOs), while the overall risk rating remained “substantial.” The latest ISR showed that $71.34 million, or 23.78 percent, of the $300-million investment project financing (IPF) had been disbursed more than five years since the World Bank approved the loan in June 2021. This was only slightly higher than the $69.6 million, or 23.2 percent, in loan disbursements that Manila Bulletin reported last October. To recall, the World Bank granted a second extension to the project’s loan closing date to May 31, 2028, from Dec. 31, 2026, following years of budgetary, administrative, as well as design approval setbacks that pushed implementation about two years behind schedule. The two extensions gave the Philippine government an additional 23 months to complete the project, whose original loan closing date was June 30, 2026. The latest World Bank ISR showed that the designs for all 234 priority buildings had been approved, while the first four contract packages (CPs) covering 67 school buildings had already been awarded. Bids for CPs five to 11 were under evaluation, while CPs 12 to 15 had been bid out, with bidding for CPs 16 to 25 scheduled for launch before the end of January 2027. “The mission noted with concern that no civil works have yet started, despite the first four civil works contracts (total of 67 school buildings), being awarded in the first half of May, and notice to proceed was issued in end-July and early August 2026,” the World Bank said. The multilateral lender described the delay in mobilization as a “major concern,” citing the absence of construction permits from local governments as well as delays in the issuance of Philippine Contractors Accreditation Board (PCAB) licenses to contractors. While the licensing issue had already been resolved, the World Bank noted that the process took more than three months, preventing the project from making advance payments to contractors. The lender also held a workshop with contractors and supervision engineers to discuss construction implementation plans, environmental and social risk management, as well as the alignment of learning continuity plans with civil works. As Manila Bulletin reported last October, the project restructuring, which the latest ISR said was completed last Oct. 5, reduced the target number of buildings to be retrofitted by 45 percent to 234 from 425 originally due to rising retrofitting costs. The target number of direct beneficiaries was likewise reduced to 250,000 from 290,000 previously, although detailed engineering designs (DEDs) would still be prepared for all 425 buildings. However, the latest ISR showed that as of October this year, none of the targeted public buildings had been retrofitted, while none of the targeted beneficiaries had been reported as enjoying increased safety from retrofitted structures. The number of DEDs incorporating multi-hazard resilience measures nonetheless increased to 196 as of October from 68 last June, against the end-project target of 425. Of the $300-million World Bank loan, $245 million is earmarked for improving the multi-hazard resilience of public buildings and facilities, $52 million for strengthening emergency preparedness and response in public works, and $3 million for project management. Under the emergency preparedness and response component, 124 units of equipment for restoring transportation and mobility were already operational as of October, unchanged from June and against the revised target of 289 units. However, the World Bank had yet to record any of the targeted five operational mobile emergency operation centers, four developed and tested emergency response plans, as well as 600 DPWH personnel trained in emergency response operations. The project’s contingent emergency response component (CERC), which provides access to financing in the event of an eligible crisis or emergency, was already established and ready for activation, according to the ISR. As Manila Bulletin previously reported, the World Bank estimated that a magnitude-7.2 earthquake striking Metro Manila could result in about 48,000 deaths and $48 billion in economic losses. According to the World Bank, Greater Metro Manila is home to about 32 million people and accounts for 63 percent of the Philippines’ gross domestic product (GDP). (John Exekiel De Guzman)"
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "direct circuit open after repeated HTTP 403"
+    },
+    {
+      "id": "mb-g4bf4x",
+      "source": "mb",
+      "title": "BIR extends documentary stamp tax deadline to Jan. 8",
+      "summary": "Taxpayers have until Jan. 8 next year to file and pay documentary stamp tax (DST) liabilities without penalties, as the Bureau of Internal Revenue (BIR) moves to ease year-end compliance while…",
+      "byline": "",
+      "section": "",
+      "published": "2026-12-18T06:24:00.000Z",
+      "firstSeen": "2026-12-18T06:31:22.265Z",
+      "url": "https://mb.com.ph/article/10949047/business/the-economy/bir-extends-documentary-stamp-tax-deadline-to-jan-8",
+      "image": {
+        "src": "https://mb.com.ph/manilabulletin/uploads/images/2026/12/18/154831.webp",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Taxpayers have until Jan. 8 next year to file and pay documentary stamp tax (DST) liabilities without penalties, as the Bureau of Internal Revenue (BIR) moves to ease year-end compliance while coordinating with local finance officials on a broader overhaul of property valuation rules. Under Revenue Memorandum Circular No. 122-2026, dated Dec. 2, the agency pushed the deadline back by three days from Jan. 5, 2027. The extension applies to BIR Form No. 2000 for monthly returns and Form No. 2000-OT for one-time transactions, covering taxable instruments executed in December such as deeds of sale, loan agreements and lease contracts. For property developers, buyers, sellers and corporate borrowers, the filing relief arrives alongside a more consequential regulatory push to align tax bases with market conditions. The BIR and the Bureau of Local Government Finance have agreed to tighten data sharing between revenue district offices and local assessors so that revised property valuations reflect actual transaction realities rather than outdated or uneven benchmarks. BIR Commissioner Rolando “Jon” Ligon Jr. met with Finance Undersecretary Krystal Lyn Uy and Bureau of Local Government Finance Executive Director Wryan Martin Te on Dec. 9 at the BIR National Office to review the rollout. Discussions centered on proposed Schedules of Market Values under Republic Act No. 12001, the Real Property Valuation and Assessment Reform Act, as well as local validation protocols. Regional directors and revenue district officers from Metro Manila, Bulacan, Rizal and Palawan flagged concerns over the underlying data sets and outlined how updated valuations could affect collection performance across high-activity markets. Once approved, an SMV will serve as the single government reference for real property tax and will also govern DST on property transfers, capital gains, estate and donor’s taxes, unless the actual selling price is higher. Statutory guardrails remain a focal point for taxpayers bracing for reassessment. The law caps any first-year real property tax increase at six percent after an SMV takes effect, a cushion meant to temper shock for households and commercial owners while municipalities modernize records. Still, implementation faces bottlenecks. While all 233 covered local government units submitted proposed SMVs, none had secured approval as of a Nov. 10 House hearing. On Dec. 9, the House of Representatives approved House Bill No. 12123 on second reading, a measure that would grant local governments additional preparation time."
         }
       ],
       "truncated": true,
@@ -10712,7 +11341,7 @@
       "byline": "",
       "section": "",
       "published": "2026-12-18T06:00:00.000Z",
-      "firstSeen": "2026-12-18T12:32:38.967Z",
+      "firstSeen": "2026-12-18T13:01:20.702Z",
       "url": "https://mb.com.ph/article/10949043/philippines/span-styletext-align-start-display-inline-importantmarcos-welcomes-vp-sara-conviction-says-constitution-has-triumphedspan",
       "image": {
         "src": "https://img.youtube.com/vi/3Qw4rJeEFkA/hqdefault.jpg",
@@ -11395,29 +12024,88 @@
       "why": "direct circuit open after repeated HTTP 403"
     },
     {
-      "id": "mb-2slpc3",
-      "source": "mb",
-      "title": "'Santa Claus' in Muntinlupa chopper crash undergoes surgery",
-      "summary": "One of the passengers aboard the helicopter that crashed in a commercial district in Barangay Ayala Alabang, Muntinlupa, on Dec. 13 has undergone surgery. Ron “Santa Ron” Barreto Ciprez, a Santa…",
-      "byline": "",
-      "section": "",
-      "published": "2026-12-18T05:03:00.000Z",
-      "firstSeen": "2026-12-18T05:31:16.214Z",
-      "url": "https://mb.com.ph/article/10949035/philippines/metro-manila/santa-claus-in-muntinlupa-chopper-crash-undergoes-surgery",
+      "id": "grd-14u5psa",
+      "source": "grd",
+      "title": "Women’s shelters in AfD-run German state fear for future despite funding U-turn",
+      "summary": "<p>Some centres in Saxony-Anhalt say they may have to turn away women fleeing violence before Christmas despite assurance from premier Ulrich Siegmund</p><p>Women’s shelters in the east German state…",
+      "byline": "Kate Connolly in Berlin",
+      "section": "Germany",
+      "published": "2026-12-18T05:00:03.000Z",
+      "firstSeen": "2026-12-18T05:31:16.218Z",
+      "url": "https://www.theguardian.com/world/2026/dec/18/womens-shelters-afd-state-fear-funding",
       "image": {
-        "src": "https://mb.com.ph/manilabulletin/uploads/images/2026/12/18/154795.webp",
+        "src": "https://i.guim.co.uk/img/media/0029dc91eed1d28ed1c388a3e38d85a4cc870e48/661_0_6630_5304/master/6630.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=be5e9eb0de9f551e65819eeda07d3b04",
         "caption": ""
       },
       "blocks": [
         {
           "type": "p",
-          "text": "One of the passengers aboard the helicopter that crashed in a commercial district in Barangay Ayala Alabang, Muntinlupa, on Dec. 13 has undergone surgery. Ron “Santa Ron” Barreto Ciprez, a Santa Claus performer for hire, underwent eyelid repair surgery at the Asian Hospital and Medical Center in Alabang on Dec. 18. His wife, Candy Gautani Ciprez, posted an update about his surgery on Facebook. “Santa Ron at Asian Hospital & Medical Center Operating room for Eye Lid Repair. Mahal Kong SantaRon kaya mo yan, alam Kong malakas ka...Lord, dinggin mo po ang aking panalangin (My dear SantaRon, you can do it, I know you are strong...Lord, hear my prayer),” she wrote. He is also scheduled to undergo surgery for his broken arm and right knee. A Bell 505 helicopter carrying four passengers and a pilot crashed shortly after takeoff at Madrigal Business Park in Barangay Ayala Alabang at about 4:25 p.m. on Dec. 13. The others injured in the crash were pilot Edward Mejares, Alabang Country Club (ACC) General Manager Raffy Llamas, Aliana Llamas, and ACC President Jay Bengzon. Santa Ron also appeared in a commercial for a popular hamburger chain."
+          "text": "Women’s shelters in the east German state of Saxony-Anhalt have said their futures remain in doubt despite its far-right premier appearing to reverse a plan to freeze their funding after a torrent of criticism and a warning he would be “a danger to women” if it went ahead."
+        },
+        {
+          "type": "p",
+          "text": "Ulrich Siegmund, the new state leader for the Alternative für Deutschland (AfD), announced a budget freeze as soon as the party came to power last week. Police and schools would be exempt, but not Saxony-Anhalt’s 19 shelters for women and children fleeing violence, the party indicated."
+        },
+        {
+          "type": "p",
+          "text": "Siegmund told the state parliament this week that future decisions needed to be based on “what our actual needs are”. He added: “The fact [is] that we are dealing with an above-average share of people with a migration background in these shelters.”"
+        },
+        {
+          "type": "p",
+          "text": "A swift public outcry ensued, with women’s rights campaigners saying the move would be an abdication of the state’s legal duties. Karin Prien, the federal family minister, made an unusual intervention into state affairs, warning Siegmund he would be a “danger to women” if his budget freeze forced shelters to close."
+        },
+        {
+          "type": "p",
+          "text": "Siegmund issued a video statement to his social media followers on Wednesday evening saying the shelters would be kept open – without going into detail as to how – and condemning the reaction as “hysterical”."
+        },
+        {
+          "type": "p",
+          "text": "“A massive wave of hysteria and fearmongering is being whipped up – completely unnecessarily,” he said, adding his government remained committed to supporting women’s shelters. “Naturally, the necessary funds will be provided to ensure their continued existence,” Siegmund said."
+        },
+        {
+          "type": "p",
+          "text": "Those running the shelters remain unconvinced. Already struggling for funds before the AfD took power, they say they are on the verge of having to shut centres and affiliated counselling services and verbal agreements about continued funding are not assurance enough."
+        },
+        {
+          "type": "p",
+          "text": "Organisers of at least one centre have said they may be forced to turn women away and discharge people living there before Christmas. Last year, Saxony-Anhalt’s shelters admitted 496 women and 455 children."
+        },
+        {
+          "type": "p",
+          "text": "In an attempt to tide the shelters over until the financial situation is clearer or the federal government steps in, some advocates have launched crowdfunding appeals."
+        },
+        {
+          "type": "p",
+          "text": "The association Frauenhauskoordinierung (women’s shelter coordination, FHK), which provides professional support to women’s shelters and specialised counselling centres across Germany, condemned the way statistics on shelter residents were repeatedly used by the AfD to portray violence against women as a “migration problem”. The anti-immigration party has vowed to carry out more deportations while in office."
+        },
+        {
+          "type": "p",
+          "text": "One representative of the AfD in Saxony-Anhalt, Felix Zietmann, said this week that shelter occupancy was linked to migration, blaming immigrants for allegedly filling “German women’s shelters”."
+        },
+        {
+          "type": "p",
+          "text": "Karin Tschernich-Weiske, an MP from the conservative Christian Democratic Union party, urged the Saxony-Anhalt finance minister, Peter Kurth, to release the funds, saying: “It’s about protecting women and children, not about the citizenship of perpetrators.”"
+        },
+        {
+          "type": "p",
+          "text": "Campaigners say there were 142,800 female victims of intimate partner violence across Germany in 2025."
+        },
+        {
+          "type": "p",
+          "text": "Nationwide, according to police statistics, about 69% of victims and 64% of suspected perpetrators had German citizenship. In Saxony-Anhalt, about 84% of victims and 82% of suspects were German nationals."
+        },
+        {
+          "type": "p",
+          "text": "According to FHK, 36% of women in Germany’s shelters in 2023 held German citizenship. Advocates point out migrant or refugee women are more likely to need shelter accommodation as they are less likely to have a family or social networks to support them."
+        },
+        {
+          "type": "p",
+          "text": "As a signatory to the Istanbul convention to prevent and combat violence against women, Germany is obliged to provide women with adequate safe accommodation, regardless of their nationality or origin."
         }
       ],
-      "truncated": true,
+      "truncated": false,
       "fx": 6,
-      "source_of_text": "summary",
-      "why": "direct circuit open after repeated HTTP 403"
+      "source_of_text": "page"
     },
     {
       "id": "grd-147h0ru",
@@ -11507,90 +12195,6 @@
         {
           "type": "p",
           "text": "Witkoff and Kushner appear to have not yet grasped these complexities. After the US-mediated prisoner exchange, Kushner said: “I think we’re making progress and I hope we’ll make even more progress. The United States supports that fight for freedom … The United States is an ally of Ukraine.”"
-        }
-      ],
-      "truncated": false,
-      "fx": 6,
-      "source_of_text": "page"
-    },
-    {
-      "id": "grd-14u5psa",
-      "source": "grd",
-      "title": "Women’s shelters in AfD-run German state fear for future despite funding U-turn",
-      "summary": "<p>Some centres in Saxony-Anhalt say they may have to turn away women fleeing violence before Christmas despite assurance from premier Ulrich Siegmund</p><p>Women’s shelters in the east German state…",
-      "byline": "Kate Connolly in Berlin",
-      "section": "Germany",
-      "published": "2026-12-18T05:00:03.000Z",
-      "firstSeen": "2026-12-18T05:31:16.218Z",
-      "url": "https://www.theguardian.com/world/2026/dec/18/womens-shelters-afd-state-fear-funding",
-      "image": {
-        "src": "https://i.guim.co.uk/img/media/0029dc91eed1d28ed1c388a3e38d85a4cc870e48/661_0_6630_5304/master/6630.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=be5e9eb0de9f551e65819eeda07d3b04",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "Women’s shelters in the east German state of Saxony-Anhalt have said their futures remain in doubt despite its far-right premier appearing to reverse a plan to freeze their funding after a torrent of criticism and a warning he would be “a danger to women” if it went ahead."
-        },
-        {
-          "type": "p",
-          "text": "Ulrich Siegmund, the new state leader for the Alternative für Deutschland (AfD), announced a budget freeze as soon as the party came to power last week. Police and schools would be exempt, but not Saxony-Anhalt’s 19 shelters for women and children fleeing violence, the party indicated."
-        },
-        {
-          "type": "p",
-          "text": "Siegmund told the state parliament this week that future decisions needed to be based on “what our actual needs are”. He added: “The fact [is] that we are dealing with an above-average share of people with a migration background in these shelters.”"
-        },
-        {
-          "type": "p",
-          "text": "A swift public outcry ensued, with women’s rights campaigners saying the move would be an abdication of the state’s legal duties. Karin Prien, the federal family minister, made an unusual intervention into state affairs, warning Siegmund he would be a “danger to women” if his budget freeze forced shelters to close."
-        },
-        {
-          "type": "p",
-          "text": "Siegmund issued a video statement to his social media followers on Wednesday evening saying the shelters would be kept open – without going into detail as to how – and condemning the reaction as “hysterical”."
-        },
-        {
-          "type": "p",
-          "text": "“A massive wave of hysteria and fearmongering is being whipped up – completely unnecessarily,” he said, adding his government remained committed to supporting women’s shelters. “Naturally, the necessary funds will be provided to ensure their continued existence,” Siegmund said."
-        },
-        {
-          "type": "p",
-          "text": "Those running the shelters remain unconvinced. Already struggling for funds before the AfD took power, they say they are on the verge of having to shut centres and affiliated counselling services and verbal agreements about continued funding are not assurance enough."
-        },
-        {
-          "type": "p",
-          "text": "Organisers of at least one centre have said they may be forced to turn women away and discharge people living there before Christmas. Last year, Saxony-Anhalt’s shelters admitted 496 women and 455 children."
-        },
-        {
-          "type": "p",
-          "text": "In an attempt to tide the shelters over until the financial situation is clearer or the federal government steps in, some advocates have launched crowdfunding appeals."
-        },
-        {
-          "type": "p",
-          "text": "The association Frauenhauskoordinierung (women’s shelter coordination, FHK), which provides professional support to women’s shelters and specialised counselling centres across Germany, condemned the way statistics on shelter residents were repeatedly used by the AfD to portray violence against women as a “migration problem”. The anti-immigration party has vowed to carry out more deportations while in office."
-        },
-        {
-          "type": "p",
-          "text": "One representative of the AfD in Saxony-Anhalt, Felix Zietmann, said this week that shelter occupancy was linked to migration, blaming immigrants for allegedly filling “German women’s shelters”."
-        },
-        {
-          "type": "p",
-          "text": "Karin Tschernich-Weiske, an MP from the conservative Christian Democratic Union party, urged the Saxony-Anhalt finance minister, Peter Kurth, to release the funds, saying: “It’s about protecting women and children, not about the citizenship of perpetrators.”"
-        },
-        {
-          "type": "p",
-          "text": "Campaigners say there were 142,800 female victims of intimate partner violence across Germany in 2025."
-        },
-        {
-          "type": "p",
-          "text": "Nationwide, according to police statistics, about 69% of victims and 64% of suspected perpetrators had German citizenship. In Saxony-Anhalt, about 84% of victims and 82% of suspects were German nationals."
-        },
-        {
-          "type": "p",
-          "text": "According to FHK, 36% of women in Germany’s shelters in 2023 held German citizenship. Advocates point out migrant or refugee women are more likely to need shelter accommodation as they are less likely to have a family or social networks to support them."
-        },
-        {
-          "type": "p",
-          "text": "As a signatory to the Istanbul convention to prevent and combat violence against women, Germany is obliged to provide women with adequate safe accommodation, regardless of their nationality or origin."
         }
       ],
       "truncated": false,
@@ -12699,72 +13303,6 @@
       "why": "headline only by design — this outlet blocks article pages"
     },
     {
-      "id": "abs-1kpro4c",
-      "source": "abs",
-      "title": "Lella Ford, Joaquin Arce, Eliza Borromeo, Miguel Vergara, Fred Moser share life after 'PBB' stint",
-      "summary": "Former “Pinoy Big Brother” housemates Eliza Borromeo, Miguel Vergara, Lella Ford, Joaquin Arce and Fred Moser reunited with Big Brother, sharing how their lives have changed since leaving the famous…",
-      "byline": "",
-      "section": "",
-      "published": "2026-12-18T03:10:54.000Z",
-      "firstSeen": "2026-12-18T03:31:15.273Z",
-      "url": "https://www.abs-cbn.com/entertainment/showbiz/movies-series/2026/12/18/lella-ford-joaquin-arce-eliza-borromeo-miguel-vergara-fred-moser-share-life-after-pbb-stint-1110",
-      "image": null,
-      "blocks": [
-        {
-          "type": "p",
-          "text": "Former “Pinoy Big Brother” housemates Eliza Borromeo, Miguel Vergara, Lella Ford, Joaquin Arce and Fred Moser reunited with Big Brother, sharing how their lives have changed since leaving the famous house."
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "headline only by design — this outlet blocks article pages"
-    },
-    {
-      "id": "abs-1u191og",
-      "source": "abs",
-      "title": "Nawawalang dalagita, patay at nakasilid sa sako nang matagpuan",
-      "summary": "Patay na nang matagpuan nitong Huwebes ng gabi ang isang 12-anyos na dalagita sa ilang araw nang nawawala sa Barangay Ilijan, Bago City, Negros Occidental.",
-      "byline": "",
-      "section": "",
-      "published": "2026-12-18T03:10:28.000Z",
-      "firstSeen": "2026-12-18T03:31:15.304Z",
-      "url": "https://www.abs-cbn.com/news/regions/2026/12/18/nawawalang-dalagita-patay-at-nakasilid-sa-sako-nang-matagpuan-1110",
-      "image": null,
-      "blocks": [
-        {
-          "type": "p",
-          "text": "Patay na nang matagpuan nitong Huwebes ng gabi ang isang 12-anyos na dalagita sa ilang araw nang nawawala sa Barangay Ilijan, Bago City, Negros Occidental."
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "headline only by design — this outlet blocks article pages"
-    },
-    {
-      "id": "abs-1pgk45u",
-      "source": "abs",
-      "title": "One Music PH Top 15: Hayley Williams",
-      "summary": "The Hayley Williams Show is coming to Manila this February 24, 2027 at a sold-out show at the Araneta Coliseum. Presented by Ovation Productions.",
-      "byline": "",
-      "section": "",
-      "published": "2026-12-18T03:10:00.000Z",
-      "firstSeen": "2026-12-18T03:31:16.834Z",
-      "url": "https://www.abs-cbn.com/entertainment/showbiz/music/2026/12/18/one-music-ph-top-15-hayley-williams-1110",
-      "image": null,
-      "blocks": [
-        {
-          "type": "p",
-          "text": "The Hayley Williams Show is coming to Manila this February 24, 2027 at a sold-out show at the Araneta Coliseum. Presented by Ovation Productions."
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "headline only by design — this outlet blocks article pages"
-    },
-    {
       "id": "gma-1u5mk1x",
       "source": "gma",
       "title": "Palace: No shortlist yet for Sara Duterte replacement",
@@ -12842,227 +13380,6 @@
         {
           "type": "p",
           "text": "Follow GMA News Online on Facebook for real-time news and developments in the Philippines and around the world."
-        }
-      ],
-      "truncated": false,
-      "fx": 6,
-      "source_of_text": "page"
-    },
-    {
-      "id": "cbc-10kqanc",
-      "source": "cbc",
-      "title": "Metal detectorist finds man's wedding ring — 8 years later | The Moment",
-      "summary": "John Gaskin tells the National about the moment hobbyist metal detectorist Aniko Kuti found his long lost wedding ring, in London, Ont. — and what it meant to be reunited with the symbol of his love…",
-      "byline": "",
-      "section": "",
-      "published": "2026-12-18T03:04:35.000Z",
-      "firstSeen": "2026-12-18T05:53:00.506Z",
-      "url": "https://www.cbc.ca/player/play/9.7466887?cmp=rss",
-      "image": {
-        "src": "https://i.cbc.ca/ais/1363958d-e0da-4c6f-a63f-5b7bf2a33ab8,1797558734182/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "Skip to Main ContentAccessibility Help"
-        },
-        {
-          "type": "p",
-          "text": "MenuCBC GemCBC Listen"
-        },
-        {
-          "type": "p",
-          "text": "Search"
-        },
-        {
-          "type": "list",
-          "ordered": false,
-          "items": [
-            "News",
-            "Sports",
-            "Radio",
-            "Music",
-            "Listen Live",
-            "TV"
-          ]
-        },
-        {
-          "type": "list",
-          "ordered": false,
-          "items": [
-            "news",
-            "Top Stories",
-            "Local",
-            "Climate",
-            "World",
-            "Canada",
-            "Politics",
-            "Indigenous",
-            "Business",
-            "The National",
-            "Health",
-            "Entertainment",
-            "Science",
-            "CBC News Investigates",
-            "Disability Life",
-            "Go Public",
-            "About CBC News",
-            "Being Black in Canada"
-          ]
-        },
-        {
-          "type": "p",
-          "text": "Video"
-        },
-        {
-          "type": "p",
-          "text": "Metal detectorist finds man's wedding ring — 8 years later | The Moment | CBC.ca Loaded"
-        },
-        {
-          "type": "p",
-          "text": "Metal detectorist finds man's wedding ring — 8 years later | The Moment"
-        },
-        {
-          "type": "p",
-          "text": "3 hours ago|"
-        },
-        {
-          "type": "p",
-          "text": "Duration"
-        },
-        {
-          "type": "p",
-          "text": "1:15"
-        },
-        {
-          "type": "list",
-          "ordered": false,
-          "items": [
-            "3 hours ago",
-            "News",
-            "Duration 1:15",
-            "closed caption"
-          ]
-        },
-        {
-          "type": "p",
-          "text": "John Gaskin tells the National about the moment hobbyist metal detectorist Aniko Kuti found his long lost wedding ring, in London, Ont. — and what it meant to be reunited with the symbol of his love for his late wife."
-        },
-        {
-          "type": "list",
-          "ordered": false,
-          "items": [
-            "Body of missing scuba diver recovered off Vancouver Island",
-            "78-year-old Winnipeg man found after Silver Alert issued",
-            "$15K worth of search and rescue gear stolen from Vancouver team member’s truck",
-            "Family mourns Trent University instructor found dead in Latvian canal",
-            "Christmas tree in memory of late disability advocate stolen from Bridgewater cemetery"
-          ]
-        },
-        {
-          "type": "p",
-          "text": "2:08"
-        },
-        {
-          "type": "h",
-          "text": "Ford government plans to limit gambling ads in new year"
-        },
-        {
-          "type": "p",
-          "text": "2 hours ago"
-        },
-        {
-          "type": "p",
-          "text": "2:10"
-        },
-        {
-          "type": "h",
-          "text": "Corydon shopkeepers lament larcenous Grinches"
-        },
-        {
-          "type": "p",
-          "text": "2:02"
-        },
-        {
-          "type": "h",
-          "text": "Vancouver Whitecaps set for 2nd shot at MLS championship, on home turf"
-        },
-        {
-          "type": "p",
-          "text": "The National 3 hours ago"
-        },
-        {
-          "type": "p",
-          "text": "1:31"
-        },
-        {
-          "type": "h",
-          "text": "Esso, Mobil gift cards rendered unusable over cybersecurity incident"
-        },
-        {
-          "type": "p",
-          "text": "1:53"
-        },
-        {
-          "type": "h",
-          "text": "Hackers steal thousands of files in Alberta, N.S., cyberattacks"
-        },
-        {
-          "type": "h",
-          "text": "Canadians urged to keep emergency cash as cyberattacks rise"
-        },
-        {
-          "type": "p",
-          "text": "The National December 16"
-        },
-        {
-          "type": "p",
-          "text": "2:49"
-        },
-        {
-          "type": "h",
-          "text": "Why you shouldn’t skip this step when changing your tires"
-        },
-        {
-          "type": "p",
-          "text": "CBC News Nova Scotia December 16"
-        },
-        {
-          "type": "p",
-          "text": "1:18"
-        },
-        {
-          "type": "h",
-          "text": "Sexualized AI avatar stole comedian’s joke, went viral with 8M views"
-        },
-        {
-          "type": "p",
-          "text": "Commotion with Elamin Abdelmahmoud December 16"
-        },
-        {
-          "type": "p",
-          "text": "5:12"
-        },
-        {
-          "type": "h",
-          "text": "'Let me speak directly to President Putin': Carney condemns Russian invasion of Ukraine"
-        },
-        {
-          "type": "p",
-          "text": "December 14"
-        },
-        {
-          "type": "p",
-          "text": "2:26"
-        },
-        {
-          "type": "h",
-          "text": "How to prepare for a cyberattack in Canada"
-        },
-        {
-          "type": "p",
-          "text": "December 16"
         }
       ],
       "truncated": false,
@@ -13156,50 +13473,6 @@
       "truncated": false,
       "fx": 6,
       "source_of_text": "page"
-    },
-    {
-      "id": "abs-4o6vzz",
-      "source": "abs",
-      "title": "Onemig Bondoc tells wife Aiko Melendez: 'Every day with you feels like a gift'",
-      "summary": "Veteran actress Aiko Melendez celebrated her first birthday as the wife of actor Onemig Bondoc.",
-      "byline": "",
-      "section": "",
-      "published": "2026-12-18T03:03:42.000Z",
-      "firstSeen": "2026-12-18T03:31:16.882Z",
-      "url": "https://www.abs-cbn.com/entertainment/showbiz/celebrities/2026/12/18/onemig-bondoc-tells-wife-aiko-melendez-every-day-with-you-feels-like-a-gift-1103",
-      "image": null,
-      "blocks": [
-        {
-          "type": "p",
-          "text": "Veteran actress Aiko Melendez celebrated her first birthday as the wife of actor Onemig Bondoc."
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "headline only by design — this outlet blocks article pages"
-    },
-    {
-      "id": "abs-1pyjjzz",
-      "source": "abs",
-      "title": "'Dunesday': Fans hit theaters for 'Dune' and 'Avengers: Doomsday'",
-      "summary": "Happy \"Dunesday\" to all who celebrate.",
-      "byline": "",
-      "section": "",
-      "published": "2026-12-18T02:25:05.000Z",
-      "firstSeen": "2026-12-18T02:31:11.215Z",
-      "url": "https://www.abs-cbn.com/entertainment/showbiz/movies-series/2026/12/18/-dunesday-fans-hit-theaters-for-dune-and-avengers-doomsday-1025",
-      "image": null,
-      "blocks": [
-        {
-          "type": "p",
-          "text": "Happy \"Dunesday\" to all who celebrate."
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "headline only by design — this outlet blocks article pages"
     },
     {
       "id": "cbc-1dzsz6d",
@@ -13451,94 +13724,6 @@
       "source_of_text": "page"
     },
     {
-      "id": "bbc-gwez92",
-      "source": "bbc",
-      "title": "Board of Peace and Cairo sign deal to train new Gaza police force in Egypt",
-      "summary": "The new civilian force would help govern Gaza under a plan for the transfer of rule from Hamas.",
-      "byline": "Helen Davidson",
-      "section": "",
-      "published": "2026-12-18T02:02:10.000Z",
-      "firstSeen": "2026-12-18T02:31:11.262Z",
-      "url": "https://www.bbc.co.uk/news/articles/ckg5rrpvl33go?at_medium=RSS&at_campaign=rss",
-      "image": {
-        "src": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7fb7/live/38baabd0-b7fe-11f1-bc1f-3f186ca4140c.jpg",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "Egypt will train a new civilian police force for Gaza, under a new agreement with Donald Trump's Board of Peace and a US-backed Palestinian administration."
-        },
-        {
-          "type": "p",
-          "text": "The deal, announced on Thursday, is part of plans to replace Hamas as the territory's governing authority."
-        },
-        {
-          "type": "p",
-          "text": "The Board, an international body launched by the US president, said the agreement with Cairo would \"help establish the foundations for a professional, vetted, impartial police force\"."
-        },
-        {
-          "type": "p",
-          "text": "New recruits, including women, will attend Egyptian institutions for training developed with the National Committee for the Administration of Gaza (NCAG), a body that will take over governance of Gaza under Trump's peace plan."
-        },
-        {
-          "type": "p",
-          "text": "\"The agreement…brings us closer to rebuilding professional Palestinian civilian institutions, restoring public safety, and upholding the rule of law,\" said Dr Ali Shaath, the Chief Commissioner of the NCAG, said."
-        },
-        {
-          "type": "p",
-          "text": "Recruitment had opened in February, receiving about 2,000 applications within hours, Reuters reported."
-        },
-        {
-          "type": "p",
-          "text": "Jared Kushner, Trump's son-in-law and his appointed Special Envoy for Peace Missions, said 300,000 Palestinians had applied for the training."
-        },
-        {
-          "type": "p",
-          "text": "\"This is an encouraging indication of how many people in Gaza want to take responsibility for their future and build a better society,\" he added."
-        },
-        {
-          "type": "p",
-          "text": "Reports from earlier this year said hundreds of Palestinians were already being trained for police roles in Egypt."
-        },
-        {
-          "type": "p",
-          "text": "In July Hamas, which had governed Gaza for almost 20 years, said it had accepted a plan for disarmament and a handover of governance to NCAG and the International Stabilisation Force (ISF), however it has been complicated by questions over how the weapons surrender and transfer of rule would work."
-        },
-        {
-          "type": "p",
-          "text": "Hamas had said that giving up its weapons - to the new police force - was contingent on Israel ending \"all forms of aggression\" and withdrawing its forces from Gaza, but Israel said that would not happen until Hamas gave up its weapons."
-        },
-        {
-          "type": "p",
-          "text": "The Board's statement on Thursday did not say when the new civilian police force would be deployed in Gaza, or how the broader transition away from Hamas rule would happen."
-        },
-        {
-          "type": "p",
-          "text": "Citing Board of Peace and regional officials, the Times of Israel reported the training programme would begin in mid-January after months of delays caused by former Israeli Prime Minister Benjamin Netanyahu, who they said refused to guarantee that Palestinians police recruits who left Gaza for training would be allowed back in."
-        },
-        {
-          "type": "p",
-          "text": "The report said it would start with 400 Palestinian recruits who were already in Egypt after fleeing Gaza. Other recruits would have to be approved for exit by the new Israeli government, headed by Prime Minister Gadi Eisenkot, who was sworn in a week ago."
-        },
-        {
-          "type": "p",
-          "text": "Trump announced his Board of Peace in January 2026 to spearhead Gaza's administration, security, and rebuilding, after it was devastated by Israeli bombardment, sparked by the Hamas attack on Israel in October 2023, which killed about 1,200 people and took 251 others hostage."
-        },
-        {
-          "type": "p",
-          "text": "Israel's responsive military campaign killed more than 74,800 people in Gaza, according to Gaza's Hamas-run health ministry, whose figures are considered reliable by the UN. Within that figure more than 1,400 Palestinians, including more than 300 children, have been killed in Israeli attacks in Gaza since a nominal ceasefire began in October 2025."
-        },
-        {
-          "type": "p",
-          "text": "The Board's mandate has since broadened to include global conflict zones."
-        }
-      ],
-      "truncated": false,
-      "fx": 6,
-      "source_of_text": "page"
-    },
-    {
       "id": "star-t0l6y6",
       "source": "star",
       "title": "House prosecutors: Fight for justice continues after Sara Duterte conviction",
@@ -13767,28 +13952,6 @@
       "truncated": false,
       "fx": 6,
       "source_of_text": "page"
-    },
-    {
-      "id": "abs-hugap1",
-      "source": "abs",
-      "title": "Babaeng street dweller patay sa hit-and-run sa Pasig",
-      "summary": "Dead on the spot dahil sa matitinding pinsala sa katawan ang isang babae matapos ma-hit-and-run sa bahagi ng Ortigas Avenue Extension, Barangay Rosario, Pasig City noong Huwebes ng gabi, Disyembre 17.",
-      "byline": "",
-      "section": "",
-      "published": "2026-12-18T01:39:44.000Z",
-      "firstSeen": "2026-12-18T02:01:13.868Z",
-      "url": "https://www.abs-cbn.com/news/nation/2026/12/18/babaeng-street-dweller-patay-sa-hit-and-run-sa-pasig-0939",
-      "image": null,
-      "blocks": [
-        {
-          "type": "p",
-          "text": "Dead on the spot dahil sa matitinding pinsala sa katawan ang isang babae matapos ma-hit-and-run sa bahagi ng Ortigas Avenue Extension, Barangay Rosario, Pasig City noong Huwebes ng gabi, Disyembre 17."
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "headline only by design — this outlet blocks article pages"
     },
     {
       "id": "grd-14aam2c",
@@ -14102,50 +14265,6 @@
       "truncated": false,
       "fx": 6,
       "source_of_text": "page"
-    },
-    {
-      "id": "abs-11oidtp",
-      "source": "abs",
-      "title": "Weekend Agenda: Disney on Ice, Maki, Rocky, MMFF Parade of Stars and more",
-      "summary": "Christmas is just around the corner, and the weekend is shaping up to be a festive one.",
-      "byline": "",
-      "section": "",
-      "published": "2026-12-18T01:00:00.000Z",
-      "firstSeen": "2026-12-18T01:01:14.422Z",
-      "url": "https://www.abs-cbn.com/lifestyle/people-culture-events/2026/12/18/weekend-agenda-disney-on-ice-maki-rocky-mmff-parade-of-stars-and-more-0900",
-      "image": null,
-      "blocks": [
-        {
-          "type": "p",
-          "text": "Christmas is just around the corner, and the weekend is shaping up to be a festive one."
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "headline only by design — this outlet blocks article pages"
-    },
-    {
-      "id": "abs-1b9c4kc",
-      "source": "abs",
-      "title": "Poa shuns calls to run for gov’t post in 2028 elections: 'Not my cup of tea'",
-      "summary": "Defense counsel Michael Poa has rejected calls to join the 2028 elections, saying he prefers “to remain as a lawyer” after the impeachment trial of Vice President Sara Duterte drew to a close on…",
-      "byline": "",
-      "section": "",
-      "published": "2026-12-18T00:56:45.000Z",
-      "firstSeen": "2026-12-18T12:32:31.667Z",
-      "url": "https://www.abs-cbn.com/news/nation/2026/12/18/poa-shuns-calls-to-run-for-gov-t-post-in-2028-elections-not-my-cup-of-tea-0856",
-      "image": null,
-      "blocks": [
-        {
-          "type": "p",
-          "text": "Defense counsel Michael Poa has rejected calls to join the 2028 elections, saying he prefers “to remain as a lawyer” after the impeachment trial of Vice President Sara Duterte drew to a close on Thursday."
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "headline only by design — this outlet blocks article pages"
     },
     {
       "id": "bbc-sz6gt8",
@@ -15803,50 +15922,6 @@
         {
           "type": "p",
           "text": "The BBC's Stephanie Hegarty breaks down what's behind the population growth decline."
-        }
-      ],
-      "truncated": false,
-      "fx": 6,
-      "source_of_text": "page"
-    },
-    {
-      "id": "cbc-5z6ahw",
-      "source": "cbc",
-      "title": "Former B.C. premier David Eby stepping down as MLA after disastrous snap election",
-      "summary": "Former B.C. NDP premier David Eby is stepping down as MLA months after he called a snap election that led to the party being ousted from government.",
-      "byline": "Akshay Kulkarni",
-      "section": "News/Canada/British Columbia",
-      "published": "2026-12-17T22:38:04.000Z",
-      "firstSeen": "2026-12-17T23:01:08.719Z",
-      "url": "https://www.cbc.ca/news/canada/british-columbia/david-eby-stepping-down-mla-9.7466485?cmp=rss",
-      "image": {
-        "src": "https://i.cbc.ca/ais/1cea52ad-a298-479a-b498-4bdf2de23bbb,1796252519511/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C181%2C6720%2C3780%29%3BResize%3D620",
-        "caption": "Former B.C. NDP premier David Eby has announced he will step down as MLA for Vancouver-Point Grey after a humbling defeat for the party that he led into a snap election. (Mike McArthur/CBC)"
-      },
-      "blocks": [
-        {
-          "type": "h",
-          "text": "Eby said he is stepping down as MLA for Vancouver-Point Grey, was elected B.C. NDP leader in 2022"
-        },
-        {
-          "type": "p",
-          "text": "Former B.C. NDP premier David Eby is stepping down as MLA months after he called a snap election that led to the party being ousted from government."
-        },
-        {
-          "type": "p",
-          "text": "In a statement from the B.C. NDP caucus on Thursday, Eby said he will remain as the MLA for Vancouver-Point Grey until the party completes its leadership election."
-        },
-        {
-          "type": "p",
-          "text": "He was elected as NDP leader in 2022, and sworn in as premier shortly after."
-        },
-        {
-          "type": "p",
-          "text": "He led the party to a narrow election victory in 2024, before a chastening defeat to the B.C. Conservatives after calling the October snap election."
-        },
-        {
-          "type": "p",
-          "text": "More to come."
         }
       ],
       "truncated": false,
@@ -18244,18 +18319,18 @@
       "source_of_text": "page"
     },
     {
-      "id": "dw-u43g7x",
+      "id": "dw-10rcbzn",
       "source": "dw",
-      "title": "Peruvians target German energy giant in new climate lawsuit",
-      "summary": "A group of Andean villagers have filed a new David vs Goliath lawsuit against a German energy company as they seek its help to protect their city from the threat of a glacial lake flood.",
+      "title": "Can Peruvians force a German energy giant to pay for climate risks?",
+      "summary": "A group of Andean villagers have filed a new David vs. Goliath lawsuit against a German energy company as they seek its help to protect their city from the threat of a glacial lake flood.",
       "byline": "Tamsin Walker",
       "section": "",
       "published": "2026-12-17T15:14:00.000Z",
-      "firstSeen": "2026-12-17T15:31:08.113Z",
-      "url": "https://www.dw.com/en/peruvians-target-german-energy-giant-in-new-climate-lawsuit/a-80255430?maca=en-rss-en-all-1573-rdf",
+      "firstSeen": "2026-12-18T13:01:12.670Z",
+      "url": "https://www.dw.com/en/can-peruvians-force-a-german-energy-giant-to-pay-for-climate-risks/a-80255430?maca=en-rss-en-all-1573-rdf",
       "image": {
-        "src": "https://static.dw.com/image/80252267_$%7BformatId%7D.jpg",
-        "caption": "The plaintiffs say the lake above their home city has swollen to dangerous levels as a result of higher temperatures linked to emissions from burning fossil fuelsImage: Alexander Luna/Germanwatch e.V."
+        "src": "https://static.dw.com/image/80252253_6.jpg",
+        "caption": "Saul Luciano Lliuya (front) and the four new plaintiffs all live in the same Andean city of HuarazImage: Germanwatch e.V."
       },
       "blocks": [
         {
@@ -18268,7 +18343,12 @@
         },
         {
           "type": "p",
-          "text": "The plaintiffs are asking the energy giant to pay their share for flood defenses at Lake Palcacocha, located above Huaraz, where they say water levels have reached dangerous levels."
+          "text": "The plaintiffs are asking the company to pay their share for flood defenses at Lake Palcacocha, located above Huaraz, where they say water levels have reached dangerous levels."
+        },
+        {
+          "type": "image",
+          "src": "https://static.dw.com/image/80252267_$%7BformatId%7D.jpg",
+          "caption": "The plaintiffs say the lake above their home city has swollen to dangerous levels as a result of higher temperatures linked to emissions from burning fossil fuelsImage: Alexander Luna/Germanwatch e.V."
         },
         {
           "type": "p",
@@ -18276,7 +18356,7 @@
         },
         {
           "type": "p",
-          "text": "Environmental group Germanwatch, which is supporting the group of four, says if ice or rocks were to break free, it could cause water to overflow and destroy parts of Huaraz. It adds that the danger is real, citing an avalanche that destroyed bridges in the city and killed two people last spring."
+          "text": "Environmental group Germanwatch, which is supporting the group of four, said if ice or rocks were to break free, it could cause water to overflow and destroy parts of Huaraz. It added that the danger is real, citing an avalanche that destroyed bridges in the city and killed two people last spring."
         },
         {
           "type": "h",
@@ -18287,12 +18367,17 @@
           "text": "The new lawsuit builds on the verdict from the Lliuya case, first brought 10 years ago. In the final ruling, a regional high court in a different German city found in favor of RWE on the grounds that the risk to the plaintiff's home was too low."
         },
         {
+          "type": "image",
+          "src": "https://static.dw.com/image/80252238_$%7BformatId%7D.jpg",
+          "caption": "All four plaintiffs in the new climate lawsuit live in the flood-risk zoneImage: Germanwatch e.V."
+        },
+        {
           "type": "p",
           "text": "The four residents in the new case all live in an area deemed by court-appointed experts from the last trial to be at particular risk."
         },
         {
           "type": "p",
-          "text": "In a statement in response to the new case, Lliuya said he was glad to see it get underway. \"The situation is clear: we live with a constant risk of flooding, yet we contributed almost nothing to it.\""
+          "text": "In a statement in response to the new case, Lliuya said he was glad to see it get underway. \"The situation is clear: We live with a constant risk of flooding, yet we contributed almost nothing to it.\""
         },
         {
           "type": "p",
@@ -18301,11 +18386,6 @@
         {
           "type": "p",
           "text": "In a statement at the time, Germanwatch described it as \"a historic landmark\" that could be invoked by affected parties around the world."
-        },
-        {
-          "type": "image",
-          "src": "https://static.dw.com/image/80252253_$%7BformatId%7D.jpg",
-          "caption": "Saul Luciano Lliuya stands in front of the four new plaintiffs, who all live in the same Andean city of HuarazImage: Germanwatch e.V."
         },
         {
           "type": "h",
@@ -18317,15 +18397,19 @@
         },
         {
           "type": "p",
-          "text": "\"It would have unforeseeable consequences for Germany as an industrial location, because ultimately claims could be asserted against any German company anywhere in the world for damage caused by climate change,\" the energy giant said in an official statement."
+          "text": "\"It would have unforeseeable consequences for Germany as an industrial location, because ultimately claims could be asserted against any German company anywhere in the world for damage caused by climate change,\" RWE said in an official statement."
         },
         {
           "type": "p",
-          "text": "But Roda Verheyen, attorney for the four new plaintiffs said \"if German civil law is applicable, it should deliver a remedy to the people affected by climate change.\""
+          "text": "But Roda Verheyen, attorney for the four new plaintiffs, said \"if German civil law is applicable, it should deliver a remedy to the people affected by climate change.\""
+        },
+        {
+          "type": "h",
+          "text": "A Peruvian farmer fights for his livelihood"
         },
         {
           "type": "p",
-          "text": "Germanwatch says as one of the biggest CO2 emitters in Europe, RWE is responsible for approximately 0.24% of global greenhouse gas emissions. Adding that despite the Intergovernmental Panel on Climate Change (IPCC) warning of the climate crisis since 1992, the energy company did not \"officially acknowledge human-induced climate change until 2006.\""
+          "text": "Germanwatch said as one of the biggest CO2 emitters in Europe, RWE is responsible for approximately 0.24% of global greenhouse gas emissions. Adding that despite the Intergovernmental Panel on Climate Change warning of the climate crisis since 1992, the energy company did not \"officially acknowledge human-induced climate change until 2006.\""
         },
         {
           "type": "h",
@@ -18333,11 +18417,11 @@
         },
         {
           "type": "p",
-          "text": "Lutz Weischer, executive director politics with Germanwatch highlighted the glacial flood that claimed more than 5,000 lives in Nepal this summer as \"a very clear example of what is happening in reality.\""
+          "text": "Lutz Weischer, executive director politics with Germanwatch, highlighted the glacial flood that claimed more than 5,000 lives in Nepal this summer as \"a very clear example of what is happening in reality.\""
         },
         {
           "type": "p",
-          "text": "that make it possible to discern how much climate change is contributing to glacial retreat and flood risk, as well as the role of individual emitters in global temperature rise, could lead to a different outcome according to Noah Walker-Crawford, research fellow at the Grantham Research Institute of the London School of Economics and advisor on the case."
+          "text": "Advances in attribution science that make it possible to discern how much climate change is contributing to glacial retreat and flood risk, as well as the role of individual emitters in global temperature rise, could lead to a different outcome in this case, according to Noah Walker-Crawford, research fellow at the Grantham Research Institute of the London School of Economics and adviser on the case."
         },
         {
           "type": "p",
@@ -19411,159 +19495,6 @@
         {
           "type": "p",
           "text": "Duroo argued that despite subsequent institutional improvements, including allowing transit passengers to apply for refugee status, prolonged confinement at airports remains a pressing human rights concern. /dl"
-        }
-      ],
-      "truncated": false,
-      "fx": 6,
-      "source_of_text": "page"
-    },
-    {
-      "id": "dw-qoli6r",
-      "source": "dw",
-      "title": "Why German cities want drivers to pay more for parking",
-      "summary": "Car owners in German cities can essentially \"rent\" a patch of public space for pennies a day. But mobility experts say that space could be put to better use.",
-      "byline": "Martin Kuebler",
-      "section": "",
-      "published": "2026-12-17T08:25:00.000Z",
-      "firstSeen": "2026-12-17T08:31:13.398Z",
-      "url": "https://www.dw.com/en/why-german-cities-want-drivers-to-pay-more-for-parking/a-80242520?maca=en-rss-en-all-1573-rdf",
-      "image": {
-        "src": "https://static.dw.com/image/80243665_6.jpg",
-        "caption": "Partially parking on the sidewalk has been tolerated in Bremen (above) and other German cities, but dwindling space is forcing authorities to look for solutionsImage: Focke Strangmann/dpa/picture alliance"
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "Germany is known as a car-loving nation, and recent figures show no sign of that changing. Registration of passenger cars across Germany was up 4.9% in the first 11 months of 2026, compared with last year."
-        },
-        {
-          "type": "p",
-          "text": "And given that many Germans live in cities, their cars do too, which is proving increasingly contentious."
-        },
-        {
-          "type": "p",
-          "text": "\"There are more and more cars in our cities, and they're getting bigger and bigger,\" said Robin Kulpa, a transport expert at NGO Environmental Action Germany. \"We have a real problem with space.\""
-        },
-        {
-          "type": "p",
-          "text": "Not least because, according to a 2023 mobility study, nearly half the cars in Germany aren't even used on a typical day."
-        },
-        {
-          "type": "p",
-          "text": "\"It's a bit of a contradiction,\" said Michael Müller-Görnert, transportation spokesperson at the German Traffic Club, a Berlin-based nonprofit backing sustainable mobility. \"On the one hand, we have more cars, but on the other hand, people are driving them less.\""
-        },
-        {
-          "type": "h",
-          "text": "Cheap parking permits mean more cars"
-        },
-        {
-          "type": "p",
-          "text": "Burkhard Jung, head of the Association of German Cities, agrees."
-        },
-        {
-          "type": "p",
-          "text": "\"These days, a parked car is a bigger problem than a moving one,\" Jung, also mayor of the eastern city of Leipzig, recently told the Funke Media Group."
-        },
-        {
-          "type": "h",
-          "text": "Cars or bikes: Who really rules Berlin's roads?"
-        },
-        {
-          "type": "p",
-          "text": "Around 5,000 new cars are registered every year in Leipzig, Jung said; in 2025, the city counted 233,738 passenger vehicles for a population of just over 600,000."
-        },
-        {
-          "type": "p",
-          "text": "Jung said the low cost for yearly parking permits in many German cities is partly to blame for the increasing number of cars in them. In Leipzig, for example, residents pay just €31 ($33)."
-        },
-        {
-          "type": "p",
-          "text": "\"We can't maintain a price like that,\" he said. \"I believe we can — and must — raise it.\""
-        },
-        {
-          "type": "h",
-          "text": "Parking for 'just a few cents a day'"
-        },
-        {
-          "type": "p",
-          "text": "While not a particularly popular move, especially for car owners, mobility experts like Müller-Görnert and Kulpa say higher fees, whether for hourly slots or annual tickets, can help reduce reliance on cars in urban areas across the country."
-        },
-        {
-          "type": "p",
-          "text": "Kulpa told DW that in many urban areas, it costs nothing to park. Even in zones that are subject to fees, \"it's sometimes very inexpensive,\" he said, adding that \"if you have a resident parking permit, you can park your car in public spaces for just a few cents a day.\""
-        },
-        {
-          "type": "p",
-          "text": "Since June 2020 when the federal government eliminated the €30.70 nationwide cap on resident parking permits, Kulpa says many cities have decided to charge \"more appropriate fees.\""
-        },
-        {
-          "type": "p",
-          "text": "Bonn, for example, raised its yearly license to €360 (about $380) in March 2024, the highest in Germany. However, due in part to a public backlash, the western city has decided to lower the price to €120 as of January 2027."
-        },
-        {
-          "type": "p",
-          "text": "In Reutlingen, south of Stuttgart, the yearly levy has risen to €180, and Kulpa said the city has noticed a difference."
-        },
-        {
-          "type": "p",
-          "text": "\"Significantly fewer resident parking permits were issued because people cleared out their garages and private driveways, which they had previously been using for other purposes,\" he said, adding that people were also turning to other options like car-sharing."
-        },
-        {
-          "type": "p",
-          "text": "Kulpa points out that fewer urban vehicles won't just benefit the roughly 40% of German households living in cities that don't own a car. \"The people who benefit most will be those who rely on their cars,\" he said. \"They'll find parking spots more quickly and get stuck in traffic less often.\""
-        },
-        {
-          "type": "image",
-          "src": "https://static.dw.com/image/80243738_$%7BformatId%7D.jpg",
-          "caption": "Major cities like Berlin are struggling to make space for cars, bikes, scooters and public transportImage: Jürgen Held/picture alliance"
-        },
-        {
-          "type": "p",
-          "text": "A spokesperson for the ADAC, Germany's largest auto club, cautions that any rate hikes should remain \"reasonable and affordable,\" pointing out that families may rely on vehicles, especially larger models."
-        },
-        {
-          "type": "p",
-          "text": "\"The focus should not be solely on making parking more expensive,\" the spokesperson told DW in an email. \"There is also a need for well-thought-out parking concepts and alternatives such as neighborhood parking garages or a good public transportation system. Simply raising prices without providing appropriate alternatives only increases the potential for conflict.\""
-        },
-        {
-          "type": "h",
-          "text": "Cities need to make alternative to cars 'more appealing'"
-        },
-        {
-          "type": "p",
-          "text": "While Müller-Görnert agrees that sufficient parking garages and a reliable public transport network are important, he insists that pricing is key. If a dedicated parking facility is too expensive, he says people will continue to opt for street parking — which is often much cheaper, or even free."
-        },
-        {
-          "type": "p",
-          "text": "\"It's kind of like opening a bar and wanting to get people inside, but offering free beer outside. Nobody is going to come into the bar,\" he said."
-        },
-        {
-          "type": "p",
-          "text": "Kulpa adds that the cost of public transport tickets should at least equal that of one hour of on-street parking, to make it \"more appealing and more affordable to travel into the city by bus and train.\""
-        },
-        {
-          "type": "h",
-          "text": "Making inroads in Bonn's fight against traffic"
-        },
-        {
-          "type": "p",
-          "text": "Both experts beliece the increased revenue from parking fees should be reinvested in sustainable mobility."
-        },
-        {
-          "type": "p",
-          "text": "\"Cities should definitely use the money in a targeted way,\" Müller-Görnert told DW. \"Many cities are already having to cut back on their public transit services, and this money can help ensure they don't have to do that.\""
-        },
-        {
-          "type": "p",
-          "text": "He said the 2023 mobility study found that in cities with alternatives — public transport, adequate bike and pedestrian infrastructure — car traffic had actually decreased, with many people switching to lower cost, easier options if they were made available."
-        },
-        {
-          "type": "p",
-          "text": "Kulpa notes that there are \"more useful things we could do with the roadside,\" such as transforming the space into priority bus lanes or protected bike paths, which would make getting around the city easier for everyone, not just car drivers."
-        },
-        {
-          "type": "p",
-          "text": "\"It's unacceptable for one person to take up 12 square meters of public space while other, significantly more space-efficient forms of mobility get the short end of the stick,\" he said."
         }
       ],
       "truncated": false,
@@ -20950,70 +20881,6 @@
         {
           "type": "p",
           "text": "Sweden has a zero-tolerance policy towards violence against children. It banned corporal punishment in schools as early as 1958 and became the first country in the world to ban it in the home as well in 1979. /dl"
-        }
-      ],
-      "truncated": false,
-      "fx": 6,
-      "source_of_text": "page"
-    },
-    {
-      "id": "inqg-1qla391",
-      "source": "inqg",
-      "title": "Israeli artillery hits a UN facility in Syria, killing 4 UN personnel",
-      "summary": "JERUSALEM — Israeli artillery fire hit a U.N. facility in southern Syria on Wednesday, killing four U.N. personnel including peacekeepers from Nepal, the Israeli military and the United Nations said,…",
-      "byline": "chitoDLV",
-      "section": "Latest Global Nation Stories",
-      "published": "2026-12-16T23:01:13.651Z",
-      "firstSeen": "2026-12-16T23:01:13.651Z",
-      "url": "https://globalnation.inquirer.net/353021/israeli-artillery-hits-united-nations-facility-syria-killing-4-un-personnel",
-      "image": {
-        "src": "https://globalnation.inquirer.net/files/2026/12/israel-un-bomb-17dec2026.jpg",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "A hospital staff and a member of the Israeli forces rush an injured U.N. peacekeeper for treatment at Rambam Hospital in Haifa, northern Israel, Wednesday, Dec. 16, 2026, following an Israeli military strike that hit a U.N. facility in southern Syria during an operational activity, according to the Israeli army. (AP Photo/Rami Shlush)"
-        },
-        {
-          "type": "p",
-          "text": "JERUSALEM — Israeli artillery fire hit a U.N. facility in southern Syria on Wednesday, killing four U.N. personnel including peacekeepers from Nepal, the Israeli military and the United Nations said, in a strike that Israel called inadvertent and Syria characterized as a dangerous escalation."
-        },
-        {
-          "type": "p",
-          "text": "A reserve artillery unit fired a shell that “deviated from its intended target” and struck the U.N. post, Israel’s military said of the findings of its initial inquiry on Wednesday evening. The military’s statement added that the investigation would continue."
-        },
-        {
-          "type": "p",
-          "text": "The incident posed an early test for Israel’s new prime minister, Gadi Eisenkot, who ordered an investigation into the circumstances. Israeli Foreign Minister Yair Lapid said he spoke with his Nepalese counterpart and sent condolences to the families of those who lost their lives."
-        },
-        {
-          "type": "p",
-          "text": "Syria’s Foreign Ministry condemned the strike, calling it an “escalation” that threatens regional stability."
-        },
-        {
-          "type": "p",
-          "text": "The Nepalese government issued a statement condemning what it called a “heinous attack,” saying it was “utterly unacceptable” and “a grave violation of international law.” It called on the U.N. and Israel to identify those responsible and hold them accountable."
-        },
-        {
-          "type": "p",
-          "text": "U.N. Secretary-General Antonio Guterres expressed “profound sorrow” in a statement that said two Nepalese peacekeepers were killed and 12 other Nepalese peacekeepers were wounded. Israel’s military later confirmed that four U.N. personnel were killed."
-        },
-        {
-          "type": "p",
-          "text": "“This is another grim reminder at the sacrifice of our colleagues that risked their lives in the most remote locations, in the most dangerous hotspots, to save lives and to protect civilians,” the U.N. chief told reporters. “And this shows that the international community has a huge debt of gratitude in relation to peacekeepers.”"
-        },
-        {
-          "type": "p",
-          "text": "Israel occupies a U.N.-patrolled buffer zone in southern Syria, which it seized two years ago following the ouster of former Syrian President Bashar Assad in an insurgent offensive. U.N. peacekeepers have been present in the zone, which divides Syria from the Israeli-annexed Golan Heights, since a 1974 disengagement agreement between the two countries."
-        },
-        {
-          "type": "p",
-          "text": "Israeli officials initially described the move as temporary to protect their borders from militant groups. But the military has since set up infrastructure and conducted multiple raids inside Syria. Under the government of former Prime Minister Benjamin Netanyahu, Israeli officials said they planned to occupy the zone indefinitely."
-        },
-        {
-          "type": "p",
-          "text": "Eisenkot has said he is open to negotiating security arrangements with Syria but has not committed to withdrawing any troops. /cdv"
         }
       ],
       "truncated": false,
