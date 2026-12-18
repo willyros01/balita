@@ -1,6 +1,6 @@
 {
   "version": "0.17.20",
-  "updated": "2026-12-18T13:01:29.818Z",
+  "updated": "2026-12-18T13:31:24.329Z",
   "sources": [
     {
       "id": "inq",
@@ -59,7 +59,7 @@
       "summary": "MANILA, Philippines — The Bureau of Immigration (BI) has once again warned Filipinos against deceptive job offers overseas amid a recent series of human trafficking incidents in various ports in the…",
       "byline": "mesarangay",
       "section": "Latest Global Nation Stories",
-      "published": "2026-12-18T13:01:11.646Z",
+      "published": "2026-12-18T13:31:09.973Z",
       "firstSeen": "2026-12-18T06:31:22.207Z",
       "url": "https://globalnation.inquirer.net/353141/bi-warns-public-against-human-trafficking-anew",
       "image": {
@@ -75,7 +75,7 @@
       "truncated": true,
       "fx": 6,
       "source_of_text": "summary",
-      "why": "doorway circuit open after repeated HTTP 403; direct HTTP 403"
+      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
     },
     {
       "id": "inqg-faxe8b",
@@ -84,7 +84,7 @@
       "summary": "LUCENA CITY – The South Korean government on Friday, December 18, expressed its gratitude to the Philippine Coast Guard (PCG) and other responders for their successful rescue of a Korean mother and…",
       "byline": "clopez",
       "section": "Latest Global Nation Stories",
-      "published": "2026-12-18T13:01:11.591Z",
+      "published": "2026-12-18T13:31:09.920Z",
       "firstSeen": "2026-12-18T13:01:11.591Z",
       "url": "https://globalnation.inquirer.net/353151/south-korea-honors-pcg-responders-for-rescuing-missing-mother-son",
       "image": {
@@ -100,7 +100,535 @@
       "truncated": true,
       "fx": 6,
       "source_of_text": "summary",
+      "why": "doorway HTTP 403; direct HTTP 403"
+    },
+    {
+      "id": "abs-vqupf5",
+      "source": "abs",
+      "title": "#WalangPasok: Class suspensions on December 19, 2026",
+      "summary": "Classes and office work are suspended in some areas on December 19, Saturday.",
+      "byline": "",
+      "section": "",
+      "published": "2026-12-18T13:28:53.000Z",
+      "firstSeen": "2026-12-18T13:31:09.920Z",
+      "url": "https://www.abs-cbn.com/news/regions/2026/12/18/-walangpasok-class-suspensions-on-december-19-2026-2128",
+      "image": null,
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Classes and office work are suspended in some areas on December 19, Saturday."
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "headline only by design — this outlet blocks article pages"
+    },
+    {
+      "id": "dw-14kn4m4",
+      "source": "dw",
+      "title": "FDA clears cancer blood test, but survival proof is missing",
+      "summary": "The US has approved the first blood test that screens dozens of cancers at once. It can find some that have no routine screening, but it misses about two in three. Do experts consider it a…",
+      "byline": "Kaukab Shairani",
+      "section": "",
+      "published": "2026-12-18T13:26:00.000Z",
+      "firstSeen": "2026-12-18T13:31:09.973Z",
+      "url": "https://www.dw.com/en/fda-clears-cancer-blood-test-but-survival-proof-is-missing/a-80255380?maca=en-rss-en-all-1573-rdf",
+      "image": {
+        "src": "https://static.dw.com/image/59162298_6.jpg",
+        "caption": "The test, called Galleri, is made by Grail, a California-based biotech company that develops blood tests for cancer.Image: Kirsty Wigglesworth/AP Photo/picture alliance"
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "The US has approved a blood test that screens for dozens of cancers at once. But in two large studies that began in 2021 – one in the US and Canadaand one in the UK– it detected only about one in three cancers. There is no proof yet that it saves lives."
+        },
+        {
+          "type": "p",
+          "text": "The test, called Galleri, is made by Grail, a California-based biotech company that develops blood tests for cancer. On December 15, the US Food and Drug Administration (FDA) approved itfor adults aged 50 and older who are not already being checked for suspected cancer. Doctors can order the test, which is carried out on a single blood sample. It is the first of its kind to win FDA approval, although US doctors have been able to prescribe it since 2021."
+        },
+        {
+          "type": "h",
+          "text": "How does the Galleri cancer blood test work?"
+        },
+        {
+          "type": "p",
+          "text": "Both healthy cells and cancer cells shed tiny fragments of DNA into the blood. Galleri searches through those pieces for chemical patterns that are known to be typical of cancer."
+        },
+        {
+          "type": "p",
+          "text": "\"Different cancer types have different patterns in their DNA,\" says Cristian Tomasetti, who directs a cancer prevention and early detection center at City of Hope, a US cancer research organization. This allows the test to suggest where a tumor may be in the body."
+        },
+        {
+          "type": "p",
+          "text": "Tomasetti helped develop the technology behind Cancerguard, a rival blood test now owned by US health care company Abbott. He says he is no longer involved with the test's maker."
+        },
+        {
+          "type": "p",
+          "text": "A positive result is not a diagnosis, according to Grail. Patients who receive one need further tests to confirm whether they actually do have cancer."
+        },
+        {
+          "type": "h",
+          "text": "How accurate is the Galleri test?"
+        },
+        {
+          "type": "p",
+          "text": "Two large studies, both funded by Grail, informed the FDA's decision. Across a 12-month period, the test found 35% of cancers in a North American study and 31.6% in a British one, according to the FDA. In other words, around two out of three people who had cancer during this period were not identified as such by the test."
+        },
+        {
+          "type": "p",
+          "text": "On the other hand, few people without cancer were wrongly told they might have it. And in the British trial, a little over half of the trial participants who received a positive result turned out to have cancer. In the North American study, the FDA puts that share at about 77%."
+        },
+        {
+          "type": "p",
+          "text": "Receiving a negative result, however, does not rule out cancer, the FDA says. One worry about employing the test on a wide scale is that people who get a negative result will skip mammograms or other routine prevention checks. That \"remains a real concern for the medical community,\" says Carmen Guerra, a professor of medicine at the University of Pennsylvania who has helped write US guidance on cancer screening. She has served on an advisory board for Guardant Health, which also makes cancer blood tests."
+        },
+        {
+          "type": "h",
+          "text": "Prostate cancer: The shift in early detection"
+        },
+        {
+          "type": "h",
+          "text": "Can one blood test detect all cancers?"
+        },
+        {
+          "type": "p",
+          "text": "Some tumors release more DNA into the blood than others. This is why the test finds some types of cancer more easily, Tomasetti says."
+        },
+        {
+          "type": "p",
+          "text": "Small tumors are the hardest to spot. \"The smaller a cancer is, the smaller the amount of cancer cells which are dying and whose content is shed into the blood stream,\" he says. The current tests \"don't do well at finding cancers at the earliest stages,\" he adds."
+        },
+        {
+          "type": "p",
+          "text": "Pancreatic, ovarian and liver cancer though are often only discovered at an advanced stage, when they are harder to treat, because there are currently no general screening programs for those conditions. \"Galleri may help find some of those cancers,\" Guerra says."
+        },
+        {
+          "type": "p",
+          "text": "The British trial, run within the framework of the country’s National Health Service, included more than 142,000 people aged 50-77. Half were offered the test once a year for three years."
+        },
+        {
+          "type": "p",
+          "text": "The trial's main goal was to reduce the number of cancers diagnosed at stages 3 and 4, when the disease is advanced. It did not find a significant drop."
+        },
+        {
+          "type": "p",
+          "text": "There were fewer stage 4 cases, but the researchers say longer follow-up is needed."
+        },
+        {
+          "type": "p",
+          "text": "FDA approval therefore does not mean that the test \"helps people live longer,\" Guerra says."
+        },
+        {
+          "type": "h",
+          "text": "Who should consider a cancer blood test?"
+        },
+        {
+          "type": "p",
+          "text": "Anyone thinking about having the test should first be up to date with routine screenings, Guerra says. If they are over 50, they could then discuss it with their doctor. The test may find cancer, but a false alarm could lead to unnecessary scans, procedures and surgery."
+        },
+        {
+          "type": "p",
+          "text": "The test costs more than €700, and Guerra says insurance does not cover it. Until it does, she warns, \"we will widen existing health care gaps and disparities.\""
+        },
+        {
+          "type": "h",
+          "text": "Was the FDA's approval of Galleri political?"
+        },
+        {
+          "type": "p",
+          "text": "In September, a panel of 10 outside experts advised the FDAon the test. Six said it was effective, while four said it was not. Seven said its benefits outweighed its risks, two disagreed, and one refrained from voting."
+        },
+        {
+          "type": "p",
+          "text": "The US Congress passed a law this year that allows Medicare, the government's health insurance program mainly for people 65 and older, to cover such tests from 2028 at the earliest."
+        },
+        {
+          "type": "p",
+          "text": "The Washington Sun, a US news outlet, reportedin September that Health Secretary Robert F Kennedy Jr wanted a federal health panel to recommend such tests, citing former officials. However, it is unclear whether politics influenced any FDA decision."
+        },
+        {
+          "type": "h",
+          "text": "Will the cancer blood test come to Europe?"
+        },
+        {
+          "type": "p",
+          "text": "Dimo Dietrich, a biomarker researcher at University Hospital Bonn, told Germany's Science Media Center that European rules require companies to show that a test works accurately, but not that it benefits patients. He expects Galleri to be available in Europe soon if Grail wants to sell it there. Public health insurers, however, are unlikely to pay without proof that it helps patients, he says."
+        },
+        {
+          "type": "h",
+          "text": "Is the cancer blood test a breakthrough?"
+        },
+        {
+          "type": "p",
+          "text": "Doctors now have an FDA-approved way to look for many cancers with one blood sample. But no study has yet shown that it helps people live longer."
+        },
+        {
+          "type": "p",
+          "text": "Researchers plan to study cancer deaths in the British trial three and six years after its final visits."
+        }
+      ],
+      "truncated": false,
+      "fx": 6,
+      "source_of_text": "page"
+    },
+    {
+      "id": "mb-fcz8i0",
+      "source": "mb",
+      "title": "Stocks seal second weekly gain as reserves top $100 billion",
+      "summary": "Local equities market sealed a second consecutive weekly gain on Friday, Dec. 18, after a record November balance of payments (BOP) surplus and FTSE Philippine Index rebalancing trades. The…",
+      "byline": "",
+      "section": "",
+      "published": "2026-12-18T13:24:00.000Z",
+      "firstSeen": "2026-12-18T13:31:09.921Z",
+      "url": "https://mb.com.ph/article/10949090/business/the-stock-market/stocks-seal-second-weekly-gain-as-reserves-top-100-billion",
+      "image": {
+        "src": "https://mb.com.ph/manilabulletin/uploads/images/2026/12/18/154923.webp",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Local equities market sealed a second consecutive weekly gain on Friday, Dec. 18, after a record November balance of payments (BOP) surplus and FTSE Philippine Index rebalancing trades. The Philippine Stock Exchange index (PSEi) rose 37.07 points, or 0.67 percent, to finish at 5,597.12, leaving the benchmark 22.58 points, or 0.41 percent, higher for the week and 2.88 points shy of 5,600. The All Shares index moved up 13.35 points, or 0.43 percent, to settle at 3,103.79. Property led the sectors with a 2.03 percent jump, ahead of Financials at 1.34 percent, Holding Firms at 0.96 percent, and Mining and Oil at 0.60 percent. Industrial slipped 0.45 percent, while Services fell 0.31 percent. Volume hit 655.64 million shares worth ₱8.59 billion across 89,576 trades, with losers outnumbering winners, 105 to 88, and 59 unchanged. Net turnover stood at ₱8.00 billion without extraordinary block sales. International Container Terminal Services Inc. topped trading at ₱2.43 billion, down 0.64 percent. Heavyweights offset the drop, with SM Investments Corp. up 2.58 percent, Bank of the Philippine Islands up 2.30 percent, and Metropolitan Bank & Trust Co. up 2.13 percent. Regina Capital Development Corp. (RCDC) managing director Luis Limlingan said the PSEi kept “positive momentum following the FTSE Philippine Index rebalancing.” Limlingan noted that the surplus “provided some relief amid lingering concerns over the domestic economic outlook.” Bangko Sentral ng Pilipinas (BSP) data showed a record November BOP surplus of $4.243 billion, reversing deficits of $1.5 billion in October and $225 million in November 2025. Rizal Commercial Banking Corp. (RCBC) chief economist Michael Ricafort traced the turnaround to lower November crude oil prices that “reduced the country’s oil import bill, trade deficit, and current account deficit.” He pointed to $1.26 billion from three-year Retail Dollar Bonds (RDBs) and US dollar inflows from overseas Filipino worker (OFW) remittances, business process outsourcing (BPO) revenues, exports, foreign direct investments, and tourism receipts. End-November gross international reserves (GIR) reached $100.5 billion, up from $98 billion in October, covering 6.2 months of imports and about 3.3 times short-term external debt on residual maturity. Ahead, both the BOP and GIR “could improve amid the net decline in global crude oil prices,” Ricafort added."
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "direct circuit open after repeated HTTP 403"
+    },
+    {
+      "id": "mb-15h6l5t",
+      "source": "mb",
+      "title": "SM Supermalls now sees its 100th mall arriving in 2029",
+      "summary": "SM Supermalls now expects to reach 100 malls in the Philippines by 2029 instead of its earlier 2028 target due to construction delays. “The 100 stores will be by 2029, baka,” SM Supermalls President…",
+      "byline": "",
+      "section": "",
+      "published": "2026-12-18T13:20:00.000Z",
+      "firstSeen": "2026-12-18T13:31:09.973Z",
+      "url": "https://mb.com.ph/article/10949089/business/the-stock-market/sm-supermalls-now-sees-its-100th-mall-arriving-in-2029",
+      "image": {
+        "src": "https://mb.com.ph/manilabulletin/uploads/images/2026/12/18/154922.webp",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "SM Supermalls now expects to reach 100 malls in the Philippines by 2029 instead of its earlier 2028 target due to construction delays. “The 100 stores will be by 2029, baka,” SM Supermalls President Steven T. Tan told reporters late Thursday, Dec. 17. Tan noted that the buildout setbacks remain manageable. “There are some construction delays, but it’s manageable,” Tan said. The mall operator currently runs 91 domestic malls following the Nov. 27 opening of SM Nuvali in Sta. Rosa, Laguna. For the first half of 2027, Tan mapped out openings in General Trias, Cavite, and Tagum, Davao del Norte. On SM Harrison Plaza in Manila, Tan pointed to a late 2027 or early 2028 launch window. SM Prime Holdings Inc. previously earmarked more than ₱6 billion in April 2026 to redevelop the Manila property. “We’ll try to see if we can open last quarter next year or first quarter of 2028,” Tan added. Meanwhile, SM City Iligan is scheduled to open in 2028. Despite tighter construction timelines, Tan maintained that total leasable space continues to grow and expressed strong confidence in local retail demand. “We have a lot of expansion plans, so the additional square meters have been growing and we’re still very, very confident with the retail industry here in the Philippines,” Tan noted. In the fourth quarter of 2026, SM Prime added roughly 70,000 square meters of gross floor area through upgrades at SM City Iloilo, SM City Sto. Tomas, and SM City Naga, bringing its total retail footprint to 10 million square meters in the Philippines. SM Prime expects to spend ₱80 billion to ₱100 billion in capital expenditures for 2027, with a focus on completing ongoing mall developments and redevelopments."
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "direct circuit open after repeated HTTP 403"
+    },
+    {
+      "id": "inq-1k8djvl",
+      "source": "inq",
+      "title": "10,100 marijuana plants worth P2M destroyed in Benguet, Ilocos Sur",
+      "summary": "CALASIAO, Pangasinan — Police and anti-narcotics operatives destroyed about 10,100 fully grown marijuana plants worth an estimated P2.02 million in two plantation sites along the boundary of Benguet…",
+      "byline": "",
+      "section": "",
+      "published": "2026-12-18T13:11:47.000Z",
+      "firstSeen": "2026-12-18T13:31:09.920Z",
+      "url": "https://newsinfo.inquirer.net/2360044/10100-marijuana-plants-worth-p2m-destroyed-in-benguet-ilocos-sur",
+      "image": {
+        "src": "https://newsinfo.inquirer.net/files/2022/09/Benguet-map-filephoto-091122-300x171.jpg",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "CALASIAO, Pangasinan — Police and anti-narcotics operatives destroyed about 10,100 fully grown marijuana plants worth an estimated P2.02 million in two plantation sites along the boundary of Benguet and Ilocos Sur on Thursday, Dec. 17. READ: P2.34-M worth of marijuana plants uprooted in Ilocos Sur The eradication operation, conducted from 2:30 p.m. to 9 p.m. in coordination with the Philippine Drug Enforcement Agency (PDEA), covered a combined area of 2,200 square meters in Sitio Bekes, Kibungan, Benguet, and Barangay Licungan, Sugpon, Ilocos Sur. Police said the first plantation covered about 700 square meters and contained an estimated 5,600 fully grown marijuana [&hellip;]... Keep on reading: 10,100 marijuana plants worth P2M destroyed in Benguet, Ilocos Sur"
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
       "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
+    },
+    {
+      "id": "abs-sd6v7d",
+      "source": "abs",
+      "title": "TV PATROL: Brent, Ralph at River dinumog ng fans sa concert ticket selling",
+      "summary": "Dinumog ng fans ang PBB heartthrobs na sina Brent Manalo, Ralph de Leon at River Joseph sa ticket selling ng kanilang Valentine show na 'Four the Love.'",
+      "byline": "",
+      "section": "",
+      "published": "2026-12-18T13:11:39.000Z",
+      "firstSeen": "2026-12-18T13:31:09.973Z",
+      "url": "https://www.abs-cbn.com/entertainment/showbiz/music/2026/12/18/tv-patrol-brent-ralph-at-river-dinumog-ng-fans-sa-concert-ticket-selling-2111",
+      "image": null,
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Dinumog ng fans ang PBB heartthrobs na sina Brent Manalo, Ralph de Leon at River Joseph sa ticket selling ng kanilang Valentine show na 'Four the Love.'"
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "headline only by design — this outlet blocks article pages"
+    },
+    {
+      "id": "inq-6xl4r1",
+      "source": "inq",
+      "title": "Mandaue SK Federation president Jumao-as steps down to pursue doctorate",
+      "summary": "MANDAUE CITY, Cebu — Mandaue City Sangguniang Kabataan (SK) Federation President Fleuritz Gayle Jumao-as has stepped down from her post to focus on her postgraduate education, particularly her…",
+      "byline": "nnasol",
+      "section": "",
+      "published": "2026-12-18T13:10:00.000Z",
+      "firstSeen": "2026-12-18T13:31:09.973Z",
+      "url": "https://cebudailynews.inquirer.net/795484/mandaue-sk-federation-president-jumao-as-steps-down-to-pursue-doctorate",
+      "image": {
+        "src": "https://cebudailynews.inquirer.net/files/2026/12/Image_27d9b23b228a1a4b-1-620x349.jpeg",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "MANDAUE CITY, Cebu — Mandaue City Sangguniang Kabataan (SK) Federation President Fleuritz Gayle Jumao-as has stepped down from her post to focus on her postgraduate education, particularly her pursuit of a Doctor of Public Health degree."
+        },
+        {
+          "type": "p",
+          "text": "Jumao-as announced her resignation during her privilege speech before the Mandaue City Council on Friday, December 18, saying she made the decision out of respect for the position and the people she serves."
+        },
+        {
+          "type": "p",
+          "text": "She said the demands of her doctoral studies require more time and attention, making it difficult to balance her academic responsibilities with her duties as SK Federation president."
+        },
+        {
+          "type": "p",
+          "text": "“The people of Mandaue deserve a public servant who can give them 100% of her time, commitment, and dedication,” Jumao-as said, adding that she did not want to remain in office simply for the sake of holding the position."
+        },
+        {
+          "type": "h",
+          "text": "Fleuritz Gayle Jumao-as‘ achievements"
+        },
+        {
+          "type": "p",
+          "text": "A registered medical technologist, Jumao-as previously completed a Master of Science in Medical Technology degree while serving in public office. She said stepping down will allow her to pursue her long-standing passion for healthcare and public health."
+        },
+        {
+          "type": "p",
+          "text": "During her speech, she looked back on her accomplishments, including recognition received by the SK council of Barangay Paknaan under her leadership as chairperson. Among the honors were Most Outstanding Sangguniang Kabataan in Mandaue City for fiscal year 2024, as well as awards for Best Practice in Agriculture and Best Practice in Active Citizenship during the Outstanding Young Leaders of Mandaue Awards."
+        },
+        {
+          "type": "p",
+          "text": "She also cited her recognition at the Aptik Awards 2026 as a top-performing SK Federation president in Cebu province, alongside distinctions given to the Mandaue City SK Federation and Local Youth Development Council."
+        },
+        {
+          "type": "p",
+          "text": "Jumao-as was elected as the city’s SK Federation president in November 2023."
+        },
+        {
+          "type": "p",
+          "text": "She thanked the city government, her colleagues, SK officials from the city’s 27 barangays, and everyone who supported her throughout her tenure."
+        },
+        {
+          "type": "p",
+          "text": "She stressed that the recognitions were not hers alone, but the result of collective efforts by the people who worked with her."
+        },
+        {
+          "type": "h",
+          "text": "Complaint"
+        },
+        {
+          "type": "p",
+          "text": "A complaint was previously filed before the Office of the Ombudsman against Jumao-as over an alleged unpaid amount of P1.3 million for various SK activities, including the Silhig Festival. Private individual Renato “Jay-R” Yosores Jr. was also named as a respondent."
+        },
+        {
+          "type": "p",
+          "text": "The complaint was filed by catering services business owner Wendell B. Basaca. In his affidavit-complaint dated August 17, 2026, Basaca alleged that the respondents failed to repay money he had lent to finance SK-organized activities."
+        },
+        {
+          "type": "p",
+          "text": "He claimed that Jumao-as approached him in 2025 to borrow P700,000 for the Silhig Festival, assuring him that the amount would be repaid once the event’s subsidy was released. Basaca further alleged that an additional P500,000 was requested to finance The Outstanding Youth Award (TOYA), held in February 2025, with the funds released in installments."
+        },
+        {
+          "type": "p",
+          "text": "He said that despite repeated assurances and follow-ups, the money remained unpaid, according to the complaint filed with the Ombudsman."
+        },
+        {
+          "type": "p",
+          "text": "The complainant asked the Ombudsman to investigate the respondents over alleged violations of Republic Act No. 3019, or the Anti-Graft and Corrupt Practices Act, and Republic Act No. 6713, or the Code of Conduct and Ethical Standards for Public Officials and Employees."
+        },
+        {
+          "type": "p",
+          "text": "Before the complaint story was published, CDN Digital tried to reach Jumao-as for comment through her social media account, but received no response."
+        },
+        {
+          "type": "p",
+          "text": "Meanwhile, Mandaue City Councilor Joel Seno said on Friday, December 18, that the order of succession will take effect following Jumao-as’ departure, with the SK Federation vice president expected to assume the presidency."
+        },
+        {
+          "type": "p",
+          "text": "Seno said Jumao-as’ resignation will take effect on January 1, 2027, with her successor expected to assume office on January 2 to ensure continuity of public service. The federation’s vice president is Bianca Leighne Malig-on."
+        },
+        {
+          "type": "p",
+          "text": "He added that arrangements concerning committee assignments and chairmanships will still be determined when the council convenes next year.///"
+        }
+      ],
+      "truncated": false,
+      "fx": 6,
+      "source_of_text": "page"
+    },
+    {
+      "id": "grd-oxdyy7",
+      "source": "grd",
+      "title": "Palestinian woman with terminal cancer held by Israel for two months for carrying headphones",
+      "summary": "<p>Amal Rifi, 60, was detained after entering Gaza from Egypt to spend her last days with family</p><p>A 60-year-old Palestinian woman with terminal cancer has been held by Israel for two months…",
+      "byline": "Lorenzo Tondo",
+      "section": "Gaza",
+      "published": "2026-12-18T13:06:17.000Z",
+      "firstSeen": "2026-12-18T13:31:09.983Z",
+      "url": "https://www.theguardian.com/world/2026/dec/18/palestinian-woman-with-terminal-cancer-held-by-israel-for-two-months-for-carrying-headphones",
+      "image": {
+        "src": "https://i.guim.co.uk/img/media/3d2ba04e8939b8d3a999d183873abfa3f76368fd/0_33_985_788/master/985.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=00cf44733791b3f3fa0104b63bf03c8b",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "<p>Amal Rifi, 60, was detained after entering Gaza from Egypt to spend her last days with family</p><p>A 60-year-old Palestinian woman with terminal cancer has been held by Israel for two months without treatment after being detained while crossing back into Gaza from Egypt – where she was undergoing chemotherapy – because she was carrying headphones, which Israel bans from entering the territory.</p><p>Amal Rifi, a mother of 12, had been evacuated in early October for urgent care in Egypt, where doctors told her that her cancer was terminal. She decided to return to Gaza to spend the time she had left with her family and continue chemotherapy to slow the progression of the disease.</p> <a href=\"https://www.theguardian.com/world/2026/dec/18/palestinian-woman-with-terminal-cancer-held-by-israel-for-two-months-for-carrying-headphones\">Continue reading...</a>"
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "direct circuit open after repeated HTTP 403"
+    },
+    {
+      "id": "dw-1tgpy09",
+      "source": "dw",
+      "title": "Germany news: Coalition divided over approach to AfD ban",
+      "summary": "Germany's governing coalition showed signs of division over a possible ban on the far-right AfD. The party itself accused its political opponents of trying to sideline it. Follow DW for the latest.",
+      "byline": "Richard Connor",
+      "section": "",
+      "published": "2026-12-18T13:05:00.000Z",
+      "firstSeen": "2026-12-18T13:31:09.992Z",
+      "url": "https://www.dw.com/en/germany-news-coalition-divided-over-approach-to-afd-ban/live-80260581?maca=en-rss-en-all-1573-rdf",
+      "image": {
+        "src": "https://static.dw.com/image/80209848_6.jpg",
+        "caption": "Some protesters have called for a ban on the far-right AfD party since it formed government in Saxony-Anhalt last weekImage: Franziska Kraufmann/dpa/picture alliance"
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Published December 18, 2026last updated December 18, 2026"
+        },
+        {
+          "type": "h",
+          "text": "German lawmakers react to Bundesrat vote on AfD"
+        },
+        {
+          "type": "p",
+          "text": "Members of Germany's upper house, the Bundesrat, as well as the federal government have reacted after a vote to establish a working group that will assess legal grounds for banning the far-right Alternative for Germany party (AfD)."
+        },
+        {
+          "type": "p",
+          "text": "Federal Interior Minister Alexander Dobrindt of the Bavarian conservative CSU party, criticized the proposal as \"not particularly useful.\""
+        },
+        {
+          "type": "p",
+          "text": "Dobrindt defended his alternative to set up an independent panel of judges. Speaking in Berlin on Friday, he said he favored \"a broader approach\" than the initiative approved by the Bundesrat and expected the governing coalition to discuss it."
+        },
+        {
+          "type": "p",
+          "text": "Center-left Social Democrat Federal Justice Minister Stefanie Hubig called for a swift review of a potential AfD ban. She said a \"democracy capable of defending itself must not lose its way in endless discussions.\""
+        },
+        {
+          "type": "p",
+          "text": "Conservative Christian Democrat Daniel Günther, state premier of Schleswig-Holstein, welcomed the move however, saying the \"respect\" for the elections in Saxony-Anhalt \"does not, by any means, absolve us of our responsibility to protect democracy.\""
+        },
+        {
+          "type": "p",
+          "text": "The new state premier of Saxony-Anhalt, Ulrich Siegmund from the far-right Alternative for Germany (AfD), said in the Bundesrat, that the move was an attempt to \"get rid of unwelcome competition.\""
+        },
+        {
+          "type": "p",
+          "text": "\"If you have a problem with us, why not simply try practicing good policy?\" he said on Friday ahead of the vote."
+        },
+        {
+          "type": "p",
+          "text": "AfD's federal leader Alice Weidel reacted to the vote by calling it \"a concerted attack on the opposition and the party by far the strongest in the polls.\" The far-right party has for months led opinion polls at around 28%."
+        }
+      ],
+      "truncated": false,
+      "fx": 6,
+      "source_of_text": "page"
+    },
+    {
+      "id": "abs-1vqp2je",
+      "source": "abs",
+      "title": "Upsilon 'boss man' confirms presence at 2 activities probed in Basti death",
+      "summary": "The head of the Upsilon Sigma Phi fraternity confirmed Friday that he attended two fraternity activities now under investigation in connection with the death of UP Diliman student Nico Sebastian…",
+      "byline": "",
+      "section": "",
+      "published": "2026-12-18T13:04:50.000Z",
+      "firstSeen": "2026-12-18T13:31:11.815Z",
+      "url": "https://www.abs-cbn.com/news/nation/2026/12/18/upsilon-boss-man-confirms-presence-at-2-activities-probed-in-basti-death-2104",
+      "image": null,
+      "blocks": [
+        {
+          "type": "p",
+          "text": "The head of the Upsilon Sigma Phi fraternity confirmed Friday that he attended two fraternity activities now under investigation in connection with the death of UP Diliman student Nico Sebastian “Basti” Roque."
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "headline only by design — this outlet blocks article pages"
+    },
+    {
+      "id": "inq-10nf7sc",
+      "source": "inq",
+      "title": "South Korea honors PCG, responders for rescuing missing mother, son",
+      "summary": "LUCENA CITY – The South Korean government on Friday, December 18, expressed its gratitude to the Philippine Coast Guard (PCG) and other responders for their successful rescue of a Korean mother and…",
+      "byline": "",
+      "section": "",
+      "published": "2026-12-18T12:59:09.000Z",
+      "firstSeen": "2026-12-18T13:31:10.543Z",
+      "url": "https://globalnation.inquirer.net/353151/south-korea-honors-pcg-responders-for-rescuing-missing-mother-son",
+      "image": {
+        "src": "https://globalnation.inquirer.net/files/2026/12/South-Korea-honors-PCG-620x413.jpg",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "LUCENA CITY – The South Korean government on Friday, December 18, expressed its gratitude to the Philippine Coast Guard (PCG) and other responders for their successful rescue of a Korean mother and her son who went missing in the waters off the town of Mabini in Batangas on December 11. South Korean Consul General Lee Hanil presented Letters of Appreciation to the leadership and personnel of Coast Guard District Southern Tagalog (CGDSTL) and their partner agencies during a ceremony at the PCG headquarters in Batangas City, according to a CGDSTL report. During the ceremony, Captain Airland Lapitan, acting deputy commander of [&hellip;]... Keep on reading: South Korea honors PCG, responders for rescuing missing mother, son"
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
+    },
+    {
+      "id": "grd-1pksydm",
+      "source": "grd",
+      "title": "Letter to Giorgia Meloni about poor state of Roman road in Spain goes viral",
+      "summary": "<p>Fed up with state of highway in Extremadura, local man sends tongue-in-cheek message to Italian PM</p><p>What have the Romans ever done for the south-western Spanish region of Extremadura? Apart…",
+      "byline": "Sam Jones in Madrid",
+      "section": "Spain",
+      "published": "2026-12-18T12:57:51.000Z",
+      "firstSeen": "2026-12-18T13:31:09.965Z",
+      "url": "https://www.theguardian.com/world/2026/dec/18/letter-giorgia-meloni-roman-road-spain-goes-viral",
+      "image": {
+        "src": "https://i.guim.co.uk/img/media/f925fda14353301a5dd695f462830a7939b8ff39/1278_0_6507_5205/master/6507.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=0241d3b3bbb46bd4ce5b5d9e955bc24b",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "<p>Fed up with state of highway in Extremadura, local man sends tongue-in-cheek message to Italian PM</p><p>What have the Romans ever done for the south-western Spanish region of Extremadura? Apart from bequeathing it a <a href=\"https://turismomerida.org/what-to-see/roman-theatre/\">magnificent theatre</a> and <a href=\"https://turismoextremadura.com/en/w/the-roman-aqueduct-of-los-milagros\">aqueduct</a> in Mérida, a <a href=\"https://turismoambrozcaparra.es/roman-city-of-caparra/?lang=en\">rare four-sided arch in Cáparra</a>, and an imposing <a href=\"https://en.wikipedia.org/wiki/Alc%C3%A1ntara_Bridge\">stone bridge in Alcántara</a>, they also built a road known as the “<em>calzada </em><em>romana</em>”, which is now a ragged, potholed and dangerous shadow of its former imperial glory.</p><p>Fed up with bureaucratic impasses in Spain, one local man from the nearby town of Valdelacalzada has written <a href=\"https://www.facebook.com/gerardo.tamayogonzalez/posts/pfbid02PgT7gAngdhNRRBrtxwonLpg1swGcj6tR9Q2LNRukFH9di4YzmujXjqnnghHBbjHJl\">a tongue-in-cheek letter</a> to Italy’s prime minister, Giorgia Meloni, asking her to oversee the repair of the thoroughfare her ancestors constructed.</p> <a href=\"https://www.theguardian.com/world/2026/dec/18/letter-giorgia-meloni-roman-road-spain-goes-viral\">Continue reading...</a>"
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "direct circuit open after repeated HTTP 403"
     },
     {
       "id": "abs-1inqy9a",
@@ -123,6 +651,31 @@
       "fx": 6,
       "source_of_text": "summary",
       "why": "headline only by design — this outlet blocks article pages"
+    },
+    {
+      "id": "mb-1v1uccm",
+      "source": "mb",
+      "title": "VP Sara claims impeachment trial was about 'power struggle', not evidence",
+      "summary": "Vice President Sara Duterte, who was convicted by the impeachment court, claimed that her trial was driven by a political power struggle rather than evidence, maintaining that the proceedings were…",
+      "byline": "",
+      "section": "",
+      "published": "2026-12-18T12:55:00.000Z",
+      "firstSeen": "2026-12-18T13:31:11.815Z",
+      "url": "https://mb.com.ph/article/10949087/philippines/national/vp-sara-claims-impeachment-trial-was-about-power-struggle-not-evidence",
+      "image": {
+        "src": "https://mb.com.ph/manilabulletin/uploads/images/2026/12/18/154920.webp",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Vice President Sara Duterte, who was convicted by the impeachment court, claimed that her trial was driven by a political power struggle rather than evidence, maintaining that the proceedings were part of an effort to remove her from the country's political landscape. After attending a Thanksgiving Mass at San Pedro Cathedral in Davao City on Friday, Dec. 18, Duterte questioned the basis of the Senate impeachment court's decision to convict her. “The impeachment trial, kung makikita nyo, was not about proof and evidence. It was about power struggle. Politika yun, ano yun, pang-aagaw ng kapangyarihan (The impeachment trial, as you can see, was not about proof and evidence. It was about a power struggle. It was politics, an attempt to seize power),” she said. Asked whether the proceedings were intended to prevent her from running in the 2028 elections or to stop her from pursuing President Marcos and his family, Duterte said these were among the political motivations behind the case. “Kasama na yun, kasama na yun na hindi ako... maging kandidato sa 2028 election, hahabulin si BBM at ang pamilya niya (That is part of it, including preventing me from becoming a candidate in the 2028 elections and pursuing BBM and his family),” she said. Next president's job Duterte added that holding the next president accountable would be among the responsibilities of the country's next chief executive. “Trabaho talaga yun ng susunod na president (That is really the job of the next president),” she said. She further argued that the next president would be failing the Filipino people if no action were taken. “And kapag hindi yun ginawa ng susunod na president (If the next president does not do that), he is not faithful to the Filipino people,” she said. Duterte made the remarks a day after the Senate impeachment court convicted her on Dec. 17. In the same interview, she said she did not watch the reading of the senator-judges' individual judgments and instead looked at the final voting result. “Hindi ako nanood. Hindi ako nanood nung reading ng kanilang judgment ng mga senator judges. Ang tinignan ko na lang is yung (I did not watch. I did not watch the reading of the senator-judges' judgments. I just looked at the) final vote, which turned out 15-4-1,” she said. Duterte said the result showed why the threshold was lowered, claiming that there were not enough votes to reach 16. Possible legal remedies Duterte also said she had yet to meet with her lawyers to discuss possible legal remedies, as her defense team had been preparing for the impeachment proceedings since January. “Madaming mga valid na legal questions sa mga pangyayari doon sa impeachment na yon (There are many valid legal questions surrounding what happened in that impeachment),” she said. She said her lawyers should be given time to rest and spend Christmas with their families before discussing the next steps. RELATED STORY: https://mb.com.ph/2026/12/17/what-happens-next-after-vp-saras-impeachment-conviction"
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "direct circuit open after repeated HTTP 403"
     },
     {
       "id": "abs-13pnne5",
@@ -213,7 +766,7 @@
       "truncated": true,
       "fx": 6,
       "source_of_text": "summary",
-      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
+      "why": "doorway HTTP 403; direct HTTP 403"
     },
     {
       "id": "cbc-ptm5ph",
@@ -553,7 +1106,7 @@
       "truncated": true,
       "fx": 6,
       "source_of_text": "summary",
-      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
+      "why": "doorway circuit open after repeated HTTP 403; direct HTTP 403"
     },
     {
       "id": "bbc-1erllnn",
@@ -1010,7 +1563,7 @@
       "id": "grd-1qfdvu0",
       "source": "grd",
       "title": "Former priest of Sheffield cult-like Christian movement jailed for rape and sexual abuse",
-      "summary": "<p>Chris Brian sentenced to 16 years after using position at Nine O’Clock Service in 1980s and 1990s to attack women</p><p>A former priest who led a cult-like “rave” Christian movement has been…",
+      "summary": "<p>Chris Brain sentenced to 16 years after using position at Nine O’Clock Service in 1980s and 1990s to attack women</p><p>A former priest who led a cult-like “rave” Christian movement has been…",
       "byline": "Mark Brown North of England correspondent",
       "section": "Crime",
       "published": "2026-12-18T12:23:01.000Z",
@@ -1023,7 +1576,7 @@
       "blocks": [
         {
           "type": "p",
-          "text": "<p>Chris Brian sentenced to 16 years after using position at Nine O’Clock Service in 1980s and 1990s to attack women</p><p>A former priest who led a cult-like “rave” Christian movement has been jailed for 16 years for the rape and sexual abuse of women who were gaslit into believing his actions were “ordained by God”.</p><p>Chris Brain, 69, was the leader of the Nine O’Clock Service (NOS) in Sheffield in the 1980s and 1990s, a church designed to attract young people with live music and an atmosphere more like a nightclub than traditional worship.</p> <a href=\"https://www.theguardian.com/society/2026/dec/18/former-priest-chris-brian-sheffield-nine-o-clock-service-christian-movement-jailed\">Continue reading...</a>"
+          "text": "<p>Chris Brain sentenced to 16 years after using position at Nine O’Clock Service in 1980s and 1990s to attack women</p><p>A former priest who led a cult-like “rave” Christian movement has been jailed for 16 years for the rape and sexual abuse of women who were gaslit into believing his actions were “ordained by God”.</p><p>Chris Brain, 69, was the leader of the Nine O’Clock Service (NOS) in Sheffield in the 1980s and 1990s, a church designed to attract young people with live music and an atmosphere more like a nightclub than traditional worship.</p> <a href=\"https://www.theguardian.com/society/2026/dec/18/former-priest-chris-brian-sheffield-nine-o-clock-service-christian-movement-jailed\">Continue reading...</a>"
         }
       ],
       "truncated": true,
@@ -1601,7 +2154,7 @@
       "truncated": true,
       "fx": 6,
       "source_of_text": "summary",
-      "why": "doorway circuit open after repeated HTTP 403; direct HTTP 403"
+      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
     },
     {
       "id": "rap-17jlkgu",
@@ -2432,6 +2985,31 @@
       "truncated": false,
       "fx": 6,
       "source_of_text": "page"
+    },
+    {
+      "id": "mb-z99wig",
+      "source": "mb",
+      "title": "Higher bills, governance worries dim Filipino hopes for early 2027",
+      "summary": "Filipino household outlook weakened in the fourth quarter of 2026, as sentiment turned more pessimistic due to elevated living costs and governance issues, according to the latest central bank…",
+      "byline": "",
+      "section": "",
+      "published": "2026-12-18T11:33:00.000Z",
+      "firstSeen": "2026-12-18T13:31:13.706Z",
+      "url": "https://mb.com.ph/article/10949088/business/the-economy/higher-bills-governance-worries-dim-filipino-hopes-for-early-2027",
+      "image": {
+        "src": "https://mb.com.ph/manilabulletin/uploads/images/2026/12/18/154921.webp",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Filipino household outlook weakened in the fourth quarter of 2026, as sentiment turned more pessimistic due to elevated living costs and governance issues, according to the latest central bank survey. According to the Bangko Sentral ng Pilipinas’ (BSP) Consumer Expectations Survey (CES) for the fourth quarter of the year, the overall consumer confidence index dropped to -33.8 percent from -29.8 percent in the third quarter. Similarly, the outlook for the first quarter of 2027 slipped deeper into negative territory at -3.4 percent, down from -0.8 percent in the previous survey round. For the year ahead, consumer sentiment remained positive but dropped to 2.2 percent from 9.1 percent in the third-quarter survey round. Households attributed their heightened pessimism in the fourth quarter primarily to soaring fuel, food, and utility prices, public governance concerns, and lower income. These were the same reasons cited for the downbeat outlook for early 2027, with respondents also pointing to “limited government measures to cushion the impact of rising prices.” Meanwhile, the remaining optimism for the year ahead was anchored on expectations of higher earnings, new income sources, and more available jobs. Even amid broader economic concerns, household financial indicators showed mixed trends. Consumers turned more optimistic about plans to save in the fourth quarter, with the positive index rising to 8.9 percent from 1.3 percent in the third quarter. Meanwhile, the spending outlook for the next quarter strengthened to 51.5 percent from 45.7 percent, signaling higher anticipated spending on basic goods and essential services. Notably, consumers’ intentions to make big-ticket purchases over the year ahead weakened further to -72.9 percent from -71.3 percent, pointing to a more cautious attitude toward shelling out large sums of cash. However, borrowing intentions over the year ahead became less pessimistic at -62.9 percent, compared with -65.3 percent previously. On prices, households’ year-ahead inflation expectations climbed sharply to 5.3 percent in the latest survey round from 4 percent in the third quarter of 2026. That figure exceeded the BSP’s 2-to-4-percent inflation target range for 2026 and 2027. Consumers expecting faster inflation cited rising food and grocery prices, perceived insufficient measures to address inflation, and tighter supply conditions."
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "direct circuit open after repeated HTTP 403"
     },
     {
       "id": "gma-6bc0sp",
@@ -4204,13 +4782,38 @@
       "blocks": [
         {
           "type": "p",
-          "text": "TNT Tropang 5G look to avoid a 0-2 hole against the NLEX Road Warriors in the 2026 PBA Governors&#8217; Cup Finals Game 2. 2026 PBA Governors&#8217; Cup Finals schedule December 16, Wednesday &#8211; Philsports Arena 7pm &#8211; TNT Tropang 5G vs NLEX Road Warriors LIVE UPDATES: 2026 PBA Governors&#8217; Cup Finals Game 2, December 16 &#8211; NLEX vs TNT END OF THIRD QUARTER: NLEX 78, TNT 77. Another 3 from Burton! And the Road Warriors are now in the lead, 78-75, over a minute left in the third. Burton&#8217;s 3 ties the game at 75-all! Semerad for 3! NLEX down by [&hellip;]... Keep on reading: LIVE: 2026 PBA Governors’ Cup Finals Game 2 - NLEX vs TNT"
+          "text": "TNT Tropang 5G look to avoid a 0-2 hole against the NLEX Road Warriors in the 2026 PBA Governors&#8217; Cup Finals Game 2. 2026 PBA Governors&#8217; Cup Finals schedule December 16, Wednesday &#8211; Philsports Arena 7pm &#8211; TNT Tropang 5G vs NLEX Road Warriors LIVE UPDATES: 2026 PBA Governors&#8217; Cup Finals Game 2, December 16 &#8211; NLEX vs TNT RHJ isolation, finishes with a jumper. TNT within one, 92-91. Burton beautiful finish, 7-0 run and a 92-89 lead for NLEX 92. 3 minutes to play. Schonny Winston for 3. NLEX back up again, 90-89. 5-0 run for the Road Warriors. Deonte [&hellip;]... Keep on reading: LIVE: 2026 PBA Governors’ Cup Finals Game 2 - NLEX vs TNT"
         }
       ],
       "truncated": true,
       "fx": 6,
       "source_of_text": "summary",
       "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
+    },
+    {
+      "id": "mb-7u7v6d",
+      "source": "mb",
+      "title": "DTI trade fairs hit ₱2-billion sales in 2026, nearly triple 2025 haul",
+      "summary": "The Department of Trade and Industry (DTI) generated about ₱2 billion in sales from national trade fairs through the end of November, as micro, small, and medium enterprises (MSMEs) reached new…",
+      "byline": "",
+      "section": "",
+      "published": "2026-12-18T10:26:00.000Z",
+      "firstSeen": "2026-12-18T13:31:13.712Z",
+      "url": "https://mb.com.ph/article/10949086/business/trade-industry/dti-trade-fairs-hit-2-billion-sales-in-2026-nearly-triple-2025-haul",
+      "image": {
+        "src": "https://mb.com.ph/manilabulletin/uploads/images/2026/12/18/154917.webp",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "The Department of Trade and Industry (DTI) generated about ₱2 billion in sales from national trade fairs through the end of November, as micro, small, and medium enterprises (MSMEs) reached new customers and markets. Speaking at the opening of the 2026 Christmas Village Trade Fair on Friday, Dec. 18, Trade Secretary Cristina Roque said the DTI-organized national trade fairs booked ₱2 billion in the first 11 months of the year—nearly triple the ₱700 million recorded in 2025. The sales, covering 13 national trade fairs, surpassed the DTI’s target of more than ₱1 billion for the year. “Through these fairs, we help our MSMEs showcase their products, connect with buyers, and reach new markets,” Roque said. The DTI organizes national trade fairs to give MSMEs across the country opportunities to promote their products to as wide a market as possible. The Christmas Village Trade Fair, running through Dec. 20 at the SMX Convention Center Manila in Pasay, is the 14th and final national trade fair of the year. The event brings together MSMEs, local producers, and creative professionals with consumers and retailers seeking Philippine-made holiday gifts. It also features the COCONUTPhilippines Trade Fair, spotlighting the versatility and economic potential of the local coconut industry and its range of coconut-based goods. “Christmas is a special time for Filipino businesses. It is a season of giving, celebration, and coming together. And what better way to celebrate than by supporting the creativity, craftsmanship, and hard work of our very own Filipino entrepreneurs,” Roque said. To further support Filipino creativity, Roque said the DTI will launch the Game and Animation Digital Center next year. The shared service facility will cater to game developers, animators, and digital creatives. Through the center, creators can access shared equipment and resources free of charge to develop projects, sharpen their skills, and compete globally. Lower barriers to expensive production tools, Roque said, will help local talent turn their creativity into viable businesses and careers. The DTI has partnered with local and foreign gaming and animation companies for the program. The pilot facility will open at the DTI Filinvest Building in Makati City, with plans eventually to establish one in each of the country’s 18 regions."
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "direct circuit open after repeated HTTP 403"
     },
     {
       "id": "grd-1hrch9h",
@@ -5059,56 +5662,6 @@
       "why": "headline only by design — this outlet blocks article pages"
     },
     {
-      "id": "inq-14am1xr",
-      "source": "inq",
-      "title": "NCAA: Sean Salvador feels late mother's presence in JRU title win",
-      "summary": "MANILA, Philippines—Jose Rizal University guard Sean Salvador endured an emotional NCAA Season 102 campaign, carrying the grief of losing his mother through the playoffs. After helping eliminate…",
-      "byline": "",
-      "section": "",
-      "published": "2026-12-18T09:59:29.000Z",
-      "firstSeen": "2026-12-18T10:31:26.261Z",
-      "url": "https://sports.inquirer.net/711896/ncaa-sean-salvador-feels-late-mothers-presence-in-jru-title-win",
-      "image": {
-        "src": "https://sports.inquirer.net/files/2026/12/IMG_2077_NCAA-102-basketball-finals-game-3-San-Beda-JRU_Sean-Salvador-620x413.jpg",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "MANILA, Philippines—Jose Rizal University guard Sean Salvador endured an emotional NCAA Season 102 campaign, carrying the grief of losing his mother through the playoffs. After helping eliminate Arellano in the quarterfinals, Salvador played the semifinal series against Letran while mourning his loss. READ: JRU holds off San Beda to win first NCAA title in 54 years Salvador dedicated the Finals trip to his late mom. Naturally, when his Heavy Bombers defeated defending champion San Beda, he had one person in mind. “This feels so good. Ang sarap magchampion,” he said, with tears in his eyes after their Game 3 win over [&hellip;]... Keep on reading: NCAA: Sean Salvador feels late mother's presence in JRU title win"
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
-    },
-    {
-      "id": "inq-11zilvv",
-      "source": "inq",
-      "title": "Court denies Estrada’s bail petition in plunder case",
-      "summary": "MANILA, Philippines – The Sandiganbayan Fifth Division on Friday denied the petition for bail filed by Sen. Jinggoy Estrada in his plunder case, ruling that the evidence of his guilt was “strong.”…",
-      "byline": "",
-      "section": "",
-      "published": "2026-12-18T09:58:29.000Z",
-      "firstSeen": "2026-12-18T10:31:27.284Z",
-      "url": "https://newsinfo.inquirer.net/2360012/court-denies-estradas-bail-petition-in-plunder-case",
-      "image": {
-        "src": "https://newsinfo.inquirer.net/files/2026/08/IMG_0235-620x345.jpeg",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "MANILA, Philippines – The Sandiganbayan Fifth Division on Friday denied the petition for bail filed by Sen. Jinggoy Estrada in his plunder case, ruling that the evidence of his guilt was “strong.” &#8220;Accordingly, the prosecution has discharged its burden of demonstrating that the evidence of guilt of accused Estrada for the crime of plunder is strong, warranting the denial of his application for bail,&#8221; the court said in a 149-page resolution. READ: Estrada posts bail in graft case; still no arrest order in plunder rap Estrada is facing plunder and graft charges before the court for allegedly receiving up to P573 [&hellip;]... Keep on reading: Court denies Estrada’s bail petition in plunder case"
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
-    },
-    {
       "id": "abs-7nzcrd",
       "source": "abs",
       "title": "Pamilya mula Batangas, ginawang alkansya ang dingding ng bahay; nakaipon ng higit P70K",
@@ -5256,31 +5809,6 @@
       "fx": 6,
       "source_of_text": "summary",
       "why": "headline only by design — this outlet blocks article pages"
-    },
-    {
-      "id": "inq-e9lxud",
-      "source": "inq",
-      "title": "Former Vice President Sara Duterte after conviction: 'Okay lang ako’",
-      "summary": "MANILA, Philippines — “Okay lang ako.” (I’m okay.) This is what former Vice President Sara Duterte had to say a day after she was found guilty by the Senate impeachment court voting 15-4-1 to convict…",
-      "byline": "",
-      "section": "",
-      "published": "2026-12-18T09:47:09.000Z",
-      "firstSeen": "2026-12-18T10:01:07.906Z",
-      "url": "https://newsinfo.inquirer.net/2360007/former-vice-president-sara-duterte-after-conviction-okay-lang-ako",
-      "image": {
-        "src": "https://newsinfo.inquirer.net/files/2026/12/Sara-duterte-18december2026-620x382.jpg",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "MANILA, Philippines — “Okay lang ako.” (I’m okay.) This is what former Vice President Sara Duterte had to say a day after she was found guilty by the Senate impeachment court voting 15-4-1 to convict her, effectively removing her from the post and perpetually disqualifying her from holding public office. READ: Sara Duterte convicted “I&#8217;m okay. Nagpapasalamat ako. Okay lang ako,” Duterte told reporters in an ambush interview after attending a thanksgiving mass in Davao City. (I&#8217;m okay. I am thankful. I’m fine.) She even thanked her supporters and her defense team, stating that she “never doubted their decisions and strategies” [&hellip;]... Keep on reading: Former Vice President Sara Duterte after conviction: 'Okay lang ako’"
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
     },
     {
       "id": "mb-dh5lff",
@@ -8765,54 +9293,6 @@
       "why": "headline only by design — this outlet blocks article pages"
     },
     {
-      "id": "dw-8g5par",
-      "source": "dw",
-      "title": "Germany news: States vote on AfD ban review",
-      "summary": "Germany's federal states have voted on a review of grounds for banning the far-right AfD. Meanwhile, lawmakers have approved compulsory training for military reservists. Follow DW for the latest.",
-      "byline": "Richard Connor",
-      "section": "",
-      "published": "2026-12-18T08:08:00.000Z",
-      "firstSeen": "2026-12-18T12:01:16.111Z",
-      "url": "https://www.dw.com/en/germany-news-states-vote-on-afd-ban-review/live-80260581?maca=en-rss-en-all-1573-rdf",
-      "image": {
-        "src": "https://static.dw.com/image/80209848_6.jpg",
-        "caption": "Some protesters have called for a ban on the far-right AfD party since it formed government in Saxony-Anhalt last weekImage: Franziska Kraufmann/dpa/picture alliance"
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "December 18, 2026"
-        },
-        {
-          "type": "h",
-          "text": "German states approve commission to explore banning far-right AfD"
-        },
-        {
-          "type": "p",
-          "text": "The upper house of the German parliament, the Bundesrat, voted on Friday to set up a working group to investigate the legal grounds for banning the far-right Alternative for Germany party (AfD)."
-        },
-        {
-          "type": "p",
-          "text": "The independent panel is tasked with delivering a report on whether the AfD as a whole deliberately undermines the functioning of Germany's free, democratic order by November 2027."
-        },
-        {
-          "type": "p",
-          "text": "If experts decide the evidence is clear, the Bundesrat could then initiate a procedure at the Constitutional Court to ban the AfD. Banning a political party in Germany is possible under Article 21 of the Basic Law, though it is rare."
-        },
-        {
-          "type": "p",
-          "text": "The new state premier of Saxony-Anhalt, Ulrich Siegmund, said in the Bundesrat, that the move was an attempt to \"get rid of unwelcome competition.\""
-        },
-        {
-          "type": "p",
-          "text": "Read DW's full coverage here."
-        }
-      ],
-      "truncated": false,
-      "fx": 6,
-      "source_of_text": "page"
-    },
-    {
       "id": "bbc-1q5r2us",
       "source": "bbc",
       "title": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
@@ -9553,7 +10033,7 @@
       "byline": "",
       "section": "",
       "published": "2026-12-18T07:17:29.000Z",
-      "firstSeen": "2026-12-18T13:01:17.971Z",
+      "firstSeen": "2026-12-18T13:31:13.551Z",
       "url": "https://www.abs-cbn.com/",
       "image": null,
       "blocks": [],
@@ -11341,7 +11821,7 @@
       "byline": "",
       "section": "",
       "published": "2026-12-18T06:00:00.000Z",
-      "firstSeen": "2026-12-18T13:01:20.702Z",
+      "firstSeen": "2026-12-18T13:31:17.487Z",
       "url": "https://mb.com.ph/article/10949043/philippines/span-styletext-align-start-display-inline-importantmarcos-welcomes-vp-sara-conviction-says-constitution-has-triumphedspan",
       "image": {
         "src": "https://img.youtube.com/vi/3Qw4rJeEFkA/hqdefault.jpg",
@@ -11759,31 +12239,6 @@
       "why": "headline only by design — this outlet blocks article pages"
     },
     {
-      "id": "mb-8tcf7z",
-      "source": "mb",
-      "title": "Imus sweeps three-game road gig",
-      "summary": "SANTA ROSA, Laguna --- Imus sustained its hot winning run with a dominating repeat over San Pedro City, 25-16, 25-20, 25-22, to start the second round of the inaugural Maharlika Pilipinas Volleyball…",
-      "byline": "",
-      "section": "",
-      "published": "2026-12-18T05:21:00.000Z",
-      "firstSeen": "2026-12-18T05:31:10.851Z",
-      "url": "https://mb.com.ph/article/10949032/sports/collegiate/span-stylecolor-rgb0-0-0-font-family-gilroy-font-size-15px-font-weight-400-text-align-start-white-space-normal-display-inline-importantimus-sweeps-three-game-road-gigspan",
-      "image": {
-        "src": "https://mb.com.ph/manilabulletin/uploads/images/2026/12/18/154805.webp",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "SANTA ROSA, Laguna --- Imus sustained its hot winning run with a dominating repeat over San Pedro City, 25-16, 25-20, 25-22, to start the second round of the inaugural Maharlika Pilipinas Volleyball Association (MPVA) men’s division on Thursday, Dec. 17, at the Santa Rosa Sports Complex here. Open spiker Reynald Honra made the most of his time on the court, leading the Arsenal Maplecrest’s assault as the Caviteños completed a three-game road sweep for a 6-1 win-loss record in the league presented by Strong Group Athletics. Honra scattered eight kills, an ace and a kill block to pace Imus while John Castil and Daryll Torio added eight markers each. Former Alas Pilipinas member Jau Umandal played only one set but still contributed five points. “Ang ginawa lang namin is i-maximize ‘yung time na meron kami kasi minsan talaga ‘di mapapasok o kulang ang playing time. So kaming mga nasa bench, ginawa lang namin ‘yung best namin,” said Honra, who played in only his third starting role in the tournament. “Gaya ko na kababalik ko lang maglaro after ko mag-stop. Sobrang thankful ko sa mga coaches na binigyan kami ng kompiyansa and makapag-perform,” he added. Jul Lara tallied 14 excellent sets for Imus, replicating its straight-sets win over the Mamba in the first round of the competition supported by Asics, Mikasa, and Sports and Play. The Arsenal Maplecrest frustrated San Pedro’s attackers with 11 kill blocks and punched in 38 attack points to finish the job in just 85 minutes. Renz Engay had nine points while Raver Bhambhani and Zedrick Calimlim finished with eight points each as the Mamba dropped their fifth match in seven outings. Imus started its busy three-day schedule with a quick work of the listless Marikina ShoeMasters, 25-13, 25-17, 25-13, on Tuesday at the Cuneta Astrodome before coming back from a set down to top erstwhile unbeaten Pasay City-Philippine Air Force Voyagers, 22-25, 25-14, 25-20, 25-21, on Wednesday at the same Laguna venue. Meanwhile, Dasmariñas City silenced home team City of Santa Rosa, 20-25, 25-16, 25-19, 25-21, on Thursday behind its balanced scoring. Rocky Motol fired 15 points on 13 attacks and two kill blocks, while Popoy Alabin, Lan Carlo Agatep, and John Daniel Diwa finished with 13 markers each as the Monarchs took their second straight win, sharing the crowded top spot with Imus and Pasay-Air Force at 6-1. On the other hand, the Lions protected their lair with a 28-26, 25-20, 28-26 victory over the ShoeMasters on Wednesday. The Voyagers defeated Santa Rosa, 25-15, 25-18, 23-25, 25-16, on Tuesday and bounced back from a loss to the Arsenal Maplecrest by venting their ire on Marikina, 25-14, 25-14, 21-25, 25-20. The Lions slipped to a 1-6 record while the ShoeMasters remained winless after seven starts. Marikina City will host the resumption of hostilities on January 5."
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "direct circuit open after repeated HTTP 403"
-    },
-    {
       "id": "bbc-oe59yg",
       "source": "bbc",
       "title": "Extra counter-terror resources could not have prevented Bondi attack, antisemitism inquiry says",
@@ -11922,106 +12377,6 @@
       "truncated": false,
       "fx": 6,
       "source_of_text": "page"
-    },
-    {
-      "id": "mb-1vpm4t3",
-      "source": "mb",
-      "title": "3 hair products to add in your shopping list this holiday season",
-      "summary": "They say that hair is our crowning glory, and for good reason. Whether styled, curled, or worn naturally, it is a fashion statement that can make or break a look. So, while you're busy shopping for…",
-      "byline": "",
-      "section": "",
-      "published": "2026-12-18T05:12:00.000Z",
-      "firstSeen": "2026-12-18T05:31:13.023Z",
-      "url": "https://mb.com.ph/article/10949029/lifestyle/fashion-and-beauty/3-hair-products-to-add-in-your-shopping-list-this-holiday-season",
-      "image": {
-        "src": "https://mb.com.ph/manilabulletin/uploads/images/2026/12/18/154802.webp",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "They say that hair is our crowning glory, and for good reason. Whether styled, curled, or worn naturally, it is a fashion statement that can make or break a look. So, while you're busy shopping for gifts for your loved ones this holiday season, don't forget to add a little something to your own beauty wish list. After all, your hair deserves some holiday love, too. From curl-friendly essentials to on-the-go frizz fighters, here are some of the latest hair care finds worth adding to your routine. For the curly-haired gals Let's admit it: taking care of natural curls and learning to embrace them can sometimes come with a hefty price tag. Thankfully, local hair care brand Curlico is making the journey a little easier with its newest duo: the Moisture Magic Conditioner and Gentle Shampoo. Designed to cleanse both the scalp and hair without stripping away essential moisture, the two products offer a more rounded approach to curl care. They are also formulated to help hair withstand humidity and changing weather conditions, two common culprits behind frizz and dryness. It's a welcome addition to the routine of curly-haired gals looking to keep their locks hydrated, manageable, and healthy-looking. An on-the-go anti-frizz fix Speaking of frizz, it's something most of us have to deal with, especially in our tropical climate. Between humidity, heat, and unpredictable weather, keeping hair smooth and polished throughout the day can be a challenge. Better Hair offers a convenient solution with its Anti-Frizz Dry Conditioning Spray. Designed for quick touch-ups, the spray instantly refreshes and moisturizes hair, leaving it with a natural-looking shine and a boost of freshness. What makes it even more appealing is its lightweight feel. It doesn't leave hair feeling heavy or weighed down, is vegan, and comes with a delightful scent. Consider it your handy companion for taming unruly strands wherever the day takes you. Three ways to style with Revlon Uniq One For those who love having options, Revlon Uniq One brings three of its signature variants together in one box. The Classic, Lotus, and Green Tea trio makes a practical addition to any hair care collection, with each variant offering its own distinct fragrance. The Classic is for those who love an effortlessly put-together look, paired with a warm, iconic fragrance that makes everyday hair care feel a little more luxurious. Lotus, meanwhile, features a soft, refreshing floral scent that adds a touch of indulgence to an everyday routine. For a more invigorating experience, Green Tea comes with a fresh, citrusy fragrance that serves as an instant pick-me-up. Beyond their fragrances, all three variants offer practical styling benefits, including heat protection and shine enhancement, while doubling as leave-in styling creams. Whether you're getting ready for a holiday party or simply fixing your hair before heading out, this trio makes it easier to keep your locks looking their best. Because the holidays are filled with parties, reunions, and endless photo opportunities, having a good hair day can make all the difference. Whether you're looking to give your curls some extra TLC, keep frizz at bay, or make styling a little easier, these hair care finds are worth considering. And while you're busy spreading holiday cheer through gift-giving, remember that sometimes, the best present is a little self-care, too."
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "direct circuit open after repeated HTTP 403"
-    },
-    {
-      "id": "mb-1rzvh9i",
-      "source": "mb",
-      "title": "Heads up: Filipinos can visit China's Hainan visa-free for up to 30 days",
-      "summary": "Filipinos can visit China's Hainan province without securing a visa and stay for up to 30 days, as Beijing expands its visa-free entry arrangements for foreign nationals visiting the island. The…",
-      "byline": "",
-      "section": "",
-      "published": "2026-12-18T05:12:00.000Z",
-      "firstSeen": "2026-12-18T05:31:12.671Z",
-      "url": "https://mb.com.ph/article/10949031/philippines/national/heads-up-filipinos-can-visit-chinas-hainan-visa-free-for-up-to-30-days",
-      "image": {
-        "src": "https://mb.com.ph/manilabulletin/uploads/images/2026/12/18/154803.webp",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "Filipinos can visit China's Hainan province without securing a visa and stay for up to 30 days, as Beijing expands its visa-free entry arrangements for foreign nationals visiting the island. The Chinese Embassy in Manila announced the development in a Facebook post on Friday, Dec. 18, welcoming Filipinos to visit the Hainan Free Trade Port following the introduction of six new immigration policy measures by China's National Immigration Administration (NIA). The Philippines is among the 81 countries whose nationals are eligible for Hainan's visa-free entry policy, which covers short-term visits for tourism, business, family visits, medical treatment, conferences and exhibitions, and sporting events. The expanded list took effect on Dec. 18, after adding 20 countries, according to the NIA. However, the Philippines was already covered by the regional visa-free policy before the latest expansion, which increased the number of eligible countries from 61 to 81. The visa exemption applies to foreign nationals holding ordinary passports and does not cover those intending to work or study in Hainan, who must secure the appropriate visas. New entry arrangement through Guangzhou In a related development, China will allow eligible foreign travelers to use Guangzhou Baiyun International Airport as an entry and departure point for visa-free trips to Hainan starting Feb. 1, 2027. Under the arrangement, travelers can complete immigration procedures upon arrival at Guangzhou Baiyun International Airport and take a domestic flight to Hainan within 24 hours. They can stay in Hainan for up to 30 days without a visa and either depart directly from the island or transit through Guangzhou Baiyun International Airport when leaving China. Those transiting through Guangzhou must leave China within 24 hours, with their activities during the transit period limited to Guangzhou Municipality. The new arrangement is one of six immigration policy measures China introduced to support the development of the Hainan Free Trade Port and facilitate international travel to the island."
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "direct circuit open after repeated HTTP 403"
-    },
-    {
-      "id": "mb-1wc6t6",
-      "source": "mb",
-      "title": "Rizal towns showcase local talent, products in Christmas showdown",
-      "summary": "Christmas celebrations in Rizal took a colorful turn as 11 local government units (LGUs) showcased their talents, creativity, and local products in a festive competition organized by the provincial…",
-      "byline": "",
-      "section": "",
-      "published": "2026-12-18T05:10:00.000Z",
-      "firstSeen": "2026-12-18T07:01:22.133Z",
-      "url": "https://mb.com.ph/article/10949049/philippines/metro-manila/rizal-towns-showcase-local-talent-products-in-christmas-showdown",
-      "image": {
-        "src": "https://mb.com.ph/manilabulletin/uploads/images/2026/12/18/154797.webp",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "Christmas celebrations in Rizal took a colorful turn as 11 local government units (LGUs) showcased their talents, creativity, and local products in a festive competition organized by the provincial government. The event, dubbed “YES sa Maningning at Maligayang Paskong Rizalenyo,” was held at the Rizal Provincial Capitol grounds on Dec. 16, featuring musical performances, traditional Christmas carols, theatrical presentations, and bazaars highlighting locally made products and delicacies. Rizal Gov. Nina Ricci Ynares said the participating LGUs were Antipolo City, Baras, Binangonan, Cainta, Cardona, Morong, Montalban, San Mateo, Tanay, Teresa, and Taytay. Each delegation presented colorful performances and festive bazaar displays showcasing the artistic talents, local products, and cultural traditions of their respective communities. The competition aims to celebrate the Christmas season while promoting local businesses, encouraging creativity, and strengthening ties among communities across the province. Ynares said the initiative also provides Rizaleños an opportunity to showcase their talents and promote homegrown products while celebrating the Filipino Christmas spirit. The provincial government announced that the winners of the competition will be revealed before Christmas Day. Meanwhile, Ynares said residents and visitors who missed the event at the provincial capitol can still enjoy local delicacies and specialty food products at Christmas bazaars set up at municipal government grounds across Rizal throughout the holiday season."
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "direct circuit open after repeated HTTP 403"
-    },
-    {
-      "id": "mb-1lihpna",
-      "source": "mb",
-      "title": "Gonzales relishes title showdown vs idol Castro",
-      "summary": "\"Work hard until your idols become your rivals.\" That is exactly the situation NLEX guard Ljay Gonzales is relishing right now as he faces up against his idol Jayson Castro in the PBA Season 50…",
-      "byline": "",
-      "section": "",
-      "published": "2026-12-18T05:06:00.000Z",
-      "firstSeen": "2026-12-18T05:31:14.442Z",
-      "url": "https://mb.com.ph/article/10949030/sports/basketball/gonzales-relishes-title-showdown-vs-idol-castro",
-      "image": {
-        "src": "https://mb.com.ph/manilabulletin/uploads/images/2026/12/18/154796.webp",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "\"Work hard until your idols become your rivals.\" That is exactly the situation NLEX guard Ljay Gonzales is relishing right now as he faces up against his idol Jayson Castro in the PBA Season 50 Governors’ Cup finals. During the pre-finals press conference, Gonzales expressed elation at getting the chance to share the court with Castro, who has been his idol ever since. In fact, Gonzales' quickness and ability to break down defense is drawing comparison to that of Castro’s who made a career with his bursting speed even earning him the moniker ‘the Blur’. “Sobrang sarap lang sa feeling kasi sobrang idol ko si Jayson and enjoy ko lang siguro. I'll do my part kung ano lang yung ipagawa ng maga coaches sa akin,” said Gonzales. “Sobrang big respect kay kuya Jayson kasi siya kasi yung tinitingala ko dati nung naglalaro pa ako sa amin, napapanood ko siya so siguro. Sobrang happy din ako na yung naging idol ko makakalaban ko rin,” he added. And Gonzales did not disappoint in his first Finals showdown against his idol. The NLEX guard provided solid contributions for the Road Warriors, scoring 13 points, seven rebounds and two assists. He also hit a tough three-pointer over Castro during the searing second quarter when the Road Warriors built a 26-point lead. On the defensive end, Gonzales was also solid, helping NLEX limit TNT guards. Castro, after a strong showing in the semifinals, only had one point. Jordan Heading only had two points while RR Pogoy was held scoreless. Gonzales and NLEX, however, are bracing for a fightback from the guards of TNT as it seeks to level the series in Game 2."
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "direct circuit open after repeated HTTP 403"
     },
     {
       "id": "grd-14u5psa",
@@ -13057,28 +13412,6 @@
       "why": "headline only by design — this outlet blocks article pages"
     },
     {
-      "id": "abs-2hqmnu",
-      "source": "abs",
-      "title": "OFWs may now stay more connected to home",
-      "summary": "OFWs may choose perks for themselves or their families in the Philippines, making everyday connectivity rewarding even if they are far from home. For those who miss Filipino entertainment, a…",
-      "byline": "",
-      "section": "",
-      "published": "2026-12-18T03:23:51.000Z",
-      "firstSeen": "2026-12-18T03:31:13.507Z",
-      "url": "https://www.abs-cbn.com/news/business/2026/12/16/ofws-may-now-stay-more-connected-to-home-1605",
-      "image": null,
-      "blocks": [
-        {
-          "type": "p",
-          "text": "OFWs may choose perks for themselves or their families in the Philippines, making everyday connectivity rewarding even if they are far from home. For those who miss Filipino entertainment, a complimentary iWant subscription also offers a way to enjoy familiar stories, shows, and movies."
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "headline only by design — this outlet blocks article pages"
-    },
-    {
       "id": "gma-gro0h2",
       "source": "gma",
       "title": "Prosecution surprised with split Cayetano siblings vote",
@@ -13145,28 +13478,6 @@
       "truncated": false,
       "fx": 6,
       "source_of_text": "page"
-    },
-    {
-      "id": "abs-1foicm7",
-      "source": "abs",
-      "title": "Sandiganbayan issues third warrant of arrest vs. Rep. Gardiola",
-      "summary": "The Sandiganbayan issued a third warrant of arrest against CWS party-list Rep. Edwin Gardiola, his two children, and several DPWH officials accused of malversation and graft over alleged…",
-      "byline": "",
-      "section": "",
-      "published": "2026-12-18T03:14:42.000Z",
-      "firstSeen": "2026-12-18T03:31:15.219Z",
-      "url": "https://www.abs-cbn.com/news/nation/2026/12/18/sandiganbayan-issues-third-warrant-of-arrest-vs-rep-gardiola-1114",
-      "image": null,
-      "blocks": [
-        {
-          "type": "p",
-          "text": "The Sandiganbayan issued a third warrant of arrest against CWS party-list Rep. Edwin Gardiola, his two children, and several DPWH officials accused of malversation and graft over alleged irregularities in P186 million worth of flood control projects in Baliuag, Bulacan."
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "headline only by design — this outlet blocks article pages"
     },
     {
       "id": "bbc-1pi40rk",
@@ -13279,28 +13590,6 @@
       "truncated": false,
       "fx": 6,
       "source_of_text": "page"
-    },
-    {
-      "id": "abs-189bvgy",
-      "source": "abs",
-      "title": "You Deserve It: The 10 Best Fashion Gifts to Give Yourself This Holiday Season",
-      "summary": "A little something for you, because you deserve it!",
-      "byline": "",
-      "section": "",
-      "published": "2026-12-18T03:13:48.000Z",
-      "firstSeen": "2026-12-18T03:31:15.226Z",
-      "url": "https://www.abs-cbn.com/fashion/2026/12/18/10-stylish-gifts-you-should-give-yourself-1100",
-      "image": null,
-      "blocks": [
-        {
-          "type": "p",
-          "text": "A little something for you, because you deserve it!"
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "headline only by design — this outlet blocks article pages"
     },
     {
       "id": "gma-1u5mk1x",
@@ -18015,117 +18304,6 @@
       "source_of_text": "page"
     },
     {
-      "id": "grd-1dgu3nx",
-      "source": "grd",
-      "title": "The store that lost its way: historic Paris emporium BHV facing collapse",
-      "summary": "<p>Decision to let fast-fashion retailer Shein open outlet in store was ‘beginning of the end’ for many shoppers</p><p>For the last 170 years, the Bazar de l’Hôtel de Ville department store in…",
-      "byline": "Kim Willsher in Paris",
-      "section": "Paris",
-      "published": "2026-12-17T15:49:29.000Z",
-      "firstSeen": "2026-12-17T16:01:14.886Z",
-      "url": "https://www.theguardian.com/world/2026/dec/17/bhv-facing-collapse-paris-france",
-      "image": {
-        "src": "https://i.guim.co.uk/img/media/e110958ccfeae5c06aa6371d34f8bd9837635657/46_0_5000_4000/master/5000.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=c64b78e653fb1ced50b2c69a1c58303e",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "For the last 170 years, the Bazar de l’Hôtel de Ville department store in central Paris has been a trusted purveyor of the capital’s shopping needs: first DIY, hardware and household items, later fashion, furniture and almost everything else in between."
-        },
-        {
-          "type": "p",
-          "text": "It has traditionally celebrated Christmas with its historic facade decked with colourful lights and animated window displays drawing crowds of enchanted children."
-        },
-        {
-          "type": "p",
-          "text": "This year, however, BHV is looking bleak. Its seasonal narrative, of a small fir tree wandering the forest searching for its light, could hardly be more appropriate: BHV has lost its way."
-        },
-        {
-          "type": "image",
-          "src": "https://i.guim.co.uk/img/media/72bdf63a186441b9ac149d84c41369562dd0caf6/0_0_7315_4877/master/7315.jpg?width=445&dpr=1&s=none&crop=none",
-          "caption": "BHV reopened this month but is a shadow of its former self, with bare shelves and broken escalators. Photograph: Urman Lionel/ABACA/Shutterstock"
-        },
-        {
-          "type": "p",
-          "text": "The store went into receivership in October to allow for restructuring and a possible rescue bid. On Friday the Paris commercial court will consider whether two buy-out offers or the current owners’ survival plan are viable. If not, BHV could be subject to a compulsory wind-up, leaving its 700 staff out of work."
-        },
-        {
-          "type": "p",
-          "text": "The collapse of one of Paris’s emblematic stores, in the historic Marais district opposite city hall, comes a year after the management’s controversial decision to allow the online fast-fashion retailer Shein to open its first physical outlet in BHV. To many, it was the beginning of the end."
-        },
-        {
-          "type": "p",
-          "text": "Frédéric Merlin, then the owner of BHV’s retail management company, wanted to create “a buzz” around the launch, but was hit by a scandal over the sale of childlike sex-dolls on Shein’s online site."
-        },
-        {
-          "type": "p",
-          "text": "Leading brands including Christian Dior, Chanel, Guerlain, Lancôme, Morgan and Agnès B then pulled their concessions out of the store and other retailers cut links."
-        },
-        {
-          "type": "p",
-          "text": "The Shein tie-up was short-lived. Karl-Stéphane Cottendin, who took over BHV’s management in June, paying a symbolic €2 for the company, described the arrival of Shein as “ill-judged”. Faced with a massive drop in sales, Cottendin decided to end the collaboration, leading to a compensation claim."
-        },
-        {
-          "type": "image",
-          "src": "https://i.guim.co.uk/img/media/2cb077c8e1caede9166912826c93f9d1bcc7918f/0_0_5317_3642/master/5317.jpg?width=445&dpr=1&s=none&crop=none",
-          "caption": "BHV’s exterior is lit up during Christmas 2018. Photograph: Javier Gil/Alamy"
-        },
-        {
-          "type": "p",
-          "text": "On Tuesday it was announced that 29 supplier brands in fashion, homeware and beauty had filed a criminal complaint for “breach of trust” against Merlin and Cottendin, seeking to recover just under €3m (£2.5m) in sales revenue they say is unpaid."
-        },
-        {
-          "type": "p",
-          "text": "Cottendin is also battling the Canadian investment fund Brookfield Asset Management, which bought the BHV building for €300m last January hoping to turn the upper floors into a five-star luxury hotel, designer boutiques and expensive restaurants. It negotiated a multi-million compensation deal with Cottendin that has turned into acrimony over who is responsible for restoring the floors to safety standards."
-        },
-        {
-          "type": "p",
-          "text": "Even before the store shut suddenly in early November, a staff union representative said annual turnover, previously about €360m a year, was down to about €1m a month, less than the €1.5m monthly wage bill."
-        },
-        {
-          "type": "p",
-          "text": "“Every day, we dig our own grave a little deeper,” they said."
-        },
-        {
-          "type": "p",
-          "text": "after newsletter promotion"
-        },
-        {
-          "type": "p",
-          "text": "BHV was founded by Xavier Ruel, a tanner’s son and street hawker who sold goods from a cart in the 1850s before renting space on the ground floor of the building on the Rue de Rivoli. In 1855 Ruel is said to have saved the life of Napoleon III’s wife, Empress Eugénie, whose horses had become spooked while passing the building, by running out and calming the animals. Her reward to Ruel enabled him to expand the store, installing his wife, Marie-Madeleine Poncerry, as manager."
-        },
-        {
-          "type": "p",
-          "text": "It billed itself as “the cheapest in all Paris” and sold goods at fixed prices on large stands. At first it specialised in tools and hardware but branched out into men’s and women’s clothing, furniture, lighting, tableware and stationery. By the time Ruel died aged 77 in 1900, the store, then called Bazar Napoléon, occupied the whole building. The celebrated art deco rotunda on the corner was added in 1912."
-        },
-        {
-          "type": "image",
-          "src": "https://i.guim.co.uk/img/media/20d0efe879177f82f680b5a728f13832f2421591/0_0_4961_3251/master/4961.jpg?width=445&dpr=1&s=none&crop=none",
-          "caption": "Crowds outside the store in 1977.  Photograph: Laurent MAOUS/Gamma-Rapho/Getty Images"
-        },
-        {
-          "type": "p",
-          "text": "Baptiste Gianeselli, a French heritage preservation activist and photographer who lives near BHV, said the attitude of the store management was “incomprehensible”."
-        },
-        {
-          "type": "p",
-          "text": "“There were existing problems, but the arrival of Shein was the beginning of the end for BHV. How did the management not understand that the Shein model was not one that would be popular with its customers?”"
-        },
-        {
-          "type": "p",
-          "text": "The store has reopened for Christmas but a recent visit revealed bare shelves, broken escalators, entire sales floors empty and handfuls of shoppers rather than the usual crowds."
-        },
-        {
-          "type": "p",
-          "text": "Gianeselli added: “It is very sad. This is not just about bricks and mortar but about a living culture and social cohesion. Generations of Parisians have shopped at BHV and it’ has always been a store for ordinary people. It’s part of the history and the living cultural heritage of the Marais.”"
-        }
-      ],
-      "truncated": false,
-      "fx": 6,
-      "source_of_text": "page"
-    },
-    {
       "id": "dw-1jhlvj9",
       "source": "dw",
       "title": "What Trump's TRIPP trade corridor means for Russia, Turkey and Iran",
@@ -19155,132 +19333,6 @@
         {
           "type": "p",
           "text": "Blair wrote to an aide: “They can’t be serious about the Taliban. As for ‘imminence’. How on earth do we satisfy that? We can’t be sure, but we shouldn’t take the risk.”"
-        }
-      ],
-      "truncated": false,
-      "fx": 6,
-      "source_of_text": "page"
-    },
-    {
-      "id": "dw-1oifz96",
-      "source": "dw",
-      "title": "MLS Final: Müller's Whitecaps fight for more than a title",
-      "summary": "A year after Vancouver lost the MLS Cup Final to Lionel Messi's Inter Miami, Thomas Müller promised the Whitecaps would be back in 2026. But winning the title would do little to ease the pain their…",
-      "byline": "Chuck Penfold",
-      "section": "",
-      "published": "2026-12-17T09:55:00.000Z",
-      "firstSeen": "2026-12-17T10:01:16.844Z",
-      "url": "https://www.dw.com/en/mls-final-müller-s-whitecaps-fight-for-more-than-a-title/a-80241141?maca=en-rss-en-all-1573-rdf",
-      "image": {
-        "src": "https://static.dw.com/image/80248705_6.jpg",
-        "caption": "Thomas Müller and Vancouver Whitecaps have a final to prepare for but a black cloud on the horizonImage: Ethan Cairns/ZUMA/IMAGO"
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "\"We will come back stronger next season,\" Thomas Müller told Canadian broadcaster TSN after the Vancouver Whitecaps lost the 2025 MLS Cup Final 3-1 in Fort Lauderdale. \"We will do it.\""
-        },
-        {
-          "type": "p",
-          "text": "Indeed, winning championships was Müller's goal from the time he surprised the football world by moving from Bayern Munich, the only club he had known, to Canada's west coast in the summer of 2025. He won his first, the Voyageurs Cup (the Canadian championship), within weeks of arriving in Vancouver, but the Major League Soccer (MLS) playoff title is the big prize."
-        },
-        {
-          "type": "p",
-          "text": "On Friday, the Whitecaps get their second shot at it – in the Final against the New England Revolution, to be played in front of an expected home crowd of 50,000 in Vancouver's BC Place."
-        },
-        {
-          "type": "h",
-          "text": "The last full season?"
-        },
-        {
-          "type": "p",
-          "text": "But amid the euphoria, Whitecaps fans have an underlying sense of foreboding. Reports have been swirling around for months that this could be the Whitecaps final full season on the Lower Mainland. Sure, they have a lease for next year's shortened \"Sprint Season,\" but there is no guarantee that they will still be in Vancouver, when the MLS kicks off its next regular season – as it transitions to the European calendar, beginning next July. There is no guarantee that the 37-year-old Müller will be there either."
-        },
-        {
-          "type": "p",
-          "text": "The club has been up for sale for just over two years, and according to a Whitecaps statement released in April, the ownership has since held talks with more than 100 interested parties since, but \"no viable offer has emerged that would keep the club here.\" In recent months, both Las Vegas and Sacramento have been named as possible destinations, as soon as 2027."
-        },
-        {
-          "type": "image",
-          "src": "https://static.dw.com/image/80242606_$%7BformatId%7D.jpg",
-          "caption": "Axel Schuster (right) turned the Whitecaps into a powerhouse when he signed Danish coach Jesper Sorensen (left) and Thomas MüllerImage: Darryl Dyck/ZUMA/IMAGO"
-        },
-        {
-          "type": "h",
-          "text": "Lack of revenues, not fan support"
-        },
-        {
-          "type": "p",
-          "text": "But how can this be – with an average attendance of more than 25,000 this season? This puts the club comfortably in the top third of the league, and it has drawn double that for matches like semifinal against St.Louis City."
-        },
-        {
-          "type": "p",
-          "text": "The problem comes down to their stadium deal; the Whitecaps don't own their home ground, they are tenants of BC Place, owned by a PavCo, a Crown corporation of the province of British Columbia."
-        },
-        {
-          "type": "p",
-          "text": "At the start of this season, Whitecaps CEO and Sporting Director Axel Schuster (formerly of Bundesliga outfits Schalke and Mainz) said the club receives just 12% of matchday revenues. This leaves a team that has reached the Final two years running, much worse off than many of their competitors"
-        },
-        {
-          "type": "p",
-          "text": "\"Forty million (Canadian) dollars (€25.9 million, $27.7 US) was the gap to what a middle-of-the-table team had in revenues last year,\" he said."
-        },
-        {
-          "type": "p",
-          "text": "\"What this number means is that an average team, a team that is just competing to make the playoffs, has $40 million Canadian more to spend than us.\""
-        },
-        {
-          "type": "p",
-          "text": "MLS Commissioner Don Garber has been pushing the city and the province to come up with a new stadium or stadium deal that would make the Whitecaps financially viable."
-        },
-        {
-          "type": "image",
-          "src": "https://static.dw.com/image/80242571_$%7BformatId%7D.jpg",
-          "caption": "Trevor Whymark scored both Vancouver goals when they beat Tampa Bay Rowdies 2-1 to win the 1979 Soccer BowlImage: Colorsport/IMAGO"
-        },
-        {
-          "type": "p",
-          "text": "A year ago, the city and the Whitecaps signed a memorandum of understanding to explore constructing a privately funded stadium on the sight of a former racetrack. However, since then, no concrete plan has emerged. The Vancouver Southsiders fan group have launched a \"Save the Caps\" campaign, hoping to make public officials and the league take notice. Schuster has repeatedly sayid his priority is keeping the club in Vancouver."
-        },
-        {
-          "type": "h",
-          "text": "The North American model"
-        },
-        {
-          "type": "p",
-          "text": "It's a situation members of Germany's active supporters' groups would find impossible to fathom. Here, clubs are just that, clubs – almost always with their memberships holding a controlling share of the voting rights. While relegation means your Bundesliga team could one day fall to the amateur ranks, no investor is going to come along and take it away from you."
-        },
-        {
-          "type": "p",
-          "text": "This is completely different in North America, where privately owned franchises can be moved at any time. It's been a particular problem for Canadian franchises operating in American leagues, and among the perennial difficulties is the fact that they take in revenue in the lower Canadian dollar, while paying players and other expenses in US currency. This was cited as a major problem in the mid-1990s when the NHL teams Quebec Nordiques and Winnipeg Jets moved south to become the Colorado Avalanche and the Phoenix Coyotes. Vancouver fans remember all too well how their NBA team, the Grizzlies, moved to Memphis in 2001."
-        },
-        {
-          "type": "p",
-          "text": "\"For sure it doesn't feel good for the people, for the club itself, for us players that this is so fragile,\" Müller, told reporters on Wednesday."
-        },
-        {
-          "type": "p",
-          "text": "\"This club here in Vancouver has such a long history already that the thought about it hurts.\""
-        },
-        {
-          "type": "h",
-          "text": "'We want to go all the way'"
-        },
-        {
-          "type": "p",
-          "text": "In fact, in a league short on history, Vancouver's is much longer than most. While these Whitecaps were officially founded in 2009, in truth this is just the latest incarnation of a club that first kicked a ball more than 50 years ago – in the North American Soccer League (NASL). In 1979, the Whitecaps put \"the Village\" on the sporting map by winning the Soccer Bowl. A win on Friday would give them a second major North American championship."
-        },
-        {
-          "type": "p",
-          "text": "\"Everyone wants to take the last step now, so I think we are pretty calm, pretty quiet, pretty focused,\" Müller told the MLS channel after Saturday's semifinal."
-        },
-        {
-          "type": "p",
-          "text": "\"Last year was very exciting for us because it was the first time, and this year we want to go all the way.\""
-        },
-        {
-          "type": "p",
-          "text": "Whitecaps fans can only hope this won't turn out to be their last hurrah."
         }
       ],
       "truncated": false,
@@ -21234,138 +21286,6 @@
         {
           "type": "p",
           "text": "The UAE said it denied “providing military support to any warring party in Sudan since the outbreak of the conflict” and the UAE-based private military company had not been involved in any mercenary activity in Sudan or had links to mercenaries in Sudan."
-        }
-      ],
-      "truncated": false,
-      "fx": 6,
-      "source_of_text": "page"
-    },
-    {
-      "id": "grd-1friakh",
-      "source": "grd",
-      "title": "Family of Kurdish film-maker Yılmaz Güney fight for retrial over 1974 murder conviction",
-      "summary": "<p>Application to European court of human rights claims actor and director killed judge in self-defence in Adana motel</p><p>In the late afternoon of 13 September 1974, at the end of a day’s filming,…",
-      "byline": "Kaya Genç",
-      "section": "Turkey",
-      "published": "2026-12-16T13:25:17.000Z",
-      "firstSeen": "2026-12-17T09:39:47.551Z",
-      "url": "https://www.theguardian.com/film/2026/dec/16/kurdish-film-maker-ylmaz-guney-retrial-1974-conviction",
-      "image": {
-        "src": "https://i.guim.co.uk/img/media/ed32bc82626f8ffc4eca61f84daac8834e15bcdb/48_0_4308_3448/master/4308.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=36c7e4810386985b9fd4f330fca4de5b",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "In the late afternoon of 13 September 1974, at the end of a day’s filming, the Kurdish film-maker Yılmaz Güney walked into the restaurant section of the Municipality Coastal motel in the Yumurtalık district of Adana. He was carrying a Beretta handgun that he had brought along to record a realistic-sounding shot for his latest arthouse film Endişe (Anxiety), about the exploitation of Anatolian peasants at the hands of feudal landlords in his home town."
-        },
-        {
-          "type": "p",
-          "text": "Sefa Mutlu, a local district judge who was at the same venue for pre-dinner drinks with his wife, got wind of Güney’s plans to use a live firearm in the restaurant. He warned the film-maker of the legal consequences and then left. Walking away from the motel, the judge heard a gunshot and turned around."
-        },
-        {
-          "type": "p",
-          "text": "Precisely what happened next has been disputed for the past half century. What is certain is that Mutlu’s lifeless body exited the nightclub on a stretcher, with brain damage and a haemorrhage sustained through a bullet to the head, and Güney was prosecuted for his murder."
-        },
-        {
-          "type": "p",
-          "text": "Now, 52 years after the incident and 42 years after the film-maker’s death, Güney’s family is reopening this chapter in film history by arguing in front of the European court of human rights that he was acting in self-defence."
-        },
-        {
-          "type": "image",
-          "src": "https://i.guim.co.uk/img/media/ed9972cc9752868162acc30527738d8916d17ec8/0_0_2552_1690/master/2552.jpg?width=445&dpr=1&s=none&crop=none",
-          "caption": "Yol (The Road), 1982, co-directed with Şerif Gören, won the Palme d’Or at the Cannes film festival. Photograph: Photo 12/Alamy"
-        },
-        {
-          "type": "p",
-          "text": "Known in his homeland as “the Ugly King”, after the gruff-looking tough-guy characters he played at the start of his career, Güney is still one of the most important figures in Turkish film – and the one whose legacy is most complex."
-        },
-        {
-          "type": "p",
-          "text": "In spite of his 19-year prison stint after the fatal shooting and the ban that Turkey’s military junta imposed on his films, he remains a cult figure for many Turkish Kurds, cinephiles and political progressives. An actor, scriptwriter and auteur director of political realist films, Güney is the only film-maker to have won the Palme d’Or at Cannes for a movie directed from behind bars, his 1982 masterpiece Yol (The Road)."
-        },
-        {
-          "type": "p",
-          "text": "Critics say Güney’s cult status has created moral blind spots among his admirers, overlooking his often violent treatment of the women in his life. But few would deny that the director’s political opinions were a factor in his run-ins with the authorities."
-        },
-        {
-          "type": "p",
-          "text": "Güney’s depiction of Kurdish culture in his films, and his far-left affiliations, made him an enemy in the eyes of the Turkish government from the start of his career. A member of the Workers’ party of Turkey in the 1960s, he was imprisoned for 18 months for publishing a “communist novel”; in 1966 he was involved in the founding of the People’s Liberation Army of Turkey and jailed for harbouring student militants."
-        },
-        {
-          "type": "image",
-          "src": "https://i.guim.co.uk/img/media/18f139ffed676f9d0765bf744b24d797c094f678/0_0_1897_1239/master/1897.jpg?width=445&dpr=1&s=none&crop=none",
-          "caption": "Yılmaz Güney was not given a fair trial for the Adana shooting, his lawyer claims, due to his political views.  Photograph: RGR Collection/Alamy"
-        },
-        {
-          "type": "p",
-          "text": "Bişar Alınak, the Güney family’s lawyer, says the film-maker’s political views meant he was not given a fair trial after the shooting inside the Adana motel. “Yılmaz Güney’s ideology played a role in how the Turkish judiciary treated him in 1974,” Alınak says. “His was an extremely sensitive case, as it concerned the killing of a judge representing the Turkish nation and a perpetrator who was a Kurdish revolutionary.”"
-        },
-        {
-          "type": "p",
-          "text": "According to Alınak, the judicial process “was decidedly biased. The labelling of Güney as a murderer, someone prone to violence, solidified into a form of propaganda, intended to discredit the very ideology he represented.”"
-        },
-        {
-          "type": "p",
-          "text": "Earlier this year, Alınak submitted an application to the European court of human rights and presented forensic records that raise questions about the conviction, alongside a letter from 1976 that he believes necessitates a retrial."
-        },
-        {
-          "type": "p",
-          "text": "According to Güney’s own testimony in front of a Turkish criminal court in 1974, when he walked into the motel someone shouted: “He’s no actor; he’s just a scumbag!” Güney said he then moved toward the stairs leading to the upper floor when Mutlu charged at him, brandishing a chair and screaming expletives. Güney tried to hold him off with his foot, but the judge swung the chair again, trying to bring it down on the director’s head."
-        },
-        {
-          "type": "p",
-          "text": "At that point, a shot was fired from Güney’s Beretta. The bullet entered through Mutlu’s right eye and exited from the right frontal region of his head."
-        },
-        {
-          "type": "p",
-          "text": "after newsletter promotion"
-        },
-        {
-          "type": "image",
-          "src": "https://i.guim.co.uk/img/media/0776d5b389f580c036055a60443376c5eccc7063/0_0_3041_2553/master/3041.jpg?width=445&dpr=1&s=none&crop=none",
-          "caption": "Endişe (Anxiety), 1974. Photograph: Guney Filmcilik/RGR Collection/Alamy"
-        },
-        {
-          "type": "p",
-          "text": "At the 1974 trial in Ankara, Mutlu’s wife, Nuran, testified that she had witnessed Güney aim and shoot at her husband from above, after climbing the stairs. However, in a letter dated 10 January 1976 and bearing her signature, the judge’s widow appears to confide in a friend that she had not actually witnessed the shooting, despite her sworn testimony in court."
-        },
-        {
-          "type": "p",
-          "text": "“I wish I had said I did not see the incident,” Nuran Mutlu wrote in the letter, “but at that moment I said it unconsciously for the sake of my child’s interest. You know, I spoke that way because I accepted that anarchist dog’s condemnation as a necessity. I wish I had told the truth at that time and stayed out of this case from the beginning.”"
-        },
-        {
-          "type": "p",
-          "text": "Three handwriting experts appointed by the court declared that the writing on the letter and its envelope belonged to Nuran Mutlu, but she denied having written it and ultimately the court did not accept it as evidence."
-        },
-        {
-          "type": "p",
-          "text": "Yet some basic questions have remained unanswered. According to an official autopsy report, the bullet from the gun entered Mutlu’s head at an upward angle from below. A ballistic report compiled at the court’s request said Güney had shot the judge from above, after ascending the stairs, but the bullet still had an upward angle."
-        },
-        {
-          "type": "p",
-          "text": "“It’s against the laws of physics for someone to shoot another person intentionally from above, inclined upwards,” the Güney family said in their 2024 request to an Ankara court for a retrial, in which they ask for the grave of Mutlu to be reopened to examine the bullet’s trajectory with modern tools. They argue that Güney’s gun discharged accidentally after a blow from a chair struck his arms and caused his elbow to buckle."
-        },
-        {
-          "type": "image",
-          "src": "https://i.guim.co.uk/img/media/4c56c9764916e9a0d69c67f0ca9111775dc5d8d5/19_294_3524_4406/master/3524.jpg?width=445&dpr=1&s=none&crop=none",
-          "caption": "Yılmaz Güney (1937-1984) died in exile in France from stomach cancer.  Photograph: Jérôme Prébois/Sygma/Getty Images"
-        },
-        {
-          "type": "p",
-          "text": "The request for a retrial was rejected, as was an appeal of the decision in February 2024 and a complaint to the Turkish constitutional court in December 2025. The application to the European court of human rights cites the 1976 letter from Nuran Mutlu and forensic records as evidence supporting the self-defence claim and need for a retrial."
-        },
-        {
-          "type": "p",
-          "text": "“I am a witness to the incident,” says Güney’s widow, Fatoş Güney, who leads and manages his rights and archival work at Güney Filmcilik. “I was there with Yılmaz that night. The judge attacked him while holding a chair; this caused Yılmaz to lose his balance, and the gun he was holding went off. Yılmaz was a humanist; he could never, ever have killed someone intentionally or wilfully.” The 19-year sentence her late husband received, she says, “was unjust and handed down with malicious intent”."
-        },
-        {
-          "type": "p",
-          "text": "As his family continues to seek justice, Güney continues to influence film-makers working in Turkey today. The director Emin Alper, who won the grand jury prize at this year’s Berlin film festival with Kurtuluş (Salvation), a Güney-esque exploration of tribal conflicts and power struggles in Anatolia, says: “Güney was a role model, a constant source of inspiration regarding how political cinema could be made in this country."
-        },
-        {
-          "type": "p",
-          "text": "“Naturally, everyone is curious about what actually happened there that evening. But for me its importance is secondary. We should separate the person from the art: Güney was a great artist, even if he committed a murder.”"
         }
       ],
       "truncated": false,
