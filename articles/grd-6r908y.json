@@ -15,11 +15,39 @@
   "blocks": [
     {
       "type": "p",
-      "text": "<p>Tornadoes swept across eastern US, while blizzards in Gansu province added to challenges for displaced people</p><p>A big storm system swept across the eastern US on Monday and Tuesday, bringing heavy rainfall, strong winds and some tornadoes, with Florida among the hardest hit.</p><p>The National Weather Service issued 10 severe thunderstorm warnings and 11 tornado warnings across Florida on Monday, mainly affecting central and northern parts of the state, although three warnings were also issued for south Florida. An EF0 tornado touched down in Port Orange, causing minor damage to several homes. Heavy rainfall also triggered flood warnings along several rivers, with some areas north of Tampa receiving up to 10 inches of rain. Vehicles were left stranded in flood water along US Route 19 in Holiday.</p> <a href=\"https://www.theguardian.com/news/2026/dec/18/record-rainfall-florida-snow-china-chaos-earthquake\">Continue reading...</a>"
+      "text": "A big storm system swept across the eastern US on Monday and Tuesday, bringing heavy rainfall, strong winds and some tornadoes, with Florida among the hardest hit."
+    },
+    {
+      "type": "p",
+      "text": "The National Weather Service issued 10 severe thunderstorm warnings and 11 tornado warnings across Florida on Monday, mainly affecting central and northern parts of the state, although three warnings were also issued for south Florida. An EF0 tornado (one measuring 0 on the Enhanced Fujita scale) touched down in Port Orange, causing minor damage to several homes. Heavy rainfall also triggered flood warnings along several rivers, with some areas north of Tampa receiving up to 25cm (10in) of rain. Vehicles were left stranded in flood water along US Route 19 in Holiday."
+    },
+    {
+      "type": "p",
+      "text": "The rain followed an exceptionally wet November for Florida. Melbourne, Daytona Beach and Fort Lauderdale had their wettest November on record, while Orlando experienced its second wettest November in 130 years. Flooding has also intensified along the slow-moving St Johns River. Water levels at the Sanford gauge reached a new record and have remained above major flood stage since 24 November."
+    },
+    {
+      "type": "p",
+      "text": "Elsewhere, strong winds battered the east coast, with Charleston, South Carolina, recording a gust of 70mph. Gusts of up to 65mph were also forecast across parts of Massachusetts, Rhode Island and Maine, while heavy rain and gusty winds affected New York and the wider tri-state area."
+    },
+    {
+      "type": "p",
+      "text": "Meanwhile, severe winter weather, including blizzards and freezing rain, has caused widespread disruption across central and eastern China, adding to the challenges facing those recovering from a deadly earthquake."
+    },
+    {
+      "type": "image",
+      "src": "https://i.guim.co.uk/img/media/128788a71f21d4c892aeaa6893d93fdebdb21338/0_0_4464_2976/master/4464.jpg?width=445&dpr=1&s=none&crop=none",
+      "caption": "People work in the snow outside temporary earthquake shelters in north-west China. Photograph: Xinhua/Shutterstock"
+    },
+    {
+      "type": "p",
+      "text": "A magnitude 5.8 earthquake struck Huining county, in Gansu province, on Monday, killing at least 62 people and injuring more than 100. Thousands of homes were destroyed or damaged, leaving more than 7,000 people displaced and exposed to freezing conditions. Temperatures in the affected area dropped to about -4C on Tuesday, while snowfall and cold weather complicated rescue and relief efforts. Authorities are rushing supplies to the region to support those left homeless."
+    },
+    {
+      "type": "p",
+      "text": "The National Meteorological Centre has warned that another round of snow and low temperatures will move south of the Yellow River over the next few days. Hubei, Anhui, Hunan and Guizhou provinces are expected to be among the hardest hit, with many areas facing a repeat of the severe winter conditions experienced earlier this week."
     }
   ],
-  "truncated": true,
+  "truncated": false,
   "fx": 6,
-  "source_of_text": "summary",
-  "why": "direct circuit open after repeated HTTP 403"
+  "source_of_text": "page"
 }
