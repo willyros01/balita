@@ -1,6 +1,6 @@
 {
   "version": "0.17.20",
-  "updated": "2026-12-18T21:53:45.147Z",
+  "updated": "2026-12-18T22:01:38.353Z",
   "sources": [
     {
       "id": "inq",
@@ -59,7 +59,7 @@
       "summary": "BROOKLYN &#8211; A series of funeral events began in New York on Friday for Chinese chef Liang Jiecai, whose murder on the city&#8217;s subway sparked community outrage and condemnation from Beijing.…",
       "byline": "ggaviola",
       "section": "Americas",
-      "published": "2026-12-18T21:53:21.805Z",
+      "published": "2026-12-18T22:01:17.118Z",
       "firstSeen": "2026-12-18T15:31:10.291Z",
       "url": "https://globalnation.inquirer.net/353157/funeral-held-for-chinese-chef-liang-jiecai-killed-on-ny-subway",
       "image": {
@@ -84,7 +84,7 @@
       "summary": "MANILA, Philippines — The International Criminal Court (ICC) on Friday (Manila time) announced the reduced sessions and number of trial days to tackle the case of former president Rodrigo Duterte.…",
       "byline": "ggaviola",
       "section": "Latest Global Nation Stories",
-      "published": "2026-12-18T21:53:20.035Z",
+      "published": "2026-12-18T22:01:14.986Z",
       "firstSeen": "2026-12-18T17:31:12.814Z",
       "url": "https://globalnation.inquirer.net/353161/icc-reduces-rodrigo-duterte-trial-days-sessions",
       "image": {
@@ -109,7 +109,7 @@
       "summary": "TOKYO — A powerful offshore quake registering a preliminary magnitude of 7.2 struck near Japan’s northern main island of Hokkaido, but there was no danger of a tsunami, the country&#8217;s…",
       "byline": "ggaviola",
       "section": "Asia & Pacific",
-      "published": "2026-12-18T21:53:19.986Z",
+      "published": "2026-12-18T22:01:14.965Z",
       "firstSeen": "2026-12-18T18:01:13.725Z",
       "url": "https://globalnation.inquirer.net/353165/japan-warns-of-possible-major-earthquake-after-7-2-quake-off-hokkaido",
       "image": {
@@ -134,7 +134,7 @@
       "summary": "NEW YORK &#8211; Luigi Mangione was jailed for 35 years Friday on federal stalking charges related to his deadly shooting of a US health insurance executive in New York in what prosecutors called a…",
       "byline": "ggaviola",
       "section": "Americas",
-      "published": "2026-12-18T21:53:19.939Z",
+      "published": "2026-12-18T22:01:14.889Z",
       "firstSeen": "2026-12-18T21:53:19.939Z",
       "url": "https://globalnation.inquirer.net/353170/ny-judge-sentences-mangione-to-35-years-prison-in-health-exec-killing",
       "image": null,
@@ -172,7 +172,7 @@
       "truncated": true,
       "fx": 6,
       "source_of_text": "summary",
-      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
+      "why": "doorway HTTP 403; direct HTTP 403"
     },
     {
       "id": "inq-nyok52",
@@ -259,13 +259,112 @@
       "blocks": [
         {
           "type": "p",
-          "text": "<p>Prosecutors asked for life sentence after Mangione pleaded guilty to fatally shooting Brian Thompson</p><ul><li><p><a href=\"https://www.theguardian.com/us-news/live/2026/dec/18/luigi-mangione-sentencing-updates\">Luigi Mangione sentencing – live</a></p></li></ul><p>Luigi Mangione has been sentenced to 35 years and five months<strong> </strong>in the New York City killing of Brian Thompson, CEO of the US health insurance giant UnitedHealthcare.</p><p>Mangione, during his sentencing in Manhattan federal court on Friday, responded to emotional statements from Thompson’s family by saying: “I feel for you – my apology is real.”</p> <a href=\"https://www.theguardian.com/us-news/2026/dec/18/luigi-mangione-sentencing\">Continue reading...</a>"
+          "text": "Luigi Mangione has been sentenced to 35 years and five months in the New York City killing of Brian Thompson, CEO of the US health insurance giant UnitedHealthcare."
+        },
+        {
+          "type": "p",
+          "text": "Mangione, during his sentencing in Manhattan federal court on Friday, responded to emotional statements from Thompson’s family by saying: “I feel for you – my apology is real.”"
+        },
+        {
+          "type": "p",
+          "text": "In remarks alluding to how Thompson’s killing rekindled criticism of the US’s much-loathed for-profit healthcare system, US district judge Margaret Garnett said the sentence she imposed on Mangione had to “make clear that assassination for political or ideological reasons can never be tolerated”."
+        },
+        {
+          "type": "p",
+          "text": "Mangione was given permission to wear ordinary clothes in court, not prison uniform, in a special concession because he still faces a jury trial on state charges related to the killing."
+        },
+        {
+          "type": "p",
+          "text": "He sat down in court wearing a slate blazer, lighter grey pants and a pale blue shirt, and was obliged to watch witnesses, including Thompson’s immediate family, give victim impact statements, as well as hear addresses to the court from lawyers from both sides. Relatives of Thompson shed tears in court on Friday."
+        },
+        {
+          "type": "p",
+          "text": "Prosecutors had asked Garnett to impose a life sentence. Mangione’s defense requested a prison term of no more than 25 years."
+        },
+        {
+          "type": "p",
+          "text": "Mangione, 28, pleaded guilty to stalking counts in the fatal shooting of Thompson, 50, outside a midtown Manhattan hotel on 4 December 2024. Thompson’s death spurred headlines worldwide and launched a sprawling manhunt for his killer."
+        },
+        {
+          "type": "p",
+          "text": "Paulette Thompson, Brian Thompson’s widow, asked for Garnett to impose a life sentence."
+        },
+        {
+          "type": "p",
+          "text": "“Brian was simply chosen because he was an executive at an insurance company,” she said. “Until very recently, the killer has shown no remorse … When he pleaded guilty in August, he had the opportunity to express regret for taking Brian’s life.”"
+        },
+        {
+          "type": "p",
+          "text": "She added: “Instead, he explains the reasons for doing so … He decided that his anger toward the healthcare system gave him the authority to take another human life. It did not.”"
+        },
+        {
+          "type": "p",
+          "text": "The couple was amicably separated when the shooting happened. She spoke to the court about the agony and unfairness of the family’s loss and the fierce public discourse that ensued around the shortcomings of the US commercial health insurance industry."
+        },
+        {
+          "type": "p",
+          "text": "“I’ve had nightmares reliving these events, and it still takes my breath away when I think about it,” she said of the killing, adding: “Brian suddenly became a symbol on to which people projected their anger [toward] the healthcare system. We all know that healthcare has serious problems and Brian acknowledged those problems.” She said their sons lost not a business executive but a father."
+        },
+        {
+          "type": "p",
+          "text": "Brian Thompson’s brother Mark told the court about the brothers’ upbringing and then angrily called Mangione “evil”."
+        },
+        {
+          "type": "p",
+          "text": "“This is an ideological killing by a narcissistic spoiled kid,” he said. “He’s made the country worse. He’s made people scared. He’s motivated others to do terrible things.”"
+        },
+        {
+          "type": "p",
+          "text": "When he spoke on Friday, Mangione referred to a back injury that he said had caused him severe pain prior to his killing Thompson. He said that experience had prompted him to learn about the health insurance industry. And he wanted to do something after learning many believed insurers “have grown too powerful or unaccountable”, though he recognized his decision to kill Thompson was wrong."
+        },
+        {
+          "type": "p",
+          "text": "“To have endured what you have endured – the loss, combined with the legal process and relentless media – is more than anyone should have to bear,” Mangione said while apologizing to Thompson’s family. He also apologized to his own family."
+        },
+        {
+          "type": "p",
+          "text": "One of Mangione’s attorneys, Marc Agnifilo, said in court on Friday that the Thompson family’s statements were “powerful” – but argued “punishment is to be doled out thoughtfully” rather than on “emotion by itself”."
+        },
+        {
+          "type": "p",
+          "text": "He contended that Mangione was capable of change and therefore should be spared life imprisonment, saying: “Let him redeem himself. Let him show that he’s better than this act. Let’s not throw him away.”"
+        },
+        {
+          "type": "p",
+          "text": "At an earlier stage in the case, Mangione had made a direct entreaty in his pitch for leniency, telling Garnett in a letter: “I am certainly not a hero.” He also tried to distance himself from the fans who not only backed him but also backed what he did. “Any admiration people ⁠have directed towards me is both unwarranted and misplaced.”"
+        },
+        {
+          "type": "p",
+          "text": "On Friday, as Mangione was being escorted out of court at the conclusion of his sentencing, someone yelled: “We love you, Luigi!”"
+        },
+        {
+          "type": "p",
+          "text": "Mangione pleaded guilty on 14 August in his federal case. He told the court: “On the morning of 4 December 2024, I shot Mr Thompson in Manhattan and he died.”"
+        },
+        {
+          "type": "p",
+          "text": "The stunning admission came less than a month before his state-level murder trial was scheduled to commence. His legal team immediately pushed for dismissal of that case, claiming that New York state’s unique double-jeopardy protections barred him from being prosecuted for Thompson-related conduct."
+        },
+        {
+          "type": "p",
+          "text": "Many legal analysts believed that Mangione’s state-level weapons and murder case would be dismissed, noting that there was a seemingly significant overlap in the conduct alleged in federal and state court. Judge Gregory Carro, who is overseeing Mangione’s state case, revealed that he rejected this argument during a 10 December proceeding."
+        },
+        {
+          "type": "p",
+          "text": "“The state’s weapons charges are not barred by double jeopardy,” Carro said, finding that the state murder charge features “different elements” than the federal counts to which Mangione pleaded guilty."
+        },
+        {
+          "type": "p",
+          "text": "“The state prosecution is therefore not barred,” Carro said."
+        },
+        {
+          "type": "p",
+          "text": "Carro also told lawyers on both sides that “you should be ready” for trial on 9 February."
         }
       ],
-      "truncated": true,
+      "truncated": false,
       "fx": 6,
-      "source_of_text": "summary",
-      "why": "direct circuit open after repeated HTTP 403"
+      "source_of_text": "page"
     },
     {
       "id": "inq-1tlbm7f",
@@ -290,7 +389,7 @@
       "truncated": true,
       "fx": 6,
       "source_of_text": "summary",
-      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
+      "why": "doorway HTTP 403; direct HTTP 403"
     },
     {
       "id": "inq-1mjeobj",
@@ -617,13 +716,60 @@
       "blocks": [
         {
           "type": "p",
-          "text": "<p>‘Disgust’ and ‘embarrassingly dumb’ among responses to president’s veto of latest bill forcing Epstein files release</p><p>Lawmakers, politicians and pundits from all sides of the ideological spectrum were united on Thursday in <a href=\"https://www.theguardian.com/us-news/live/2026/dec/17/donald-trump-vote-epstein-files-congress-reaction-howard-lutnick-ai-latest-news-updates\">rebuking Donald Trump</a> for vetoing legislation that aimed to compel further disclosures of the <a href=\"https://www.theguardian.com/us-news/2026/dec/18/trump-epstein-files-transparency-bill-explained-what-happens-now\">Epstein files</a>.</p><p>Even Republicans typically aligned with the US president supported the veto override, which carried the <a href=\"https://www.nytimes.com/2026/12/18/us/politics/congress-trump-epstein-historic-veto-override.html\">largest margin in modern history</a>.</p> <a href=\"https://www.theguardian.com/us-news/2026/dec/18/republican-response-trump-epstein-files-transparency-act-ii\">Continue reading...</a>"
+          "text": "Lawmakers, politicians and pundits from all sides of the ideological spectrum were united on Thursday in rebuking Donald Trump for vetoing legislation that aimed to compel further disclosures of the Epstein files."
+        },
+        {
+          "type": "p",
+          "text": "Even Republicans typically aligned with the US president supported the veto override, which carried the largest margin in modern history."
+        },
+        {
+          "type": "p",
+          "text": "Tulsi Gabbard, the president’s former director of national intelligence, praised Congress on Friday for doing “the right thing” by overriding the veto and hinted that the administration had covered up other embarrassing matters by excusing it as an ongoing investigation or a matter of national security."
+        },
+        {
+          "type": "p",
+          "text": "“I’ve experienced firsthand how too often government agencies withhold or over-redact documents that could prove embarrassing for the agency or for powerful individuals under the guise of ‘an ongoing investigation’ or ‘national security concerns’,” Gabbard wrote in a Substack post."
+        },
+        {
+          "type": "p",
+          "text": "Tim Burchett, a Republican senator from Tennessee, said his first reaction to Trump’s veto was “disgust”."
+        },
+        {
+          "type": "p",
+          "text": "Others joined in rebuking Trump in the final days of Congress before Democrats take control in January. That includes Tom Cotton, a Republican senator from Arkansas, and Jim Banks, a Republican senator from Indiana."
+        },
+        {
+          "type": "p",
+          "text": "Ron DeSantis, the Republican governor of Florida, similarly praised Congress for overriding Trump’s veto, calling it “appropriate”."
+        },
+        {
+          "type": "p",
+          "text": "“This is, like, embarrassingly dumb,” Don Bacon, a Republican congressman from Nebraska, told Politico on Wednesday, when Trump initially vetoed the legislation. The president claimed it was “unconstitutional” and that it would not result in greater transparency about Jeffrey Epstein and his associates who abused young women and girls."
+        },
+        {
+          "type": "p",
+          "text": "Despite promising to release the Epstein files while campaigning for president in 2024, Trump has spent the last year railing against Congress’s effort to increase disclosures. But the controversy over the Epstein files has caused a rift between Trump and Maga supporters who advocate for greater transparency."
+        },
+        {
+          "type": "p",
+          "text": "after newsletter promotion"
+        },
+        {
+          "type": "p",
+          "text": "The issue even spilled over in the 2026 midterms, when Republicans who sided with Trump faced attack ads that accused them of “protecting” Epstein."
+        },
+        {
+          "type": "p",
+          "text": "Only five House Republicans voted not to override Trump’s veto – Chuck Edwards of North Carolina, Clay Higgins of Alabama, Tom McClintock of California, Andy Ogles of Tennessee and John Rutherford of Florida."
+        },
+        {
+          "type": "p",
+          "text": "Just one Republican senator voted against it: Tommy Tuberville of Alabama."
         }
       ],
-      "truncated": true,
+      "truncated": false,
       "fx": 6,
-      "source_of_text": "summary",
-      "why": "direct circuit open after repeated HTTP 403"
+      "source_of_text": "page"
     },
     {
       "id": "inq-mxtci3",
@@ -864,7 +1010,7 @@
       "truncated": true,
       "fx": 6,
       "source_of_text": "summary",
-      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
+      "why": "doorway HTTP 403; direct HTTP 403"
     },
     {
       "id": "cbc-vivkyx",
@@ -1021,13 +1167,88 @@
       "blocks": [
         {
           "type": "p",
-          "text": "<p>Ruling blocks administration from detaining non-citizens designated for deportation at naval base in Cuba</p><p>A judge ruled on Friday that the Trump administration violated federal law by ⁠<a href=\"https://www.theguardian.com/us-news/2025/feb/20/guantanamo-migrant-jail-akima-revealed\">holding migrants</a> designated for deportation at the US navy base at <a href=\"https://www.theguardian.com/us-news/guantanamo-bay\">Guantánamo Bay</a>, Cuba.</p><p>In an 80-page ruling, US district judge ⁠Sparkle Sooknanan blocked a Department ⁠of Homeland ​Security (DHS) policy of detaining non-citizens at the naval base, better known for holding <a href=\"https://www.theguardian.com/us-news/2026/aug/26/trial-date-set-for-four-accused-of-involvement-in-911-plot\">foreign terrorism suspects</a> following the <a href=\"https://www.theguardian.com/us-news/september11\">September 11, ⁠2001</a>, attacks on the United States.</p> <a href=\"https://www.theguardian.com/us-news/2026/dec/18/guantanamo-bay-migrants-judge-trump\">Continue reading...</a>"
+          "text": "A judge ruled on Friday that the Trump administration violated federal law by ⁠holding migrants designated for deportation at the US navy base at Guantánamo Bay, Cuba."
+        },
+        {
+          "type": "p",
+          "text": "In an 80-page ruling, US district judge ⁠Sparkle Sooknanan blocked a Department ⁠of Homeland ​Security (DHS) policy of detaining non-citizens at the naval base, better known for holding foreign terrorism suspects following the September 11, ⁠2001, attacks on the United States."
+        },
+        {
+          "type": "p",
+          "text": "Sooknanan said US immigration law did not allow for the use of Guantánamo as a “general-purpose immigration-detention location” for non-citizens ⁠who have deportation orders."
+        },
+        {
+          "type": "p",
+          "text": "“When it comes to arranging for general-purpose places of detention, ​Congress conferred authority that stops at ‌the US border,” wrote the ‌judge, who was appointed by Joe Biden."
+        },
+        {
+          "type": "p",
+          "text": "In response to the ruling, ‌the DHS general counsel, James Percival, accused the judge of “reckless activism”, in a social media post."
+        },
+        {
+          "type": "p",
+          "text": "Trump, a Republican, has vowed to deport record numbers of immigrants whom the administration deems to be in the US illegally. In January 2025, soon after returning to the White House for a second term as president, he directed the DHS to hold as many as 30,000 immigration detainees in Guantánamo – a number the administration has not come close to reaching."
+        },
+        {
+          "type": "p",
+          "text": "The US government sent 227 non-citizens to Guantánamo between 4 June 2025 and ​2 February 2026, according to the ruling, not the many thousands it had once intended. They were generally held for several weeks until the US government arranged flights to their destination countries, the judge wrote."
+        },
+        {
+          "type": "p",
+          "text": "The base has for decades housed a migrant facility, separate from the high-security US prison for foreign terrorism ⁠suspects, that has been used occasionally, including to hold Haitians and Cubans ​picked up at sea."
+        },
+        {
+          "type": "p",
+          "text": "Sooknanan ​said in her ruling that ​the DHS failed to explain why it selected Guantánamo for detaining migrants ​more generally, saying the ‌policy had come ​at “a hefty ​price to taxpayers, given the astronomical cost of detention at Guantanamo”."
+        },
+        {
+          "type": "p",
+          "text": "Friday’s ruling came as the US Congress continues to ask questions about the ways public money is being spent on the Trump detention system and the amounts of taxpayer funds involved."
+        },
+        {
+          "type": "p",
+          "text": "A huge $45bn has been set aside for detention facilities. In a series of deals in 2026 worth more than $3.9bn, the federal government purchased nine privately owned prisons and detention facilities across the country, with space for more than 12,000 detainees."
+        },
+        {
+          "type": "p",
+          "text": "The deals have thrilled the private prison industry, which will continue to run the facilities for the government after the purchases, even as congressional investigators warned that millions of dollars had already been wasted in haphazard decision-making on immigration detention."
+        },
+        {
+          "type": "p",
+          "text": "Now, in the wake of the Democrats’ sweeping victory in the midterm elections, the country’s two dominant private prison companies, CoreCivic and the Geo Group, say they are talking to the government about selling even more properties to the Department of Homeland Security and Immigration and Customs Enforcement (ICE), which is part of the DHS."
+        },
+        {
+          "type": "p",
+          "text": "“We would urge the ICE administration to move quickly,” CoreCivic’s president, Lucibeth Mayberry, said in a November investor call. “I think they have a need for [detention] capacity. We have the capacity. There is no reason to wait.”"
+        },
+        {
+          "type": "p",
+          "text": "The sale of four facilities brought in roughly $1.6bn after taxes and transaction costs, she said, helping create an “exceptionally robust quarter”."
+        },
+        {
+          "type": "p",
+          "text": "However, winds may be changing. The public balked at ICE’s tactics after a series of city crackdowns last year, leading up to the violent flooding of Minneapolis with federal enforcement officers a year ago that saw two US citizen protesters shot dead while immigrants, including many children, were snatched from their homes and the streets. Federal tactics changed after widespread public backlash, but not the strategy of mass arrests and deportation, including of many who had legal papers issued under previous presidents, which Donald Trump and his anti-immigration chief do not recognize as valid."
+        },
+        {
+          "type": "p",
+          "text": "Voters protested with their ballots in November, with sweeping wins for Democrats reflecting high prices and unwanted wars but also the harshness of ICE. Democrats are also now eyeing the White House in 2028, all of which brings fallout for detention centers and private ICE prison operators."
+        },
+        {
+          "type": "p",
+          "text": "“If there is a new administration in two years that takes a very different approach to immigration, those [detention] beds are going to empty out,” said Brett Burkhardt, a professor at Oregon State University who has studied private prisons."
+        },
+        {
+          "type": "p",
+          "text": "The industry “may be anticipating a real decline in demand, and don’t want to be holding on to emptying facilities.”"
+        },
+        {
+          "type": "p",
+          "text": "The Associated Press contributed reporting"
         }
       ],
-      "truncated": true,
+      "truncated": false,
       "fx": 6,
-      "source_of_text": "summary",
-      "why": "direct circuit open after repeated HTTP 403"
+      "source_of_text": "page"
     },
     {
       "id": "inq-1fkky6d",
@@ -1176,7 +1397,7 @@
       "truncated": true,
       "fx": 6,
       "source_of_text": "summary",
-      "why": "doorway circuit open after repeated HTTP 403; direct HTTP 403"
+      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
     },
     {
       "id": "bbc-4qufho",
@@ -1499,13 +1720,52 @@
       "blocks": [
         {
           "type": "p",
-          "text": "<p>Bujold, nominated for an Oscar for her star-marking role as Anne Boleyn, appeared in over 70 films in 50-year career</p><p>Geneviève Bujold, the Québécois actor who stole hearts as Anne Boleyn in Anne of the Thousand Days and starred in Dead Ringers, Obsession and Coma, died on Friday in Los Angeles at the age of 84.</p><p>“With heavy hearts, we say goodbye to our beloved mother, Geneviève Bujold, who passed away early this morning,” her family said in a statement given to the <a href=\"https://www.hollywoodreporter.com/movies/movie-news/genevieve-bujold-dead-anne-of-thousand-days-obsession-coma-1236780191/?bt_ee=gBFwE0qfQFn9WuL__z9WNEzyJgL0Xe1GFnq38Ytsr4Kb90W1ZeuGW9M59Zh31h6i&amp;bt_ts=1797617594262#recipient_hashed=5518e0b78ca13e1ab28485e2c6d7ffc37670bb9184cb739646740a982d3d1136&amp;recipient_salt=62a753a76850831e3244ed90fb9eb7023208423be3cf7dfa9dc462f59359bb2a&amp;utm_medium=email&amp;utm_source=exacttarget&amp;utm_campaign=Breaking%20News&amp;utm_content=Genevieve%20Bujold,%20Star%20of%20%27Anne%20of%20the%20Thousand%20Days,%27%20%27Obsession%27%20and%20%27Coma,%27%20Dies%20at%2084,%202026-12-18%2010:08:35__&amp;utm_term=c7d63955-664d-4e23-b47a-a2e66b8ebfa7\">Hollywood Reporter</a>. “She loved two things above all, her family and cinema. That devotion never wavered. She taught us to be true to ourselves and to walk our own path, a lesson evident in both her work and the way she lived her life.</p> <a href=\"https://www.theguardian.com/film/2026/dec/18/genevieve-bujold-dead\">Continue reading...</a>"
+          "text": "Geneviève Bujold, the Québécois actor who stole hearts as Anne Boleyn in Anne of the Thousand Days and starred in Dead Ringers, Obsession and Coma, died on Friday in Los Angeles at the age of 84."
+        },
+        {
+          "type": "p",
+          "text": "“With heavy hearts, we say goodbye to our beloved mother, Geneviève Bujold, who passed away early this morning,” her family said in a statement given to the Hollywood Reporter. “She loved two things above all, her family and cinema. That devotion never wavered. She taught us to be true to ourselves and to walk our own path, a lesson evident in both her work and the way she lived her life."
+        },
+        {
+          "type": "p",
+          "text": "“We feel blessed to have had so much time with her and to be able to return always to her extraordinary work. We ask for privacy as we grieve and remember her.”"
+        },
+        {
+          "type": "p",
+          "text": "The Montreal native, the daughter of a bus driver and a maid, was just 26 when Hal B Wallis, the Casablanca producer, handpicked her to play the doomed Queen Anne opposite Richard Burton in the 1969 costume drama. Wallis had initially eyed Burton’s wife Elizabeth Taylor for the role, but switched course after seeing Bujold’s performance in the 1968 Canadian drama Isabel. “The minute she appeared on the screen, I was riveted,” he wrote in his 1980 autobiography Starmaker. “I saw a tiny, seemingly fragile woman made of steel – willful, passionate, intense.”"
+        },
+        {
+          "type": "p",
+          "text": "Bujold took some convincing. “I was young, independent and opinionated,” she recalled to the Los Angeles Times in 2018. “I got a call saying that Hal Wallis, the great Hal Wallis, wanted to talk to me. He wanted to give me the role of Anne and asked me for a screen test. Me, in my kitchen in the east end of Montreal, said, ‘No, I don’t want a screen test.’ He told me afterward he kind of loved that because he thought that was the spirit of Anne.”"
+        },
+        {
+          "type": "p",
+          "text": "Audiences and critics alike embraced Bujold’s feisty interpretation of the mysterious queen: Anne of the Thousand Days, directed by Charles Jarrott, received 10 Oscar nominations, including best actress for Bujold, who lost to Maggie Smith for The Prime of Miss Jean Brodie."
+        },
+        {
+          "type": "p",
+          "text": "Bujold went on to an eclectic career defined by variety, appearing in more than 70 films in a career that spanned 50 years. She was at once choosy and curious with new roles – “It’ll come if it’s supposed to come. I’ll say yes if I’m supposed to say yes. I will know,” she said in 2013 of her mantra. She played Katharine Hepburn’s daughter in The Trojan Women (1971); took on dual roles in Brian De Palma’s Obsession (1976); crossed swords with Robert Shaw in the action flick Swashbuckler (1976); helped Clint Eastwood’s detective track down a serial rapist in Tightrope (1984); and served as muse to Alan Rudolph on three films, Choose Me (1984), Trouble in Mind (1985) and The Moderns (1988)."
+        },
+        {
+          "type": "p",
+          "text": "Though largely retired from acting in her later years, Bujold stayed true to unconventional form when, at age 70, she performed a nude scene in Still Mine, Michael McGowan’s 2012 drama in which Bujold played a Canadian farm wife slipping into dementia."
+        },
+        {
+          "type": "p",
+          "text": "Speaking to the Globe and Mail of the film in 2013, Bujold said she still loved appearing before the camera “because it’s safe there”."
+        },
+        {
+          "type": "p",
+          "text": "“I used to say – but maybe it sounds pretentious, oui? – it’s like the eye of God,” she said. “You can’t fake it there. Not that I have to fake it anywhere, but I’m free in front of the camera … It’s accepting and it really sees you. There’s a stillness about it; it’s just waiting to receive you, the camera film.”"
+        },
+        {
+          "type": "p",
+          "text": "Bujold was married to fellow Montreal native Paul Almond, who directed her on Isabel as well as several other films, from 1967 until their divorce in 1973. She was in a relationship with Malibu contractor Dennis Hastings from 1977 until his death in 2020. She is survived by her two sons, Matthew and Emmanuel, as well as a granddaughter and great-grandson."
         }
       ],
-      "truncated": true,
+      "truncated": false,
       "fx": 6,
-      "source_of_text": "summary",
-      "why": "direct circuit open after repeated HTTP 403"
+      "source_of_text": "page"
     },
     {
       "id": "dw-xvbmca",
@@ -15132,7 +15392,7 @@
       "byline": "",
       "section": "",
       "published": "2026-12-18T07:17:29.000Z",
-      "firstSeen": "2026-12-18T21:53:19.939Z",
+      "firstSeen": "2026-12-18T22:01:14.889Z",
       "url": "https://www.abs-cbn.com/",
       "image": null,
       "blocks": [],
