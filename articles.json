@@ -1,6 +1,6 @@
 {
   "version": "0.17.20",
-  "updated": "2026-12-19T21:12:24.885Z",
+  "updated": "2026-12-19T21:31:42.002Z",
   "sources": [
     {
       "id": "inq",
@@ -59,7 +59,7 @@
       "summary": "DES MOINES, Iowa — Severe weather is expected to ensnare most of the eastern half of the U.S. in the days leading up to Christmas — with the possibility of snow or heavy rain and gusty winds that…",
       "byline": "ggaviola",
       "section": "Americas",
-      "published": "2026-12-19T21:12:01.215Z",
+      "published": "2026-12-19T21:31:18.570Z",
       "firstSeen": "2026-12-19T20:01:10.974Z",
       "url": "https://globalnation.inquirer.net/353248/massive-storm-threatens-travel-ahead-of-christmas-in-eastern-half-of-us",
       "image": {
@@ -84,7 +84,7 @@
       "summary": "PRAGUE—Perfectly symmetrical conifers have long seemed to be a nonnegotiable part of Christmas in the Czech Republic. But Christmas tree shoppers in Prague now have an alternative to those…",
       "byline": "NewsPublish",
       "section": "Headlines",
-      "published": "2026-12-19T21:12:01.150Z",
+      "published": "2026-12-19T21:31:18.520Z",
       "firstSeen": "2026-12-19T21:12:01.150Z",
       "url": "https://globalnation.inquirer.net/353236/imperfect-christmas-trees-still-getting-the-love",
       "image": {
@@ -100,7 +100,57 @@
       "truncated": true,
       "fx": 6,
       "source_of_text": "summary",
-      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
+      "why": "doorway HTTP 403; direct HTTP 403"
+    },
+    {
+      "id": "inq-bx7wz6",
+      "source": "inq",
+      "title": "Mass deaths of ‘pawikan’",
+      "summary": "On Nov. 27, sea turtles of undetermined number first showed up dead on the coastline of Romblon. In the coming weeks, locals would continue to find more carcasses, mostly around Magdiwang, Romblon…",
+      "byline": "",
+      "section": "",
+      "published": "2026-12-19T21:15:00.000Z",
+      "firstSeen": "2026-12-19T21:31:18.520Z",
+      "url": "https://opinion.inquirer.net/197168/mass-deaths-of-pawikan",
+      "image": {
+        "src": "https://opinion.inquirer.net/files/2026/12/sea-turtle-20December2026-300x185.jpg",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "On Nov. 27, sea turtles of undetermined number first showed up dead on the coastline of Romblon. In the coming weeks, locals would continue to find more carcasses, mostly around Magdiwang, Romblon town, and Cajidiocan, counting 61 by Dec. 11. That number has grown to 225 as of Dec. 18. This is the largest recorded [&hellip;]... Keep on reading: Mass deaths of ‘pawikan’"
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "direct circuit open after repeated HTTP 403"
+    },
+    {
+      "id": "inq-vc4e5a",
+      "source": "inq",
+      "title": "Accepting the verdict, rejecting the politics",
+      "summary": "The Senate impeachment court has convicted Vice President Sara Duterte, removing her from office and barring her from holding any other. The vote was 15 guilty, four not guilty and one abstention.…",
+      "byline": "",
+      "section": "",
+      "published": "2026-12-19T21:10:00.000Z",
+      "firstSeen": "2026-12-19T21:31:18.570Z",
+      "url": "https://opinion.inquirer.net/197166/accepting-the-verdict-rejecting-the-politics",
+      "image": {
+        "src": "https://opinion.inquirer.net/files/2024/04/RANDY-DAVID-PUBLIC-LIVES-300x170.jpg",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "The Senate impeachment court has convicted Vice President Sara Duterte, removing her from office and barring her from holding any other. The vote was 15 guilty, four not guilty and one abstention. The more interesting story is what followed: nearly everyone involved, including those who objected most loudly, accepted the verdict while rejecting the politics [&hellip;]... Keep on reading: Accepting the verdict, rejecting the politics"
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "direct circuit open after repeated HTTP 403"
     },
     {
       "id": "inq-t87mj",
@@ -153,6 +203,109 @@
       "why": "direct circuit open after repeated HTTP 403"
     },
     {
+      "id": "cbc-18e67zk",
+      "source": "cbc",
+      "title": "Israel decries 'mob attacks' against Arabs as anti-government unrest intensifies",
+      "summary": "Thousands of anti-government protesters in Israel gathered on Saturday night for their largest rally yet since new Prime Minister Gadi Eisenkot took office earlier this month, while authorities…",
+      "byline": "CBC",
+      "section": "News/World",
+      "published": "2026-12-19T21:00:21.000Z",
+      "firstSeen": "2026-12-19T21:31:18.561Z",
+      "url": "https://www.cbc.ca/news/world/israel-protests-arabs-government-netanyahu-9.7468973?cmp=rss",
+      "image": {
+        "src": "https://i.cbc.ca/ais/f514a1b1-7281-4e06-96cb-3be7c849b3d6,1797712784494/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C39%2C5437%2C3058%29%3BResize%3D620",
+        "caption": "Demonstrators gather in Tel Aviv on Saturday. For days, Israeli cities have seen protests against the country's new government, with some participants also maligning Arabs. (Ariel Schalit/The Associated Press)"
+      },
+      "blocks": [
+        {
+          "type": "h",
+          "text": "'Mob attacks on innocent Arab citizens are not protest,' national security minister says"
+        },
+        {
+          "type": "p",
+          "text": "Thousands of anti-government protesters in Israel gathered on Saturday night for their largest rally yet since new Prime Minister Gadi Eisenkot took office earlier this month, while authorities stepped up warnings against protest violence targeting Arab citizens."
+        },
+        {
+          "type": "p",
+          "text": "For days, Israeli cities have seen scattered protests against Eisenkot's government, with some participants shouting \"Death to Arabs\" and blocking major streets. A historic turnout by Arab citizens in the Oct. 27 election helped oust previous prime minister Benjamin Netanyahu, who has encouraged the protests. He now leads the opposition."
+        },
+        {
+          "type": "p",
+          "text": "\"What has been happening over the past week is a new and dangerous phenomenon. Mob attacks on innocent Arab citizens are not protest,\" the minister of national security, Yair Golan, said on X shortly before the protest began."
+        },
+        {
+          "type": "p",
+          "text": "In Tel Aviv, the protest spilled onto the city's main highway, which police had closed. The protesters lit a fire. Israeli media said train services there were suspended as authorities tried to clear people from the tracks."
+        },
+        {
+          "type": "p",
+          "text": "Netanyahu, who led Israel's most nationalistic government ever, addressed the protest by livestream from a nearby location after originally saying he would attend in person. He encouraged the crowd to rally again next Saturday."
+        },
+        {
+          "type": "p",
+          "text": "Demonstrators take over roads in Tel Aviv on Saturday. (Ronen Zvulun/Reuters)"
+        },
+        {
+          "type": "p",
+          "text": "\"We will continue to go out and protest until we bring down the government of deception,\" he said."
+        },
+        {
+          "type": "p",
+          "text": "Netanyahu again spoke out against violence in the protests, but he hasn't singled out attacks on Arab citizens. After the Oct. 27 election that unseated him as Israel's longest-serving prime minister, he repeatedly made unfounded claims that Arab-led parties stole the vote, while Eisenkot's coalition warned against scare tactics."
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "The end of Benjamin Netanyahu?"
+          ]
+        },
+        {
+          "type": "p",
+          "text": "As the main protest began in Tel Aviv on Saturday, some protesters shouted, \"You don't build a government with terrorists!\""
+        },
+        {
+          "type": "p",
+          "text": "Netanyahu has accused Eisenkot, a former military chief, of aligning with \"terror supporters.\" Arab parties supported Eisenkot's government in the crucial Dec. 10 parliament vote of confidence. But they are not members of his governing coalition, which has been seen as politically risky after years of war."
+        },
+        {
+          "type": "p",
+          "text": "Demonstrators gather near a fire in Tel Aviv on Saturday. (Ronen Zvulun/Reuters)"
+        },
+        {
+          "type": "p",
+          "text": "On Friday, Eisenkot said his government \"will not stand idly by in the face of a violent witch hunt directed against Israel's Arab citizens.\""
+        },
+        {
+          "type": "p",
+          "text": "\"Attempts to set the streets of Israel ablaze are dangerous and could exact a heavy toll in blood,\" Eisenkot added and rejected violence against both Jewish and Arab citizens."
+        },
+        {
+          "type": "p",
+          "text": "On Tuesday, Eisenkot is expected to meet with U.S. President Donald Trump in Florida as part of his efforts to improve Israel's image following years of division and isolation over the wars in Gaza and Iran and rising violence in the occupied West Bank."
+        },
+        {
+          "type": "p",
+          "text": "Netanyahu ousted, Eisenkot sworn in as Israel's new PM"
+        },
+        {
+          "type": "p",
+          "text": "Some protesters on Saturday vowed to keep up the demonstrations and expressed their wish that Netanyahu would return to office."
+        },
+        {
+          "type": "p",
+          "text": "\"We hope that Eisenkot will go home immediately, straight in a wheelbarrow. We'll put him in a wheelbarrow and straight to the trash,\" said one, Haim Ashkenazi."
+        },
+        {
+          "type": "p",
+          "text": "Elsewhere, Israeli media said protesters for several hours surrounded a home where the new Knesset speaker, Eisenkot ally Matan Kahana, was present. On X, Eisenkot said \"the violence directed against (Kahana) and his family continues.\""
+        }
+      ],
+      "truncated": false,
+      "fx": 6,
+      "source_of_text": "page"
+    },
+    {
       "id": "inq-8g8app",
       "source": "inq",
       "title": "National artist, opera singer Fides Cuyugan-Asensio; 97",
@@ -175,7 +328,7 @@
       "truncated": true,
       "fx": 6,
       "source_of_text": "summary",
-      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
+      "why": "doorway HTTP 403; direct HTTP 403"
     },
     {
       "id": "dw-1revxf1",
@@ -2065,31 +2218,6 @@
       "source_of_text": "page"
     },
     {
-      "id": "inq-1m97lkc",
-      "source": "inq",
-      "title": "Gov't assistance sought for 7 Filipinos held in Malaysia",
-      "summary": "COTABATO CITY — Engr. Karwin H. Hamjani, a Member of the Bangsamoro Autonomous Region in Muslim Mindanao (BARMM) Parliament representing Tawi-Tawihas appealed to Philippine and Malaysian authorities…",
-      "byline": "",
-      "section": "",
-      "published": "2026-12-19T17:36:55.000Z",
-      "firstSeen": "2026-12-19T17:52:28.500Z",
-      "url": "https://newsinfo.inquirer.net/2360446/govt-assistance-sought-for-7-filipinos-held-in-malaysia",
-      "image": {
-        "src": "https://newsinfo.inquirer.net/files/2026/06/Police-car-crime-scene-stock-620x413.jpg",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "COTABATO CITY — Engr. Karwin H. Hamjani, a Member of the Bangsamoro Autonomous Region in Muslim Mindanao (BARMM) Parliament representing Tawi-Tawihas appealed to Philippine and Malaysian authorities to coordinate efforts in providing consular assistance, humanitarian consideration and legal support to seven Filipinos sentenced to 15 years in prison in Kuala Lumpur. A report by the Asia News Network (ANN) on Friday said the seven Filipino men were each sentenced to 15 years in prison after they were found to have illegally entered Malaysian waters near Kg. Tanjung Batu, where assorted firearms and ammunition were discovered aboard their vessel. “We respectfully ask [&hellip;]... Keep on reading: Gov't assistance sought for 7 Filipinos held in Malaysia"
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
-    },
-    {
       "id": "gma-c5q4uq",
       "source": "gma",
       "title": "Comelec suspends voter registration, certification services for holidays",
@@ -2165,31 +2293,6 @@
       "truncated": false,
       "fx": 6,
       "source_of_text": "page"
-    },
-    {
-      "id": "inq-1oavi9h",
-      "source": "inq",
-      "title": "Solon pushes strict compliance with SALN filing rules",
-      "summary": "BACOLOD CITY &#8211; House Deputy Speaker and Bacolod City Rep. Alfredo Abelardo Benitez on Friday called for stricter compliance with rules on the filing of Statements of Assets, Liabilities, and…",
-      "byline": "",
-      "section": "",
-      "published": "2026-12-19T17:20:19.000Z",
-      "firstSeen": "2026-12-19T17:31:07.078Z",
-      "url": "https://newsinfo.inquirer.net/2360443/solon-pushes-strict-compliance-with-saln-filing-rules",
-      "image": {
-        "src": "https://newsinfo.inquirer.net/files/2023/08/HOUSE-OF-REPRESENTATIVES-LOGO-300x169.png",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "BACOLOD CITY &#8211; House Deputy Speaker and Bacolod City Rep. Alfredo Abelardo Benitez on Friday called for stricter compliance with rules on the filing of Statements of Assets, Liabilities, and Net Worth (SALNs) following the Senate impeachment court’s conviction of former vice president Sara Duterte. On Thursday, the Senate, sitting as an impeachment court, convicted Duterte of unexplained wealth and SALN irregularities. The court ordered her removed from office and perpetually disqualified from holding any public post. In a statement, Benitez said he respects the court’s ruling, noting that accountability proceedings must always be guided by the Constitution, evidence, and due [&hellip;]... Keep on reading: Solon pushes strict compliance with SALN filing rules"
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
     },
     {
       "id": "cbc-djm1w9",
@@ -8593,198 +8696,6 @@
       "source_of_text": "page"
     },
     {
-      "id": "cbc-aa4tma",
-      "source": "cbc",
-      "title": "Fat squirrels are getting noticed across Canada. What's behind their size?",
-      "summary": "Do the squirrels in your backyard or local park look a bit more rotund than usual to you this year? The elements of fall/winter 2026 are described as a \"perfect storm\" to make fat squirrels by one…",
-      "byline": "Stephanie Hogan",
-      "section": "News/Canada",
-      "published": "2026-12-19T09:00:00.000Z",
-      "firstSeen": "2026-12-19T09:31:15.175Z",
-      "url": "https://www.cbc.ca/news/canada/fat-squirrels-el-nino-masting-trees-9.7466193?cmp=rss",
-      "image": {
-        "src": "https://i.cbc.ca/ais/6ad30757-6416-4dc0-8963-eba428d515bf,1797626962497/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C780%2C438%29%3BResize%3D620",
-        "caption": "Rounder-looking squirrels have been getting a lot of attention, especially in parts of Canada that experienced an unusually mild fall. (Evan Mitsui/CBC)"
-      },
-      "blocks": [
-        {
-          "type": "h",
-          "text": "Are they really fatter than normal this year? Maybe. But it's about more than just a mild start to winter"
-        },
-        {
-          "type": "p",
-          "text": "'Tis the season when many of us indulge. And it seems we humans aren't alone."
-        },
-        {
-          "type": "p",
-          "text": "\"Anyone else notice how fat the squirrels are this year?\" someone in Ottawa asked on Reddit recently. The question elicited a string of robust replies."
-        },
-        {
-          "type": "p",
-          "text": "\"I saw one the other day I thought was a small cat,\" said one."
-        },
-        {
-          "type": "p",
-          "text": "\"It's chonker time,\" observed another."
-        },
-        {
-          "type": "p",
-          "text": "You'd be forgiven for thinking it's an el Niño year, it's warmer, there's little snow … of course they're fatter. But according to scientists who study squirrels, it's not necessarily that straightforward."
-        },
-        {
-          "type": "p",
-          "text": "A composite photo shows a slim squirrel running across a golf course in Newtown Square, Pa., in May and a more rotund-looking squirrel named Martin, tagged for research, on the grounds of the University of Guelph in the fall. (Carolyn Kaster/The Associated Press, Aditya Parameswaran)"
-        },
-        {
-          "type": "h",
-          "text": "So, are squirrels really fatter this year because it's been so mild?"
-        },
-        {
-          "type": "p",
-          "text": "Maybe, says University of Guelph PhD candidate Alannah Grant, who studies the effects of urban landscapes on the physiology of eastern grey squirrels. But she believes it could also be due to something called tree masting, a naturally occurring phenomenon in which trees across a region produce unusually large quantities of seeds and nuts at the same time. She says there's evidence it's been happening in parts of southern Ontario."
-        },
-        {
-          "type": "p",
-          "text": "\"So this year, the squirrels actually might just be gorging on this big bunch of masting nuts that have been dropped this fall,\" she said."
-        },
-        {
-          "type": "list",
-          "ordered": false,
-          "items": [
-            "Environment Canada forecasts a warmer-than-average winter across the country",
-            "This was the warmest November on record. December and January could be the same"
-          ]
-        },
-        {
-          "type": "p",
-          "text": "The milder weather and lack of snow in many areas may also have given squirrels more time to feast before the nuts get covered up."
-        },
-        {
-          "type": "p",
-          "text": "\"It is a perfect storm to [make] a fat squirrel,\" Grant said."
-        },
-        {
-          "type": "p",
-          "text": "Toronto's High Park recently had some fun with their fat squirrels:"
-        },
-        {
-          "type": "h",
-          "text": "What about where tree masting isn't happening?"
-        },
-        {
-          "type": "p",
-          "text": "Milder weather certainly doesn't hurt when it comes to finding food, says John Koprowski, dean and Wyoming Excellence Chair at the Haub School of Environment and Natural Resources at the University of Wyoming. He's been studying squirrels for 45 years."
-        },
-        {
-          "type": "p",
-          "text": "He says the effect of milder temperatures is twofold: the squirrels expend less energy keeping warm and have an easier time finding food."
-        },
-        {
-          "type": "p",
-          "text": "\"The annual cycle of the squirrels is, you know, once the seeds of trees start becoming available kind of late summer they just eat, eat, and eat,\" he said. Once they've had their fill, they bury acorns to eat throughout the winter, since grey squirrels don't hibernate."
-        },
-        {
-          "type": "p",
-          "text": "But Koprowski says going into winter with a little extra fat is useful."
-        },
-        {
-          "type": "p",
-          "text": "\"When you have one of those nasty snow storms that sometimes can last a few days and put down a few feet of snow, they have to rely on their fat stores to be able to make it through,\" he said. It lets them hole up for two or three days without having to go out to eat."
-        },
-        {
-          "type": "h",
-          "text": "Will squirrels just eat until they explode?"
-        },
-        {
-          "type": "p",
-          "text": "Grant says, no. Part of her research has focused on how the hormone leptin — which is released by fat cells and helps regulate appetite — works in squirrels. She wanted to determine whether urban squirrels, with access to discarded human food like pizza and muffins, are fatter than their non-urban counterparts."
-        },
-        {
-          "type": "p",
-          "text": "Grant found that leptin levels in squirrels living in forested areas fluctuated throughout the year."
-        },
-        {
-          "type": "p",
-          "text": "\"So it's starting to peak in the fall to say like, 'Hey, you've gained enough. We're good for winter. You can stop now.' And then it's dropping throughout the winter as those natural squirrels are getting a little bit hungrier.\""
-        },
-        {
-          "type": "p",
-          "text": "University of Guelph PhD student Alannah Grant takes measurements of a squirrel named Patch on the university's campus. (Aditya Parameswaran)"
-        },
-        {
-          "type": "p",
-          "text": "But urban squirrels' leptin levels remained relatively steady throughout the year, suggesting they were eating consistently."
-        },
-        {
-          "type": "p",
-          "text": "\"But what was interesting was they weren't fatter than the natural squirrels,\" she said."
-        },
-        {
-          "type": "p",
-          "text": "Grant suspects other regulatory mechanisms or aspects of the urban environment could explain why."
-        },
-        {
-          "type": "p",
-          "text": "There's also an element of survival involved, she says."
-        },
-        {
-          "type": "p",
-          "text": "\"They have a limit within their physiology that their body doesn't let them get past a certain fatness, because it's just not feasible for them,\" she said. \"They still have to be able to run around, and climb up trees, and also retrieve their caches.\""
-        },
-        {
-          "type": "h",
-          "text": "Does delayed winter have a long term effect on squirrels?"
-        },
-        {
-          "type": "p",
-          "text": "It could mean even more squirrels next year."
-        },
-        {
-          "type": "p",
-          "text": "\"In really good years — and this may end up being one of those — early in the summer, kind of late spring, they can actually have a second breeding season that is skipped in bad years,\" said Koprowski."
-        },
-        {
-          "type": "p",
-          "text": "He says one good year can boost squirrel populations for the next year or two."
-        },
-        {
-          "type": "p",
-          "text": "The downside? If there isn't enough food in subsequent years to sustain the increased population, more squirrels will die and the population will level off again."
-        },
-        {
-          "type": "p",
-          "text": "John Koprowski, who has been studying squirrels for 45 years, shares a moment with a Pallas's squirrel at Gifu Kinkazan Squirrel Village in Japan. (Submitted by John Koprowski)"
-        },
-        {
-          "type": "h",
-          "text": "So, if squirrels' brains tell them not to get too fat, why do they look so fat?"
-        },
-        {
-          "type": "p",
-          "text": "Despite all appearances, Grant says the squirrels you're seeing may not actually be as fat as you think."
-        },
-        {
-          "type": "p",
-          "text": "\"They grow this big, fluffy winter coat, and so they look a lot heavier,\" she said. \"And even with my research, there's been a couple times where I have worked with the same squirrel in the winter, as I have in the summer, and I think, 'Oh, my goodness, you packed on the pounds!' But really, it's this fluffy, dense coat that they put on in the winter.\""
-        },
-        {
-          "type": "p",
-          "text": "They also sit hunched over in winter to conserve body heat, which doesn't help."
-        },
-        {
-          "type": "p",
-          "text": "It's the perfect storm Grant mentioned earlier on to create a \"fat\" squirrel: the heavier winter coat, the overabundance of food, and the mild weather."
-        },
-        {
-          "type": "p",
-          "text": "\"They're just kind of taking advantage of that,\" she said. \"It's like an extended fall vacation for them.\""
-        }
-      ],
-      "truncated": false,
-      "fx": 6,
-      "source_of_text": "page"
-    },
-    {
       "id": "cbc-1acklnh",
       "source": "cbc",
       "title": "A CBC News team visited southern Lebanon. We saw where Israel’s military erased entire villages",
@@ -9121,6 +9032,198 @@
         {
           "type": "p",
           "text": "As the peacekeepers who made CBC's rare trip possible prepare to pack up and leave, southern Lebanon may soon lose the last independent eyes on the ground to witness what happens next."
+        }
+      ],
+      "truncated": false,
+      "fx": 6,
+      "source_of_text": "page"
+    },
+    {
+      "id": "cbc-aa4tma",
+      "source": "cbc",
+      "title": "Fat squirrels are getting noticed across Canada. What's behind their size?",
+      "summary": "Do the squirrels in your backyard or local park look a bit more rotund than usual to you this year? The elements of fall/winter 2026 are described as a \"perfect storm\" to make fat squirrels by one…",
+      "byline": "Stephanie Hogan",
+      "section": "News/Canada",
+      "published": "2026-12-19T09:00:00.000Z",
+      "firstSeen": "2026-12-19T09:31:15.175Z",
+      "url": "https://www.cbc.ca/news/canada/fat-squirrels-el-nino-masting-trees-9.7466193?cmp=rss",
+      "image": {
+        "src": "https://i.cbc.ca/ais/6ad30757-6416-4dc0-8963-eba428d515bf,1797626962497/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C780%2C438%29%3BResize%3D620",
+        "caption": "Rounder-looking squirrels have been getting a lot of attention, especially in parts of Canada that experienced an unusually mild fall. (Evan Mitsui/CBC)"
+      },
+      "blocks": [
+        {
+          "type": "h",
+          "text": "Are they really fatter than normal this year? Maybe. But it's about more than just a mild start to winter"
+        },
+        {
+          "type": "p",
+          "text": "'Tis the season when many of us indulge. And it seems we humans aren't alone."
+        },
+        {
+          "type": "p",
+          "text": "\"Anyone else notice how fat the squirrels are this year?\" someone in Ottawa asked on Reddit recently. The question elicited a string of robust replies."
+        },
+        {
+          "type": "p",
+          "text": "\"I saw one the other day I thought was a small cat,\" said one."
+        },
+        {
+          "type": "p",
+          "text": "\"It's chonker time,\" observed another."
+        },
+        {
+          "type": "p",
+          "text": "You'd be forgiven for thinking it's an el Niño year, it's warmer, there's little snow … of course they're fatter. But according to scientists who study squirrels, it's not necessarily that straightforward."
+        },
+        {
+          "type": "p",
+          "text": "A composite photo shows a slim squirrel running across a golf course in Newtown Square, Pa., in May and a more rotund-looking squirrel named Martin, tagged for research, on the grounds of the University of Guelph in the fall. (Carolyn Kaster/The Associated Press, Aditya Parameswaran)"
+        },
+        {
+          "type": "h",
+          "text": "So, are squirrels really fatter this year because it's been so mild?"
+        },
+        {
+          "type": "p",
+          "text": "Maybe, says University of Guelph PhD candidate Alannah Grant, who studies the effects of urban landscapes on the physiology of eastern grey squirrels. But she believes it could also be due to something called tree masting, a naturally occurring phenomenon in which trees across a region produce unusually large quantities of seeds and nuts at the same time. She says there's evidence it's been happening in parts of southern Ontario."
+        },
+        {
+          "type": "p",
+          "text": "\"So this year, the squirrels actually might just be gorging on this big bunch of masting nuts that have been dropped this fall,\" she said."
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "Environment Canada forecasts a warmer-than-average winter across the country",
+            "This was the warmest November on record. December and January could be the same"
+          ]
+        },
+        {
+          "type": "p",
+          "text": "The milder weather and lack of snow in many areas may also have given squirrels more time to feast before the nuts get covered up."
+        },
+        {
+          "type": "p",
+          "text": "\"It is a perfect storm to [make] a fat squirrel,\" Grant said."
+        },
+        {
+          "type": "p",
+          "text": "Toronto's High Park recently had some fun with their fat squirrels:"
+        },
+        {
+          "type": "h",
+          "text": "What about where tree masting isn't happening?"
+        },
+        {
+          "type": "p",
+          "text": "Milder weather certainly doesn't hurt when it comes to finding food, says John Koprowski, dean and Wyoming Excellence Chair at the Haub School of Environment and Natural Resources at the University of Wyoming. He's been studying squirrels for 45 years."
+        },
+        {
+          "type": "p",
+          "text": "He says the effect of milder temperatures is twofold: the squirrels expend less energy keeping warm and have an easier time finding food."
+        },
+        {
+          "type": "p",
+          "text": "\"The annual cycle of the squirrels is, you know, once the seeds of trees start becoming available kind of late summer they just eat, eat, and eat,\" he said. Once they've had their fill, they bury acorns to eat throughout the winter, since grey squirrels don't hibernate."
+        },
+        {
+          "type": "p",
+          "text": "But Koprowski says going into winter with a little extra fat is useful."
+        },
+        {
+          "type": "p",
+          "text": "\"When you have one of those nasty snow storms that sometimes can last a few days and put down a few feet of snow, they have to rely on their fat stores to be able to make it through,\" he said. It lets them hole up for two or three days without having to go out to eat."
+        },
+        {
+          "type": "h",
+          "text": "Will squirrels just eat until they explode?"
+        },
+        {
+          "type": "p",
+          "text": "Grant says, no. Part of her research has focused on how the hormone leptin — which is released by fat cells and helps regulate appetite — works in squirrels. She wanted to determine whether urban squirrels, with access to discarded human food like pizza and muffins, are fatter than their non-urban counterparts."
+        },
+        {
+          "type": "p",
+          "text": "Grant found that leptin levels in squirrels living in forested areas fluctuated throughout the year."
+        },
+        {
+          "type": "p",
+          "text": "\"So it's starting to peak in the fall to say like, 'Hey, you've gained enough. We're good for winter. You can stop now.' And then it's dropping throughout the winter as those natural squirrels are getting a little bit hungrier.\""
+        },
+        {
+          "type": "p",
+          "text": "University of Guelph PhD student Alannah Grant takes measurements of a squirrel named Patch on the university's campus. (Aditya Parameswaran)"
+        },
+        {
+          "type": "p",
+          "text": "But urban squirrels' leptin levels remained relatively steady throughout the year, suggesting they were eating consistently."
+        },
+        {
+          "type": "p",
+          "text": "\"But what was interesting was they weren't fatter than the natural squirrels,\" she said."
+        },
+        {
+          "type": "p",
+          "text": "Grant suspects other regulatory mechanisms or aspects of the urban environment could explain why."
+        },
+        {
+          "type": "p",
+          "text": "There's also an element of survival involved, she says."
+        },
+        {
+          "type": "p",
+          "text": "\"They have a limit within their physiology that their body doesn't let them get past a certain fatness, because it's just not feasible for them,\" she said. \"They still have to be able to run around, and climb up trees, and also retrieve their caches.\""
+        },
+        {
+          "type": "h",
+          "text": "Does delayed winter have a long term effect on squirrels?"
+        },
+        {
+          "type": "p",
+          "text": "It could mean even more squirrels next year."
+        },
+        {
+          "type": "p",
+          "text": "\"In really good years — and this may end up being one of those — early in the summer, kind of late spring, they can actually have a second breeding season that is skipped in bad years,\" said Koprowski."
+        },
+        {
+          "type": "p",
+          "text": "He says one good year can boost squirrel populations for the next year or two."
+        },
+        {
+          "type": "p",
+          "text": "The downside? If there isn't enough food in subsequent years to sustain the increased population, more squirrels will die and the population will level off again."
+        },
+        {
+          "type": "p",
+          "text": "John Koprowski, who has been studying squirrels for 45 years, shares a moment with a Pallas's squirrel at Gifu Kinkazan Squirrel Village in Japan. (Submitted by John Koprowski)"
+        },
+        {
+          "type": "h",
+          "text": "So, if squirrels' brains tell them not to get too fat, why do they look so fat?"
+        },
+        {
+          "type": "p",
+          "text": "Despite all appearances, Grant says the squirrels you're seeing may not actually be as fat as you think."
+        },
+        {
+          "type": "p",
+          "text": "\"They grow this big, fluffy winter coat, and so they look a lot heavier,\" she said. \"And even with my research, there's been a couple times where I have worked with the same squirrel in the winter, as I have in the summer, and I think, 'Oh, my goodness, you packed on the pounds!' But really, it's this fluffy, dense coat that they put on in the winter.\""
+        },
+        {
+          "type": "p",
+          "text": "They also sit hunched over in winter to conserve body heat, which doesn't help."
+        },
+        {
+          "type": "p",
+          "text": "It's the perfect storm Grant mentioned earlier on to create a \"fat\" squirrel: the heavier winter coat, the overabundance of food, and the mild weather."
+        },
+        {
+          "type": "p",
+          "text": "\"They're just kind of taking advantage of that,\" she said. \"It's like an extended fall vacation for them.\""
         }
       ],
       "truncated": false,
@@ -16207,142 +16310,6 @@
       "fx": 6,
       "source_of_text": "summary",
       "why": "headline only by design — this outlet blocks article pages"
-    },
-    {
-      "id": "cbc-tm040v",
-      "source": "cbc",
-      "title": "Tim Hortons removes seating, washroom access over safety at Kamloops, B.C., location",
-      "summary": "A Tim Hortons restaurant in downtown Kamloops, B.C., has removed all of its dining room seating and blocked off bathroom access due to concerns over safety.",
-      "byline": "CBC",
-      "section": "News/Canada/British Columbia",
-      "published": "2026-12-18T22:18:53.000Z",
-      "firstSeen": "2026-12-19T03:31:08.717Z",
-      "url": "https://www.cbc.ca/news/canada/british-columbia/tim-hortons-removes-seats-kamloops-b-c-9.7468074?cmp=rss",
-      "image": {
-        "src": "https://i.cbc.ca/ais/009c266e-e840-410a-b99c-4243f8c77870,1797634147706/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C378%2C4032%2C2268%29%3BResize%3D620",
-        "caption": "A Tim Hortons location in downtown Kamloops, B.C., is pictured in December 2026. (Jenifer Norwell/CBC)"
-      },
-      "blocks": [
-        {
-          "type": "h",
-          "text": "Company cites increasing vandalism, loitering and unsafe behaviour"
-        },
-        {
-          "type": "p",
-          "text": "A Tim Hortons restaurant in downtown Kamloops, B.C., has removed all of its dining room seating and blocked off bathroom access due to concerns over safety."
-        },
-        {
-          "type": "p",
-          "text": "In a statement, Tim Hortons media relations says the restaurant has experienced \"increasing incidents of unsafe behaviour, vandalism and loitering which have put the safety of guests and team members at risk.\""
-        },
-        {
-          "type": "p",
-          "text": "A sign on the door of the Tim Hortons on Lansdowne Street in Kamloops, B.C., lets customers know the dining area and public washrooms are no longer available. (Jenifer Norwell/CBC)"
-        },
-        {
-          "type": "p",
-          "text": "It adds while it is \"disappointed guests who want to sit down and enjoy their visit are affected,\" it is encouraging \"stricter legislation to address retail crime and make our communities safer.\""
-        },
-        {
-          "type": "p",
-          "text": "The Tim Hortons location on Lansdowne Drive is in a busy spot beside the downtown bus exchange."
-        },
-        {
-          "type": "p",
-          "text": "A broken sign outside the Tim Hortons location on Lansdowne Street in Kamloops, B.C., is pictured on Dec. 18, 2026. (Jenifer Norwell/CBC)"
-        },
-        {
-          "type": "p",
-          "text": "Some customers Friday morning said they have witnessed some of the issues the restaurant noted."
-        },
-        {
-          "type": "p",
-          "text": "Sushant Bagga said he has seen a lot of vandalism in the washrooms."
-        },
-        {
-          "type": "p",
-          "text": "\"Their staff had to deal with that all the time. And even like, people were sleeping in the sitting area whole time,\" he said."
-        },
-        {
-          "type": "p",
-          "text": "Chairs have been removed from inside the Tim Hortons location on Lansdowne Street in Kamloops, B.C. The restaurant says the dining area is closed to ensure safety. (Jenifer Norwell/CBC)"
-        },
-        {
-          "type": "p",
-          "text": "Another regular customer, Cheryl Moi, said there's \"a lot of pretty not so good people going in there.\""
-        },
-        {
-          "type": "p",
-          "text": "For Alfred Achoba, that sentiment, and the decision by the restaurant, are part of a broader issue."
-        },
-        {
-          "type": "p",
-          "text": "Achoba is the executive director of the Canadian Mental Health Association (CMHA) Kamloops Branch."
-        },
-        {
-          "type": "p",
-          "text": "Alfred Achoba is the executive director of the Canadian Mental Health Association Kamloops branch. (Jenifer Norwell/CBC)"
-        },
-        {
-          "type": "p",
-          "text": "He said the situation points to two things: vulnerable people need more places they can go, and the crisis of homelessness is expanding."
-        },
-        {
-          "type": "p",
-          "text": "\"I think it's a call to action for us to look at how we can bring in more resources,\" he said."
-        },
-        {
-          "type": "p",
-          "text": "\"We've been talking so long about day space for the past few years now and [there's] been no real action on it. And it's unfortunate now that businesses are starting to feel the ... impact.\""
-        },
-        {
-          "type": "p",
-          "text": "Achoba added the situation goes beyond Kamloops — across the province and all of North America."
-        },
-        {
-          "type": "p",
-          "text": "\"We're seeing that, you know, in many communities, the impact of, of homelessness itself everywhere you go. And this is one example in Kamloops,\" Achoba said."
-        },
-        {
-          "type": "h",
-          "text": "Customers disappointed"
-        },
-        {
-          "type": "p",
-          "text": "While both Bagga and Moi said they understand why Tim Hortons’ has made the changes, they are disappointed."
-        },
-        {
-          "type": "p",
-          "text": "\"For me, when it's freezing and I go in there to get a coffee, I can't stay in there and wait, and sit, and like, just wait for my bus and be warm,\" said Moi."
-        },
-        {
-          "type": "p",
-          "text": "Cheryl Moi visits the Lansdowne Street Tim Hortons regularly. She understands why the seats have been removed, but said she is disappointed not to have somewhere warm to sit and wait for the bus. (Jenifer Norwell/CBC)"
-        },
-        {
-          "type": "p",
-          "text": "Bagga said he has spoken to some senior citizens who find it particularly challenging."
-        },
-        {
-          "type": "p",
-          "text": "\"They have hard time to use the washroom because they cannot walk far to go anywhere else,\" Bagga said."
-        },
-        {
-          "type": "p",
-          "text": "And for others, the move is one step too far."
-        },
-        {
-          "type": "p",
-          "text": "Hamish Plommer brought a book with him on Friday morning and was planning to get a coffee and read for 15 minutes. But after he walked in the door and realized all the seats had been removed, he walked back out."
-        },
-        {
-          "type": "p",
-          "text": "\"I don't have any animosity towards Tim Hortons but I just want to sit down and read a book.\""
-        }
-      ],
-      "truncated": false,
-      "fx": 6,
-      "source_of_text": "page"
     },
     {
       "id": "abs-og1wq8",
