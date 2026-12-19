@@ -1,6 +1,6 @@
 {
   "version": "0.17.20",
-  "updated": "2026-12-19T17:01:37.668Z",
+  "updated": "2026-12-19T17:31:32.363Z",
   "sources": [
     {
       "id": "inq",
@@ -59,7 +59,7 @@
       "summary": "MANILA, Philippines — No Filipino seafarers were aboard the oil tanker Mulberry that was reportedly attacked in the Arabian Gulf, the Department of Migrant Workers (DMW) confirmed on Saturday, Dec.…",
       "byline": "mesarangay",
       "section": "Latest Global Nation Stories",
-      "published": "2026-12-19T17:01:08.814Z",
+      "published": "2026-12-19T17:31:07.079Z",
       "firstSeen": "2026-12-19T11:01:42.733Z",
       "url": "https://globalnation.inquirer.net/353223/dmw-no-filipino-seafarers-aboard-tanker-attacked-in-arabian-gulf",
       "image": {
@@ -76,6 +76,260 @@
       "fx": 6,
       "source_of_text": "summary",
       "why": "doorway HTTP 403; direct HTTP 403"
+    },
+    {
+      "id": "inq-1oavi9h",
+      "source": "inq",
+      "title": "Solon pushes strict compliance with SALN filing rules",
+      "summary": "BACOLOD CITY &#8211; House Deputy Speaker and Bacolod City Rep. Alfredo Abelardo Benitez on Friday called for stricter compliance with rules on the filing of Statements of Assets, Liabilities, and…",
+      "byline": "",
+      "section": "",
+      "published": "2026-12-19T17:20:19.000Z",
+      "firstSeen": "2026-12-19T17:31:07.078Z",
+      "url": "https://newsinfo.inquirer.net/2360443/solon-pushes-strict-compliance-with-saln-filing-rules",
+      "image": {
+        "src": "https://newsinfo.inquirer.net/files/2023/08/HOUSE-OF-REPRESENTATIVES-LOGO-300x169.png",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "BACOLOD CITY &#8211; House Deputy Speaker and Bacolod City Rep. Alfredo Abelardo Benitez on Friday called for stricter compliance with rules on the filing of Statements of Assets, Liabilities, and Net Worth (SALNs) following the Senate impeachment court’s conviction of former vice president Sara Duterte. On Thursday, the Senate, sitting as an impeachment court, convicted Duterte of unexplained wealth and SALN irregularities. The court ordered her removed from office and perpetually disqualified from holding any public post. In a statement, Benitez said he respects the court’s ruling, noting that accountability proceedings must always be guided by the Constitution, evidence, and due [&hellip;]... Keep on reading: Solon pushes strict compliance with SALN filing rules"
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
+    },
+    {
+      "id": "cbc-djm1w9",
+      "source": "cbc",
+      "title": "Another leading Google engineer resigns, warning AI is 'going too fast'",
+      "summary": "A second Google engineer has resigned because of concerns about artificial intelligence safety.",
+      "byline": "CBC",
+      "section": "News/World",
+      "published": "2026-12-19T17:04:40.000Z",
+      "firstSeen": "2026-12-19T17:31:07.117Z",
+      "url": "https://www.cbc.ca/news/world/google-engineers-resign-over-ai-concerns-9.7468800?cmp=rss",
+      "image": {
+        "src": "https://i.cbc.ca/ais/8e8af9e8-435a-43ad-ac44-de6c39087ad1,1797698306415/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C522%2C5000%2C2812%29%3BResize%3D620",
+        "caption": "A Google logo at a company research facility in Mountain View, Calif. Google engineer Neel Nanda has resigned because of concerns about AI safety. (Carlos Barria/Reuters)"
+      },
+      "blocks": [
+        {
+          "type": "h",
+          "text": "Neel Nanda says industry needs to shift away from development to speed up safety work"
+        },
+        {
+          "type": "p",
+          "text": "A second Google engineer has resigned because of concerns about artificial intelligence safety, warning AI's \"breakneck\" speed of growth is outpacing the ability to understand its actions."
+        },
+        {
+          "type": "p",
+          "text": "Neel Nanda, who said he ran Google's interpretability team for three years, said on social media Friday that he doesn't think the field is on track to solve AI safety or interpretability in time. Interpretability refers to the ability to understand what happens inside AI models."
+        },
+        {
+          "type": "p",
+          "text": "\"AI is going too fast,\" Nanda wrote on X. \"We urgently need to slow AI development and speed up safety. I'm shifting focus to buying us time.\""
+        },
+        {
+          "type": "p",
+          "text": "Nanda, like other Big Tech employees who have resigned in recent months, expressed grave concern about the pace of AI development and AI companies' ability to keep models under human control."
+        },
+        {
+          "type": "p",
+          "text": "\"Models are getting better and better at hiding their thinking, planning and deception,\" he wrote. \"We're rapidly losing the ability to root cause incidents. We may not even notice subtle ones like sabotaging security. It's like doing airplane safety but the plane may be trying to trick you.\""
+        },
+        {
+          "type": "p",
+          "text": "AI companies sued by 4 states over ‘ultrahazardous activity’"
+        },
+        {
+          "type": "p",
+          "text": "In an opinion piece for the Guardian, Nanda said AI has progressed at a \"breakneck speed\" this year. Interpretability also had a \"great year,\" he said, but not great enough to keep up with growth."
+        },
+        {
+          "type": "p",
+          "text": "\"I know the people making this technology. They are not bad people. Many of my former colleagues at Google are trying to do the right thing and see AI as a force for good,\" he wrote."
+        },
+        {
+          "type": "p",
+          "text": "\"But the incentives are broken, motivated reasoning is rife, and everyone wants to win. A technology this dangerous cannot be made safely with this much pressure to cut corners. This is not just about Google; the problem is endemic to the whole industry.\""
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "AI researchers 'earnestly believe' it could kill all humans within the next decade, Anthropic employee says"
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Nanda's resignation follows that of Jeff Klingner, who left Google earlier this month after 14 years with the Mountain View, Calif.-based company. Posting on a website set up to explain his decision, Klingner said he left because \"the company broke its promise not to develop AI for autonomous weapons and because I am alarmed about the reckless pace of AI development at Google and the other frontier labs.\""
+        },
+        {
+          "type": "p",
+          "text": "Klingner said he first tried to work inside Google to steer its AI research away from recursive self-improvement and toward more work on alignment and safety."
+        },
+        {
+          "type": "p",
+          "text": "\"I saw better people than I, people with more intelligence, savvy, and influence, try to steer Google toward caution, all without success,\" he wrote. \"Given my growing distrust of the company and the ineffectiveness of my voice in trying to change it, I decided to leave.\""
+        },
+        {
+          "type": "p",
+          "text": "AI surging at 'breathtaking speed,' says outgoing UN chief"
+        },
+        {
+          "type": "p",
+          "text": "Geoffrey Hinton, a pioneering researcher and the so-called \"Godfather of AI,\" quit his role at Google in 2023 so he could speak more freely about the dangers of the technology he helped create."
+        },
+        {
+          "type": "p",
+          "text": "Google did not immediately respond to a message seeking comment Friday."
+        }
+      ],
+      "truncated": false,
+      "fx": 6,
+      "source_of_text": "page"
+    },
+    {
+      "id": "grd-pte6m",
+      "source": "grd",
+      "title": "‘Everyone is a target now’: AI-enabled hacks leave cybersecurity firms ‘maxed out’",
+      "summary": "<p>Organisations face a ‘very rough year’ due to emergence of AI systems that can direct attacks, industry experts say</p><p>A wave of AI-enabled hacking attacks is leaving cybersecurity firms “maxed…",
+      "byline": "Dan Milmo and Robert Booth",
+      "section": "Cybercrime",
+      "published": "2026-12-19T17:00:41.000Z",
+      "firstSeen": "2026-12-19T17:31:07.143Z",
+      "url": "https://www.theguardian.com/technology/2026/dec/19/ai-enabled-hacks-cybersecurity-firms-maxed-out",
+      "image": {
+        "src": "https://i.guim.co.uk/img/media/e2bbadd1263b2d2bf9efd1c4f2a7d26ce7095709/0_0_6017_4814/master/6017.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=28be39670064e731d44943db00bfc40f",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "A wave of AI-enabled hacking attacks is leaving cybersecurity firms “maxed out”, according to professionals, with one industry executive warning of a “very rough year” ahead for companies and organisations."
+        },
+        {
+          "type": "p",
+          "text": "Cybersecurity companies specialising in helping organisations deal with hacks are reporting a dramatic rise in incidents due to the emergence of AI systems that can direct autonomous attacks. One such product, Artex, deploys systems that carry out tasks without human intervention, and is wreaking havoc with scores of organisations."
+        },
+        {
+          "type": "p",
+          "text": "“It has increased the supply of impactful hackers and lowered the bar for entry,” said Nate Drier, an “ethical hacker” at the cybersecurity company Sophos, who has used Artex to test clients’ systems."
+        },
+        {
+          "type": "p",
+          "text": "“It’s like anyone who ever wanted to play basketball, but didn’t have the physical traits to go pro, now has a mech suit that lets them jump, dunk, run and throw a ball with perfect accuracy.”"
+        },
+        {
+          "type": "image",
+          "src": "https://i.guim.co.uk/img/media/5c5e673acace63113d0f880a862997f421242abb/357_0_5355_4284/master/5355.jpg?width=445&dpr=1&s=none&crop=none",
+          "caption": "A cyber-attack caused has caused supply disruptions at Woolworths in Australia. Photograph: Asanka Ratnayake/Getty Images"
+        },
+        {
+          "type": "p",
+          "text": "Recent victims of hacking attacks in the UK include the Department for Work and Pensions and Sainsbury’s. In the US, state unemployment insurance systems have been affected, and in Australia online shopping at the Woolworths supermarket chain has been offline for more than a week."
+        },
+        {
+          "type": "p",
+          "text": "One professional at a leading cybersecurity company said “everyone is maxed out right now”, while another said the cyber frontline was even busier than the public realised as organisations try to repel attacks."
+        },
+        {
+          "type": "p",
+          "text": "“It’s worse than the general public understands,” said Dan Levesque, an incident responder at Sophos. “But if you are in the cyber world, you are well aware.”"
+        },
+        {
+          "type": "image",
+          "src": "https://i.guim.co.uk/img/media/5f1cc3f560be6e6da24d4935c62727d4e5a47c5d/1070_1542_2919_2335/master/2919.jpg?width=445&dpr=1&s=none&crop=none",
+          "caption": "Britain’s security minister, Dan Jarvis, speaks at the launch of the national cyber action plan in London this month. Photograph: Alishia Abodunde/AFP/Getty Images"
+        },
+        {
+          "type": "p",
+          "text": "On Friday, the UK’s data watchdog said the country was being hit by more than 100 cyber-attacks a week that affect people’s personal information, with this year set to be the worst for hacking on record. Andy Burnham, the UK prime minister, said in his 10-year plan this week that the UK would take a “trusted AI” approach to the technology, developing it and deploying it “responsibly”."
+        },
+        {
+          "type": "p",
+          "text": "However, others are developing AI tools that are taking advantage of the technology’s prowess in hacking, a threat that emerged seriously only this year. AI products such as Artex, Cairn and Strix are turning a “single threat actor into an army of 100”, Levesque said."
+        },
+        {
+          "type": "p",
+          "text": "“You can basically just point it at a target and tell it to go,” Levesque said, adding that it could also find targets and IT flaws for the person using it. “You don’t have to tell it to look for specific vulnerabilities. It will go find it on its own.”"
+        },
+        {
+          "type": "p",
+          "text": "This month Microsoft revealed a flaw in IT systems called NemesIIS and within 24 hours 26 Sophos customers were affected. Levesque said the typical daily rate “prior to AI” was one customer a day."
+        },
+        {
+          "type": "p",
+          "text": "He added that companies such as Sophos were receiving approaches from hacked businesses who were struggling to find a cybersecurity company that had the capacity to help."
+        },
+        {
+          "type": "p",
+          "text": "“If we had more capacity, we could handle a lot more customers than that. We could … just pile them in,” Levesque said."
+        },
+        {
+          "type": "p",
+          "text": "“They [hackers] are not doing anything new They’re getting in the same way, it’s just they can go so much faster and hit so many more organisations.”"
+        },
+        {
+          "type": "p",
+          "text": "One cyber professional said there was a “mix of stuff” from hackers in recent months, ranging from ransomware attacks to distributed denial-of-service assaults that freeze websites, and even espionage. They added that “many” of the attacks had not got beyond identifying ways in to systems and stealing credentials such as usernames and passwords."
+        },
+        {
+          "type": "p",
+          "text": "after newsletter promotion"
+        },
+        {
+          "type": "p",
+          "text": "Halcyon is a US cybersecurity company specialising in ransomware attacks – a common form of hack where a victim’s IT networks are encrypted and their data is stolen. They said there had been a 60% increase in verified extortion claims from ransomware gangs in October this year compared with last year."
+        },
+        {
+          "type": "p",
+          "text": "Cynthia Kaiser, a Halcyon executive and a former top official in the FBI’s cyber division, said organisations under attack were being helped by the “noisiness” of AI-enabled assaults, meaning agentic assailants often trigger IT security alarms and give victims a chance to see them off."
+        },
+        {
+          "type": "p",
+          "text": "“A lot of organisations are spotting them [agents] before they cause serious damage. You cannot inspect every single attack at this point because of the sheer amount. A lot of them are noisy and not all of them are seriously impactful,” she said."
+        },
+        {
+          "type": "p",
+          "text": "Kaiser added that before AI became so weaponised for hackers, organisations could “play a numbers game” and not invest so much in security because they probably would not be hacked. That has now changed."
+        },
+        {
+          "type": "p",
+          "text": "“Everyone is a target now,” she said."
+        },
+        {
+          "type": "p",
+          "text": "Kaiser added that with AI now aiding all elements in a hacker’s armoury, from writing deepfake emails to directing hostile agents, 2027 would be very difficult for companies and organisations just in terms of the sheer volume of attacks."
+        },
+        {
+          "type": "p",
+          "text": "“It’s going to be a very rough year,” she said."
+        },
+        {
+          "type": "p",
+          "text": "Experts are also warning of burnout among the cybersecurity community, with professionals working consecutive weeks without days off."
+        },
+        {
+          "type": "p",
+          "text": "Jamie MacColl, a senior research fellow at the thinktank Royal United Services Institute, said: “People can work 18-hour days on responding to incidents for a few weeks or a couple of months but beyond that point people do break physically and mentally.”"
+        },
+        {
+          "type": "p",
+          "text": "Even before this autumn’s increased wave of cyber-attacks, IT leaders were feeling embattled. Half said advanced AI had caused them to consider changing professions, according to a survey of 1,000 chief information security officers in the UK and US released this week."
+        },
+        {
+          "type": "p",
+          "text": "Three-fifths said AI-assisted attackers were weaponising and exposing new vulnerabilities faster than patching processes could keep pace, the survey for Absolute Security showed."
+        }
+      ],
+      "truncated": false,
+      "fx": 6,
+      "source_of_text": "page"
     },
     {
       "id": "abs-1nizpod",
@@ -100,15 +354,15 @@
       "why": "headline only by design — this outlet blocks article pages"
     },
     {
-      "id": "dw-al72j3",
+      "id": "dw-15s4gf9",
       "source": "dw",
-      "title": "When will Germany ban New Year's Eve fireworks?",
-      "summary": "A Swiss referendum in favor of banning firecrackers has added momentum to calls for a ban on New Year's Eve fireworks in Germany. But some Germans, along with the pyrotechnics industry association,…",
+      "title": "Doctors, police urge ban on New Year's Eve fireworks in Germany",
+      "summary": "A Swiss referendum in favor of banning firecrackers is driving calls for a ban on private fireworks displays in Germany. But some Germans, along with the pyrotechnics industry association, remain…",
       "byline": "Oliver Pieper",
       "section": "",
       "published": "2026-12-19T16:54:00.000Z",
-      "firstSeen": "2026-12-19T17:01:08.854Z",
-      "url": "https://www.dw.com/en/when-will-germany-ban-new-year-s-eve-fireworks/a-80262401?maca=en-rss-en-all-1573-rdf",
+      "firstSeen": "2026-12-19T17:31:07.127Z",
+      "url": "https://www.dw.com/en/doctors-police-urge-ban-on-new-year-s-eve-fireworks-in-germany/a-80262401?maca=en-rss-en-all-1573-rdf",
       "image": {
         "src": "https://static.dw.com/image/80236299_6.jpg",
         "caption": "Almost half of all Germans say they're in favor of a 'Böllerverbot' — a ban on private firework showsImage: Sebastian Gollnow/dpa/picture alliance"
@@ -236,6 +490,78 @@
       "source_of_text": "page"
     },
     {
+      "id": "grd-1jalba8",
+      "source": "grd",
+      "title": "California church leader who called himself ‘New Age Moses’ faces 20-year sentence in $3.3m wire fraud case",
+      "summary": "<p>Matthew Louis Wirgler allegedly rented opulent home and bought multiple cars while parishioners lived in poverty</p><p>Federal prosecutors charged a church leader who called himself “New Age…",
+      "byline": "Edward Helmore",
+      "section": "California",
+      "published": "2026-12-19T16:50:19.000Z",
+      "firstSeen": "2026-12-19T17:31:08.977Z",
+      "url": "https://www.theguardian.com/us-news/2026/dec/19/california-church-leader-wire-fraud-case",
+      "image": {
+        "src": "https://i.guim.co.uk/img/media/6e4f71c0bda1446120133789489cf7e6d13cc920/146_0_2007_1606/master/2007.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=7c1ea11919eec3984548a690d63f5938",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Federal prosecutors charged a church leader who called himself “New Age Moses” in a $3.3m wire fraud case on Friday, alleging that he spent congregant and donor money on personal expenses, including a $15,000 monthly rent, Tesla vehicles, concert tickets, Las Vegas hotel rooms and expensive restaurants."
+        },
+        {
+          "type": "p",
+          "text": "Matthew Louis Wirgler, 55, is accused of pressuring congregants to donate and live in poverty while he lived large. Wirgler currently leads a church in Huntington Beach, California, variously called “San Francisco International Church”, “Elevate Church”, “AWSOM Church”, “Join the Mission” and “Journey OC”, according to the US attorney’s office."
+        },
+        {
+          "type": "p",
+          "text": "“This pastor who preached the spiritual value of a modest lifestyle rented a 5,000-sq-ft home and owned three Teslas while members his flock who donated what little money they had to his church lived in squalor,” said the US attorney Bill Essayli. “The allegations in this complaint are serious and, if convicted, this defendant will trade his luxurious home for an unassuming federal prison cell.”"
+        },
+        {
+          "type": "p",
+          "text": "The government says Wirgler told his flock, many of whom joined the church as college students, to drop out of school, break off contact with family members and stop sports pursuits to devote time to the church."
+        },
+        {
+          "type": "p",
+          "text": "Prosecutors said that Wirgler’s church did not have a building and congregants met in public parks or rented meeting rooms. The church’s aggressive proselytizing for new members had members kicked off campuses. Wirgler allegedly said he did not receive compensation from the church or use the funds for personal expenses."
+        },
+        {
+          "type": "p",
+          "text": "The government claims he spent $15,000 a month in rent on a four-bedroom, six-bathroom, 4,815-sq-ft house in Huntington Beach; bought three Teslas, including a Model X and two Model Ys; and paid $2,000 per month for four female church members to serve as round-the-clock nannies for his children."
+        },
+        {
+          "type": "p",
+          "text": "The government alleges that Wirgler “caused his victims to pay him approximately $3,363,274, of which at least approximately $1,952,322 was used for the benefit of Wirgler or his immediate family”."
+        },
+        {
+          "type": "p",
+          "text": "In response to a post on Reddit that accused Wirgler’s church of being a scam, Wirgler allegedly wrote: “…the leaders? They live modest, purpose driven lives – not lavish luxury, No mansions. No Secrets. Just SACRIFICE.”"
+        },
+        {
+          "type": "p",
+          "text": "Tithed financial contributions were mandatory, and Wirgler set minimum weekly contributions, according to the government. Members who did not meet the payments faced repercussions, including shaming and humiliation, while others were required to make up the shortfall."
+        },
+        {
+          "type": "p",
+          "text": "The government said church members “lived with very little and struggled to survive financially”. They were also required to provide food for church events, encouraged to live in group homes, often sleeping on the floors due to overcrowding. One member slept in a car because living conditions became unbearable."
+        },
+        {
+          "type": "p",
+          "text": "Wirgler allegedly told congregants they would “go to hell if they were not baptized in his church”, according to a press release."
+        },
+        {
+          "type": "p",
+          "text": "“The criminal complaint alleges that Mr Wirgler forced his congregants to donate what little money they had only to use the money to rent an opulent home, purchase luxury vehicles and fund a lavish lifestyle,” said Patrick Grandy, assistant director in charge of the FBI’s Los Angeles field office."
+        },
+        {
+          "type": "p",
+          "text": "If convicted, Wirgler faces a statutory maximum sentence of 20 years in federal prison."
+        }
+      ],
+      "truncated": false,
+      "fx": 6,
+      "source_of_text": "page"
+    },
+    {
       "id": "gma-a93x8o",
       "source": "gma",
       "title": "Money, practical gifts top Christmas wish lists of Filipinos",
@@ -322,7 +648,7 @@
       "truncated": true,
       "fx": 6,
       "source_of_text": "summary",
-      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
+      "why": "doorway circuit open after repeated HTTP 403; direct HTTP 403"
     },
     {
       "id": "dw-1x2c4oq",
@@ -709,7 +1035,7 @@
       "truncated": true,
       "fx": 6,
       "source_of_text": "summary",
-      "why": "doorway circuit open after repeated HTTP 403; direct HTTP 403"
+      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
     },
     {
       "id": "grd-13ysg9b",
@@ -728,13 +1054,52 @@
       "blocks": [
         {
           "type": "p",
-          "text": "<p>Secretary of state claimed they posed a national security threat, which allows DHS to begin removal proceedings</p><p>The US secretary of state, Marco Rubio, has determined that thousands of Somalis admitted to the United States who have not acquired permanent residence status are a potential national security threat and may be deported.</p><p>The state department said Rubio made the decision on Friday and it would allow the Department of Homeland Security to begin removal proceedings for all Somali refugees who have not become lawful permanent residents.</p> <a href=\"https://www.theguardian.com/us-news/2026/dec/19/somali-refugee-deportations-rubio-state-department\">Continue reading...</a>"
+          "text": "The US secretary of state, Marco Rubio, has determined that thousands of Somalis admitted to the United States who have not acquired permanent residence status are a potential national security threat and may be deported."
+        },
+        {
+          "type": "p",
+          "text": "The state department said Rubio made the decision on Friday and it would allow the Department of Homeland Security to begin removal proceedings for all Somali refugees who have not become lawful permanent residents."
+        },
+        {
+          "type": "p",
+          "text": "The department did not specify how many Somalis could be affected but noted that more than 150,000 had been admitted as refugees to the US since 1991 and that roughly 4,400 of them have not qualified for a green card. Foreigners admitted to the US as refugees are eligible to apply for a green card after one year in the country."
+        },
+        {
+          "type": "p",
+          "text": "Donald Trump has repeatedly criticized Somali nationals, particularly those living in Minnesota, and accused them of being welfare cheats and criminals."
+        },
+        {
+          "type": "p",
+          "text": "Ilhan Omar, a Minnesota Democratic representative who is a naturalized US citizen born in Somalia, has been a frequent target of anti-immigrant rhetoric by Trump and his Republican allies. After her home was searched by federal agents in October, the Associated Press reported that they were investigating potential fraud in her family’s immigration paperwork. Omar hasn’t been charged with any crimes and has denied any wrongdoing."
+        },
+        {
+          "type": "p",
+          "text": "The department said in a statement that Rubio had decided that Somali refugees who do not hold green cards “present serious adverse foreign policy consequences for the United States”. It did not elaborate on what those consequences would be but said that “a persistent terrorist threat emanates from Somalia’s territory”."
+        },
+        {
+          "type": "p",
+          "text": "“Terrorists use regions of Somalia as safe havens from which they plan, facilitate and conduct their operations,” it said. “Somalia also remains a destination for individuals attempting to join terrorist groups that threaten the national security of the United States.”"
+        },
+        {
+          "type": "p",
+          "text": "And it said conditions in Somalia, which struggled for decades without a functioning central government, made it impossible to properly vet Somali refugees. “This is a systemic risk that cannot be mitigated,” it said."
+        },
+        {
+          "type": "p",
+          "text": "The statement also said that “Somali refugees disproportionately take federal welfare, and significant proceeds from public benefits fraud committed by Somalis in the United States are sent to Somalia”."
+        },
+        {
+          "type": "p",
+          "text": "Trump has called members of Minnesota’s large Somali community “garbage” and said he didn’t want them in the US after a series of fraud cases involving government programs had many defendants with roots in the east African country. The Trump administration froze the state’s childcare funding."
+        },
+        {
+          "type": "p",
+          "text": "And the Department of Homeland Security launched its largest immigration enforcement operation in the Minneapolis area. Thousands of officers were sent to the Minneapolis and St Paul area for Operation Metro Surge, drawing mass protests. Two US citizens – Renee Good and Alex Pretti – were shot and killed by federal officers during the crackdown."
         }
       ],
-      "truncated": true,
+      "truncated": false,
       "fx": 6,
-      "source_of_text": "summary",
-      "why": "direct circuit open after repeated HTTP 403"
+      "source_of_text": "page"
     },
     {
       "id": "abs-1b9mrt8",
@@ -1801,13 +2166,48 @@
       "blocks": [
         {
           "type": "p",
-          "text": "<p>Trump administration notified Congress of arms sales to Israel, the UAE, El Salvador and Georgia</p><p>The Trump administration moved ⁠to advance nearly $7bn in offensive weapons to Israel despite opposition from some senior congressional Democrats, the New York Times reported ⁠on Friday, citing ⁠state department documents.</p><p>A ​state department spokesperson told Reuters the administration had moved ahead with notifying Congress of 13 arms sales cases, totaling $7.775bn, ⁠to four countries.</p> <a href=\"https://www.theguardian.com/us-news/2026/dec/19/trump-israel-weapons\">Continue reading...</a>"
+          "text": "The Trump administration moved ⁠to advance nearly $7bn in offensive weapons to Israel despite opposition from some senior congressional Democrats, the New York Times reported ⁠on Friday, citing ⁠state department documents."
+        },
+        {
+          "type": "p",
+          "text": "A ​state department spokesperson told Reuters the administration had moved ahead with notifying Congress of 13 arms sales cases, totaling $7.775bn, ⁠to four countries."
+        },
+        {
+          "type": "p",
+          "text": "“These sales, which were fully consulted with Congress, deliver important self-defense capabilities for key security partners worldwide and benefit our ⁠defense industrial base,” the spokesperson said in an email, without providing details about the proposed ​transfers."
+        },
+        {
+          "type": "p",
+          "text": "The US senator Jeanne Shaheen, of ‌New Hampshire, the ranking Democrat ‌on the Senate foreign relations committee, said in a statement: “I condemn the state ‌department’s decision to disregard the concerns I have raised and to send $6bn in offensive weapons to Israel.”"
+        },
+        {
+          "type": "p",
+          "text": "Donald Trump is expected to meet Israel’s new prime minister, Gadi Eisenkot, in Florida next week."
+        },
+        {
+          "type": "p",
+          "text": "The Times reported that the state department formally notified Congress of the proposed transfers, including tens of thousands of heavy ‌bombs and equipment used in airstrikes, citing the documents."
+        },
+        {
+          "type": "p",
+          "text": "The department also bypassed congressional approval to push through arms sales to the United ​Arab Emirates, El Salvador and Georgia, the newspaper said, citing a document and a US official."
+        },
+        {
+          "type": "p",
+          "text": "Shaheen called the decision “premature” and urged the administration to “immediately reverse course”."
+        },
+        {
+          "type": "p",
+          "text": "“Waiting until the end of this Congress to blow through the longstanding holds that I have placed ⁠on these sales is the antithesis of transparency and a wholesale disregard ​for the critical role ​Congress plays in ensuring arms ​sales benefit the national security of the United States,” she said."
+        },
+        {
+          "type": "p",
+          "text": "US ​public support for ‌Israel has fallen, ​particularly among Democrats ​but also among Trump’s fellow Republicans, over Israel’s conduct in the war in Gaza and over the unpopular war Trump launched alongside Israel’s then prime minister, Benjamin Netanyahu, this year against Iran."
         }
       ],
-      "truncated": true,
+      "truncated": false,
       "fx": 6,
-      "source_of_text": "summary",
-      "why": "direct HTTP 403"
+      "source_of_text": "page"
     },
     {
       "id": "inqg-13sq4uy",
@@ -2159,13 +2559,68 @@
       "blocks": [
         {
           "type": "p",
-          "text": "<p>Allesha De’One Young charged with murder after allegedly shooting dead two girls involved in fight with her children</p><p>An <a href=\"https://www.theguardian.com/us-news/ohio\">Ohio</a> woman accused of fatally shooting two girls involved in a fight with her daughter struck one in the back as she fled the scene, prosecutors said on Friday.</p><p>Allesha De’One Young, 37, was indicted by a grand jury in Columbus, Ohio, on counts that include aggravated murder, murder and felonious assault in a shooting near a Columbus elementary school on 8 December.</p> <a href=\"https://www.theguardian.com/us-news/2026/dec/19/ohio-mother-school-shooting\">Continue reading...</a>"
+          "text": "An Ohio woman accused of fatally shooting two girls involved in a fight with her daughter struck one in the back as she fled the scene, prosecutors said on Friday."
+        },
+        {
+          "type": "p",
+          "text": "Allesha De’One Young, 37, was indicted by a grand jury in Columbus, Ohio, on counts that include aggravated murder, murder and felonious assault in a shooting near a Columbus elementary school on 8 December."
+        },
+        {
+          "type": "p",
+          "text": "Young is accused of fatally shooting two girls, Maliaya Simpson, 12, and Mi’Angel Brunner, 14, after a fight broke out between the girls and Young’s daughter and son."
+        },
+        {
+          "type": "p",
+          "text": "Young pleaded not guilty, and her lawyer said she may have opened fire to protect her daughter. Young’s bond was set at $1m."
+        },
+        {
+          "type": "p",
+          "text": "Prosecutors have said that Young and her juvenile son went to pick up her daughter after school at the Weinland Park elementary school. A group of girls was waiting for a student and one of the girls began a fight with the student they were waiting for as she got off the bus."
+        },
+        {
+          "type": "p",
+          "text": "“Video of the incident showed that Ms Young fired two shots, one at each victim,” the Franklin county prosecutor Billie Gallagher said. “Ms Young shot both juvenile females involved in the physical altercation with her daughter and son.”"
+        },
+        {
+          "type": "p",
+          "text": "Gallagher said Young went with her son to a bus stop near the school parking lot to collect her daughter. As she approached, Young’s daughter and another girl engaged in a physical altercation, and a third girl and the son joined the fight."
+        },
+        {
+          "type": "p",
+          "text": "“At that time, Ms Young produced a firearm and the four juveniles involved in the physical altercation broke apart,” Gallagher said."
+        },
+        {
+          "type": "p",
+          "text": "“Ms Young shot both females involved in the physical altercation. Video of the incident shows Ms Young fired two shots. One of the victims was struck in the chest, while the other was struck in the back as she began to run away from Ms Young after the first shot was fired,” he added, according to the Columbus Dispatch."
+        },
+        {
+          "type": "p",
+          "text": "Young’s lawyer, Louis Dye, has said his client said her daughter was being “savagely beaten” at a bus stop when the shooting happened."
+        },
+        {
+          "type": "p",
+          "text": "“This very well may have been a situation where she was defending her children from an attack by multiple people,” Dye said on Friday."
+        },
+        {
+          "type": "p",
+          "text": "Young was indicted on one count of aggravated murder; two counts of purposeful murder; felony murder; two counts of felonious assault; and improperly discharging a firearm into a habitation or a school safety zone."
+        },
+        {
+          "type": "p",
+          "text": "A police affidavit said Young “admitted to firing her weapon following a physical altercation involving her daughter and the victims”."
+        },
+        {
+          "type": "p",
+          "text": "Andrew Ginther, the Columbus mayor, said the shooting was “unacceptable” and that people would be held responsible."
+        },
+        {
+          "type": "p",
+          "text": "“The kids of this community deserve better. They need adults protecting them, looking out for them, and making sure that they’re safe. And two of this city’s children are not going home to their families tonight because of this senseless violence.”"
         }
       ],
-      "truncated": true,
+      "truncated": false,
       "fx": 6,
-      "source_of_text": "summary",
-      "why": "direct circuit open after repeated HTTP 403"
+      "source_of_text": "page"
     },
     {
       "id": "cbc-fwzkhn",
@@ -3965,142 +4420,6 @@
       "source_of_text": "page"
     },
     {
-      "id": "grd-1c22mnf",
-      "source": "grd",
-      "title": "Modelling agencies urge fashion brands to disclose use of AI-generated models",
-      "summary": "<p>Models said to be worried for their futures as brands turn to the technology due to mounting cost pressures</p><p>Leading modelling agencies say they are increasingly losing bookings because brand…",
-      "byline": "Sarah Marsh and Miatta Mbriwa",
-      "section": "AI (artificial intelligence)",
-      "published": "2026-12-19T14:00:38.000Z",
-      "firstSeen": "2026-12-19T14:31:10.774Z",
-      "url": "https://www.theguardian.com/technology/2026/dec/19/modelling-agencies-fears-fashion-brands-ai-generated-models",
-      "image": {
-        "src": "https://i.guim.co.uk/img/media/1c9b166801e0c49e2bbada4d030d683e760d843c/0_334_1170_934/master/1170.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=eb82542ed74431ecceaf897f2c915990",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "Leading modelling agencies say they are increasingly losing bookings because brand are choosing to use AI-generated images and are calling for brands to be forced to declare when the people advertising their clothes do not exist."
-        },
-        {
-          "type": "p",
-          "text": "A Guardian investigation has found the fashion retailer Asos has introduced some AI-generated models on its website without telling shoppers they are not real people."
-        },
-        {
-          "type": "p",
-          "text": "The global fashion and beauty retailer is using computer-generated models to showcase items from clothes to jewellery, and is even giving them body and height measurements. The images are presented much like those of human models, which they are still using."
-        },
-        {
-          "type": "p",
-          "text": "Simon Chambers, the owner of Storm Model Management, the agency that scouted Kate Moss and Cara Delevingne, said the problem “is growing and becoming pervasive”, leaving models “extremely nervous” and “worried for their futures”."
-        },
-        {
-          "type": "p",
-          "text": "Chambers said brands were turning to the technology because of mounting cost pressures, with shoppers’ disposable income squeezed by “the war in Iran and the cost of fuel and everything else”."
-        },
-        {
-          "type": "p",
-          "text": "In December, the Guardian ran five model images from Asos that it was told were AI through a tool created by Reality Defender, a synthetic media detection company. All five were flagged as having been manipulated."
-        },
-        {
-          "type": "p",
-          "text": "An industry insider, who asked to remain anonymous, said Asos had told an all-staff meeting that its strategy was to turn the business into an “AI studio, moving the majority of creative production, particularly studio photography, towards AI-generated imagery”."
-        },
-        {
-          "type": "p",
-          "text": "The insider said the project had been under way for at least six months, with images fed into an AI system and people reviewing the results to decide which to keep or reject."
-        },
-        {
-          "type": "p",
-          "text": "“The process has evolved further,” they said. “Individuals hired specifically for this purpose are photographed wearing tight-fitting Lycra-style suits with garments placed over them. The clothes are photographed from different angles and these images are uploaded into the AI system, which generates virtual models wearing the garments in different poses.”"
-        },
-        {
-          "type": "p",
-          "text": "The insider believed the driving forces were “cost reduction and increasing production capacity”. They said: “Over the past year the company has already been pushing for higher daily output from traditional photoshoots, sometimes expecting teams to shoot up to 60 outfits in a day, including videos."
-        },
-        {
-          "type": "p",
-          "text": "“Moving towards AI would take this even further while significantly reducing the costs associated with traditional production, such as models, photographers, makeup artists and other studio staff.”"
-        },
-        {
-          "type": "p",
-          "text": "In the coming weeks, they added, the company planned to launch “a trial showing customers a combination of real and AI-generated models. Sales figures, return rates and other performance indicators will then be monitored to assess the results and determine the next steps.”"
-        },
-        {
-          "type": "p",
-          "text": "An Asos spokesperson said: “We want to give customers a more personalised shopping experience, showing them products in ways that suit their style. That needs far more content than traditional shoots alone can provide, so we’re combining physical product shoots with both human and AI-generated models. Every product is still photographed to ensure accuracy, and our quality control team reviews every image before it goes live.”"
-        },
-        {
-          "type": "p",
-          "text": "Retailers are increasingly experimenting with AI. Marks & Spencer has used it to advise online shoppers on outfits, last year H&M said it would create AI “twins” of 30 models for marketing, with their permission, and Inditex-owned Zara has used it to show models in different items. CityAM, which first reported Zara’s decision, cited an unnamed model who said the retailer had sought approval and paid the same as for another shoot."
-        },
-        {
-          "type": "p",
-          "text": "Chambers said: “All it takes is one brand to say, ‘hey, I used AI and I used synthetic models and it cut my marketing costs by X amount’, which is what Zalando in Germany had been saying. It’s hugely competitive out there and [other brands] will be sorely tempted to follow suit.”"
-        },
-        {
-          "type": "p",
-          "text": "In recent years fashion brands from Mango to Moncler have rolled out AI-generated campaigns, but Zalando – Europe’s largest online fashion retailer – has led the charge with more than 90% of the campaigns on its site reportedly featuring the technology."
-        },
-        {
-          "type": "p",
-          "text": "H&M, Zalando and Inditex have said AI would complement rather than replace their creative teams, downplaying the risk to photographers and production staff."
-        },
-        {
-          "type": "p",
-          "text": "after newsletter promotion"
-        },
-        {
-          "type": "p",
-          "text": "Regulators are responding. New York’s Fashion Workers Act, in force since June 2025, requires models’ consent for AI use, while the EU’s AI Act now requires deepfakes to be disclosed. Sara Ziff, the founder of the Model Alliance, which championed the New York law, said that H&M’s plans gave other industry players “licence to move forward in a way that could be very reckless and damaging”."
-        },
-        {
-          "type": "p",
-          "text": "John Horner, the head of the British Fashion Model Agents Association and managing director of Models1, whose roster includes Twiggy, Irina Shayk and Linda Evangelista, said a wholesale shift to AI would “wipe out all our profit”."
-        },
-        {
-          "type": "p",
-          "text": "“[Agencies] are not hugely profitable businesses,” he said. “We provide good services for our models and it costs money. So it would be pretty decimating if everything went to AI. Naturally, we’re fearful of it.”"
-        },
-        {
-          "type": "p",
-          "text": "One tactic is to photograph a model in a garment in a single colour, then use AI to generate the other colours. The model is booked for far less time than if they had modelled the full range of clothes."
-        },
-        {
-          "type": "p",
-          "text": "Chambers said: “The model is lending or licensing their image to a brand for the brand to make profit, but it’s very important that the brand pays them a fair amount for doing that, rather than just saying, ‘well, I only needed you for a morning’.”"
-        },
-        {
-          "type": "p",
-          "text": "He added that models also feared that their photos were being scraped without their knowledge or consent. Some who see a synthetic model may wonder whether their own data helped to create it, particularly if it looks like them."
-        },
-        {
-          "type": "p",
-          "text": "He wants brands to label AI-generated models clearly. A website might give a male model’s height and chest size, he said, when “the public ought to be told that, in fact, that person doesn’t exist at all”."
-        },
-        {
-          "type": "p",
-          "text": "He also said that unlabelled images could worsen body image pressures on women and girls by promoting “physical perfection that is more than human”."
-        },
-        {
-          "type": "p",
-          "text": "Brands are not legally required to disclose AI models in the UK. Chambers said he knew of some that did so in the EU, where the AI Act makes it compulsory, but not when selling the same clothes to British consumers."
-        },
-        {
-          "type": "p",
-          "text": "“It’s just really important that we get some legislation in place,” he said. “The cat’s out of the bag in terms of the technology. It’s just up to us to make sure that it’s used responsibly and to everyone’s best interests.”"
-        },
-        {
-          "type": "p",
-          "text": "The agency bosses said the effects would reach far beyond modelling. Horner said: “If you take the model out of the equation, then everything else about it falls away. You don’t need a photographer, you don’t need hair and makeup, you don’t have locations, you don’t have studios.”"
-        }
-      ],
-      "truncated": false,
-      "fx": 6,
-      "source_of_text": "page"
-    },
-    {
       "id": "inq-t7g64",
       "source": "inq",
       "title": "Dec. 19 lotto results: Lone bettor wins ₱55.06M jackpot",
@@ -4473,31 +4792,6 @@
         {
           "type": "p",
           "text": "CALAPAN CITY, Oriental Mindoro — The number of dead sea turtles recorded in Romblon province has risen to 232, with the towns of Magdiwang and Romblon accounting for more than three-fourths of the reported cases, according to the provincial government&#8217;s latest tally on Saturday, Dec. 19. READ: Romblon sea turtle deaths reach 194; Magdiwang tally rises to 81 The Romblon Provincial Information Office, citing consolidated reports from the provincial government&#8217;s Task Force Pawikan, said the deaths had been recorded in 10 municipalities as of 5 p.m. Magdiwang reported the highest number, with 94 dead turtles, followed by Romblon town with 86 [&hellip;]... Keep on reading: Romblon sea turtle deaths rise to 232 in 10 towns"
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
-    },
-    {
-      "id": "inq-1src08r",
-      "source": "inq",
-      "title": "'Like brothers': Mongcopa, Pre share UAAP Finals moment after UP win",
-      "summary": "MANILA, Philippines—Before letting University of the Philippines&#8217; title win fully sink in following a 77-74 escape against Far Eastern University in Game 3 of the UAAP Season 89 men&#8217;s…",
-      "byline": "",
-      "section": "",
-      "published": "2026-12-19T13:41:27.000Z",
-      "firstSeen": "2026-12-19T14:01:12.152Z",
-      "url": "https://sports.inquirer.net/712164/like-brothers-mongcopa-pre-share-uaap-finals-moment-after-up-win",
-      "image": {
-        "src": "https://sports.inquirer.net/files/2026/12/IMG_UAAP-89-mens-basketball-finals-game-3-UP-FEU_Veejay-Pre-Kirby-Mongcopa-620x413.jpeg",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "MANILA, Philippines—Before letting University of the Philippines&#8217; title win fully sink in following a 77-74 escape against Far Eastern University in Game 3 of the UAAP Season 89 men&#8217;s basketball Finals on Saturday night, Veejay Pre ran the length of the court and shared a moment with his former teammate Kirby Mongcopa. The two embraced, having nothing but respect for one another after a tough three-game battle. READ: UAAP Finals: UP reclaims title, survives FEU in Game 3 “We’re always like that,” Mongcopa told the Inquirer in Filipino. “We&#8217;re opponents inside the court, but we know that in the end, we [&hellip;]... Keep on reading: 'Like brothers': Mongcopa, Pre share UAAP Finals moment after UP win"
         }
       ],
       "truncated": true,
@@ -5017,18 +5311,18 @@
       "why": "headline only by design — this outlet blocks article pages"
     },
     {
-      "id": "dw-qcpbxy",
+      "id": "dw-1raoit2",
       "source": "dw",
-      "title": "France braces for fresh cost-of-living protests before Christmas",
-      "summary": "Shopkeepers from Paris to Marseille boarded up windows ahead of fresh cost-of-living protests. French businesses are already struggling with a decline in foreign visitors after October's riots and…",
+      "title": "France faces fresh cost-of-living protests before Christmas",
+      "summary": "Businesses from Paris to Marseille have boarded up windows amid fresh cost-of-living protests. French businesses are already struggling with a decline in foreign visitors after scattered riots and…",
       "byline": "Richard Connor",
       "section": "",
       "published": "2026-12-19T12:16:00.000Z",
-      "firstSeen": "2026-12-19T12:31:08.846Z",
-      "url": "https://www.dw.com/en/france-braces-for-fresh-cost-of-living-protests-before-christmas/a-80266005?maca=en-rss-en-all-1573-rdf",
+      "firstSeen": "2026-12-19T17:31:07.201Z",
+      "url": "https://www.dw.com/en/france-faces-fresh-cost-of-living-protests-before-christmas/a-80266005?maca=en-rss-en-all-1573-rdf",
       "image": {
-        "src": "https://static.dw.com/image/80266215_6.jpg",
-        "caption": "Extra police officers patrolled Paris on Saturday and shops were boarded up as a precautionImage: Simon Wohlfahrt/AFP"
+        "src": "https://static.dw.com/image/80266659_6.jpg",
+        "caption": "Protesters were seen marching in Montmartre, a popular tourist areaImage: Simon Wohlfahrt/AFP"
       },
       "blocks": [
         {
@@ -5037,11 +5331,16 @@
         },
         {
           "type": "p",
-          "text": "Shopkeepers from Paris to Marseille boarded up windows, two months after riots and looting swept across the country."
+          "text": "Shopkeepers from Paris to Marseille boarded up windows two months after riots and looting occurred during some youth- and student-led protests."
+        },
+        {
+          "type": "image",
+          "src": "https://static.dw.com/image/80266215_$%7BformatId%7D.jpeg",
+          "caption": "Extra police officers patrolled Paris on Saturday and shops were boarded up as a precautionImage: Simon Wohlfahrt/AFP"
         },
         {
           "type": "h",
-          "text": "What is happening Paris?"
+          "text": "What do we know about the police deployment?"
         },
         {
           "type": "p",
@@ -5065,8 +5364,8 @@
         },
         {
           "type": "image",
-          "src": "https://static.dw.com/image/80266219_$%7BformatId%7D.jpeg",
-          "caption": "Numerous shops were boarded up in Paris as a precautionary measureImage: Teresa Suarez/AP Photo/picture alliance"
+          "src": "https://static.dw.com/image/80266655_$%7BformatId%7D.jpeg",
+          "caption": "Protesters had a special Christmas wishlist, including being allowed to protestImage: Stephanie Lecocq/REUTERS"
         },
         {
           "type": "p",
@@ -5089,6 +5388,11 @@
           "text": "Authorities say turnout at demonstrations has fallen sharply since October and that their main concern is now violence and looting by people with no political agenda."
         },
         {
+          "type": "image",
+          "src": "https://static.dw.com/image/79885042_$%7BformatId%7D.jpg",
+          "caption": "Earlier protests over living costs brought unions, students and the \"Yellow Vests\" movement onto the streets (FILE: 07/11/2026)Image: Stephanie Lecocq/REUTERS"
+        },
+        {
           "type": "h",
           "text": "What sparked the protests in France?"
         },
@@ -5099,10 +5403,6 @@
         {
           "type": "p",
           "text": "The movement expanded into broader protests over the cost of living, drawing in trade unions and political activists."
-        },
-        {
-          "type": "h",
-          "text": "Violent unrest rocks France after nationwide protests"
         },
         {
           "type": "p",
@@ -5119,6 +5419,10 @@
         {
           "type": "p",
           "text": "The movement rose to prominence eight years ago with mass demonstrations against planned fuel tax increases under Macron."
+        },
+        {
+          "type": "h",
+          "text": "Violent unrest rocks France after nationwide protests"
         },
         {
           "type": "h",
@@ -6649,70 +6953,6 @@
       "why": "direct circuit open after repeated HTTP 403"
     },
     {
-      "id": "grd-1pzezxz",
-      "source": "grd",
-      "title": "‘A closer moon, a brighter moon’: cold supermoon to usher in Christmas Eve",
-      "summary": "<p>The year’s last full moon will be the closest it has been to Earth in eight years leading up to 24 December </p><p>One typically hears the phrase “do you see what I see” in the days leading up to…",
-      "byline": "Ramon Antonio Vargas",
-      "section": "The moon",
-      "published": "2026-12-19T09:00:32.000Z",
-      "firstSeen": "2026-12-19T09:31:13.328Z",
-      "url": "https://www.theguardian.com/science/2026/dec/19/cold-supermoon-christmas-eve",
-      "image": {
-        "src": "https://i.guim.co.uk/img/media/38fdf2a7ac3088a6f0b60a136c4937231d2978a1/138_0_1340_1072/master/1340.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=7f4dfdd9019fc5a8bf766227549ea35e",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "One typically hears the phrase “do you see what I see” in the days leading up to Christmas since it’s a line from a classic holiday song – though for this festive season it may also be because the closest full moon in eight years is expected."
-        },
-        {
-          "type": "p",
-          "text": "The year’s last full moon is going to be at peak illumination in the US at 8.28pm EST on 23 December, or 1.28am GMT on Christmas Eve in England, according to weather forecasters. It is not only going to be a supermoon – a full moon occurring near the closest part of its orbit around Earth, but it is also going to be the full moon closest to Earth since 2 January 2018, being 221,667 miles (356,740km) away."
-        },
-        {
-          "type": "p",
-          "text": "As Nasa put it in an online video, that all means the moon is likely to look bigger and brighter than average when at full phase – “though the difference is subtle”."
-        },
-        {
-          "type": "p",
-          "text": "Skywatchers who want to see the spectacle don’t need to fret about being outside at the exact hour or dealing with the possibility of clouds, according to the Farmers’ Almanac. The US and Canada publication said the moon’s effects should look the same to people’s eyes for about a day on either side of the peak illumination moment, meaning “December 22, 23 and 24 all give you a show”."
-        },
-        {
-          "type": "p",
-          "text": "“If clouds roll in on [the 23rd], Christmas Eve makes a fine back up,” the Farmers’ Almanac said."
-        },
-        {
-          "type": "p",
-          "text": "The winter solstice on 21 December means the full moon two days later is taking the highest arc of the year. “It passes nearly overhead around midnight, and it stays above the horizon longer than any other full moon,” the almanac said."
-        },
-        {
-          "type": "p",
-          "text": "“In other words,” the publication continued, “you get three advantages stacked on one night: a closer moon, a brighter moon, and the longest, highest ride it takes all year.”"
-        },
-        {
-          "type": "p",
-          "text": "Such an astronomical set-up for some may evoke a lyric from Bing Crosby’s 1963 Christmas hit Do You Hear What I Hear? – which references the nativity of Jesus and was written as a plea for peace during the Cuban missile crisis."
-        },
-        {
-          "type": "p",
-          "text": "“Do you see what I see? (Do you see what I see?) / Way up in the sky, little lamb,” a section of the song’s first verse says, though it goes on to explicitly describe a bright star rather than a luminous moon."
-        },
-        {
-          "type": "p",
-          "text": "December’s full moon is traditionally known as the” cold moon” because it happens either at the start or during the coming of winter. It is also known as the “oak moon” or the “long night moon”, given its proximity to the winter solstice – the shortest day of the year."
-        },
-        {
-          "type": "p",
-          "text": "The upcoming cold supermoon is going to be the third supermoon of 2026 – “and nothing closer is due to arrive until 2028”, the Farmers’ Almanac said."
-        }
-      ],
-      "truncated": false,
-      "fx": 6,
-      "source_of_text": "page"
-    },
-    {
       "id": "cbc-tjvvir",
       "source": "cbc",
       "title": "'No innocents': Women, children legitimate targets in Mexican cartel civil war, says assassin",
@@ -7086,352 +7326,6 @@
         {
           "type": "p",
           "text": "\"She says her papa went to heaven.\""
-        }
-      ],
-      "truncated": false,
-      "fx": 6,
-      "source_of_text": "page"
-    },
-    {
-      "id": "cbc-ju5vg9",
-      "source": "cbc",
-      "title": "What does the Supreme Court ruling for traffic stops in Quebec mean for Canada?",
-      "summary": "In a ruling released Friday, Canada's highest court found that Section 636 of Quebec's Highway Safety Code \"violates the right against arbitrary detention and the right to equality under the Canadian…",
-      "byline": "Anchal Sharma",
-      "section": "News/Canada/Ottawa",
-      "published": "2026-12-19T09:00:00.000Z",
-      "firstSeen": "2026-12-19T14:01:06.747Z",
-      "url": "https://www.cbc.ca/news/canada/ottawa/what-does-the-supreme-court-ruling-for-traffic-stops-in-quebec-mean-for-canada-9.7467901?cmp=rss",
-      "image": {
-        "src": "https://i.cbc.ca/ais/16fef579-0123-42a5-9a4b-6ea97cc6ccab,1797633454125/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C6582%2C3702%29%3BResize%3D620",
-        "caption": "The Supreme Court of Canada in Ottawa on Nov. 27, 2026. (Justin Tang/The Canadian Press)"
-      },
-      "blocks": [
-        {
-          "type": "h",
-          "text": "Advocates say landmark ruling is just a start"
-        },
-        {
-          "type": "p",
-          "text": "Two years after he was questioned and forcibly arrested by a police officer in Gatineau, Que., while parking a BMW in his mother's driveway, Khadafi Keenan Fagan-Pierre refuses to set foot in the province."
-        },
-        {
-          "type": "p",
-          "text": "It was one of many arbitrary traffic stops Fagan-Pierre, a Black man, had been subjected to while living in Quebec. He told CBC the experience left him feeling \"worthless,\" and ultimately drove his family's decision to move to Ottawa."
-        },
-        {
-          "type": "p",
-          "text": "\"We just couldn't be there,\" he said. \"We didn't feel safe. We didn't feel like we could call the police if something ever happened.\""
-        },
-        {
-          "type": "p",
-          "text": "A landmark decision by the Supreme Court of Canada that deemed the practice of stopping drivers without grounds unconstitutional offers him little comfort."
-        },
-        {
-          "type": "p",
-          "text": "In a ruling released Friday in a case about racial profiling, Canada's highest court found that Section 636 of Quebec's Highway Safety Code \"violates the right against arbitrary detention and the right to equality under the Canadian Charter of Rights and Freedoms,\" mirroring the decisions of two lower Quebec courts."
-        },
-        {
-          "type": "list",
-          "ordered": false,
-          "items": [
-            "Random police stops in Quebec unjustifiably violate Black drivers’ rights, Supreme Court rules"
-          ]
-        },
-        {
-          "type": "p",
-          "text": "The decision also notes that the law violates the Charter’s Section 15(1) which guarantees the right to equality and protects people from discrimination."
-        },
-        {
-          "type": "p",
-          "text": "\"I appreciate that, but it doesn't give me any joy,\" Fagan-Pierre said. \"Where is the change in the culture and the workforce for these things to not happen?\""
-        },
-        {
-          "type": "p",
-          "text": "In a statement to CBC, Gatineau Police said internal communications have been sent to inform staff of the decision, and that the police service had already \"adapted their operating procedures\" regarding arbitrary stops after the Quebec Superior Court found in 2022 that the power granted to police led to racial profiling of the Black community."
-        },
-        {
-          "type": "p",
-          "text": "Khadafi Keenan Fagan-Pierre moved to Ottawa after being subjected to several police traffic stops in Gatineau, Que., including one while parked in his mother's driveway. (Michel Aspirot/CBC)"
-        },
-        {
-          "type": "p",
-          "text": "Like Fagan-Pierre, Hector Addison, executive director of the African Canadian Association of Ottawa (ACAO), said he's relieved by the decision but he's not celebrating yet."
-        },
-        {
-          "type": "p",
-          "text": "\"Racial profiling is everywhere across the country,\" he said, not just in Quebec. \"As a Black man, when I was teaching my kids how to drive, I have to teach them also how to survive police encounters. That is not something that should be taken lightly.\""
-        },
-        {
-          "type": "list",
-          "ordered": false,
-          "items": [
-            "Black, Middle Eastern people again overrepresented in police use-of-force stats",
-            "Decade-long study shows racial disparities in Ottawa traffic stops"
-          ]
-        },
-        {
-          "type": "p",
-          "text": "For the decision to carry real weight, Addison says it has to have a \"ripple effect.\""
-        },
-        {
-          "type": "p",
-          "text": "\"Every other province ... will also have to examine their books and see what's there that is impacting people,\" he said, adding that racial profiling has lasting effects including on mental health."
-        },
-        {
-          "type": "p",
-          "text": "Top court rules against Quebec provision that 'opens the door to racial profiling': lawyer"
-        },
-        {
-          "type": "h",
-          "text": "Police departments 'on notice'"
-        },
-        {
-          "type": "p",
-          "text": "Howard Sapers, executive director of the Canadian Civil Liberties Association, called Friday's decision \"a huge victory for civil liberties and Charter rights,\" and said the implications for the rest of the country are significant."
-        },
-        {
-          "type": "p",
-          "text": "\"It puts every other police department ... on notice that if they have similar laws where they've given police similar powers, that that is no longer allowed, that is not constitutional,\" he said."
-        },
-        {
-          "type": "p",
-          "text": "\"I don't think any other province or territory wants to be dragged before the courts now that this very strong decision has been made, and I don't think any other police department wants to act in a way that is now considered to be in violation of the Charter.\""
-        },
-        {
-          "type": "p",
-          "text": "In a statement to CBC, the Canadian Association of Chiefs of Police said it respects the decision and will \"carefully consider its implications for policing across the country,\" adding that racial profiling has no place in policing."
-        },
-        {
-          "type": "p",
-          "text": "But the association also maintains that \"proactive traffic enforcement plays an important role in promoting road safety and protecting the public.\""
-        },
-        {
-          "type": "h",
-          "text": "ABOUT THE AUTHOR"
-        },
-        {
-          "type": "p",
-          "text": "Anchal Sharma is a CBC journalist based in Ottawa. She has also reported in Montreal and on Inuit Nunangat for CBC North. Send her an email at anchal.sharma@cbc.ca"
-        },
-        {
-          "type": "p",
-          "text": "With files from Kwabena Oduro"
-        }
-      ],
-      "truncated": false,
-      "fx": 6,
-      "source_of_text": "page"
-    },
-    {
-      "id": "cbc-1c1s182",
-      "source": "cbc",
-      "title": "For the sickest influenza patients, new research raises a grim question: Does Tamiflu do more harm than good?",
-      "summary": "A new international study has thrown a curveball into influenza treatment, showing the common antiviral Tamiflu didn’t boost survival for critically ill patients — and may even cause harm.",
-      "byline": "Lauren Pelley",
-      "section": "News/Health",
-      "published": "2026-12-19T09:00:00.000Z",
-      "firstSeen": "2026-12-19T09:31:13.328Z",
-      "url": "https://www.cbc.ca/news/health/tamiflu-international-study-9.7468076?cmp=rss",
-      "image": {
-        "src": "https://i.cbc.ca/ais/9a08ac2a-2a05-4771-af70-fe13d822fe32,1797626633015/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C100%2C995%2C559%29%3BResize%3D620",
-        "caption": "A colourized transmission electron micrograph shows influenza A virus particles in bright red. New research has found that a common antiviral meant to treat the flu didn't boost survival for critically ill patients. (NIAID Laboratory of Infectious Diseases)"
-      },
-      "blocks": [
-        {
-          "type": "h",
-          "text": "Lancet study shows common antiviral didn’t boost survival for critically ill patients and may cause harm"
-        },
-        {
-          "type": "p",
-          "text": "When Canadian researcher Dr. Srinivas Murthy set out to evaluate the impact of a commonly used antiviral for influenza — oseltamivir, better known by the brand name Tamiflu — he was hopeful the study would prove it saves lives among the sickest flu patients."
-        },
-        {
-          "type": "p",
-          "text": "Instead, newly published research from his team of international collaborators found the exact opposite: Oseltamivir didn't boost survival for critically ill patients. On top of that, there was a surprising signal showing potential harm, with a higher death rate among the cohort given the medication."
-        },
-        {
-          "type": "p",
-          "text": "The findings are a scientific curveball. Clinicians have long given oseltamivir to flu patients in the ICU, based on its common use among people with milder infections and earlier observational studies suggesting it benefits hospitalized patients."
-        },
-        {
-          "type": "p",
-          "text": "But for the sickest flu patients requiring critical care, Murthy said he believes the takeaway from his team's oseltamivir research is simple: \"We shouldn't be giving it in this population.\""
-        },
-        {
-          "type": "p",
-          "text": "The study, out this week in The Lancet medical journal, was the first randomized trial — the gold standard in scientific research — to look at the antiviral's use in critically ill flu patients."
-        },
-        {
-          "type": "h",
-          "text": "Finding shouldn't 'scare' people from popular drug"
-        },
-        {
-          "type": "p",
-          "text": "\"I'm slightly saddened that the observational and the randomized studies don’t line up,\" Murthy said, \"but it's not the first time that's happened in clinical medicine.\""
-        },
-        {
-          "type": "p",
-          "text": "Murthy's findings are one part of an ongoing international trial called the Randomized Embedded Multifactorial Adaptive Platform (REMAP-CAP), which is focusing on various treatments for patients hospitalized with serious respiratory infections."
-        },
-        {
-          "type": "list",
-          "ordered": false,
-          "items": [
-            "Two deaths so far during unusually early P.E.I. flu season, CPHO says",
-            "Windsor Regional Hospital overcapacity, some units experiencing flu outbreak"
-          ]
-        },
-        {
-          "type": "p",
-          "text": "The oseltamivir study randomly assigned 440 influenza patients to either a placebo or a five- or 10-day course of the drug. All were receiving organ support in critical-care settings throughout 18 countries, between March 2020 and March 2026."
-        },
-        {
-          "type": "p",
-          "text": "The researchers found nearly 14 per cent of those not given an antiviral had died by 90 days, compared with roughly 20 per cent of patients who had a course of oseltamivir."
-        },
-        {
-          "type": "p",
-          "text": "Why Canada's early-starting flu season could hit younger people harder"
-        },
-        {
-          "type": "p",
-          "text": "Sold in Canada as Tamiflu, the drug is used to treat both influenza A and B, typically in higher-risk individuals such as older adults or very young children. It's meant to be started exceptionally early — ideally within hours, or up to two days of the beginning of symptoms — and works to shorten someone's illness by stopping the virus's ability to easily hop between the body's cells."
-        },
-        {
-          "type": "list",
-          "ordered": false,
-          "items": [
-            "As hospitalizations tick up, N.L.’s top doctor says it's not too late for flu and COVID shots",
-            "Horizon says hospitals are over capacity heading into holidays, long ER waits expected"
-          ]
-        },
-        {
-          "type": "p",
-          "text": "\"We don't want to necessarily scare people away from the drug in the community who are sort of mildly ill, because we're trying to very specifically focus on the patients who are hospitalized, who are critically unwell,\" said Murthy, a clinical associate professor in the University of British Columbia's faculty of medicine."
-        },
-        {
-          "type": "h",
-          "text": "No signs of possible harm in prior research"
-        },
-        {
-          "type": "p",
-          "text": "As recently as last year, another analysis involving leading Canadian infectious disease researcher Dr. Allison McGeer from the University of Toronto showed that the drug did appear to reduce the risk of death in older adults hospitalized with the flu, even when administered after 48 hours and independent of someone's vaccination status."
-        },
-        {
-          "type": "p",
-          "text": "While that was a far broader patient population than the latest study's specific focus on critical care, McGeer stressed that there was \"no hint\" from prior research that oseltamivir might cause anyone harm."
-        },
-        {
-          "type": "list",
-          "ordered": false,
-          "items": [
-            "Cough, aches, runny nose: What's likely behind the 'mystery illness' of 2026",
-            "What to know about PJ.2.1, the variant some media outlets call 'Canadian COVID'"
-          ]
-        },
-        {
-          "type": "p",
-          "text": "She also said that data used in the recent trial is somewhat unstable, since the research was conducted over multiple years, with the flu virus itself shifting year to year during that time."
-        },
-        {
-          "type": "p",
-          "text": "\"Having said that, this is a very experienced group, and they do excellent trials — and from a practice point of view, it's obviously not something that can be ignored,\" McGeer said."
-        },
-        {
-          "type": "p",
-          "text": "Dr. Allison McGeer is a microbiologist and infectious disease consultant at Toronto's Mount Sinai Hospital. (Evan Mitsui/CBC)"
-        },
-        {
-          "type": "p",
-          "text": "In a comment in The Lancet accompanying the study, a trio of outside influenza researchers stressed that the paper isn't a \"verdict\" on usage of oseltamivir among critically ill influenza patients."
-        },
-        {
-          "type": "p",
-          "text": "The study, they wrote, had several issues, including that baseline severity among patients wasn't balanced."
-        },
-        {
-          "type": "list",
-          "ordered": false,
-          "items": [
-            "Moderna's mRNA flu and flu-COVID combo vaccines have been approved by Health Canada",
-            "Early start to flu season may test Alberta hospital capacity"
-          ]
-        },
-        {
-          "type": "p",
-          "text": "As well, more than four in 10 study participants were at facilities that didn't actually offer randomization, suggesting close to 200 flu patients contributed \"essentially no information\" comparing oseltamivir to no antiviral."
-        },
-        {
-          "type": "p",
-          "text": "Still, the limitations don't diminish the team's \"remarkable efforts,\" the trio wrote, which have led to the \"safest conclusion\" that this drug shouldn't be relied on to change the course of critical illness with influenza."
-        },
-        {
-          "type": "p",
-          "text": "Quebec's flu season came early — and continues to ramp up ahead of holidays"
-        },
-        {
-          "type": "h",
-          "text": "Treating flu remains a challenge"
-        },
-        {
-          "type": "p",
-          "text": "The study will surely raise new questions for clinicians in hospital settings over who might benefit from the medication and in which cases its use could backfire — though the answers around why aren't clear."
-        },
-        {
-          "type": "p",
-          "text": "That's in part because influenza, McGeer stressed, remains a notoriously tricky threat to combat."
-        },
-        {
-          "type": "list",
-          "ordered": false,
-          "items": [
-            "Flu season off to an early start, but microbiologist says still worth getting the shot",
-            "Yes, COVID cases are on the rise again. And yes, experts say, it's still a very good idea to get vaccinated"
-          ]
-        },
-        {
-          "type": "p",
-          "text": "\"Just when you think you've learned something about influenza,\" she said, \"some new, big murky thing turns up, and you're just staring at it helplessly, saying, 'What do I do with this?'\""
-        },
-        {
-          "type": "p",
-          "text": "Alongside the constant viral evolution that puts scientists in an annual race to adapt seasonal vaccines, individual flu infections ramp up quickly and can trigger a widespread immune response. Antivirals like Tamiflu might stop the fast-spreading virus from multiplying, but they don't kill it — since building a drug that safely destroys the virus without touching healthy cells is no easy feat."
-        },
-        {
-          "type": "p",
-          "text": "Sold in Canada as Tamiflu, the drug is used to treat both influenza A and B, typically in higher-risk individuals such as older adults or very young children. (Michael Probst/The Associated Press)"
-        },
-        {
-          "type": "p",
-          "text": "Patients with severe flu also experience a range of impacts, McGeer said, which require different treatment strategies."
-        },
-        {
-          "type": "p",
-          "text": "\"It could be a complication of influenza [such as a heart attack] where it's unlikely that an antiviral is going to do any good,\" she said."
-        },
-        {
-          "type": "p",
-          "text": "\"It might also be, though — in some cases — that people who get to the hospital with influenza are having trouble controlling viral replication, and in that case, giving them an antiviral might help them.”"
-        },
-        {
-          "type": "list",
-          "ordered": false,
-          "items": [
-            "5 years after H5N1 bird flu hit Canada, scientists warn killer virus is here to stay"
-          ]
-        },
-        {
-          "type": "p",
-          "text": "Murthy agreed there's a complex interplay between the flu virus and the body during various stages of illness. Even if the harm signal his team found turns out to be replicated in further study, he said it's also possible that future research won't determine what mechanisms are at play."
-        },
-        {
-          "type": "p",
-          "text": "Even so, ongoing effort to better understand influenza treatment remains essential, he stressed."
-        },
-        {
-          "type": "p",
-          "text": "\"Sadly, influenza, despite how common it is, is not really well studied,\" Murthy said. \"And finding treatments that work for it is probably one of the most important things we can do before the next pandemic of influenza — which is inevitable.\""
         }
       ],
       "truncated": false,
@@ -7971,6 +7865,352 @@
         {
           "type": "p",
           "text": "As the peacekeepers who made CBC's rare trip possible prepare to pack up and leave, southern Lebanon may soon lose the last independent eyes on the ground to witness what happens next."
+        }
+      ],
+      "truncated": false,
+      "fx": 6,
+      "source_of_text": "page"
+    },
+    {
+      "id": "cbc-ju5vg9",
+      "source": "cbc",
+      "title": "What does the Supreme Court ruling for traffic stops in Quebec mean for Canada?",
+      "summary": "In a ruling released Friday, Canada's highest court found that Section 636 of Quebec's Highway Safety Code \"violates the right against arbitrary detention and the right to equality under the Canadian…",
+      "byline": "Anchal Sharma",
+      "section": "News/Canada/Ottawa",
+      "published": "2026-12-19T09:00:00.000Z",
+      "firstSeen": "2026-12-19T14:01:06.747Z",
+      "url": "https://www.cbc.ca/news/canada/ottawa/what-does-the-supreme-court-ruling-for-traffic-stops-in-quebec-mean-for-canada-9.7467901?cmp=rss",
+      "image": {
+        "src": "https://i.cbc.ca/ais/16fef579-0123-42a5-9a4b-6ea97cc6ccab,1797633454125/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C6582%2C3702%29%3BResize%3D620",
+        "caption": "The Supreme Court of Canada in Ottawa on Nov. 27, 2026. (Justin Tang/The Canadian Press)"
+      },
+      "blocks": [
+        {
+          "type": "h",
+          "text": "Advocates say landmark ruling is just a start"
+        },
+        {
+          "type": "p",
+          "text": "Two years after he was questioned and forcibly arrested by a police officer in Gatineau, Que., while parking a BMW in his mother's driveway, Khadafi Keenan Fagan-Pierre refuses to set foot in the province."
+        },
+        {
+          "type": "p",
+          "text": "It was one of many arbitrary traffic stops Fagan-Pierre, a Black man, had been subjected to while living in Quebec. He told CBC the experience left him feeling \"worthless,\" and ultimately drove his family's decision to move to Ottawa."
+        },
+        {
+          "type": "p",
+          "text": "\"We just couldn't be there,\" he said. \"We didn't feel safe. We didn't feel like we could call the police if something ever happened.\""
+        },
+        {
+          "type": "p",
+          "text": "A landmark decision by the Supreme Court of Canada that deemed the practice of stopping drivers without grounds unconstitutional offers him little comfort."
+        },
+        {
+          "type": "p",
+          "text": "In a ruling released Friday in a case about racial profiling, Canada's highest court found that Section 636 of Quebec's Highway Safety Code \"violates the right against arbitrary detention and the right to equality under the Canadian Charter of Rights and Freedoms,\" mirroring the decisions of two lower Quebec courts."
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "Random police stops in Quebec unjustifiably violate Black drivers’ rights, Supreme Court rules"
+          ]
+        },
+        {
+          "type": "p",
+          "text": "The decision also notes that the law violates the Charter’s Section 15(1) which guarantees the right to equality and protects people from discrimination."
+        },
+        {
+          "type": "p",
+          "text": "\"I appreciate that, but it doesn't give me any joy,\" Fagan-Pierre said. \"Where is the change in the culture and the workforce for these things to not happen?\""
+        },
+        {
+          "type": "p",
+          "text": "In a statement to CBC, Gatineau Police said internal communications have been sent to inform staff of the decision, and that the police service had already \"adapted their operating procedures\" regarding arbitrary stops after the Quebec Superior Court found in 2022 that the power granted to police led to racial profiling of the Black community."
+        },
+        {
+          "type": "p",
+          "text": "Khadafi Keenan Fagan-Pierre moved to Ottawa after being subjected to several police traffic stops in Gatineau, Que., including one while parked in his mother's driveway. (Michel Aspirot/CBC)"
+        },
+        {
+          "type": "p",
+          "text": "Like Fagan-Pierre, Hector Addison, executive director of the African Canadian Association of Ottawa (ACAO), said he's relieved by the decision but he's not celebrating yet."
+        },
+        {
+          "type": "p",
+          "text": "\"Racial profiling is everywhere across the country,\" he said, not just in Quebec. \"As a Black man, when I was teaching my kids how to drive, I have to teach them also how to survive police encounters. That is not something that should be taken lightly.\""
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "Black, Middle Eastern people again overrepresented in police use-of-force stats",
+            "Decade-long study shows racial disparities in Ottawa traffic stops"
+          ]
+        },
+        {
+          "type": "p",
+          "text": "For the decision to carry real weight, Addison says it has to have a \"ripple effect.\""
+        },
+        {
+          "type": "p",
+          "text": "\"Every other province ... will also have to examine their books and see what's there that is impacting people,\" he said, adding that racial profiling has lasting effects including on mental health."
+        },
+        {
+          "type": "p",
+          "text": "Top court rules against Quebec provision that 'opens the door to racial profiling': lawyer"
+        },
+        {
+          "type": "h",
+          "text": "Police departments 'on notice'"
+        },
+        {
+          "type": "p",
+          "text": "Howard Sapers, executive director of the Canadian Civil Liberties Association, called Friday's decision \"a huge victory for civil liberties and Charter rights,\" and said the implications for the rest of the country are significant."
+        },
+        {
+          "type": "p",
+          "text": "\"It puts every other police department ... on notice that if they have similar laws where they've given police similar powers, that that is no longer allowed, that is not constitutional,\" he said."
+        },
+        {
+          "type": "p",
+          "text": "\"I don't think any other province or territory wants to be dragged before the courts now that this very strong decision has been made, and I don't think any other police department wants to act in a way that is now considered to be in violation of the Charter.\""
+        },
+        {
+          "type": "p",
+          "text": "In a statement to CBC, the Canadian Association of Chiefs of Police said it respects the decision and will \"carefully consider its implications for policing across the country,\" adding that racial profiling has no place in policing."
+        },
+        {
+          "type": "p",
+          "text": "But the association also maintains that \"proactive traffic enforcement plays an important role in promoting road safety and protecting the public.\""
+        },
+        {
+          "type": "h",
+          "text": "ABOUT THE AUTHOR"
+        },
+        {
+          "type": "p",
+          "text": "Anchal Sharma is a CBC journalist based in Ottawa. She has also reported in Montreal and on Inuit Nunangat for CBC North. Send her an email at anchal.sharma@cbc.ca"
+        },
+        {
+          "type": "p",
+          "text": "With files from Kwabena Oduro"
+        }
+      ],
+      "truncated": false,
+      "fx": 6,
+      "source_of_text": "page"
+    },
+    {
+      "id": "cbc-1c1s182",
+      "source": "cbc",
+      "title": "For the sickest influenza patients, new research raises a grim question: Does Tamiflu do more harm than good?",
+      "summary": "A new international study has thrown a curveball into influenza treatment, showing the common antiviral Tamiflu didn’t boost survival for critically ill patients — and may even cause harm.",
+      "byline": "Lauren Pelley",
+      "section": "News/Health",
+      "published": "2026-12-19T09:00:00.000Z",
+      "firstSeen": "2026-12-19T09:31:13.328Z",
+      "url": "https://www.cbc.ca/news/health/tamiflu-international-study-9.7468076?cmp=rss",
+      "image": {
+        "src": "https://i.cbc.ca/ais/9a08ac2a-2a05-4771-af70-fe13d822fe32,1797626633015/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C100%2C995%2C559%29%3BResize%3D620",
+        "caption": "A colourized transmission electron micrograph shows influenza A virus particles in bright red. New research has found that a common antiviral meant to treat the flu didn't boost survival for critically ill patients. (NIAID Laboratory of Infectious Diseases)"
+      },
+      "blocks": [
+        {
+          "type": "h",
+          "text": "Lancet study shows common antiviral didn’t boost survival for critically ill patients and may cause harm"
+        },
+        {
+          "type": "p",
+          "text": "When Canadian researcher Dr. Srinivas Murthy set out to evaluate the impact of a commonly used antiviral for influenza — oseltamivir, better known by the brand name Tamiflu — he was hopeful the study would prove it saves lives among the sickest flu patients."
+        },
+        {
+          "type": "p",
+          "text": "Instead, newly published research from his team of international collaborators found the exact opposite: Oseltamivir didn't boost survival for critically ill patients. On top of that, there was a surprising signal showing potential harm, with a higher death rate among the cohort given the medication."
+        },
+        {
+          "type": "p",
+          "text": "The findings are a scientific curveball. Clinicians have long given oseltamivir to flu patients in the ICU, based on its common use among people with milder infections and earlier observational studies suggesting it benefits hospitalized patients."
+        },
+        {
+          "type": "p",
+          "text": "But for the sickest flu patients requiring critical care, Murthy said he believes the takeaway from his team's oseltamivir research is simple: \"We shouldn't be giving it in this population.\""
+        },
+        {
+          "type": "p",
+          "text": "The study, out this week in The Lancet medical journal, was the first randomized trial — the gold standard in scientific research — to look at the antiviral's use in critically ill flu patients."
+        },
+        {
+          "type": "h",
+          "text": "Finding shouldn't 'scare' people from popular drug"
+        },
+        {
+          "type": "p",
+          "text": "\"I'm slightly saddened that the observational and the randomized studies don’t line up,\" Murthy said, \"but it's not the first time that's happened in clinical medicine.\""
+        },
+        {
+          "type": "p",
+          "text": "Murthy's findings are one part of an ongoing international trial called the Randomized Embedded Multifactorial Adaptive Platform (REMAP-CAP), which is focusing on various treatments for patients hospitalized with serious respiratory infections."
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "Two deaths so far during unusually early P.E.I. flu season, CPHO says",
+            "Windsor Regional Hospital overcapacity, some units experiencing flu outbreak"
+          ]
+        },
+        {
+          "type": "p",
+          "text": "The oseltamivir study randomly assigned 440 influenza patients to either a placebo or a five- or 10-day course of the drug. All were receiving organ support in critical-care settings throughout 18 countries, between March 2020 and March 2026."
+        },
+        {
+          "type": "p",
+          "text": "The researchers found nearly 14 per cent of those not given an antiviral had died by 90 days, compared with roughly 20 per cent of patients who had a course of oseltamivir."
+        },
+        {
+          "type": "p",
+          "text": "Why Canada's early-starting flu season could hit younger people harder"
+        },
+        {
+          "type": "p",
+          "text": "Sold in Canada as Tamiflu, the drug is used to treat both influenza A and B, typically in higher-risk individuals such as older adults or very young children. It's meant to be started exceptionally early — ideally within hours, or up to two days of the beginning of symptoms — and works to shorten someone's illness by stopping the virus's ability to easily hop between the body's cells."
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "As hospitalizations tick up, N.L.’s top doctor says it's not too late for flu and COVID shots",
+            "Horizon says hospitals are over capacity heading into holidays, long ER waits expected"
+          ]
+        },
+        {
+          "type": "p",
+          "text": "\"We don't want to necessarily scare people away from the drug in the community who are sort of mildly ill, because we're trying to very specifically focus on the patients who are hospitalized, who are critically unwell,\" said Murthy, a clinical associate professor in the University of British Columbia's faculty of medicine."
+        },
+        {
+          "type": "h",
+          "text": "No signs of possible harm in prior research"
+        },
+        {
+          "type": "p",
+          "text": "As recently as last year, another analysis involving leading Canadian infectious disease researcher Dr. Allison McGeer from the University of Toronto showed that the drug did appear to reduce the risk of death in older adults hospitalized with the flu, even when administered after 48 hours and independent of someone's vaccination status."
+        },
+        {
+          "type": "p",
+          "text": "While that was a far broader patient population than the latest study's specific focus on critical care, McGeer stressed that there was \"no hint\" from prior research that oseltamivir might cause anyone harm."
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "Cough, aches, runny nose: What's likely behind the 'mystery illness' of 2026",
+            "What to know about PJ.2.1, the variant some media outlets call 'Canadian COVID'"
+          ]
+        },
+        {
+          "type": "p",
+          "text": "She also said that data used in the recent trial is somewhat unstable, since the research was conducted over multiple years, with the flu virus itself shifting year to year during that time."
+        },
+        {
+          "type": "p",
+          "text": "\"Having said that, this is a very experienced group, and they do excellent trials — and from a practice point of view, it's obviously not something that can be ignored,\" McGeer said."
+        },
+        {
+          "type": "p",
+          "text": "Dr. Allison McGeer is a microbiologist and infectious disease consultant at Toronto's Mount Sinai Hospital. (Evan Mitsui/CBC)"
+        },
+        {
+          "type": "p",
+          "text": "In a comment in The Lancet accompanying the study, a trio of outside influenza researchers stressed that the paper isn't a \"verdict\" on usage of oseltamivir among critically ill influenza patients."
+        },
+        {
+          "type": "p",
+          "text": "The study, they wrote, had several issues, including that baseline severity among patients wasn't balanced."
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "Moderna's mRNA flu and flu-COVID combo vaccines have been approved by Health Canada",
+            "Early start to flu season may test Alberta hospital capacity"
+          ]
+        },
+        {
+          "type": "p",
+          "text": "As well, more than four in 10 study participants were at facilities that didn't actually offer randomization, suggesting close to 200 flu patients contributed \"essentially no information\" comparing oseltamivir to no antiviral."
+        },
+        {
+          "type": "p",
+          "text": "Still, the limitations don't diminish the team's \"remarkable efforts,\" the trio wrote, which have led to the \"safest conclusion\" that this drug shouldn't be relied on to change the course of critical illness with influenza."
+        },
+        {
+          "type": "p",
+          "text": "Quebec's flu season came early — and continues to ramp up ahead of holidays"
+        },
+        {
+          "type": "h",
+          "text": "Treating flu remains a challenge"
+        },
+        {
+          "type": "p",
+          "text": "The study will surely raise new questions for clinicians in hospital settings over who might benefit from the medication and in which cases its use could backfire — though the answers around why aren't clear."
+        },
+        {
+          "type": "p",
+          "text": "That's in part because influenza, McGeer stressed, remains a notoriously tricky threat to combat."
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "Flu season off to an early start, but microbiologist says still worth getting the shot",
+            "Yes, COVID cases are on the rise again. And yes, experts say, it's still a very good idea to get vaccinated"
+          ]
+        },
+        {
+          "type": "p",
+          "text": "\"Just when you think you've learned something about influenza,\" she said, \"some new, big murky thing turns up, and you're just staring at it helplessly, saying, 'What do I do with this?'\""
+        },
+        {
+          "type": "p",
+          "text": "Alongside the constant viral evolution that puts scientists in an annual race to adapt seasonal vaccines, individual flu infections ramp up quickly and can trigger a widespread immune response. Antivirals like Tamiflu might stop the fast-spreading virus from multiplying, but they don't kill it — since building a drug that safely destroys the virus without touching healthy cells is no easy feat."
+        },
+        {
+          "type": "p",
+          "text": "Sold in Canada as Tamiflu, the drug is used to treat both influenza A and B, typically in higher-risk individuals such as older adults or very young children. (Michael Probst/The Associated Press)"
+        },
+        {
+          "type": "p",
+          "text": "Patients with severe flu also experience a range of impacts, McGeer said, which require different treatment strategies."
+        },
+        {
+          "type": "p",
+          "text": "\"It could be a complication of influenza [such as a heart attack] where it's unlikely that an antiviral is going to do any good,\" she said."
+        },
+        {
+          "type": "p",
+          "text": "\"It might also be, though — in some cases — that people who get to the hospital with influenza are having trouble controlling viral replication, and in that case, giving them an antiviral might help them.”"
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "5 years after H5N1 bird flu hit Canada, scientists warn killer virus is here to stay"
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Murthy agreed there's a complex interplay between the flu virus and the body during various stages of illness. Even if the harm signal his team found turns out to be replicated in further study, he said it's also possible that future research won't determine what mechanisms are at play."
+        },
+        {
+          "type": "p",
+          "text": "Even so, ongoing effort to better understand influenza treatment remains essential, he stressed."
+        },
+        {
+          "type": "p",
+          "text": "\"Sadly, influenza, despite how common it is, is not really well studied,\" Murthy said. \"And finding treatments that work for it is probably one of the most important things we can do before the next pandemic of influenza — which is inevitable.\""
         }
       ],
       "truncated": false,
@@ -13295,7 +13535,7 @@
       "byline": "ggaviola",
       "section": "Latest Global Nation Stories",
       "published": "2026-12-19T01:22:53.000Z",
-      "firstSeen": "2026-12-18T17:31:12.814Z",
+      "firstSeen": "2026-12-19T17:31:17.879Z",
       "url": "https://globalnation.inquirer.net/353161/icc-reduces-rodrigo-duterte-trial-days-sessions",
       "image": {
         "src": "https://globalnation.inquirer.net/files/2026/11/icc-duterte-from-INQUIRER-FILE-30nov26.png",
@@ -17399,28 +17639,6 @@
       "source_of_text": "page"
     },
     {
-      "id": "abs-ms34st",
-      "source": "abs",
-      "title": "PBA: Rondae Hollis-Jefferson confident TNT can overcome 0-2 hole",
-      "summary": "Rondae Hollis-Jefferson has shifted his attention to the next game following the TNT Tropang 5G's 98-95 loss to the NLEX Road Warriors on Friday at the Araneta Coliseum.",
-      "byline": "",
-      "section": "",
-      "published": "2026-12-18T17:05:13.000Z",
-      "firstSeen": "2026-12-18T17:31:12.814Z",
-      "url": "https://www.abs-cbn.com/sports/basketball/2026/12/19/pba-rondae-hollis-jefferson-confident-tnt-can-overcome-0-2-hole-0105",
-      "image": null,
-      "blocks": [
-        {
-          "type": "p",
-          "text": "Rondae Hollis-Jefferson has shifted his attention to the next game following the TNT Tropang 5G's 98-95 loss to the NLEX Road Warriors on Friday at the Araneta Coliseum."
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "headline only by design — this outlet blocks article pages"
-    },
-    {
       "id": "grd-1ad0dee",
       "source": "grd",
       "title": "Gadi Eisenkot accuses Israeli far right of inciting racist violence after attacks on Palestinians",
@@ -17516,6 +17734,50 @@
       "truncated": false,
       "fx": 6,
       "source_of_text": "page"
+    },
+    {
+      "id": "abs-n65fb8",
+      "source": "abs",
+      "title": "Sara Duterte: Lawyers to tackle ‘valid legal questions’ in impeachment trial",
+      "summary": "Former Vice President Sara Duterte on Friday said that she would wait until after the Christmas season before meeting with her lawyers to discuss several “valid legal questions” surrounding her…",
+      "byline": "",
+      "section": "",
+      "published": "2026-12-18T16:39:13.000Z",
+      "firstSeen": "2026-12-19T17:31:07.079Z",
+      "url": "https://www.abs-cbn.com/news/nation/2026/12/19/sara-duterte-lawyers-to-tackle-valid-legal-questions-in-impeachment-trial-0039",
+      "image": null,
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Former Vice President Sara Duterte on Friday said that she would wait until after the Christmas season before meeting with her lawyers to discuss several “valid legal questions” surrounding her recently concluded impeachment trial."
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "headline only by design — this outlet blocks article pages"
+    },
+    {
+      "id": "abs-19yln98",
+      "source": "abs",
+      "title": "BPI suspends VYBE app access over 'incident that may have affected customer info'",
+      "summary": "The Bank of the Philippine Islands (BPI) has temporarily suspended access to its VYBE app following an “incident that may have affected certain customer information”.",
+      "byline": "",
+      "section": "",
+      "published": "2026-12-18T16:33:58.000Z",
+      "firstSeen": "2026-12-19T17:31:07.128Z",
+      "url": "https://www.abs-cbn.com/news/business/2026/12/19/bpi-suspends-vybe-app-access-over-incident-that-may-have-affected-customer-info-0033",
+      "image": null,
+      "blocks": [
+        {
+          "type": "p",
+          "text": "The Bank of the Philippine Islands (BPI) has temporarily suspended access to its VYBE app following an “incident that may have affected certain customer information”."
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "headline only by design — this outlet blocks article pages"
     },
     {
       "id": "abs-1yl02fn",
@@ -18530,183 +18792,6 @@
         {
           "type": "p",
           "text": "The AIHW found in 2024 excess weight (including obesity) became the leading risk factor contributing to ill-health and death, overtaking tobacco use."
-        }
-      ],
-      "truncated": false,
-      "fx": 6,
-      "source_of_text": "page"
-    },
-    {
-      "id": "cbc-1gf0r6p",
-      "source": "cbc",
-      "title": "'I just wanted to make a change,' says Montrealer after Supreme Court win on random police stops",
-      "summary": "",
-      "byline": "Isaac Olson",
-      "section": "News",
-      "published": "2026-12-18T13:55:23.000Z",
-      "firstSeen": "2026-12-18T23:01:31.113Z",
-      "url": "https://www.cbc.ca/news/canada/montreal/montreal-man-luamba-reaction-9.7468064?cmp=rss",
-      "image": {
-        "src": "https://i.cbc.ca/ais/fbbb6ed3-0905-4a8a-ba5d-636b9c1a4567,1797630230048/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C1%2C4000%2C2250%29%3BResize%3D620",
-        "caption": "Montrealer Joseph-Christopher Luamba, 26, said he was routinely stopped without cause, inspiring him to challenge Section 636 of Quebec’s Highway Safety Code. (Kwabena Oduro/CBC)"
-      },
-      "blocks": [
-        {
-          "type": "h",
-          "text": "Top court struck down Quebec law Friday allowing police to make random stops"
-        },
-        {
-          "type": "p",
-          "text": "A Montreal man is breathing a sigh of relief after the Supreme Court of Canada ruled random police stops in Quebec unjustifiably violate Black drivers’ rights."
-        },
-        {
-          "type": "p",
-          "text": "“I just wanted to make a change,” 26-year-old Joseph-Christopher Luamba told CBC News after Friday's ruling."
-        },
-        {
-          "type": "p",
-          "text": "The top court struck down the province’s law allowing police officers to conduct random traffic stops without reasonable grounds, ruling 7-1 in Luamba’s favour."
-        },
-        {
-          "type": "p",
-          "text": "Luamba, a Black Montrealer, launched the constitutional challenge in 2020 after being repeatedly stopped by Quebec police without reason."
-        },
-        {
-          "type": "p",
-          "text": "The case led to a six-year legal battle until finally, Canada’s highest court found that Section 636 of Quebec’s Highway Safety Code unjustifiably violates two sections of the Canadian Charter of Rights and Freedoms."
-        },
-        {
-          "type": "list",
-          "ordered": false,
-          "items": [
-            "Random police stops in Quebec unjustifiably violate Black drivers’ rights, Supreme Court rules"
-          ]
-        },
-        {
-          "type": "p",
-          "text": "After the ruling was released, Luamba expressed profound relief and gratitude, emphasizing that the outcome lifts a heavy burden from his shoulders while offering hope and a voice for Black communities across Quebec and Canada."
-        },
-        {
-          "type": "p",
-          "text": "“I know it means a lot. It means a lot for the community, for the future generation as well that they won't have to go through the same things,” he said."
-        },
-        {
-          "type": "p",
-          "text": "\"I can't even express how I feel because it's just so many emotions today since it's a fight that we have had for the last six years.”"
-        },
-        {
-          "type": "p",
-          "text": "He took his fight against random police stops all the way to the Supreme Court — and won"
-        },
-        {
-          "type": "h",
-          "text": "'Hope to the community'"
-        },
-        {
-          "type": "p",
-          "text": "Luamba says his fight started after a series of unexpected police stops."
-        },
-        {
-          "type": "p",
-          "text": "“It happened a lot. I had a lot more interactions since I was driving while Black,” he said."
-        },
-        {
-          "type": "p",
-          "text": "“So for me, it wasn't a specific event, but just an accumulation of different events, always the same thing. Just pulling me over just to see my licence and registration.”"
-        },
-        {
-          "type": "list",
-          "ordered": false,
-          "items": [
-            "Supreme Court rules arbitrary police stops violate Charter rights"
-          ]
-        },
-        {
-          "type": "p",
-          "text": "Police would run his name through the computer and check his vehicle’s plates, he said. It was something that repeatedly happened to him — the same type of interaction, and it was happening to his friends as well."
-        },
-        {
-          "type": "p",
-          "text": "Now that the ruling is finally out, he said “it's beautiful to see the message that I received and to give hope to the community.”"
-        },
-        {
-          "type": "p",
-          "text": "He said it’s also uplifting to see that the judges understood the position the Black community was in and they “gave us tools to defend ourselves against injustice."
-        },
-        {
-          "type": "p",
-          "text": "\"So this truly means a lot.”"
-        },
-        {
-          "type": "h",
-          "text": "Addressing fundamental flaw in legislation"
-        },
-        {
-          "type": "p",
-          "text": "Howard Sapers, executive director of the Canadian Civil Liberties Association, described the Supreme Court's ruling as a powerful and historic victory for civil liberties that puts police forces nationwide on notice regarding unconstitutional traffic stop laws."
-        },
-        {
-          "type": "p",
-          "text": "“It can't be understated how important this decision is,” he said."
-        },
-        {
-          "type": "p",
-          "text": "He emphasized that the decision addresses a fundamental flaw in legislation rather than individual officer misconduct, reflecting a crucial modern reassessment of systemic racial profiling."
-        },
-        {
-          "type": "p",
-          "text": "“Changing the law is very important,” Sapers said. “But it's not the only thing that's important. Changing culture is important. So now police departments across the country, I think, need to embrace this ruling.\""
-        },
-        {
-          "type": "p",
-          "text": "Top court rules against Quebec provision that 'opens the door to racial profiling': lawyer"
-        },
-        {
-          "type": "p",
-          "text": "Fabrice Vil, a former lawyer turned social entrepreneur, columnist and author, said it’s unfortunate that the Quebec government wasted resources on challenging earlier decisions in the lower courts, forcing this saga to drag on for so long."
-        },
-        {
-          "type": "p",
-          "text": "“This decision is about putting an end to racial profiling, recognizing the security and equality of the people who are driving and happen to be Black,” said Vil."
-        },
-        {
-          "type": "p",
-          "text": "“I do hope that this will provide a greater sense of security. We do know that racial profiling has been a thing for years. We do know that racism exists.”"
-        },
-        {
-          "type": "p",
-          "text": "Racism will not end today, he said, but the police will have more limits."
-        },
-        {
-          "type": "list",
-          "ordered": false,
-          "items": [
-            "Black, Arab people 3 times more likely to be stopped by police in Quebec City, study finds"
-          ]
-        },
-        {
-          "type": "p",
-          "text": "Maxim Fortin is a Quebec City-based political scientist and researcher with the Collectif de lutte et d’action contre le racisme (CLAR), an anti-racism advocacy group."
-        },
-        {
-          "type": "p",
-          "text": "He said the court decision is a major win not only for rights and liberties, but also when it comes to recognizing and combatting racial profiling."
-        },
-        {
-          "type": "p",
-          "text": "“Citizens can no longer be stopped by police without reason,” he said, calling it a win for all Canadians."
-        },
-        {
-          "type": "h",
-          "text": "ABOUT THE AUTHOR"
-        },
-        {
-          "type": "p",
-          "text": "Isaac Olson is a journalist with CBC Montreal. He worked largely as a newspaper reporter and photographer for 15 years before joining CBC in the spring of 2018."
-        },
-        {
-          "type": "p",
-          "text": "With files from Kwabena Oduro and Radio-Canada"
         }
       ],
       "truncated": false,
