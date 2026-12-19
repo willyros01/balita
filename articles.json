@@ -1,6 +1,6 @@
 {
   "version": "0.17.20",
-  "updated": "2026-12-19T15:31:24.451Z",
+  "updated": "2026-12-19T16:01:39.084Z",
   "sources": [
     {
       "id": "inq",
@@ -53,13 +53,38 @@
   ],
   "articles": [
     {
+      "id": "inqg-8no3ql",
+      "source": "inqg",
+      "title": "DMW: No Filipino seafarers aboard tanker attacked in Arabian Gulf",
+      "summary": "MANILA, Philippines — No Filipino seafarers were aboard the oil tanker Mulberry that was reportedly attacked in the Arabian Gulf, the Department of Migrant Workers (DMW) confirmed on Saturday, Dec.…",
+      "byline": "mesarangay",
+      "section": "Latest Global Nation Stories",
+      "published": "2026-12-19T16:01:10.259Z",
+      "firstSeen": "2026-12-19T11:01:42.733Z",
+      "url": "https://globalnation.inquirer.net/353223/dmw-no-filipino-seafarers-aboard-tanker-attacked-in-arabian-gulf",
+      "image": {
+        "src": "https://globalnation.inquirer.net/files/2024/02/DMW-building-e1711858782230.jpg",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "MANILA, Philippines — No Filipino seafarers were aboard the oil tanker Mulberry that was reportedly attacked in the Arabian Gulf, the Department of Migrant Workers (DMW) confirmed on Saturday, Dec. 19, amid continuing threats to commercial vessels navigating conflict-affected waters in the Middle East. Three crew members were reported missing after the Hong Kong-flagged tanker,"
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "doorway HTTP 403; direct HTTP 403"
+    },
+    {
       "id": "inqg-13sq4uy",
       "source": "inqg",
       "title": "BI deports 113 Chinese over alleged Pogo links",
       "summary": "MANILA, Philippines — The Bureau of Immigration (BI) has deported 113 Chinese nationals arrested for their alleged involvement in illegal offshore gaming operations. In a statement on Saturday, the…",
       "byline": "mesarangay",
       "section": "Latest Global Nation Stories",
-      "published": "2026-12-19T15:31:06.566Z",
+      "published": "2026-12-19T15:42:55.000Z",
       "firstSeen": "2026-12-19T08:01:22.939Z",
       "url": "https://globalnation.inquirer.net/353214/bi-deports-113-chinese-over-alleged-pogo-links",
       "image": {
@@ -78,29 +103,287 @@
       "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
     },
     {
-      "id": "inqg-8no3ql",
-      "source": "inqg",
-      "title": "DMW: No Filipino seafarers aboard tanker attacked in Arabian Gulf",
-      "summary": "MANILA, Philippines — No Filipino seafarers were aboard the oil tanker Mulberry that was reportedly attacked in the Arabian Gulf, the Department of Migrant Workers (DMW) confirmed on Saturday, Dec.…",
-      "byline": "mesarangay",
-      "section": "Latest Global Nation Stories",
-      "published": "2026-12-19T15:31:06.526Z",
-      "firstSeen": "2026-12-19T11:01:42.733Z",
-      "url": "https://globalnation.inquirer.net/353223/dmw-no-filipino-seafarers-aboard-tanker-attacked-in-arabian-gulf",
-      "image": {
-        "src": "https://globalnation.inquirer.net/files/2024/02/DMW-building-e1711858782230.jpg",
-        "caption": ""
-      },
+      "id": "abs-14dbl2a",
+      "source": "abs",
+      "title": "As he savors first UAAP title with UP, Veejay Pre still upholds brotherhood with ex-FEU teammates",
+      "summary": "Veejay Pre was full of gratitude after winning his first UAAP men's basketball championship — even if it came at the expense of his former team.",
+      "byline": "",
+      "section": "",
+      "published": "2026-12-19T15:39:53.000Z",
+      "firstSeen": "2026-12-19T16:01:10.259Z",
+      "url": "https://www.abs-cbn.com/sports/basketball/2026/12/19/as-he-savors-uaap-title-with-up-pre-still-upholds-brotherhood-with-ex-feu-teammates-2339",
+      "image": null,
       "blocks": [
         {
           "type": "p",
-          "text": "MANILA, Philippines — No Filipino seafarers were aboard the oil tanker Mulberry that was reportedly attacked in the Arabian Gulf, the Department of Migrant Workers (DMW) confirmed on Saturday, Dec. 19, amid continuing threats to commercial vessels navigating conflict-affected waters in the Middle East. Three crew members were reported missing after the Hong Kong-flagged tanker,"
+          "text": "Veejay Pre was full of gratitude after winning his first UAAP men's basketball championship — even if it came at the expense of his former team."
         }
       ],
       "truncated": true,
       "fx": 6,
       "source_of_text": "summary",
-      "why": "doorway HTTP 403; direct HTTP 403"
+      "why": "headline only by design — this outlet blocks article pages"
+    },
+    {
+      "id": "dw-1j61j9h",
+      "source": "dw",
+      "title": "Lithuania: Parked Ryanair jet hit by cigarette-smuggling balloon",
+      "summary": "Local authorities said boxes of cigarettes carried by balloons that came from Belarus hit a parked plane at Kaunas airport. Ryanair said the plane was not damaged.",
+      "byline": "Kieran Burke",
+      "section": "",
+      "published": "2026-12-19T15:37:00.000Z",
+      "firstSeen": "2026-12-19T16:01:10.333Z",
+      "url": "https://www.dw.com/en/lithuania-parked-ryanair-jet-hit-by-cigarette-smuggling-balloon/a-80266622?maca=en-rss-en-all-1573-rdf",
+      "image": {
+        "src": "https://static.dw.com/image/80266497_6.jpg",
+        "caption": "Balloons carrying cigarettes from Belarus have forced Vilnius airport to clsoe dozens of times since October 2025 [FILE: July 2023]Image: Aytac Unal/Anadolu Agency/picture alliance"
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "A parked Ryanair aircraft was struck Saturday by boxes containing thousands of packs of smuggled cigarettes being carried by balloons at Lithuania's Kaunas airport, according to local officials."
+        },
+        {
+          "type": "p",
+          "text": "Another plane was also forced to delay a landing at the airport following the incident."
+        },
+        {
+          "type": "p",
+          "text": "The balloons are thought to have come from neighboring Belarus, Lithuanian officials said."
+        },
+        {
+          "type": "h",
+          "text": "What have Lithuanian authorities said about the cigarette-filled balloons?"
+        },
+        {
+          "type": "p",
+          "text": "\"Our officers saw two boxes suspended from two ⁠balloons strike ⁠a parked Ryanair aircraft,\" Viktoras Grabauskas, commander of Lithuania's Public Security Service, told public broadcaster LRT."
+        },
+        {
+          "type": "p",
+          "text": "The security service said that the tail of the aircraft was struck by the box being carried by the balloons at 02:10 a.m. (0010 UTC/GMT). It added that security at the site and the airport has been increased."
+        },
+        {
+          "type": "p",
+          "text": "The Reuters news agency reported that technicians had inspected the aircraft for damage following the strike and gave it the all-clear to fly on a scheduled flight to Malaga, citing Lithuania's airport operator."
+        },
+        {
+          "type": "h",
+          "text": "Aircraft not damaged, Ryanair tells Reuters"
+        },
+        {
+          "type": "p",
+          "text": "Ryanair said in an email to Reuters that it was unclear if the ⁠balloons came into ​contact with the parked aircraft. The airline said that as a precaution, engineers inspected the aircraft and confirmed there was no evidence of impact or damage."
+        },
+        {
+          "type": "p",
+          "text": "The head of the National Crisis Management Center (NKMC), Vilmantas Vitkauskas, told local broadcaster LRT that one flight had taken off from Kaunas 20 minutes before the incident and that another had to delay landing as a result."
+        },
+        {
+          "type": "p",
+          "text": "He said the balloons that struck the Ryanair flight had come from Belarus and that warnings were issued due to the balloon threat."
+        },
+        {
+          "type": "p",
+          "text": "Lithuania's main Vilnius airport is situated near the Belarusian border and has been forced to close dozens of times since October 2025, due to weather balloons carrying contraband cigarettes from Belarus in smuggling operations."
+        }
+      ],
+      "truncated": false,
+      "fx": 6,
+      "source_of_text": "page"
+    },
+    {
+      "id": "dw-1e37jki",
+      "source": "dw",
+      "title": "FDA clears cancer blood test, but does it save lives?",
+      "summary": "The US has approved the first blood test that screens for dozens of cancers at once. It can detect some cancers that aren't routinely screened for, but it misses about two in three. Do experts…",
+      "byline": "Kaukab Shairani",
+      "section": "",
+      "published": "2026-12-19T15:36:00.000Z",
+      "firstSeen": "2026-12-19T16:01:10.346Z",
+      "url": "https://www.dw.com/en/fda-clears-cancer-blood-test-but-does-it-save-lives/a-80255380?maca=en-rss-en-all-1573-rdf",
+      "image": {
+        "src": "https://static.dw.com/image/59162298_6.jpg",
+        "caption": "The test, called Galleri, is made by Grail, a California-based biotech company that develops blood tests for cancerImage: Kirsty Wigglesworth/AP Photo/picture alliance"
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "The US has approved a blood test that screens for dozens of cancers at once. But in two large studies that began in 2021 — one in the United States and Canada and one in the United Kingdom — it detected only about one in three cancers. There is no proof yet that it saves lives."
+        },
+        {
+          "type": "p",
+          "text": "The test, called Galleri, is made by Grail, a California-based biotech company that develops blood tests for cancer. On December 15, the US Food and Drug Administration (FDA) approved it for adults aged 50 and older who are not already being checked for suspected cancer."
+        },
+        {
+          "type": "p",
+          "text": "Doctors can order the test, which is carried out on a single blood sample. It is the first of its kind to win FDA approval, although US doctors have been able to prescribe it since 2021."
+        },
+        {
+          "type": "h",
+          "text": "How does the Galleri cancer blood test work?"
+        },
+        {
+          "type": "p",
+          "text": "Both healthy cells and cancer cells shed tiny DNA fragments into the blood. Galleri searches those fragments for chemical patterns known to be typical of cancer."
+        },
+        {
+          "type": "p",
+          "text": "\"Different cancer types have different patterns in their DNA,\" said Cristian Tomasetti, who directs a cancer prevention and early detection center at City of Hope, a US cancer research organization. This allows the test to suggest where a tumor may be in the body."
+        },
+        {
+          "type": "h",
+          "text": "Prostate cancer: The shift in early detection"
+        },
+        {
+          "type": "p",
+          "text": "Tomasetti helped develop the technology behind Cancerguard, a rival blood test which US healthcare company Abbott now owns. He said he is no longer involved with the test's maker."
+        },
+        {
+          "type": "p",
+          "text": "A positive result is not a diagnosis, Grail has said. Patients who receive one need further tests to confirm whether they actually do have cancer."
+        },
+        {
+          "type": "h",
+          "text": "How accurate is the Galleri test?"
+        },
+        {
+          "type": "p",
+          "text": "Two large studies, both funded by Grail, informed the FDA's decision. Across a 12-month period, the test found 35% of cancers in a North American study and 31.6% in a British one, according to the FDA. In other words, around two out of three people who had cancer during this period were not identified as such by the test."
+        },
+        {
+          "type": "p",
+          "text": "On the other hand, few people without cancer were wrongly told they might have it. In the British trial, a little over half of the trial participants who received a positive result turned out to have cancer. In the North American study, the FDA puts that share at about 77%."
+        },
+        {
+          "type": "p",
+          "text": "Receiving a negative result, however, does not rule out cancer, the FDA has said. One worry about employing the test on a wide scale is that people with a negative result may skip mammograms or other routine prevention checks."
+        },
+        {
+          "type": "p",
+          "text": "That \"remains a real concern for the medical community,\" said Carmen Guerra, a professor of medicine at the University of Pennsylvania who has helped write US guidance on cancer screening. She has served on an advisory board for Guardant Health, which also makes cancer blood tests."
+        },
+        {
+          "type": "h",
+          "text": "Can one blood test detect all cancers?"
+        },
+        {
+          "type": "p",
+          "text": "Some tumors release more DNA into the bloodstream than others. This is why the test finds some types of cancer more easily, Tomasetti said."
+        },
+        {
+          "type": "p",
+          "text": "Small tumors are the hardest to spot. \"The smaller a cancer is, the smaller the amount of cancer cells which are dying and whose content is shed into the bloodstream,\" he said. He added that the current tests \"don't do well at finding cancers at the earliest stages.\""
+        },
+        {
+          "type": "h",
+          "text": "How AI and imaging could change cancer care"
+        },
+        {
+          "type": "p",
+          "text": "Pancreatic, ovarian and liver cancer, though, are often only discovered at an advanced stage, when they are harder to treat, because there are currently no general screening programs for those conditions. \"Galleri may help find some of those cancers,\" Guerra said."
+        },
+        {
+          "type": "p",
+          "text": "The British trial, run within the framework of the country's National Health Service, included more than 142,000 people aged 50-77. Half were offered the test once a year for three years."
+        },
+        {
+          "type": "p",
+          "text": "The trial's main goal was to reduce the number of cancers diagnosed at stages 3 and 4, when the disease is advanced. It did not find a significant drop."
+        },
+        {
+          "type": "p",
+          "text": "There were fewer stage 4 cases, but the researchers said longer follow-up is needed."
+        },
+        {
+          "type": "p",
+          "text": "FDA approval therefore does not mean that the test \"helps people live longer,\" Guerra said."
+        },
+        {
+          "type": "h",
+          "text": "Who should consider a cancer blood test?"
+        },
+        {
+          "type": "p",
+          "text": "Anyone considering the test should first be up-to-date on routine screenings, said Guerra. If they are over 50, they could then discuss it with their doctor. The test may find cancer, but a false alarm could lead to unnecessary scans, procedures and surgery."
+        },
+        {
+          "type": "p",
+          "text": "The test costs more than €700 (about $750), and Guerra said insurance does not cover it. Until it does, she warned, \"we will widen existing healthcare gaps and disparities.\""
+        },
+        {
+          "type": "h",
+          "text": "Was the FDA's approval of Galleri political?"
+        },
+        {
+          "type": "p",
+          "text": "In September, a panel of 10 outside experts advised the FDA on the test. Six said it was effective, while four said it was not. Seven said its benefits outweighed its risks, two disagreed and one refrained from voting."
+        },
+        {
+          "type": "h",
+          "text": "How AI is expanding breast cancer screening in Mexico"
+        },
+        {
+          "type": "p",
+          "text": "The US Congress passed a law earlier this year allowing Medicare, the government's health insurance program mainly for people 65 and older, to cover such tests from 2028 at the earliest."
+        },
+        {
+          "type": "p",
+          "text": "The Washington Sun, a US news outlet, reported in September that Health Secretary Robert F. Kennedy Jr. wanted a federal health panel to recommend such tests, citing former officials. However, it is unclear whether politics influenced any FDA decision."
+        },
+        {
+          "type": "h",
+          "text": "Will the cancer blood test come to Europe?"
+        },
+        {
+          "type": "p",
+          "text": "Dimo Dietrich, a biomarker researcher at University Hospital Bonn, told Germany's Science Media Center that European rules require companies to show that a test works accurately, but not that it benefits patients."
+        },
+        {
+          "type": "p",
+          "text": "He expects Galleri to be available in Europe soon if Grail wants to sell it there. Public health insurers, however, are unlikely to pay without proof that it helps patients, he said."
+        },
+        {
+          "type": "h",
+          "text": "Is the cancer blood test a breakthrough?"
+        },
+        {
+          "type": "p",
+          "text": "Doctors now have an FDA-approved way to look for many cancers with one blood sample. But no study has yet shown that it helps people live longer."
+        },
+        {
+          "type": "p",
+          "text": "Researchers plan to study cancer deaths in the British trial three and six years after its final visits."
+        }
+      ],
+      "truncated": false,
+      "fx": 6,
+      "source_of_text": "page"
+    },
+    {
+      "id": "inq-1cv1h78",
+      "source": "inq",
+      "title": "Nat’l artist, opera singer Fides Cuyugan-Asensio; 97",
+      "summary": "National Artist for Music Fides Cuyugan-Asensio, one of the country’s leading opera singers who also established a small but formidable body of work as a film actress, died on Dec. 17, her family…",
+      "byline": "",
+      "section": "",
+      "published": "2026-12-19T15:34:19.000Z",
+      "firstSeen": "2026-12-19T16:01:10.258Z",
+      "url": "https://entertainment.inquirer.net/694864/natl-artist-opera-singer-fides-cuyugan-asensio-97",
+      "image": {
+        "src": "https://entertainment.inquirer.net/files/2026/12/Fides-Cuyugan-Asensio-20December2026-700x432.jpg",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "National Artist for Music Fides Cuyugan-Asensio, one of the country’s leading opera singers who also established a small but formidable body of work as a film actress, died on Dec. 17, her family announced on Saturday. She was 97. The acclaimed “Grand Dame” of the Philippine musical stage, notably opera, passed away in her sleep “surrounded by her grandchildren,” according to a statement on Facebook by granddaughter Nicole Laurel Asensio, herself a leading singer, songwriter and actress. “What a beautiful, epic life you lived! I have never met anyone more passionate about your craft than you. Thank you for your beautiful [&hellip;]... Keep on reading: Nat’l artist, opera singer Fides Cuyugan-Asensio; 97"
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
     },
     {
       "id": "inqg-187vvnr",
@@ -126,6 +409,31 @@
       "fx": 6,
       "source_of_text": "summary",
       "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
+    },
+    {
+      "id": "grd-xwfxkc",
+      "source": "grd",
+      "title": "One of two girls allegedly fatally shot by Ohio mother was running away, prosecutors say",
+      "summary": "<p>Allesha De’One Young charged with murder after allegedly shooting dead two girls involved in fight with her children</p><p>An <a href=\"https://www.theguardian.com/us-news/ohio\">Ohio</a> woman…",
+      "byline": "Edward Helmore",
+      "section": "Ohio",
+      "published": "2026-12-19T15:30:15.000Z",
+      "firstSeen": "2026-12-19T16:01:10.323Z",
+      "url": "https://www.theguardian.com/us-news/2026/dec/19/ohio-mother-school-shooting",
+      "image": {
+        "src": "https://i.guim.co.uk/img/media/cc73642d24fd487f203b8de453c4595ac607a7db/126_0_3780_3024/master/3780.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=7ace12f693d9337d9483319a436b29b2",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "<p>Allesha De’One Young charged with murder after allegedly shooting dead two girls involved in fight with her children</p><p>An <a href=\"https://www.theguardian.com/us-news/ohio\">Ohio</a> woman accused of fatally shooting two girls involved in a fight with her daughter struck one in the back as she fled the scene, prosecutors said on Friday.</p><p>Allesha De’One Young, 37, was indicted by a grand jury in Columbus, Ohio, on counts that include aggravated murder, murder and felonious assault in a shooting near a Columbus elementary school on 8 December.</p> <a href=\"https://www.theguardian.com/us-news/2026/dec/19/ohio-mother-school-shooting\">Continue reading...</a>"
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "direct circuit open after repeated HTTP 403"
     },
     {
       "id": "cbc-fwzkhn",
@@ -620,7 +928,7 @@
       "truncated": true,
       "fx": 6,
       "source_of_text": "summary",
-      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
+      "why": "doorway HTTP 403; direct HTTP 403"
     },
     {
       "id": "grd-15lxgz3",
@@ -961,7 +1269,7 @@
       "truncated": true,
       "fx": 6,
       "source_of_text": "summary",
-      "why": "doorway circuit open after repeated HTTP 403; direct HTTP 403"
+      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
     },
     {
       "id": "inq-12bdloq",
@@ -3206,31 +3514,6 @@
       "fx": 6,
       "source_of_text": "summary",
       "why": "headline only by design — this outlet blocks article pages"
-    },
-    {
-      "id": "inq-1xti5lk",
-      "source": "inq",
-      "title": "MMFF 2026 Parade of Stars wraps up movie magic in San Juan City",
-      "summary": "Check our live updates page for the latest on the MMFF 2026 Light rains did not deter the stars of the 2026 Metro Manila Film Festival (MMFF) from joining its annual Parade of Stars, which kicked off…",
-      "byline": "",
-      "section": "",
-      "published": "2026-12-19T12:14:19.000Z",
-      "firstSeen": "2026-12-19T12:31:08.769Z",
-      "url": "https://entertainment.inquirer.net/694845/mmff-2026-parade-of-stars-wraps-up-movie-magic-in-san-juan-city",
-      "image": {
-        "src": "https://entertainment.inquirer.net/files/2026/12/WhatsApp-Image-2026-12-19-at-17.33.48-700x619.jpeg",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "Check our live updates page for the latest on the MMFF 2026 Light rains did not deter the stars of the 2026 Metro Manila Film Festival (MMFF) from joining its annual Parade of Stars, which kicked off in Mandaluyong and culminated at the Pinaglabanan Memorial Shrine in San Juan on Saturday, Dec. 19. The parade, which began around 2:08 p.m., commenced following a short program in front of the Mandaluyong city hall, hosted by TV host-actress Kaladkaren and Eisel Serrano. READ: LOOK: MMFF 2026 Parade of Stars route Before the last of the floats left the starting point, light rains began [&hellip;]... Keep on reading: MMFF 2026 Parade of Stars wraps up movie magic in San Juan City"
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "doorway HTTP 403; direct HTTP 403"
     },
     {
       "id": "abs-13msr2i",
@@ -12234,115 +12517,6 @@
       "source_of_text": "page"
     },
     {
-      "id": "grd-1y5xi7i",
-      "source": "grd",
-      "title": "‘Bibles, babies, borders and bullets’: Pete Hegseth sums up worldview in bizarre Turning Point speech",
-      "summary": "<p>US defense secretary also took shots at trans rights and called university education ‘a scam’</p><p>Pete Hegseth has made a fresh addition to his already expansive repertoire of bizarre statements…",
-      "byline": "Robert Tait in Washington",
-      "section": "Pete Hegseth",
-      "published": "2026-12-19T00:42:54.000Z",
-      "firstSeen": "2026-12-19T01:01:16.924Z",
-      "url": "https://www.theguardian.com/us-news/2026/dec/18/pete-hegseth-turning-point-speech",
-      "image": {
-        "src": "https://i.guim.co.uk/img/media/49c477fbc3f14b7b2153aebc504095787747e762/475_0_5663_4531/master/5663.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=915ee3585e40effea81b4ca51a68c287",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "Pete Hegseth has made a fresh addition to his already expansive repertoire of bizarre statements with an eccentric speech in which he boiled his worldview down to “bibles, babies, borders and bullets”."
-        },
-        {
-          "type": "p",
-          "text": "The US defense secretary’s alliterative distillation came in a speech at the Turning Point USA’s AmericaFest conference in Phoenix, where he was greeted by cheering adherents of Charlie Kirk, the late rightwing activist who was assassinated in 2025."
-        },
-        {
-          "type": "p",
-          "text": "Alluding to Kirk’s proclaimed version of Christian values, Hegseth said: “When I was thinking about what I might share today, I said: ‘Let’s go simple.’ I landed on the four Bs: bibles, babies, borders and bullets.”"
-        },
-        {
-          "type": "p",
-          "text": "He then linked each word to various tenets at the heart of Donald Trump’s “make America great again” (Maga) movement."
-        },
-        {
-          "type": "p",
-          "text": "Bibles, said Hegseth, represented a faith opposed to “big government” principles allegedly favored by Democrats. “If you have freedom but no faith, freedom but no understanding, no moral compass, then you need the Leviathan of big government,” said the defense secretary, whose spiritual mentor, Doug Wilson, is a Christian nationalist who has questioned women’s suffrage."
-        },
-        {
-          "type": "p",
-          "text": "Babies represented big families (“Get married, have lots of babies, more than you can afford,” he said, citing Kirk’s widow, Erika) and opposition to abortion – or in Hegseth’s words: “Protecting innocent life in the womb.”"
-        },
-        {
-          "type": "p",
-          "text": "Without borders, “you don’t have a country”, Hegseth said of his third B. Echoing Trump, he claimed European nations had “opened their borders … did not demand assimilation and allegiance, and now they’re upside down”."
-        },
-        {
-          "type": "image",
-          "src": "https://i.guim.co.uk/img/media/ead86186027176637ad8492400788aebe8fcd1de/0_0_5694_3796/master/5694.jpg?width=445&dpr=1&s=none&crop=none",
-          "caption": "Pete Hegseth speaks during Turning Point USA’s AmericaFest 2026 in Phoenix. Photograph: Jae C Hong/AP"
-        },
-        {
-          "type": "p",
-          "text": "Completing the quartet, Hegseth – who has self-adopted the title “secretary of war” – said: “We happen to be in the bullets business.”"
-        },
-        {
-          "type": "p",
-          "text": "That credo represented Americans’ individual rights to defend themselves – as guaranteed by the second amendment – as well as the nation’s readiness to repel threats from radical ideologies, which he defined as “Islamism”, “communism” and “globalism”."
-        },
-        {
-          "type": "p",
-          "text": "He added two further Bs: boys and books."
-        },
-        {
-          "type": "p",
-          "text": "The first was invoked as an instrument to attack transgender rights. “Never forget that boys are boys and girls are girls. Men are men. Women are women … Men cannot become women, and women cannot become men,” he said. “Don’t let anybody tell you otherwise. It’s a lie. It’s a lie that goes back to the garden and the serpent.”"
-        },
-        {
-          "type": "p",
-          "text": "He adopted books as a tool to beat “secular government school[s]” where – even if parents raised their children in a religious home – “they’re infected with politically correct, social justice, Marxist ideology. You’re going to lose them.”"
-        },
-        {
-          "type": "p",
-          "text": "Invoking the late Kirk, the Princeton and Harvard-educated Hegseth called university education “a scam”, claiming to have undergone “two Ivy League scams”. He went on to describe his decision to return his degree from Harvard University’s Kennedy School of Government."
-        },
-        {
-          "type": "p",
-          "text": "The speech was greeted with a chorus of criticism and online mockery – with critics noting an absence of references to the stalemated war with Iran and other foreign policy-related issues falling within Hegseth’s official brief."
-        },
-        {
-          "type": "p",
-          "text": "Dan Koh, a newly-elected Democratic congressmember from Massachusetts due to take his seat next month, posted: “I can’t wait to impeach this guy.”"
-        },
-        {
-          "type": "p",
-          "text": "Pat Ryan, a Democrat representative from New York, wrote: “Impeach Hegseth.”"
-        },
-        {
-          "type": "p",
-          "text": "Impeachment proceedings against Hegseth – whose Pentagon stewardship has been widely criticized by Democrats and Republicans alike – narrowly failed last month after several Democratic members failed to appear for the vote."
-        },
-        {
-          "type": "p",
-          "text": "Friday’s speech added to a litany of attention-grabbing – and often extreme – utterances from Hegseth."
-        },
-        {
-          "type": "p",
-          "text": "In October, he described his future vision of the US armed forces as “no fatties, no trannies (transgenders), no beardos, no weirdos, no wimps, no radicals – just warriors.”"
-        },
-        {
-          "type": "p",
-          "text": "He also provoked outrage by publicly announcing a plan to livestream the execution of Nidal Malik Hasan, a former army psychiatrist who killed 13 people at a military base at Fort Hood in Texas in 2009. The idea was shelved after a backlash and Hasan was executed by firing squad this month before 70 official witnesses."
-        },
-        {
-          "type": "p",
-          "text": "Hegseth’s rhetoric has been criticized even by normally sympathetic sources. Talking on ABC’s The View, Alyssa Farah Griffin – a former special assistant Trump – called his “no beardos, no weirdos” speech “bizarre” and compared his comments to “a parody”."
-        }
-      ],
-      "truncated": false,
-      "fx": 6,
-      "source_of_text": "page"
-    },
-    {
       "id": "abs-1vmhnbn",
       "source": "abs",
       "title": "Mangione sentenced to 35 years over US health exec killing",
@@ -17211,50 +17385,6 @@
       "source_of_text": "page"
     },
     {
-      "id": "abs-xjtuve",
-      "source": "abs",
-      "title": "Sara Duterte tells Marcos’ next vice president: ‘Good luck!’",
-      "summary": "Former Vice President Sara Duterte wished the next second-in-command luck on Friday, a day after she was forced to vacate the post following the verdict of the Senate impeachment court.",
-      "byline": "",
-      "section": "",
-      "published": "2026-12-18T15:45:05.000Z",
-      "firstSeen": "2026-12-18T16:01:10.958Z",
-      "url": "https://www.abs-cbn.com/news/nation/2026/12/18/sara-duterte-tells-marcos-next-vice-president-good-luck-2345",
-      "image": null,
-      "blocks": [
-        {
-          "type": "p",
-          "text": "Former Vice President Sara Duterte wished the next second-in-command luck on Friday, a day after she was forced to vacate the post following the verdict of the Senate impeachment court."
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "headline only by design — this outlet blocks article pages"
-    },
-    {
-      "id": "abs-v8daz5",
-      "source": "abs",
-      "title": "ANC: House lawmakers mull criminal cases vs. Sara Duterte",
-      "summary": "The Makabayan bloc of Philippine House lawmakers sets their sights on President Marcos Jr. as their next impeachment target. They are also considering the filing of criminal cases against Sara…",
-      "byline": "",
-      "section": "",
-      "published": "2026-12-18T15:35:41.000Z",
-      "firstSeen": "2026-12-18T16:01:10.994Z",
-      "url": "https://www.abs-cbn.com/news/nation/2026/12/18/house-lawmakers-mull-criminal-cases-vs-sara-duterte-2335",
-      "image": null,
-      "blocks": [
-        {
-          "type": "p",
-          "text": "The Makabayan bloc of Philippine House lawmakers sets their sights on President Marcos Jr. as their next impeachment target. They are also considering the filing of criminal cases against Sara Duterte, even after she has been convicted by the Senate impeachment court."
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "headline only by design — this outlet blocks article pages"
-    },
-    {
       "id": "dw-hf9omo",
       "source": "dw",
       "title": "At least 15 people drown after boat capsizes off Italy's Lampedusa",
@@ -17359,6 +17489,94 @@
       "source_of_text": "page"
     },
     {
+      "id": "abs-1nzrti6",
+      "source": "abs",
+      "title": "OPINION: Quid Nunc? Quo Tendimus Filipinas?",
+      "summary": "What now? Was the question I was asked after the historic impeachment vote. Immediately I replied, now we’ll be able to celebrate Christmas.",
+      "byline": "",
+      "section": "",
+      "published": "2026-12-18T15:23:24.000Z",
+      "firstSeen": "2026-12-19T16:01:10.334Z",
+      "url": "https://www.abs-cbn.com/news/nation/2026/12/18/opinion-quid-nunc-quo-tendimus-filipinas-2323",
+      "image": null,
+      "blocks": [
+        {
+          "type": "p",
+          "text": "What now? Was the question I was asked after the historic impeachment vote. Immediately I replied, now we’ll be able to celebrate Christmas."
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "headline only by design — this outlet blocks article pages"
+    },
+    {
+      "id": "abs-qglpj5",
+      "source": "abs",
+      "title": "ANC: Marcos on Sara Duterte ouster: 'Democracy is alive'",
+      "summary": "President Ferdinand Marcos Jr. has expressed respect for the Senate impeachment court's decision to convict former Vice President Sara Duterte, saying the verdict shows that Philippine democracy is…",
+      "byline": "",
+      "section": "",
+      "published": "2026-12-18T15:22:56.000Z",
+      "firstSeen": "2026-12-19T16:01:10.723Z",
+      "url": "https://www.abs-cbn.com/news/nation/2026/12/18/marcos-on-sara-duterte-ouster-democracy-is-alive-2322",
+      "image": null,
+      "blocks": [
+        {
+          "type": "p",
+          "text": "President Ferdinand Marcos Jr. has expressed respect for the Senate impeachment court's decision to convict former Vice President Sara Duterte, saying the verdict shows that Philippine democracy is alive."
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "headline only by design — this outlet blocks article pages"
+    },
+    {
+      "id": "abs-mw02x1",
+      "source": "abs",
+      "title": "LOTTO RESULTS: Disyembre 18, 2026",
+      "summary": "Narito ang mga winning combination para sa 4D Lotto, Megalotto 6/45, at Ultra Lotto 6/58 para sa araw ng Biyernes, Disyembre 18, 2026, base sa 9 p.m. draw ng Philippine Charity Sweepstakes Office…",
+      "byline": "",
+      "section": "",
+      "published": "2026-12-18T15:17:34.000Z",
+      "firstSeen": "2026-12-19T16:01:13.923Z",
+      "url": "https://www.abs-cbn.com/news/nation/2026/12/18/lotto-results-disyembre-18-2026-2317",
+      "image": null,
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Narito ang mga winning combination para sa 4D Lotto, Megalotto 6/45, at Ultra Lotto 6/58 para sa araw ng Biyernes, Disyembre 18, 2026, base sa 9 p.m. draw ng Philippine Charity Sweepstakes Office (PCSO)."
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "headline only by design — this outlet blocks article pages"
+    },
+    {
+      "id": "abs-pi7scl",
+      "source": "abs",
+      "title": "FEU stays unscathed throughout V-League Nat’l Finals, downs NU to capture men’s title",
+      "summary": "Far Eastern University left no doubt about its supremacy, bringing its unbeaten campaign to a fitting close with a 25-13, 25-18, 25-18 sweep of National University to capture the 2026 V-League…",
+      "byline": "",
+      "section": "",
+      "published": "2026-12-18T15:13:34.000Z",
+      "firstSeen": "2026-12-19T16:01:15.663Z",
+      "url": "https://www.abs-cbn.com/sports/volleyball/2026/12/18/feu-stays-unscathed-throughout-v-league-nat-l-finals-downs-nu-to-capture-men-s-title-2313",
+      "image": null,
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Far Eastern University left no doubt about its supremacy, bringing its unbeaten campaign to a fitting close with a 25-13, 25-18, 25-18 sweep of National University to capture the 2026 V-League National Finals men’s division crown on Friday at the Philsports Arena."
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "headline only by design — this outlet blocks article pages"
+    },
+    {
       "id": "gma-1ajcloo",
       "source": "gma",
       "title": "Comelec sets Sept. 20-26, 2027 filing period for 2028 election bets",
@@ -17401,6 +17619,50 @@
       "truncated": false,
       "fx": 6,
       "source_of_text": "page"
+    },
+    {
+      "id": "abs-r881xi",
+      "source": "abs",
+      "title": "ANC: Analyst: Evidence, political calculations shaped Sara Duterte impeachment verdict",
+      "summary": "The impeachment court's guilty verdict for Sara Duterte raises questions about the political calculations in the votes to convict her and the future of her clan's political dynasty.",
+      "byline": "",
+      "section": "",
+      "published": "2026-12-18T15:10:31.000Z",
+      "firstSeen": "2026-12-19T16:01:19.265Z",
+      "url": "https://www.abs-cbn.com/news/nation/2026/12/18/analyst-evidence-political-calculations-shaped-sara-duterte-impeachment-verdict-2310",
+      "image": null,
+      "blocks": [
+        {
+          "type": "p",
+          "text": "The impeachment court's guilty verdict for Sara Duterte raises questions about the political calculations in the votes to convict her and the future of her clan's political dynasty."
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "headline only by design — this outlet blocks article pages"
+    },
+    {
+      "id": "abs-1uhaz9x",
+      "source": "abs",
+      "title": "ANC: Sara Duterte makes first public appearance after ouster",
+      "summary": "Deposed Philippine Vice President Sara Duterte thanks the Lord and gives President Marcos Jr. the middle finger.",
+      "byline": "",
+      "section": "",
+      "published": "2026-12-18T15:00:59.000Z",
+      "firstSeen": "2026-12-19T16:01:19.285Z",
+      "url": "https://www.abs-cbn.com/news/nation/2026/12/18/sara-duterte-makes-first-public-appearance-after-ouster-2300",
+      "image": null,
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Deposed Philippine Vice President Sara Duterte thanks the Lord and gives President Marcos Jr. the middle finger."
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "headline only by design — this outlet blocks article pages"
     },
     {
       "id": "dw-w6tdrl",
@@ -17567,146 +17829,6 @@
       "fx": 6,
       "source_of_text": "summary",
       "why": "headline only by design — this outlet blocks article pages"
-    },
-    {
-      "id": "dw-zwlh88",
-      "source": "dw",
-      "title": "China warns Japan to 'stop crossing the line' on Taiwan",
-      "summary": "China and Japan have been trading barbs since November 2025, when Japanese PM Sanae Takaichi warned of the dangers a Chinese attack on Taiwan would pose. A new Japan-Taiwan trade deal is set to ramp…",
-      "byline": "Julian Ryall",
-      "section": "",
-      "published": "2026-12-18T14:51:00.000Z",
-      "firstSeen": "2026-12-18T15:31:11.288Z",
-      "url": "https://www.dw.com/en/china-warns-japan-to-stop-crossing-the-line-on-taiwan/a-80263067?maca=en-rss-en-all-1573-rdf",
-      "image": {
-        "src": "https://static.dw.com/image/80229722_6.jpg",
-        "caption": "The rebuke from China comes just days after a brief exchange between Japanese Prime Minister Sanae Takaichi and Chinese President Xi Jinping at the G20 summit in FloridaImage: Kaname Yoneyama/AP Photo/picture alliance"
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "China reacted angrily to Japan signing a new economic framework agreement with Taiwan this week, demanding that Tokyo \"stop crossing the line\" and stop challenging Beijing's claims over the sovereignty of the self-ruled island."
-        },
-        {
-          "type": "p",
-          "text": "The rebuke from China comes just days after a brief exchange between Japanese Prime Minister Sanae Takaichi and Chinese President Xi Jinping at the G20 summit in Florida."
-        },
-        {
-          "type": "p",
-          "text": "Some have interpreted their interaction as a sign that bilateral relations might be on the mend after more than a year of tensions. China and Japan have been at odds since November 2025, when Takaichi made a statement in the Japanese parliament specifying that a Chinese attempt to take Taiwan by force would be a \"survival-threatening situation\" for Japan, granting Tokyo the constitutional right to use its Self-Defense Forces."
-        },
-        {
-          "type": "h",
-          "text": "Has Japan's Sanae Takaichi lived up to expectations?"
-        },
-        {
-          "type": "p",
-          "text": "Beijing's official perspective is that Taiwan is a part of China and should be controlled by the central government, with the use of force being one option to achieve this goal."
-        },
-        {
-          "type": "p",
-          "text": "China has demanded that Takaichi publicly withdraw her comments, which she has refused to do. The Chinese authorities also imposed a series of measures designed to hurt the Japanese economy, including instructing Chinese tourists not to travel to Japan, banning imports of Japanese seafood and dramatically reducing exports of rare earth minerals critical to Japanese companies."
-        },
-        {
-          "type": "h",
-          "text": "Takaichi pressured to hold firm against China"
-        },
-        {
-          "type": "p",
-          "text": "The new agreement with Taiwan is likely to intensify ill feelings between the two governments, analysts told DW."
-        },
-        {
-          "type": "p",
-          "text": "\"The timing of the Japan-Taiwan agreement was unfortunate coming so soon after the G20 meeting, but Beijing is making it very clear that this is a red line,\" said William Yang, a Taiwan-based analyst for the International Crisis Group."
-        },
-        {
-          "type": "p",
-          "text": "\"They are going to hold this against Takaichi for as long as it takes for her to retract her 2025 comment, but I do not see that happening because she is under domestic pressure to take a firm stance against China as she prepares to announce Japan's three updated security documents,\" he told DW, referencing papers on Japan's security strategy, defense strategy and defense buildup."
-        },
-        {
-          "type": "p",
-          "text": "\"That means that restoring bilateral relations to anything resembling normality will not be possible any time soon.\""
-        },
-        {
-          "type": "h",
-          "text": "Pacifist Japan is rearming — this is why"
-        },
-        {
-          "type": "h",
-          "text": "China 'very confident' after diplomatic boosts"
-        },
-        {
-          "type": "p",
-          "text": "The new Japan-Taiwan trade deal builds on previous agreements between the two in areas including semiconductors, artificial intelligence, disaster risk management and supply chain resilience."
-        },
-        {
-          "type": "p",
-          "text": "\"This signing marks another major achievement concluded with a key economic partner,\" reads a statement Taiwan's Office of Trade Negotiations released."
-        },
-        {
-          "type": "p",
-          "text": "Yang believes that Beijing is \"feeling very confident\" after positive outcomes for China at the Asia-Pacific Economic Community summit in Shenzhen in November and at the recent G20 talks in Florida."
-        },
-        {
-          "type": "p",
-          "text": "\"They saw [US] President [Donald] Trump not protecting or trying to shore up the US-Japan relationship, and they sense that Takaichi is not in a strong position with the international community and that she is vulnerable to further coercion,\" he said."
-        },
-        {
-          "type": "h",
-          "text": "Why is Japan invested in Taiwan's fate?"
-        },
-        {
-          "type": "p",
-          "text": "That is likely to translate into intensified grey zone operations around Japan, he suggested. He cited an increased China Coast Guard presence in waters around the Japan-administered Senkaku Islands in the East China Sea, which Beijing claims and refers to as the Diaoyu Archipelago."
-        },
-        {
-          "type": "p",
-          "text": "There is also likely to be additional economic pressure, possibly in the form of further reductions in rare earths exported to Japanese companies."
-        },
-        {
-          "type": "p",
-          "text": "\"China is likely to test new approaches to applying pressure to Tokyo and go on the offensive even more because they feel they have momentum behind them,\" Yang said."
-        },
-        {
-          "type": "p",
-          "text": "Stephen Nagy, a professor of international relations at Tokyo's International Christian University, agrees that China will step up the pressure against its neighbor and rival but points out that Beijing faces serious headwinds of its own."
-        },
-        {
-          "type": "p",
-          "text": "\"China is trying to push the US out of the region and wants to reunify with Taiwan, while Japan and all the other nations are deeply concerned about what Chinese hegemony would mean for the region,\" he told DW. \"Smaller countries will have less autonomy, will pay greater deference to Beijing and quickly have less independence.\""
-        },
-        {
-          "type": "p",
-          "text": "Japan's position is to ensure the status quo remains over Taiwan and that the island does not come China's control as there would be critical implications for the sea lanes that Japan relies on for trade and security."
-        },
-        {
-          "type": "h",
-          "text": "Beijing may be more cautious"
-        },
-        {
-          "type": "p",
-          "text": "Yet Nagy believes Beijing's economic realities may require it to play a more cautious game."
-        },
-        {
-          "type": "p",
-          "text": "\"The Chinese economy is in a difficult position at the moment and if Beijing pushed Japan too far, then it is very possible that Japanese investment would halt and Japanese companies would leave,\" he said. \"If that happened, then a lot of companies from other nations would take note and also leave.\""
-        },
-        {
-          "type": "p",
-          "text": "A deepening economic downturn would inevitably have consequences for Xi Jinping, who is expected to seek a fourth five-year term as general secretary of the Chinese Communist Party in the second half of 2027."
-        },
-        {
-          "type": "p",
-          "text": "\"I expect a calibrated response from the Chinese this time, perhaps narrowly reducing rare earth exports again just to show they can, and trying to squeeze Japan with more propaganda and claims that Tokyo is remilitarizing just like it did in the 1930s,\" Nagy said."
-        },
-        {
-          "type": "p",
-          "text": "\"But their actions are limited because going too far could cause a cascading effect that would hurt their own economy,\" he added. \"Japan knows that too and I expect Tokyo to try to reach a balance of not provoking China and preserving the status quo over Taiwan.\""
-        }
-      ],
-      "truncated": false,
-      "fx": 6,
-      "source_of_text": "page"
     },
     {
       "id": "gma-1fxo81p",
@@ -18772,28 +18894,6 @@
         {
           "type": "p",
           "text": "Pansamantalang makalalaya si dating Congressman Arnolfo Teves, Jr. matapos aprubahan ng korte ang hiling niyang magpiyansa."
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "headline only by design — this outlet blocks article pages"
-    },
-    {
-      "id": "abs-jzfhh7",
-      "source": "abs",
-      "title": "Here's the Exact Foundation Jeo Ong Uses in PBB",
-      "summary": "He may appear rugged, strong, and tough, but he isn’t afraid to show the audience his love for makeup and beauty routines. He even went as far as revealing the exact product he uses to stay radiant…",
-      "byline": "",
-      "section": "",
-      "published": "2026-12-18T12:26:33.000Z",
-      "firstSeen": "2026-12-19T13:01:09.821Z",
-      "url": "https://www.abs-cbn.com/beauty/2026/12/18/here-s-the-exact-foundation-jeo-ong-uses-in-pbb-1930",
-      "image": null,
-      "blocks": [
-        {
-          "type": "p",
-          "text": "He may appear rugged, strong, and tough, but he isn’t afraid to show the audience his love for makeup and beauty routines. He even went as far as revealing the exact product he uses to stay radiant inside the house to his fellow male housemates!"
         }
       ],
       "truncated": true,
@@ -20841,124 +20941,6 @@
         {
           "type": "h",
           "text": "Armenia's balancing act between Europe and Russia"
-        }
-      ],
-      "truncated": false,
-      "fx": 6,
-      "source_of_text": "page"
-    },
-    {
-      "id": "dw-10rcbzn",
-      "source": "dw",
-      "title": "Can Peruvians force a German energy giant to pay for climate risks?",
-      "summary": "A group of Andean villagers have filed a new David vs. Goliath lawsuit against a German energy company as they seek its help to protect their city from the threat of a glacial lake flood.",
-      "byline": "Tamsin Walker",
-      "section": "",
-      "published": "2026-12-17T15:14:00.000Z",
-      "firstSeen": "2026-12-18T13:01:12.670Z",
-      "url": "https://www.dw.com/en/can-peruvians-force-a-german-energy-giant-to-pay-for-climate-risks/a-80255430?maca=en-rss-en-all-1573-rdf",
-      "image": {
-        "src": "https://static.dw.com/image/80252253_6.jpg",
-        "caption": "Saul Luciano Lliuya (front) and the four new plaintiffs all live in the same Andean city of HuarazImage: Germanwatch e.V."
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "A little over a year after a ruling against Peruvian farmer and tour guide Saul Luciano Lliuya, who had challenged German energy giant RWE to contribute to the cost of glacial flood protection in his Andean city of Huaraz, a similar case is underway."
-        },
-        {
-          "type": "p",
-          "text": "Four residents from the same city have filed a new lawsuit, also against RWE — to a court in the western German city of Essen."
-        },
-        {
-          "type": "p",
-          "text": "The plaintiffs are asking the company to pay their share for flood defenses at Lake Palcacocha, located above Huaraz, where they say water levels have reached dangerous levels."
-        },
-        {
-          "type": "image",
-          "src": "https://static.dw.com/image/80252267_$%7BformatId%7D.jpg",
-          "caption": "The plaintiffs say the lake above their home city has swollen to dangerous levels as a result of higher temperatures linked to emissions from burning fossil fuelsImage: Alexander Luna/Germanwatch e.V."
-        },
-        {
-          "type": "p",
-          "text": "\"A flood could happen any day,\" said plaintiff Carmen Loli Flores, adding that she and the other three locals were continuing Lliuya's fight to make one of the major contributors pay for the risks to their homes. \"This is about the protection and the future of us and our city.\""
-        },
-        {
-          "type": "p",
-          "text": "Environmental group Germanwatch, which is supporting the group of four, said if ice or rocks were to break free, it could cause water to overflow and destroy parts of Huaraz. It added that the danger is real, citing an avalanche that destroyed bridges in the city and killed two people last spring."
-        },
-        {
-          "type": "h",
-          "text": "Why another case from the same place?"
-        },
-        {
-          "type": "p",
-          "text": "The new lawsuit builds on the verdict from the Lliuya case, first brought 10 years ago. In the final ruling, a regional high court in a different German city found in favor of RWE on the grounds that the risk to the plaintiff's home was too low."
-        },
-        {
-          "type": "image",
-          "src": "https://static.dw.com/image/80252238_$%7BformatId%7D.jpg",
-          "caption": "All four plaintiffs in the new climate lawsuit live in the flood-risk zoneImage: Germanwatch e.V."
-        },
-        {
-          "type": "p",
-          "text": "The four residents in the new case all live in an area deemed by court-appointed experts from the last trial to be at particular risk."
-        },
-        {
-          "type": "p",
-          "text": "In a statement in response to the new case, Lliuya said he was glad to see it get underway. \"The situation is clear: We live with a constant risk of flooding, yet we contributed almost nothing to it.\""
-        },
-        {
-          "type": "p",
-          "text": "Though Lliuya did not win his case, the ruling established that under German civil law, major emitters could be held liable for the impact of their emissions."
-        },
-        {
-          "type": "p",
-          "text": "In a statement at the time, Germanwatch described it as \"a historic landmark\" that could be invoked by affected parties around the world."
-        },
-        {
-          "type": "h",
-          "text": "Why RWE?"
-        },
-        {
-          "type": "p",
-          "text": "In response to the 2025 verdict, RWE, which is not active in Peru, said it had always considered civil climate liability to be inadmissible under German law."
-        },
-        {
-          "type": "p",
-          "text": "\"It would have unforeseeable consequences for Germany as an industrial location, because ultimately claims could be asserted against any German company anywhere in the world for damage caused by climate change,\" RWE said in an official statement."
-        },
-        {
-          "type": "p",
-          "text": "But Roda Verheyen, attorney for the four new plaintiffs, said \"if German civil law is applicable, it should deliver a remedy to the people affected by climate change.\""
-        },
-        {
-          "type": "h",
-          "text": "A Peruvian farmer fights for his livelihood"
-        },
-        {
-          "type": "p",
-          "text": "Germanwatch said as one of the biggest CO2 emitters in Europe, RWE is responsible for approximately 0.24% of global greenhouse gas emissions. Adding that despite the Intergovernmental Panel on Climate Change warning of the climate crisis since 1992, the energy company did not \"officially acknowledge human-induced climate change until 2006.\""
-        },
-        {
-          "type": "h",
-          "text": "Impacts of rising temperatures in faraway places"
-        },
-        {
-          "type": "p",
-          "text": "Lutz Weischer, executive director politics with Germanwatch, highlighted the glacial flood that claimed more than 5,000 lives in Nepal this summer as \"a very clear example of what is happening in reality.\""
-        },
-        {
-          "type": "p",
-          "text": "Advances in attribution science that make it possible to discern how much climate change is contributing to glacial retreat and flood risk, as well as the role of individual emitters in global temperature rise, could lead to a different outcome in this case, according to Noah Walker-Crawford, research fellow at the Grantham Research Institute of the London School of Economics and adviser on the case."
-        },
-        {
-          "type": "p",
-          "text": "\"The claimants in this lawsuit face a much higher risk of glacial flooding than Lliuya, meaning they are likely to meet the threshold of risk where the previous case failed,\" he said in a statement."
-        },
-        {
-          "type": "p",
-          "text": "Roda Verheyen told DW \"the chances of success are over 50% for this case,\" adding that there is likely to be a verdict much more quickly than with the Lliuya lawsuit."
         }
       ],
       "truncated": false,
