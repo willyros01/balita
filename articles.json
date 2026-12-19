@@ -1,6 +1,6 @@
 {
   "version": "0.17.20",
-  "updated": "2026-12-19T19:31:39.248Z",
+  "updated": "2026-12-19T20:01:30.783Z",
   "sources": [
     {
       "id": "inq",
@@ -52,6 +52,184 @@
     }
   ],
   "articles": [
+    {
+      "id": "inqg-1cei8hd",
+      "source": "inqg",
+      "title": "Massive storm threatens travel ahead of Christmas in Eastern half of US",
+      "summary": "DES MOINES, Iowa — Severe weather is expected to ensnare most of the eastern half of the U.S. in the days leading up to Christmas — with the possibility of snow or heavy rain and gusty winds that…",
+      "byline": "ggaviola",
+      "section": "Americas",
+      "published": "2026-12-19T20:01:10.974Z",
+      "firstSeen": "2026-12-19T20:01:10.974Z",
+      "url": "https://globalnation.inquirer.net/353248/massive-storm-threatens-travel-ahead-of-christmas-in-eastern-half-of-us",
+      "image": {
+        "src": "https://globalnation.inquirer.net/files/2026/12/AP26352621732893.jpg",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "DES MOINES, Iowa — Severe weather is expected to ensnare most of the eastern half of the U.S. in the days leading up to Christmas — with the possibility of snow or heavy rain and gusty winds that could threaten millions of people hoping to travel for the holiday. Forecasters are warning travelers to monitor"
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
+    },
+    {
+      "id": "cbc-xfk431",
+      "source": "cbc",
+      "title": "Alberta premier backs use of real data in testing system hit by cyberattack",
+      "summary": "Premier Danielle Smith is defending her government's use of real Albertans’ data mixed with fake information to test a program that was hit by a cyberattack. A cybersecurity expert says it's not best…",
+      "byline": "Jennifer Keiller",
+      "section": "News/Canada/Calgary",
+      "published": "2026-12-19T19:37:02.000Z",
+      "firstSeen": "2026-12-19T20:01:11.012Z",
+      "url": "https://www.cbc.ca/news/canada/calgary/alberta-cyberattack-credit-monitoring-data-9.7468879?cmp=rss",
+      "image": {
+        "src": "https://i.cbc.ca/ais/236cd68c-ed64-4f4d-b84e-54ac1b51e3e2,1797704770691/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C304%2C5829%2C3278%29%3BResize%3D620",
+        "caption": "Premier Danielle Smith says the province will offer credit monitoring to anyone whose data was compromised in a cyberattack on an Alberta government system, revealed Dec. 16. (Darren Calabrese/The Canadian Press)"
+      },
+      "blocks": [
+        {
+          "type": "h",
+          "text": "Smith says government will offer credit monitoring to those affected"
+        },
+        {
+          "type": "p",
+          "text": "Premier Danielle Smith is defending her government's use of real Albertans’ data mixed with fake information to test a program that was hit by a cyberattack."
+        },
+        {
+          "type": "p",
+          "text": "“You have to use real-world data because you have to make sure that it's going to work,” Smith said Saturday on her radio call-in show Your Province, Your Premier on QR Calgary and 880 CHED."
+        },
+        {
+          "type": "p",
+          "text": "Deputy minister Ron Anderson said Thursday that hackers accessed government development and testing systems that contained a mix of fictitious and real data, including names, addresses, health-care and social insurance numbers, and shared it online."
+        },
+        {
+          "type": "p",
+          "text": "The government has not yet confirmed how many Albertans were affected by the cyberattack, saying it is still figuring out which of the compromised information is real, and which isn’t."
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "Health-care numbers, addresses, SINs: here’s what hackers got in Alberta’s cyberattack"
+          ]
+        },
+        {
+          "type": "p",
+          "text": "There are legitimate reasons to use real data in testing, cybersecurity expert Hadis Karimipour said Saturday. Those could include when moving data from one system to another, or fixing a problem that only happens with real data."
+        },
+        {
+          "type": "p",
+          "text": "“But what happens in practice is that [the] most common reason is simply convenience,” said Karimipour, Canada Research Chair and associate professor at the University of Calgary."
+        },
+        {
+          "type": "p",
+          "text": "It's best to use only simulated data for testing, she said."
+        },
+        {
+          "type": "p",
+          "text": "Training systems typically have fewer defences than live systems and can be more vulnerable to attack, she explained."
+        },
+        {
+          "type": "p",
+          "text": "“In this case, not having a proper monitoring system and proper security measure in place was obviously weaknesses in the system, and the fact that they were using real data was something like an advantage for the cybercriminal,” she said."
+        },
+        {
+          "type": "h",
+          "text": "Credit monitoring"
+        },
+        {
+          "type": "p",
+          "text": "The government has said it will contact everyone whose information was accessed."
+        },
+        {
+          "type": "p",
+          "text": "“We are also offering, for those who have been breached, the Equifax and TransUnion monitoring of credit, just to make sure that nobody ends up using that data to create false loans or false lines of credit,” Smith said Saturday."
+        },
+        {
+          "type": "p",
+          "text": "“That's the biggest risk at play here.”"
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "Alberta gov't hit by cyberattack, personal data accessed: minister"
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Credit monitoring is a good step, Karimipour said. It alerts users when someone tries to take out credit in their name."
+        },
+        {
+          "type": "p",
+          "text": "“People should also put fraud alert in their credit card, turn on bank alerts, and be suspicious of any messages that they will receive,” she added."
+        },
+        {
+          "type": "p",
+          "text": "The province says it will never text Albertans to ask for personal information or payment."
+        },
+        {
+          "type": "h",
+          "text": "What we know about the attack"
+        },
+        {
+          "type": "p",
+          "text": "The government learned of the cyberattack Dec. 12, and says about 500 gigabytes of data was accessed. A group calling itself Azur has claimed credit."
+        },
+        {
+          "type": "p",
+          "text": "\"We are working with law enforcement and federal cybersecurity partners to review the full scope of the incident and cannot share further details while that work is underway,\" a spokesperson for the Ministry of Technology and Innovation said in a statement Friday."
+        },
+        {
+          "type": "p",
+          "text": "Calgary police have taken the lead investigating the breach."
+        },
+        {
+          "type": "p",
+          "text": "AI-driven cyberattacks have ramped up dramatically in recent weeks, with provinces, municipalities, airlines, businesses and universities all hit."
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "Minister says he's not freaking out about AI cyberattacks, but urges Canadians to be prepared"
+          ]
+        },
+        {
+          "type": "p",
+          "text": "“We are facing cyber threats every single day, multiple times a day, from multiple places,” Smith said Saturday."
+        },
+        {
+          "type": "p",
+          "text": "“This is the sophistication of these AI tools now where they can come in and they will constantly be attacking and we are going to have to keep up to speed, and up to date, with our own AI defence systems, and that's why we've been investing in it.”"
+        },
+        {
+          "type": "p",
+          "text": "The province has not said how many cyberattacks it has thwarted this year."
+        },
+        {
+          "type": "p",
+          "text": "According to the Velocity White Papers, which detail the government’s AI strategy, Alberta blocked an average of 189 million attempted connections to its network every day in 2024-2025."
+        },
+        {
+          "type": "h",
+          "text": "ABOUT THE AUTHOR"
+        },
+        {
+          "type": "p",
+          "text": "Jennifer is a reporter with CBC Calgary. Previously, she worked for CTV News in Toronto. You can reach her at jennifer.keiller@cbc.ca"
+        }
+      ],
+      "truncated": false,
+      "fx": 6,
+      "source_of_text": "page"
+    },
     {
       "id": "grd-i267ud",
       "source": "grd",
@@ -285,7 +463,7 @@
       "truncated": true,
       "fx": 6,
       "source_of_text": "summary",
-      "why": "direct circuit open after repeated HTTP 403"
+      "why": "direct HTTP 403"
     },
     {
       "id": "dw-ataxon",
@@ -408,7 +586,7 @@
       "truncated": true,
       "fx": 6,
       "source_of_text": "summary",
-      "why": "doorway HTTP 403; direct HTTP 403"
+      "why": "doorway circuit open after repeated HTTP 403; direct HTTP 403"
     },
     {
       "id": "dw-14hshxt",
@@ -9540,226 +9718,6 @@
         {
           "type": "p",
           "text": "\"We still have the family day which has become as big, if not bigger in some cases than Christmas and March breaks across the country,\" he said. \"So there's still opportunity to grab some family time on the slopes.\""
-        }
-      ],
-      "truncated": false,
-      "fx": 6,
-      "source_of_text": "page"
-    },
-    {
-      "id": "cbc-r8m7mr",
-      "source": "cbc",
-      "title": "Playing GTA VI? You might hear this Montreal DJ’s work",
-      "summary": "Jason Voltaire a.k.a Martyn Bootyspoon worked on part of the long-awaited video game, composing music for part of a region in the game called La Perle. He spoke with Nantali Indongo about the…",
-      "byline": "",
-      "section": "",
-      "published": "2026-12-19T09:00:00.000Z",
-      "firstSeen": "2026-12-19T09:31:17.442Z",
-      "url": "https://www.cbc.ca/player/play/9.7464349?cmp=rss",
-      "image": {
-        "src": "https://i.cbc.ca/ais/cb48c499-2372-4240-9f1a-452a8c449c97,1797449898943/full/max/0/default.jpg?im=Crop%2Crect%3D%2863%2C0%2C607%2C1079%29%3B",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "Skip to Main ContentAccessibility Help"
-        },
-        {
-          "type": "p",
-          "text": "MenuCBC GemCBC Listen"
-        },
-        {
-          "type": "p",
-          "text": "Search"
-        },
-        {
-          "type": "list",
-          "ordered": false,
-          "items": [
-            "News",
-            "Sports",
-            "Radio",
-            "Music",
-            "Listen Live",
-            "TV"
-          ]
-        },
-        {
-          "type": "list",
-          "ordered": false,
-          "items": [
-            "news",
-            "Top Stories",
-            "Local",
-            "Climate",
-            "World",
-            "Canada",
-            "Politics",
-            "Indigenous",
-            "Business",
-            "The National",
-            "Health",
-            "Entertainment",
-            "Science",
-            "CBC News Investigates",
-            "Disability Life",
-            "Go Public",
-            "About CBC News",
-            "Being Black in Canada"
-          ]
-        },
-        {
-          "type": "p",
-          "text": "Video"
-        },
-        {
-          "type": "p",
-          "text": "Playing GTA VI? You might hear this Montreal DJ’s work | CBC.ca Loaded"
-        },
-        {
-          "type": "p",
-          "text": "Playing GTA VI? You might hear this Montreal DJ’s work"
-        },
-        {
-          "type": "p",
-          "text": "30 minutes ago|"
-        },
-        {
-          "type": "p",
-          "text": "Duration"
-        },
-        {
-          "type": "p",
-          "text": "1:59"
-        },
-        {
-          "type": "list",
-          "ordered": false,
-          "items": [
-            "30 minutes ago",
-            "News",
-            "Duration 1:59"
-          ]
-        },
-        {
-          "type": "p",
-          "text": "Jason Voltaire a.k.a Martyn Bootyspoon worked on part of the long-awaited video game, composing music for part of a region in the game called La Perle. He spoke with Nantali Indongo about the experience and what he hopes players gain from it."
-        },
-        {
-          "type": "list",
-          "ordered": false,
-          "items": [
-            "St. Clair College graduate's body movements captured for Grand Theft Auto VI",
-            "Why this Montreal music duo kept their identities a secret",
-            "This 23-year-old from Saskatchewan performs like it’s 1955",
-            "Manitoba-raised Faouzia's hit song came after split with both her label and her partner",
-            "Contemporary opera is booming, this librettist wants to make sure Canada gets in on the action"
-          ]
-        },
-        {
-          "type": "p",
-          "text": "41:27"
-        },
-        {
-          "type": "h",
-          "text": "Meet the Montreal DJ hired to make music for GTA VI and help give it cultural authenticity"
-        },
-        {
-          "type": "p",
-          "text": "30 minutes ago"
-        },
-        {
-          "type": "p",
-          "text": "2:39"
-        },
-        {
-          "type": "h",
-          "text": "The hunt is on: finding the perfect CBC Thunder Bay Christmas tree"
-        },
-        {
-          "type": "p",
-          "text": "9:23"
-        },
-        {
-          "type": "h",
-          "text": "Inside a Mexican cartel’s bloody civil war"
-        },
-        {
-          "type": "p",
-          "text": "1:34"
-        },
-        {
-          "type": "h",
-          "text": "Ski resorts on B.C.'s south coast open with new snowfall, but avalanche risk high"
-        },
-        {
-          "type": "p",
-          "text": "CBC News BC 2 hours ago"
-        },
-        {
-          "type": "p",
-          "text": "1:35"
-        },
-        {
-          "type": "h",
-          "text": "'Sleddin' Santa' brings holiday cheer to Tumbler Ridge"
-        },
-        {
-          "type": "p",
-          "text": "1:18"
-        },
-        {
-          "type": "h",
-          "text": "Sexualized AI avatar stole comedian’s joke, went viral with 8M views"
-        },
-        {
-          "type": "p",
-          "text": "Commotion with Elamin Abdelmahmoud December 16"
-        },
-        {
-          "type": "p",
-          "text": "2:49"
-        },
-        {
-          "type": "h",
-          "text": "Why you shouldn’t skip this step when changing your tires"
-        },
-        {
-          "type": "p",
-          "text": "CBC News Nova Scotia December 16"
-        },
-        {
-          "type": "p",
-          "text": "0:20"
-        },
-        {
-          "type": "h",
-          "text": "Carney jokes about 'no branding' at Trump's G20 hotel"
-        },
-        {
-          "type": "p",
-          "text": "Politics News December 17"
-        },
-        {
-          "type": "p",
-          "text": "2:02"
-        },
-        {
-          "type": "h",
-          "text": "Canadians urged to keep emergency cash as cyberattacks rise"
-        },
-        {
-          "type": "p",
-          "text": "The National December 16"
-        },
-        {
-          "type": "h",
-          "text": "Epstein survivor reacts as Senate overrides WH veto of transparency act"
-        },
-        {
-          "type": "p",
-          "text": "CBC News December 18"
         }
       ],
       "truncated": false,
@@ -19988,106 +19946,6 @@
         {
           "type": "p",
           "text": "This article was originally published in German."
-        }
-      ],
-      "truncated": false,
-      "fx": 6,
-      "source_of_text": "page"
-    },
-    {
-      "id": "inqg-1dge6s7",
-      "source": "inqg",
-      "title": "TikTok fined $2 billion as EU targets features that keep users scrolling",
-      "summary": "BRUSSELS — European Union digital regulators hit TikTok with a record fine of 1.9 billion euro ($2 billion) on Thursday for the platform&#8217;s addictive design and demanded changes such as removing…",
-      "byline": "ggaviola",
-      "section": "Latest Global Nation Stories",
-      "published": "2026-12-17T13:31:05.690Z",
-      "firstSeen": "2026-12-17T13:31:05.690Z",
-      "url": "https://globalnation.inquirer.net/353102/tiktok-fined-2-billion-as-eu-targets-features-that-keep-users-scrolling",
-      "image": {
-        "src": "https://globalnation.inquirer.net/files/2026/12/AP26351383149372-scaled.jpg",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "Photo shows a visitor passes the TikTok exhibition stands at the Gamescom computer gaming fair in Cologne, Germany, Aug. 25, 2022. (AP Photo / File)"
-        },
-        {
-          "type": "p",
-          "text": "BRUSSELS — European Union digital regulators hit TikTok with a record fine of 1.9 billion euro ($2 billion) on Thursday for the platform’s addictive design and demanded changes such as removing infinite scroll and autoplay that prevent young users from sleeping."
-        },
-        {
-          "type": "p",
-          "text": "The EU’s executive arm said its investigation found that TikTok neglected to assess the “serious risks” that the video-sharing platform’s design posed to its 189 million users in the 27-nation bloc, especially teens and vulnerable adults."
-        },
-        {
-          "type": "p",
-          "text": "The European Commission, which is the top enforcer of a sweeping bloc-wide digital rulebook, said the company must now make changes to mitigate those risks, including disabling key addictive features, adding effective screen time breaks and preventing minors from using the app at night."
-        },
-        {
-          "type": "p",
-          "text": "It’s the latest escalation in the worldwide movement to crack down on social media platforms over concerns about the well-being of users, including children."
-        },
-        {
-          "type": "p",
-          "text": "TikTok said it “strongly” disagreed with the decision and will file an appeal with the EU courts."
-        },
-        {
-          "type": "p",
-          "text": "“We engaged in good faith and put forward meaningful proposals to address their concerns, yet they chose to disregard them and issue a decision based on political reasons rather than objective evidence,” the company said in a statement."
-        },
-        {
-          "type": "p",
-          "text": "It’s the biggest penalty issued by Brussels since the bloc’s wide-ranging Digital Services Act first took effect in 2023. Under the rulebook, known as the DSA, social media and other online platforms are required to do more to protect users from harmful content and dodgy products or face hefty financial penalties."
-        },
-        {
-          "type": "p",
-          "text": "“We cannot accept that social media platforms put profits over well-being, and today’s decision proves it,” the European Commission’s executive vice president for tech sovereignty, security and democracy, Henna Virkkunen, said in a statement."
-        },
-        {
-          "type": "p",
-          "text": "“TikTok’s addictive design poses serious well-being risks to all users. The app functions like a slot machine that even minors can access 24/7. To protect EU users’ well-being, TikTok must now adapt its design and set effective usage boundaries and safeguards.”"
-        },
-        {
-          "type": "p",
-          "text": "Brussels had signaled its intent to crack down on TikTok when it released preliminary findings in February from its two-year investigation that found the platform’s design resulted in compulsive use by children."
-        },
-        {
-          "type": "p",
-          "text": "Research shows that excessive or compulsive use of TikTok can result in lower self-control, poorer attention spans and sleep deprivation for users, the commission said."
-        },
-        {
-          "type": "p",
-          "text": "It also said that, according to studies, nearly a third of teen users spend far more time on TikTok than they intend to, which deprives them of sleep because they often log in at night."
-        },
-        {
-          "type": "p",
-          "text": "TikTok’s existing tools for curbing excessive use, such as screen-time limits, aren’t effective at helping users spend less time on the platform, it said. The company, however, said it has met its obligations under the DSA to conduct comprehensive risk assessments and adding “necessary mitigations.”"
-        },
-        {
-          "type": "p",
-          "text": "TikTok has until May to submit its plan on changes, or else it faces unspecified “periodic penalty payments.”"
-        },
-        {
-          "type": "p",
-          "text": "The decision is part of a wider global movement around the world to pressure social media companies to do more to protect young users."
-        },
-        {
-          "type": "p",
-          "text": "TikTok is also facing parallel EU investigations into its recommendation algorithm and child privacy practices."
-        },
-        {
-          "type": "p",
-          "text": "Meanwhile, the commission has leveled similar charges at Meta Platforms, accusing the company of using addictive design features to get users hooked on Facebook and Instagram."
-        },
-        {
-          "type": "p",
-          "text": "In the United States, Meta Platforms agreed to pay up to $18 billion and add stronger child-safety measures to its platforms as part of a landmark legal settlement with nearly every state."
-        },
-        {
-          "type": "p",
-          "text": "Australia introduced a world-first ban on children under 16 holding social media accounts, followed by similar restrictions in other countries like Indonesia and Malaysia. Greece will become the first country in Europe to prohibit under-15s from having social media accounts when its ban takes effect on Jan. 1. Britain, France and Spain are also planning their own bans."
         }
       ],
       "truncated": false,
