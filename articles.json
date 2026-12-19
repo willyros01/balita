@@ -1,6 +1,6 @@
 {
   "version": "0.17.20",
-  "updated": "2026-12-19T17:52:55.525Z",
+  "updated": "2026-12-19T18:01:44.944Z",
   "sources": [
     {
       "id": "inq",
@@ -59,7 +59,7 @@
       "summary": "MANILA, Philippines — No Filipino seafarers were aboard the oil tanker Mulberry that was reportedly attacked in the Arabian Gulf, the Department of Migrant Workers (DMW) confirmed on Saturday, Dec.…",
       "byline": "mesarangay",
       "section": "Latest Global Nation Stories",
-      "published": "2026-12-19T17:52:28.500Z",
+      "published": "2026-12-19T18:01:17.963Z",
       "firstSeen": "2026-12-19T11:01:42.733Z",
       "url": "https://globalnation.inquirer.net/353223/dmw-no-filipino-seafarers-aboard-tanker-attacked-in-arabian-gulf",
       "image": {
@@ -76,6 +76,31 @@
       "fx": 6,
       "source_of_text": "summary",
       "why": "doorway HTTP 403; direct HTTP 403"
+    },
+    {
+      "id": "inq-jlpzo3",
+      "source": "inq",
+      "title": "Zubiri faced direct pressure to acquit Sara Duterte - Lacson",
+      "summary": "MANILA, Philippines — Senate Majority Leader Juan Miguel Zubiri, who delivered the decisive 14th vote to convict former vice president Sara Duterte in her impeachment trial, faced “direct” pressure…",
+      "byline": "",
+      "section": "",
+      "published": "2026-12-19T17:56:16.000Z",
+      "firstSeen": "2026-12-19T18:01:17.963Z",
+      "url": "https://newsinfo.inquirer.net/2360456/zubiri-faced-direct-pressure-to-acquit-sara-duterte-lacson",
+      "image": {
+        "src": "https://newsinfo.inquirer.net/files/2026/12/vp-sara-duterte-senator-migz-zubiri-620x382.png",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "MANILA, Philippines — Senate Majority Leader Juan Miguel Zubiri, who delivered the decisive 14th vote to convict former vice president Sara Duterte in her impeachment trial, faced “direct” pressure and was made a promise in exchange for voting for her acquittal, Sen. Panfilo Lacson disclosed on Saturday. Lacson said Zubiri had received a phone call shortly before the Senate impeachment court handed down its verdict on Dec. 17. “Merong direct pressure talaga sa kanya para mag-acquit. Hindi ko na sasabihin kung saan nanggaling, pero direkta yung pressure, na nakatanggap siya ng phone call nung malapit na yung decision day, yung judgment,” [&hellip;]... Keep on reading: Zubiri faced direct pressure to acquit Sara Duterte - Lacson"
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
     },
     {
       "id": "inq-1m97lkc",
@@ -100,7 +125,7 @@
       "truncated": true,
       "fx": 6,
       "source_of_text": "summary",
-      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
+      "why": "doorway circuit open after repeated HTTP 403; direct HTTP 403"
     },
     {
       "id": "gma-c5q4uq",
@@ -202,7 +227,7 @@
       "truncated": true,
       "fx": 6,
       "source_of_text": "summary",
-      "why": "doorway circuit open after repeated HTTP 403; direct HTTP 403"
+      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
     },
     {
       "id": "cbc-djm1w9",
@@ -4843,31 +4868,6 @@
       "truncated": false,
       "fx": 6,
       "source_of_text": "page"
-    },
-    {
-      "id": "inq-6nmdy6",
-      "source": "inq",
-      "title": "NBA: Lakers' Matisse Thybulle injures knee vs Timberwolves",
-      "summary": "MINNEAPOLIS — Los Angeles Lakers forward Matisse Thybulle sustained a right knee contusion and was ruled out for the remainder of the team&#8217;s game on Friday in Minnesota. Thybulle was injured in…",
-      "byline": "",
-      "section": "",
-      "published": "2026-12-19T13:50:43.000Z",
-      "firstSeen": "2026-12-19T14:01:08.590Z",
-      "url": "https://sports.inquirer.net/712203/nba-lakers-matisse-thybulle-injures-knee-vs-timberwolves",
-      "image": {
-        "src": "https://sports.inquirer.net/files/2026/12/AP26319265276268-620x413.jpg",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "MINNEAPOLIS — Los Angeles Lakers forward Matisse Thybulle sustained a right knee contusion and was ruled out for the remainder of the team&#8217;s game on Friday in Minnesota. Thybulle was injured in the first half after playing just six minutes, and the team ruled him out for the rest of the game at halftime. After the game, the Lakers had no update on Thybulle&#8217;s condition. Quentin Grimes started the second half in place of Thybulle, and the Lakers went on to beat Minnesota 131-116. In his first season with the Lakers, the defensive-minded Thybulle has started all of LA&#8217;s 27 games. [&hellip;]... Keep on reading: NBA: Lakers' Matisse Thybulle injures knee vs Timberwolves"
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
     },
     {
       "id": "mb-3df77v",
@@ -13340,7 +13340,7 @@
       "byline": "ggaviola",
       "section": "Asia & Pacific",
       "published": "2026-12-19T01:59:37.000Z",
-      "firstSeen": "2026-12-18T18:01:13.725Z",
+      "firstSeen": "2026-12-19T18:01:30.598Z",
       "url": "https://globalnation.inquirer.net/353165/japan-warns-of-possible-major-earthquake-after-7-2-quake-off-hokkaido",
       "image": {
         "src": "https://globalnation.inquirer.net/files/2026/12/AP26352606144801-scaled.jpg",
