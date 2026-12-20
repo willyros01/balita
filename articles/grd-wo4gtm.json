@@ -1,7 +1,7 @@
 {
   "id": "grd-wo4gtm",
   "source": "grd",
-  "title": "How long can organisations keep my data, and should I be concerned?",
+  "title": "How long can organisations keep your data, and should you be concerned?",
   "summary": "<p>You may have stopped buying from a retailer or closed an account, but your data could still be held for many years</p><p>Customers of everything from toilet roll brands to football clubs have been…",
   "byline": "Rosie Peters-McDonald and Hilary Osborne",
   "section": "Data and computer security",
@@ -15,11 +15,138 @@
   "blocks": [
     {
       "type": "p",
-      "text": "<p>You may have stopped buying from a retailer or closed an account, but your data could still be held for many years</p><p>Customers of everything from toilet roll brands to football clubs have been caught up in data hacks in recent weeks. Many may have forgotten having had anything to do with a company or organisation until they got an email telling them their information had been stolen.</p><p>You may have moved on – either by not buying from a retailer for years, or by closing or transferring an account – but there’s a chance your data is still lurking on a system somewhere.</p> <a href=\"https://www.theguardian.com/technology/2026/dec/20/how-long-can-organisations-keep-my-data-and-should-i-be-concerned\">Continue reading...</a>"
+      "text": "Customers of everything from toilet roll brands to football clubs have been caught up in data hacks in recent weeks. Many may have forgotten having had anything to do with a company or organisation until they got an email telling them their information had been stolen."
+    },
+    {
+      "type": "p",
+      "text": "You may have moved on – either by not buying from a retailer for years, or by closing or transferring an account – but there’s a chance your data is still lurking on a system somewhere."
+    },
+    {
+      "type": "p",
+      "text": "After Hargreaves Lansdown was hacked, the Guardian heard from a former customer who had moved his Isa last year but had been contacted and told his data was involved. At that point, he realised the company’s privacy notice says it holds on to information for up to seven years after someone leaves."
+    },
+    {
+      "type": "p",
+      "text": "When we investigated, we found there were other organisations that held customer data for even longer."
+    },
+    {
+      "type": "h",
+      "text": "How long is my data held for?"
+    },
+    {
+      "type": "p",
+      "text": "In our trawl of privacy policies we found many stated that organisations kept data for up to seven years after a customer had dealings with them. This was true of Tesco, Sainsbury’s and a lot of financial organisations, including HSBC."
+    },
+    {
+      "type": "p",
+      "text": "Others keep data for even longer. Nationwide building society says it keeps customers’ data for up to 12 years, and John Lewis that “in the case of certain products, such as electrical and nursery items, we’ll keep the data for 10.5 years”."
+    },
+    {
+      "type": "p",
+      "text": "NatWest says it holds information for up to 10 years after you close your account. It adds: “Sometimes we need to keep it longer (for example due to an investigation by the police).”"
+    },
+    {
+      "type": "h",
+      "text": "Are they allowed to hold data for so long?"
+    },
+    {
+      "type": "p",
+      "text": "The Information Commission’s Office (ICO) says organisations can hold on to your personal information for as long as they “need” it, and has not set a legal time limit."
+    },
+    {
+      "type": "p",
+      "text": "Sometimes, organisations need to hold on to personal data for legal reasons."
+    },
+    {
+      "type": "p",
+      "text": "The Financial Conduct Authority, which regulates banks and other financial companies, does not have a blanket requirement for how long they should retain data, but does set minimum periods for some types of record. Organisations that give mortgage advice, for example, must keep records for three years."
+    },
+    {
+      "type": "h",
+      "text": "How do companies justify holding data for several years?"
+    },
+    {
+      "type": "p",
+      "text": "Legal and regulatory requirements are usually the reason given in privacy policies for holding data."
+    },
+    {
+      "type": "p",
+      "text": "NatWest cites these and says they include anti-money-laundering rules."
+    },
+    {
+      "type": "p",
+      "text": "Tesco says it holds information about purchases and payments “for up to seven years after the transaction to allow us to investigate fraud and handle legal claims”."
+    },
+    {
+      "type": "p",
+      "text": "A spokesperson for Nationwide said: “Most customer data is retained for six years after a relationship closes. In line with legal and regulatory standards we have a longer retention period for mortgages due to the nature of the mortgage products and how they are executed.”"
+    },
+    {
+      "type": "p",
+      "text": "A John Lewis spokesperson said: “We only keep details for as long as necessary to fulfil the purpose for which they were collected – such as getting in touch if we ever need to share an important product update or safety notice."
+    },
+    {
+      "type": "p",
+      "text": "“Because we offer such an extensive range of electrical and nursery items with varying warranties of up to 10 years, we apply a consistent timeframe across these departments to give customers peace of mind throughout the lifespan of their product.”"
+    },
+    {
+      "type": "h",
+      "text": "Does an organisation have to tell you they still have your data?"
+    },
+    {
+      "type": "p",
+      "text": "The ICO says organisations must be transparent about how they use personal information, including why they collect it and how long they intend to keep it. But they are not generally required to notify someone specifically that they’re still holding their information after they have stopped being a customer."
+    },
+    {
+      "type": "p",
+      "text": "There is also no fixed definition of when someone stops being a customer for data-protection purposes. Someone who makes a one-off online purchase may never shop with that retailer again, for example, but may have registered for an account that they have never closed."
+    },
+    {
+      "type": "p",
+      "text": "The ICO says organisations should regularly review the information they hold, making sure to securely delete or destroy it when it’s no longer required."
+    },
+    {
+      "type": "h",
+      "text": "Can I ask for my data to be deleted?"
+    },
+    {
+      "type": "p",
+      "text": "Yes. You have the right to ask an organisation to delete your data, also known as the right to be forgotten or the right to erasure, and in some circumstances – for example, if it no longer needs it for legal reasons – it must honour your request."
+    },
+    {
+      "type": "p",
+      "text": "You can contact any part of an organisation to ask for your data to be deleted, and if they have shared it with third parties, they should ask them to erase it too."
+    },
+    {
+      "type": "h",
+      "text": "How concerned should I be?"
+    },
+    {
+      "type": "p",
+      "text": "Jonathan Lee, the UK director of cyber strategy at the global cybersecurity firm TrendAI, says people should definitely think about how much of their personal data organisations hold, but that there is no need to be “unnecessarily alarmed”."
+    },
+    {
+      "type": "p",
+      "text": "“Your name, address or date of birth might not seem particularly sensitive in isolation, but when combined with other information, such as your shopping habits, financial circumstances or personal interests, it can reveal a surprisingly detailed picture of your life,” he said."
+    },
+    {
+      "type": "p",
+      "text": "He says AI is making it “considerably easier” for criminals to bring together information obtained from different sources, including data breaches, to build detailed profiles of people, which can then be used to make fraudulent emails, phone calls and other scams seem much more convincing."
+    },
+    {
+      "type": "p",
+      "text": "“As technology develops, information that once seemed relatively harmless may become considerably more valuable to someone with malicious intentions,” he said."
+    },
+    {
+      "type": "p",
+      "text": "He says people should be more proactive about asking for their data to be deleted, especially with organisations they no longer use or trust. “We regularly clear out cupboards at home, getting rid of things we no longer need, but most of us rarely give the same thought to our digital lives,” he said."
+    },
+    {
+      "type": "p",
+      "text": "Old shopping accounts, loyalty schemes, apps and online services you no longer use are a good place to start. Deleting information will not undo the damage if it has already been compromised in a breach, but reducing the amount of personal information held across different organisations can help limit your exposure to future incidents."
     }
   ],
-  "truncated": true,
+  "truncated": false,
   "fx": 6,
-  "source_of_text": "summary",
-  "why": "direct circuit open after repeated HTTP 403"
+  "source_of_text": "page"
 }
