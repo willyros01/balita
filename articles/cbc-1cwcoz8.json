@@ -1,0 +1,192 @@
+{
+  "id": "cbc-1cwcoz8",
+  "source": "cbc",
+  "title": "What are quantum computers and why are tech companies urging us to protect ourselves against them?",
+  "summary": "Tech companies, banks and security agencies have recently sounded the alarm about the need to upgrade encryption practices as advances in AI may make it possible for today's computers to crack the…",
+  "byline": "Sarah Petz",
+  "section": "News/Science",
+  "published": "2026-12-20T09:00:00.000Z",
+  "firstSeen": "2026-12-20T09:31:10.400Z",
+  "url": "https://www.cbc.ca/news/science/quantum-computers-cybersecurity-warnings-9.7463742?cmp=rss",
+  "image": {
+    "src": "https://i.cbc.ca/ais/cd00caf5-505e-4244-9d3e-f2cae36a1a12,1797432631389/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C248%2C6000%2C3375%29%3BResize%3D620",
+    "caption": "A quantum computer build by Canadian company Xanadu. Existing quantum compters are experimental and aren't yet powerful enough to pose a risk to cybersecurity, but experts say that one day they could easily crack the encryption systems used to keep sensitive information secure. (Submitted by Xanadu)"
+  },
+  "blocks": [
+    {
+      "type": "h",
+      "text": "Though technology is still experimental, experts say AI advances have accelerated need for encryption upgrades"
+    },
+    {
+      "type": "p",
+      "text": "In the next decade, some experts believe quantum computers could be built that could solve advanced mathematical problems in a matter of seconds that would've taken years or even decades for a regular computer to solve."
+    },
+    {
+      "type": "p",
+      "text": "Scientists have been developing post-quantum cryptography for years in anticipation of these powerful machines posing a major cybersecurity threat in the future."
+    },
+    {
+      "type": "p",
+      "text": "But earlier this month, tech companies, banks and security agencies sounded the alarm that organizations need to transition to this advanced cryptography now following reports that AI-driven research had uncovered flaws in commonly used cryptographic algorithms."
+    },
+    {
+      "type": "p",
+      "text": "Though quantum computers are still a theoretical cybersecurity concern, experts say advances in AI have made the need to adopt an advanced form of encryption more urgent, as AI may make it possible for today's computers to solve the extremely difficult mathematical equations that modern encryption is based on."
+    },
+    {
+      "type": "h",
+      "text": "What is quantum computing?"
+    },
+    {
+      "type": "p",
+      "text": "In ordinary computers, information is encoded using zeros and ones, called binary digits or bits for short."
+    },
+    {
+      "type": "p",
+      "text": "Quantum computing leverages the laws of quantum mechanics by replacing traditional binary bit circuits with quantum particles called quantum bits, or qubits, according to an IBM explainer on the technology."
+    },
+    {
+      "type": "p",
+      "text": "\"These particles behave differently from bits, exhibiting unique properties that can be described only with quantum mechanics,\" the explainer said."
+    },
+    {
+      "type": "p",
+      "text": "Qubits can act like a traditional binary bit, storing either a zero or one, but can also occupy a third state known as a superposition, which represents zero, one, and all the positions in between simultaneously."
+    },
+    {
+      "type": "p",
+      "text": "This allows them to calculate a larger volume of data much more quickly, and solve problems much faster."
+    },
+    {
+      "type": "p",
+      "text": "What can quantum computing do for you?"
+    },
+    {
+      "type": "h",
+      "text": "Problem solving"
+    },
+    {
+      "type": "p",
+      "text": "Christian Weedbrook, the CEO of Xanadu, a Toronto-based quantum computing company, says the main difference between quantum computers and regular computers is how much faster they are able to find solutions to problems."
+    },
+    {
+      "type": "p",
+      "text": "Four years ago, Xanadu built an experimental quantum computer called Borealis that was able to solve an advanced mathematical problem in 36 microseconds. The scientists involved estimated it would have taken the best modern computers more than 9,000 years to solve the same equation. The results of this experiment were published in the science journal Nature."
+    },
+    {
+      "type": "p",
+      "text": "\"That kind of gives you a breathtaking view of why we care about quantum computing,\" he said."
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "These Canadian startups are taking quantum computing mainstream",
+        "Old soup factory takes on new high-tech life as quantum computing firm gets $195M federal boost"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "In the future, Weedbrook says the hope is that quantum computing could be used to make breakthroughs in everything from finance to health care."
+    },
+    {
+      "type": "p",
+      "text": "\"I would say it's kind of like the early days of the Internet, the early days of personal computing, where it's going to have a dramatic influence and impact on society,\" he said."
+    },
+    {
+      "type": "p",
+      "text": "Quantum computing was first theorized in the 1980s, but has mostly been the focus of academics and governments. However, in recent years, a series of firms like Xanadu began to pop up, with the aim of commercializing the technology."
+    },
+    {
+      "type": "p",
+      "text": "A 2023 report from McKinsey & Co., a global management consultant, estimates that quantum computing could be a $1.3 trillion industry by 2035."
+    },
+    {
+      "type": "h",
+      "text": "Why do we need post-quantum cryptography now?"
+    },
+    {
+      "type": "p",
+      "text": "Still, experts believe it could be years before these computers become commercially viable, and the current quantum computers are not powerful enough to crack today's encryption algorithms."
+    },
+    {
+      "type": "p",
+      "text": "But when they move beyond the experimental realm, scientists expect quantum computers will be able to hack standard cryptography believed to be \"practically unsolvable\" with traditional computers, according to a report on the potential threat quantum computing poses to cybersecurity from the Global Risk Institute, a Toronto-based think-tank."
+    },
+    {
+      "type": "p",
+      "text": "Enter post-quantum cryptography, a more advanced set of encryption and signature algorithms that was created to secure digital data to withstand attacks from far more powerful quantum computers."
+    },
+    {
+      "type": "p",
+      "text": "Cryptologists have been pushing for governments and organizations to move to post-quantum cryptography for years in anticipation of this technology, because they know it will be no easy task, said Douglas Stebila, a professor of cryptography at the University of Waterloo."
+    },
+    {
+      "type": "p",
+      "text": "I tried to understand Anthropic's 'galactic' quantum threat | About That"
+    },
+    {
+      "type": "p",
+      "text": "Though quantum computers are still a theoretical concern for cybersecurity, Stebila says the current issue is that recent rapid advances in AI could make it possible for today's computers to hack encryption once thought to be extremely difficult to break without a quantum computer."
+    },
+    {
+      "type": "p",
+      "text": "\"What we're seeing in the last few months — in the last few weeks, actually — is that there are threats that can come without a quantum computer as well,\" he said."
+    },
+    {
+      "type": "h",
+      "text": "How challenging will changeover be?"
+    },
+    {
+      "type": "p",
+      "text": "Many major tech companies like Apple, Google and Meta, already use post-quantum cryptography to protect everyday chats, calls and web browsing."
+    },
+    {
+      "type": "p",
+      "text": "But widespread adoption will be challenging, in part because it's costly and not as well understood as standard encryption, says Tyler Moore, a professor of cybersecurity at the University of Tulsa in Tulsa, Okla."
+    },
+    {
+      "type": "p",
+      "text": "\"So we would rather use what we currently have, if not for this threat,\" he said."
+    },
+    {
+      "type": "p",
+      "text": "There's also the issue of co-ordination."
+    },
+    {
+      "type": "p",
+      "text": "\"It's not enough for me just to install this new post-quantum crypto algorithm on my computer,\" Moore said. \"Every other computer on the Internet that I communicate with also has to change to it, right?\""
+    },
+    {
+      "type": "p",
+      "text": "\"And that is going to take time for everyone to agree to move to the new environments now.\""
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "What is post-quantum cryptography and why are tech giants urging its use?",
+        "AI giants, tech companies urge organizations to adopt post-quantum cryptography 'as soon as possible'"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Past cryptographic transitions have taken 10 to 15 years, according to Dustin Moody, a cryptographer with the U.S. National Institute of Standards and Technology."
+    },
+    {
+      "type": "p",
+      "text": "The U.S. has been aiming to upgrade its system by 2030, while Canada's plan has a deadline of 2035."
+    },
+    {
+      "type": "p",
+      "text": "But Stebila says he hopes the recent warnings will encourage governments, organizations and businesses to speed up the process."
+    },
+    {
+      "type": "p",
+      "text": "\"What we've seen in the last few weeks is that the mathematical insights from advanced AI models are making us reconsider some of our cryptographic algorithms and say, it would be good if we moved faster to have more modern cryptography in place.\""
+    }
+  ],
+  "truncated": false,
+  "fx": 6,
+  "source_of_text": "page"
+}
