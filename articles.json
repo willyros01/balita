@@ -1,6 +1,6 @@
 {
   "version": "0.17.20",
-  "updated": "2026-12-22T20:01:11.626Z",
+  "updated": "2026-12-22T20:31:03.657Z",
   "sources": [
     {
       "id": "inq",
@@ -53,13 +53,219 @@
   ],
   "articles": [
     {
+      "id": "cbc-1tdfpjp",
+      "source": "cbc",
+      "title": "SpaceX achieves its first double catch of massive Starship",
+      "summary": "SpaceX's Starship returned from orbit into the embrace of its steel launch pad arms Tuesday, adding another first for Elon Musk's rocket repertoire: full reusability.",
+      "byline": "CBC",
+      "section": "News/Science",
+      "published": "2026-12-22T20:18:18.000Z",
+      "firstSeen": "2026-12-22T20:30:46.134Z",
+      "url": "https://www.cbc.ca/news/science/starship-spacex-flight16-double-catch-9.7472157?cmp=rss",
+      "image": {
+        "src": "https://i.cbc.ca/ais/80db9f72-e674-486b-b3e6-1d76868522a6,1797970084365/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1680%2C945%29%3BResize%3D620",
+        "caption": "This framegrab made from video provided by SpaceX shows SpaceX's Starship rocket returning from its test flight to a launchpad at Starbase, Texas, Tuesday, Dec. 22, 2026. (SpaceX via AP)"
+      },
+      "blocks": [
+        {
+          "type": "h",
+          "text": "SpaceX's double catch paves the road towards rapid reusability"
+        },
+        {
+          "type": "p",
+          "text": "SpaceX's Starship returned from orbit into the embrace of its steel launch pad arms Tuesday, adding another first for Elon Musk's rocket repertoire: full reusability."
+        },
+        {
+          "type": "p",
+          "text": "The dramatic grab came 22 hours after the first-stage booster accomplished the same feat, flying back to the Texas pad at nearly the speed of sound following Monday's liftoff."
+        },
+        {
+          "type": "p",
+          "text": "The unprecedented double catch represents the first time that every major part of an orbital launch system has been recovered, a huge step in Musk's quest to increase launches while lowering costs."
+        },
+        {
+          "type": "p",
+          "text": "No other rocket has come close to achieving 100 per cent reusability. Even SpaceX's smaller Falcons routinely ditch their upper stages following liftoff."
+        },
+        {
+          "type": "p",
+          "text": "With NASA counting on Starship to help build a moon base for astronauts over the next several years and Musk looking to build a city on Mars one day, airline-like efficiency is vital, according to SpaceX."
+        },
+        {
+          "type": "quote",
+          "text": "Mechazilla catches Starship! https://t.co/LkOmRfawyQ&mdash;SpaceX"
+        },
+        {
+          "type": "p",
+          "text": "SpaceX workers welcomed the massive Starship home with frenzied cheers after its 14 laps of Earth. The test flight was a redo of one last month that captured the spacecraft but missed the booster."
+        },
+        {
+          "type": "p",
+          "text": "NASA administrator Jared Isaacman, who attended Monday's launch of the world's biggest and most powerful rocket, is delighted by SpaceX's \"undeniable progress.\" He needs Starship and Jeff Bezos' Blue Moon lunar lander to launch from Florida for Artemis III's docking practice in orbit around Earth next summer."
+        },
+        {
+          "type": "p",
+          "text": "That two-week mission, with a crew of four launching in NASA's Orion capsule, should set the stage for a moon landing by astronauts as soon as 2028. The Artemis II astronauts flew around the moon in April, but did not stop. Humanity's last moonwalk took place during Apollo 17 in 1972."
+        },
+        {
+          "type": "p",
+          "text": "The booster for SpaceX's mega rocket Starship returns to the launch pad during a test flight from Starbase, Texas, Monday, Dec. 21, 2026. (Eric Gay/The Associated Press)"
+        },
+        {
+          "type": "p",
+          "text": "\"All I can think about is I wish I was about 80 years younger so I could be part of this team that you're forming,\" Apollo flight director Gene Kranz, 93, said during a NASA panel discussion Monday."
+        },
+        {
+          "type": "p",
+          "text": "\"The current generation has the opportunity to do the impossible as we did throughout our programs.\""
+        },
+        {
+          "type": "h",
+          "text": "Eyes on Florida"
+        },
+        {
+          "type": "p",
+          "text": "This was the 16th test flight of the 40-storey Starship, all of them soaring from Starbase at Texas' southern tip near the border with Mexico. The 15th launch also aimed for a double catch back at the pad. While that spacecraft was caught in midair by the massive mechanical arms, the booster catch was aborted and it splashed down in the Gulf of Mexico before it self-destructed."
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "U.S. approves SpaceX plan to deploy 1 million satellites for data centres in space",
+            "Allowing SpaceX to put 1 million satellites in orbit threatens our environment and our safety, experts say"
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Both of these last two flights delivered SpaceX's latest-model Starlink internet satellites into orbit."
+        },
+        {
+          "type": "p",
+          "text": "Now that SpaceX has shown it can safely capture both sections, Starship's next flight may be from Florida."
+        },
+        {
+          "type": "p",
+          "text": "The first Starship booster arrived at NASA's Kennedy Space Center in mid-December. SpaceX is aiming for a launch by the end of January or so."
+        },
+        {
+          "type": "p",
+          "text": "SpaceX is also developing a Starship launch and landing base in Louisiana, as it aims to ramp up flight rates."
+        }
+      ],
+      "truncated": false,
+      "fx": 6,
+      "source_of_text": "page"
+    },
+    {
+      "id": "cbc-mz7fna",
+      "source": "cbc",
+      "title": "Parole denied for man who killed 5-year-old girl in London, Ont., in 2001",
+      "summary": "The Parole Board of Canada has denied killer Thomas Hurst's application for day parole, saying he showed little insight into his horrific crimes in London, Ont., in 2001. At a hearing Tuesday, the…",
+      "byline": "Kate Dubinski",
+      "section": "News/Canada/London",
+      "published": "2026-12-22T20:16:26.000Z",
+      "firstSeen": "2026-12-22T20:30:47.951Z",
+      "url": "https://www.cbc.ca/news/canada/london/day-parole-denied-for-man-who-murdered-5-year-old-naiomi-almeida-in-london-ont-in-2001-9.7471926?cmp=rss",
+      "image": {
+        "src": "https://i.cbc.ca/ais/c07561c3-f216-41be-9783-f63a79084481,1797967730056/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3BResize%3D620",
+        "caption": "Naiomi Almeida was five-years-old when she was killed in 2001. (Supplied by John Almeida)"
+      },
+      "blocks": [
+        {
+          "type": "h",
+          "text": "Thomas Hurst, 44, is in N.B. prison for also abducting, sexually assaulting the girl"
+        },
+        {
+          "type": "p",
+          "text": "The Parole Board of Canada has denied the parole application of a 44-year-old man who abducted, sexually assaulted and killed five-year-old Naiomi Almeida in London, Ont., in 2001."
+        },
+        {
+          "type": "p",
+          "text": "Thomas Hurst was 19 when he snatched Naiomi from her family's living room, leading to a massive ground search before he turned himself in after his mother found the girl's body in a duffel bag in his room."
+        },
+        {
+          "type": "p",
+          "text": "\"Although you have improved in many of your target areas, there is still an issue of impulse control,\" Manju Varma, one of the parole board representatives at the hearing Tuesday, told Hurst."
+        },
+        {
+          "type": "p",
+          "text": "\"The board does not feel that day parole is the next logical step in a gradual release plan,\" she said, suggesting that he apply for work-release programs, escorted releases and a possible eventual transfer to a minimum-security prison."
+        },
+        {
+          "type": "p",
+          "text": "Hurst was convicted of first-degree murder in 2003 and sentenced to the automatic life sentence with no chance of parole for 25 years."
+        },
+        {
+          "type": "p",
+          "text": "The front page of the London Free Press on Aug. 31, 2001, after Naiomi's body was found and Thomas Hurst, 19, turned himself in to police. (Supplied by London Public Library)"
+        },
+        {
+          "type": "p",
+          "text": "Before he addressed the parole board, the victim's family was allowed to voice their concerns with his application."
+        },
+        {
+          "type": "p",
+          "text": "\"The brutality of the crime spread terror and heartbreak through the area, and created an emotional toll on people who did not even know Naiomi,\" her uncle, John Almeida, said at the hearing, which he attended virtually."
+        },
+        {
+          "type": "p",
+          "text": "\"As an uncle, I was devastated, and it took a toll on me emotionally and mentally, and that will remain with me for the rest of my life.... Hurst planned and knew exactly what he was doing. My niece was a five-year-old innocent little girl who was bright, joyful and full of potential, wonder and love.\""
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "Family of Naiomi Almeida to oppose day parole for man who killed 5-year-old in London, Ont., in 2001"
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Hurst is in a federal prison in New Brunswick and has three times been out to participate in programs with an organization that works with Black men."
+        },
+        {
+          "type": "p",
+          "text": "His parole officer told the board that he works as a cleaner in the prison and has taken courses for sex offenders to help him understand and deal with his \"problematic sexual interests.\""
+        },
+        {
+          "type": "p",
+          "text": "Hurst told the board he is medicated for schizophrenia, and blamed the abduction and murder on an episode of psychosis."
+        },
+        {
+          "type": "p",
+          "text": "\"I was hearing voices,\" he said. \"I woke up and she was dead.\""
+        },
+        {
+          "type": "p",
+          "text": "More to come"
+        },
+        {
+          "type": "h",
+          "text": "ABOUT THE AUTHOR"
+        },
+        {
+          "type": "p",
+          "text": "Kate Dubinski is a radio and digital reporter with CBC News in London, Ont. You can email her at kate.dubinski@cbc.ca."
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "@KateDubinski"
+          ]
+        }
+      ],
+      "truncated": false,
+      "fx": 6,
+      "source_of_text": "page"
+    },
+    {
       "id": "inqg-1adgy3f",
       "source": "inqg",
       "title": "Palace: PH gov’t paying Asean firm as vehicle owners seek over P1M",
       "summary": "MANILA, Philippines — The government has partially paid its transport contractor for this year’s Association of Southeast Asian Nations (Asean) meetings and urged the company to immediately settle…",
       "byline": "mmercado",
       "section": "Latest Global Nation Stories",
-      "published": "2026-12-22T20:00:52.465Z",
+      "published": "2026-12-22T20:04:52.000Z",
       "firstSeen": "2026-12-22T12:30:59.755Z",
       "url": "https://globalnation.inquirer.net/353495/palace-ph-govt-paying-asean-firm-as-vehicle-owners-seek-over-p1m",
       "image": {
@@ -76,6 +282,269 @@
       "fx": 6,
       "source_of_text": "summary",
       "why": "doorway HTTP 403; direct HTTP 403"
+    },
+    {
+      "id": "grd-c3a38l",
+      "source": "grd",
+      "title": "Cool change brings some relief as Australia’s Christmas Day weather forecast comes into focus",
+      "summary": "<p>Temperature forecast to drop as much as 20C on Wednesday across south-east, with cool winds, storms and rain expected</p><ul><li><p>Get our <a…",
+      "byline": "Australian Associated Press",
+      "section": "Australia weather",
+      "published": "2026-12-22T19:59:35.000Z",
+      "firstSeen": "2026-12-22T20:30:46.118Z",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/23/australia-heatwave-cool-change-christmas-day-weather",
+      "image": {
+        "src": "https://i.guim.co.uk/img/media/436f73db81401d53ad4e959171eea4c380a946fe/63_0_1890_1512/master/1890.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=00040a1ed0d904add488057600daeec7",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Cooler conditions are expected to bring some relief for firefighters in Victoria and Tasmania after heatwave temperatures and dangerous conditions caused bushfires across the south-east of Australia."
+        },
+        {
+          "type": "p",
+          "text": "A bushfire burning north-east of Launceston was downgraded on Wednesday, as were grass fires burning near Ballarat in western Victoria and in South Australia’s Riverland."
+        },
+        {
+          "type": "p",
+          "text": "Two days of extreme temperatures spurred by a pocket of hot air peaked on Tuesday afternoon for South Australia, Victoria and Tasmania, with capitals hitting close to 40C."
+        },
+        {
+          "type": "p",
+          "text": "The temperature was forecast to drop as much as 20C on Wednesday across the south-east, with cool winds, storms and rain expected."
+        },
+        {
+          "type": "p",
+          "text": "Brett Dutschke, a senior meteorologist at Weatherzone, told ABC RN on Wednesday morning that the heatwave was typical of a classic El Niño pattern."
+        },
+        {
+          "type": "p",
+          "text": "“Yesterday, for example, parts of Tasmania, Victoria, had their most intense fire weather and heat in seven years.”"
+        },
+        {
+          "type": "p",
+          "text": "The World Meteorological Organization said the El Niño is expected to peak in January, warning the warming phenomenon will remain “very strong” over the next three months."
+        },
+        {
+          "type": "image",
+          "src": "https://i.guim.co.uk/img/media/456186a7013380ccfaa5c84fcc1f8abd8d89817b/0_0_5825_3883/master/5825.jpg?width=445&dpr=1&s=none&crop=none",
+          "caption": "A woman walks along the Princes Bridge with an umbrella blocking the sun in Melbourne on Tuesday. Photograph: Mack Heard/AAP"
+        },
+        {
+          "type": "p",
+          "text": "Dutschke said the cool change was bringing some relief, but also brought heightened flooding risk for parts of Victoria."
+        },
+        {
+          "type": "p",
+          "text": "“Parts of the firegrounds in western Victoria have had 20 millimetres overnight and there’s been 10 to 20 around the Adelaide area as well.”"
+        },
+        {
+          "type": "p",
+          "text": "“We have a severe weather warning for eastern Victoria, and that’s for the potential of intense rain over the next few days."
+        },
+        {
+          "type": "p",
+          "text": "“There’s a pretty high chance of significant flooding for East Gipsland in particular, but also the nearby areas.”"
+        },
+        {
+          "type": "p",
+          "text": "Conditions are set to be relatively mild on Christmas Day with Perth forecast to be the hottest of the capitals at 34C."
+        },
+        {
+          "type": "p",
+          "text": "Sydney can expect a top of 21C and rain, Melbourne was forecast to reach 22C, Hobart 20C, Adelaide 28C, Brisbane 28C, and Darwin may be in for storms and a top of 32C."
+        },
+        {
+          "type": "image",
+          "src": "https://i.guim.co.uk/img/media/4e162f63f151ac3de94dc34e999dba2a34498d31/0_0_6000_4000/master/6000.jpg?width=445&dpr=1&s=none&crop=none",
+          "caption": "Eucalyptus trees surround a deserted a sports field as Adelaide experienced severe heatwave conditions on Tuesday.  Photograph: Amer Ghazzal/Shutterstock"
+        },
+        {
+          "type": "p",
+          "text": "Fire scorched the north of Flinders Island in Tasmania on Tuesday afternoon and broke containment lines while heading southwest before the evening."
+        },
+        {
+          "type": "p",
+          "text": "Bushfires have been burning on the Bass Strait island for weeks but had been brought under control until Tuesday’s extreme conditions."
+        },
+        {
+          "type": "p",
+          "text": "An alert for a bushfire north-east of Launceston was downgraded overnight to a watch and act, with residents told it was safe to return to the areas of Underwood, Russells Plains Road, Rocherlea, Ravenswood, Waverley and Drivers Run."
+        },
+        {
+          "type": "p",
+          "text": "Grass fires north of Rokewood, between Geelong and Ballarat in Victoria, also began over the afternoon, triggering advice for those nearby to leave."
+        },
+        {
+          "type": "p",
+          "text": "The alerts were also changed to a watch and act, with nearby residents urged to monitor conditions."
+        },
+        {
+          "type": "p",
+          "text": "after newsletter promotion"
+        },
+        {
+          "type": "p",
+          "text": "In SA’s far east, two fires just south of Loxton flared over the afternoon."
+        },
+        {
+          "type": "p",
+          "text": "Country Fire Service crews and aircraft worked to contain the fires in Pata, remaining in the area on Wednesday to check for any hotspots."
+        },
+        {
+          "type": "p",
+          "text": "This week, temperatures climbed to 40C in Hobart, Melbourne and Adelaide, with the Tasmanian capital recording its hottest day in seven years."
+        },
+        {
+          "type": "p",
+          "text": "Melbourne recorded its hottest day this summer, driving many to the ocean."
+        },
+        {
+          "type": "image",
+          "src": "https://i.guim.co.uk/img/media/892fe9e9f095bd6facb708b2b67cec6a33adce47/0_0_6000_4000/master/6000.jpg?width=445&dpr=1&s=none&crop=none",
+          "caption": "A woman and her child cool off in front of misting fans during extreme heat in Melbourne’s CBD on Tuesday. Photograph: Ye Myo Khant/SopaImages/Shutterstock"
+        },
+        {
+          "type": "p",
+          "text": "It comes as police rescue divers recovered a body from waters off Gunnamatta beach on the Mornington Peninsula with one person is still missing."
+        },
+        {
+          "type": "p",
+          "text": "Beachgoers raised the alarm after the group of four people appeared to be struggling in waters just after 5pm on Tuesday."
+        },
+        {
+          "type": "p",
+          "text": "Two swimmers were brought in to shore uninjured, but two others were unable to be located."
+        },
+        {
+          "type": "p",
+          "text": "A multi-agency response, including police airwing and Life Saving Victoria helicopters searched the area until nightfall, police said."
+        },
+        {
+          "type": "p",
+          "text": "Divers located one person, who was yet to be identified, deceased in waters around 9pm."
+        },
+        {
+          "type": "p",
+          "text": "The other missing person was yet to be located."
+        },
+        {
+          "type": "p",
+          "text": "Global heating, driven mainly by the burning of fossil fuels, has increased the frequency and severity of extreme weather events, including heatwaves and bushfires."
+        },
+        {
+          "type": "p",
+          "text": "The current El Niño, which has not yet peaked in intensity, is forecast to be the strongest on record and was six times more likely to have occurred as a result of global heating, research suggests."
+        }
+      ],
+      "truncated": false,
+      "fx": 6,
+      "source_of_text": "page"
+    },
+    {
+      "id": "dw-kg2nnj",
+      "source": "dw",
+      "title": "Ukraine claims first successful use of its own ballistic missile",
+      "summary": "Ukraine says it has successfully struck a Russian military target with its own ballistic missile FP-7. Meanwhile, Kyiv and Washington are discussing upcoming holiday ceasefires and air defense…",
+      "byline": "Ramisha Ali",
+      "section": "",
+      "published": "2026-12-22T19:58:00.000Z",
+      "firstSeen": "2026-12-22T20:30:46.124Z",
+      "url": "https://www.dw.com/en/ukraine-claims-first-successful-use-of-its-own-ballistic-missile/a-80280489?maca=en-rss-en-all-1573-rdf",
+      "image": {
+        "src": "https://static.dw.com/image/80279921_6.jpg",
+        "caption": "Ukraine's FP-7 missile is produced by Fire Point, one of Ukraine’s leading missile and drone manufacturers.Image: Fire Point"
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "President Volodymyr Zelenskyy said on Tuesday that the Ukrainian military had achieved a significant milestone in the country’s efforts to strengthen its military capabilities."
+        },
+        {
+          "type": "p",
+          "text": "According FP-7's manufacturer, Fire Point, the ballstic missile has a range of 250 kilometres. The company is also developing a larger, longer-range missile called the FP-9, which it says will be capable of reaching Moscow."
+        },
+        {
+          "type": "p",
+          "text": "\"The first 100% effective strike with our own ballistic missile,\" Zelenskyy wrote in a post on X, accompanied by footage appearing to show a projectile striking a target at an undisclosed location."
+        },
+        {
+          "type": "p",
+          "text": "The claim could not be independently verified, and Russia did not immediately comment."
+        },
+        {
+          "type": "p",
+          "text": "The announcement comes weeks after Ukraine's armed forces chief, Lieutenant General Mykhailo Drapatyi, confirmed that the country had developed ballistic missile capabilities and pledged to begin mass production once they were fully developed."
+        },
+        {
+          "type": "h",
+          "text": "Ukraine targets another bridge linking occupied territories"
+        },
+        {
+          "type": "p",
+          "text": "Ukrainian drones attacked a bridge connecting the Russian-occupied part of Ukraine’s Kherson region with the Crimean Peninsula, Russian-installed regional governor Vladimir Saldo said on Tuesday."
+        },
+        {
+          "type": "p",
+          "text": "The attack temporarily halted traffic across the bridge on the Arabat Spit, with authorities arranging an alternative crossing."
+        },
+        {
+          "type": "p",
+          "text": "It followed another Ukrainian attack on the Kerch Bridge, a key transport link between Russia and Crimea, which Moscow illegally annexed in 2014."
+        },
+        {
+          "type": "p",
+          "text": "Despite the latest attacks, Kremlin spokesperson Dmitry Peskov said Moscow remained committed to the planned holiday ceasefires and that “there has been no change in this position.”"
+        },
+        {
+          "type": "h",
+          "text": "Zelenskyy speaks with Trump ahead of holiday ceasefires"
+        },
+        {
+          "type": "p",
+          "text": "Ukrainian President said on Tuesday that he had spoken with US President Donald Trump ahead of the first of three planned temporary ceasefires between Russia and Ukraine."
+        },
+        {
+          "type": "p",
+          "text": "The US-brokered truces are scheduled to coincide with Christmas Day on December 25, New Year’s and Orthodox Christmas in January."
+        },
+        {
+          "type": "p",
+          "text": "Previous temporary ceasefires have seen a decline in aerial attacks but have been marred by accusations of violations from both sides."
+        },
+        {
+          "type": "p",
+          "text": "\"It is very important that this succeeds,\" Zelenskyy said of the upcoming ceasefires. \"I am grateful to the President of the United States and to all Americans for their unwavering support.\""
+        },
+        {
+          "type": "h",
+          "text": "Ukraine names new ambassadors to US and UK"
+        },
+        {
+          "type": "p",
+          "text": "Zelenskyy announced plans to appoint Oleksii Havrysh as Ukraine’s new ambassador to the United States, filling a position that has been vacant since August."
+        },
+        {
+          "type": "p",
+          "text": "The 41-year-old diplomat currently serves as Ukraine’s ambassador to Norway and previously worked in energy and financial management. He also served as an adviser to Ukraine’s Defense Ministry between 2023 and 2024."
+        },
+        {
+          "type": "p",
+          "text": "If approved, Havrysh would replace Olha Stefanishyna, who left the position amid a major corruption investigation."
+        },
+        {
+          "type": "p",
+          "text": "The appointment comes against a backdrop of strained relations between Kyiv and Washington. Trump has called Russian President Vladimir Putin his “friend” and repeatedly accused Zelenskyy of being unwilling to reach a peace agreement."
+        },
+        {
+          "type": "h",
+          "text": "FP-7 missile: How much of a game changer is Ukraine's new weapon?"
+        }
+      ],
+      "truncated": false,
+      "fx": 6,
+      "source_of_text": "page"
     },
     {
       "id": "dw-swb079",
@@ -202,13 +671,72 @@
       "blocks": [
         {
           "type": "p",
-          "text": "<p>Neso facing price spikes from green-power bottlenecks amid claims of cover-ups and poor governance</p><p>Great Britain’s power grid operator has said it may need more cash amid soaring costs of keeping the lights on.</p><p>The National Energy System Operator (Neso) said it was “likely to require further sources of liquidity” from the government or higher fees for energy companies before April in its annual report.</p> <a href=\"https://www.theguardian.com/environment/2026/dec/22/uk-grid-operator-says-it-may-need-more-cash-as-balancing-costs-rise\">Continue reading...</a>"
+          "text": "Great Britain’s power grid operator has said it may need more cash amid soaring costs of keeping the lights on."
+        },
+        {
+          "type": "p",
+          "text": "The National Energy System Operator (Neso) said it was “likely to require further sources of liquidity” from the government or higher fees for energy companies before April in its annual report."
+        },
+        {
+          "type": "p",
+          "text": "The request for more working capital – cash to cover day-to-day expenses – comes only a month after the government’s energy department agreed to increase the amount available from £700m to £1.7bn."
+        },
+        {
+          "type": "p",
+          "text": "The government body is already under pressure after its chief executive, Fintan Slye, was this month forced to resign abruptly. Slye stepped down with immediate effect after the government found that the country came closer to a summer blackout than Neso had first claimed."
+        },
+        {
+          "type": "p",
+          "text": "The body is also under scrutiny after an external law firm found significant problems while investigating whistleblower claims that it was covering up the country’s growing risk of blackouts. Neso said that none of the allegations were substantiated, but the law firm found serious governance problems. Last week Neso announced that its bosses would forgo potential bonus payments worth almost half a million pounds in response."
+        },
+        {
+          "type": "p",
+          "text": "The leadership turmoil comes on top of a mounting challenge to adapt as power generation moves from polluting but predictable fossil fuels to renewable sources, which are cleaner and often cheaper but depend on weather conditions."
+        },
+        {
+          "type": "p",
+          "text": "Neso said the costs of balancing the system were “significantly higher than forecast” for October and November, although it remained “confident that sufficient liquidity can be maintained” after talks with the government’s energy department."
+        },
+        {
+          "type": "p",
+          "text": "Neso has to pay some generators such as windfarms to switch off when there is too much electricity being generated. Ideally surplus abundant power would be transmitted from Scottish windfarms to businesses and households south of the border, but in practice that is limited because the available wires cannot yet carry enough electricity."
+        },
+        {
+          "type": "p",
+          "text": "However, when shortages loom, such as during cold spells or cloudy or still weather, Neso is forced to pay steep sums for gas or biomass power stations to fire up. Those increasingly frequent calls for more power from generators, known as margin notices, can result in prices 10 times the normal rate. In the past those notices were generally limited to cold winter evenings, but this month Neso issued the first margin notice for a morning period."
+        },
+        {
+          "type": "p",
+          "text": "Slye had run the body for eight years, overseeing the shift from National Grid, a private company, to public ownership in late 2024. However, Neso’s chair, Paul Golby, last week told MPs on the energy security and net zero committee that the organisation required “cultural change”."
+        },
+        {
+          "type": "p",
+          "text": "Golby wrote in the annual report that Neso faced the prospect of an “important and challenging” year ahead."
+        },
+        {
+          "type": "p",
+          "text": "after newsletter promotion"
+        },
+        {
+          "type": "p",
+          "text": "“Balancing costs continue to rise due to the mismatch between sources of generation and the ability of the existing network to transfer power to where it is needed.”"
+        },
+        {
+          "type": "p",
+          "text": "The annual report showed that Slye received pay of £688,700 in the year to 31 March, down from £773,700 the year before mainly because of the forgone bonus. He could have received more than £200,000 had he qualified for the full bonus. However, he did receive £285,660 under a long-term performance plan."
+        },
+        {
+          "type": "p",
+          "text": "Neso’s chief operating officer, Kayte O’Neill, who is in charge until a new boss is found, and its chief financial officer, Charlie Pate, also received no annual bonus."
+        },
+        {
+          "type": "p",
+          "text": "The costs of Neso’s operation are added to energy bills. It said its contribution to average annual domestic electricity bills increased to £9.32 in the year to March, up from £6.46 a year earlier. The total costs of balancing the energy system rose to £3.1bn in the year to March, before the big increases this autumn – up 15% from £2.7bn a year earlier."
         }
       ],
-      "truncated": true,
+      "truncated": false,
       "fx": 6,
-      "source_of_text": "summary",
-      "why": "direct circuit open after repeated HTTP 403"
+      "source_of_text": "page"
     },
     {
       "id": "grd-114b4v3",
@@ -227,13 +755,127 @@
       "blocks": [
         {
           "type": "p",
-          "text": "<p>Stefan Pildes, 51, who helmed New York City festive event had been accused of $.14m fraud but admits lesser charge</p><p>A man accused of defrauding <a href=\"https://www.theguardian.com/us-news/2026/dec/12/new-york-city-santacon\">SantaCon</a>, the annual festive bacchanalia that descends on US cities ahead of the holidays, pleaded guilty on Tuesday to filing a false tax return.</p><p>Stefan Pildes, 51, entered a plea in Manhattan federal court as part of a deal with prosecutors that downgraded the charges against him, days before Christmas, from wire fraud.</p><p><em>The Associated Press contributed reporting</em></p> <a href=\"https://www.theguardian.com/us-news/2026/dec/22/santacon-stefan-pildes-tax-guilty-plea\">Continue reading...</a>"
+          "text": "A man accused of defrauding SantaCon, the annual festive bacchanalia that descends on US cities ahead of the holidays, pleaded guilty on Tuesday to filing a false tax return."
+        },
+        {
+          "type": "p",
+          "text": "Stefan Pildes, 51, entered a plea in Manhattan federal court as part of a deal with prosecutors that downgraded the charges against him, days before Christmas, from wire fraud."
+        },
+        {
+          "type": "p",
+          "text": "Pildes admitted providing his accountant with false information and omitting certain income he should have reported. The former organizer and promoter of New York’s St Nicholas-themed SantaCon said that he had purchased a car with funds he had not declared."
+        },
+        {
+          "type": "p",
+          "text": "“I understood at the time that it was wrong to understate my income, and I will pay the IRS all of the taxes that I owe, promptly,” Pildes, referring to the US Internal Revenue Service, said in court on Tuesday."
+        },
+        {
+          "type": "p",
+          "text": "According to Bloomberg, Pildes also said: “I’m very sorry for my actions.”"
+        },
+        {
+          "type": "p",
+          "text": "Pildes faces up to three years in prison when he is sentenced at a hearing tentatively scheduled for March. He agreed not to contest a sentence of two years or less as part of his plea deal."
+        },
+        {
+          "type": "p",
+          "text": "The annual SantaCon which Pildes formerly helmed attracts about 25,000 participants to the city’s bars and restaurants, jamming up the metropolis with unsteady Santa-suited revelers."
+        },
+        {
+          "type": "p",
+          "text": "Shortly after his guilty plea on Tuesday, CNN headlined a story about Pildes with the pun “SantaCon-vict”."
+        },
+        {
+          "type": "p",
+          "text": "He was accused in April of embezzling more than half of the $2.7m the charitable event raised from 2019 to 2024."
+        },
+        {
+          "type": "p",
+          "text": "At the time, US attorney Jay Clayton – since appointed to be the national intelligence director – said Pildes had taken “advantage of New Yorkers’ generous holiday spirit to finance his lifestyle through personal expenses, big and small”."
+        },
+        {
+          "type": "p",
+          "text": "“No matter how you dress it up, fraud is fraud,” Clayton said then."
+        },
+        {
+          "type": "p",
+          "text": "Federal prosecutors charged Pildes with using the stolen SantaCon proceeds to bankroll a lavish lifestyle, including luxury vacations to Las Vegas, Hawaii and Vail, Colorado; meals at high-end restaurants; a lease for a Manhattan apartment; and renovations to a lakefront home in New Jersey."
+        },
+        {
+          "type": "p",
+          "text": "But the more serious charge of wire fraud was taken off the table for Pildes as part of his plea, sparing him the possibility of up to 20 years in prison."
+        },
+        {
+          "type": "p",
+          "text": "Having conceded that he inaccurately reported income, Pildes agreed to file new returns for tax years 2020 to 2024 and pay at least $210,000 in additional taxes."
+        },
+        {
+          "type": "p",
+          "text": "Pildes, 51, of Hewitt, New Jersey, pleaded not guilty in April and was free on bail. He had denied taking any money raised by SantaCon for his own use but was no longer involved with the event."
+        },
+        {
+          "type": "p",
+          "text": "Beside revelers clad as Papa Noel, donning bright red outfits and bushy beards, SantaCon also usually attracts a few Mrs Clauses, elves, reindeer and the occasional Grinch."
+        },
+        {
+          "type": "p",
+          "text": "SantaCon had said that money raised from ticket sales and a cut of food and beverage sales from participating bars would go “directly to Santa’s charity drive”, helping organizations listed on its website and along the bar crawl route. Pildes claimed he received no compensation, his indictment said."
+        },
+        {
+          "type": "p",
+          "text": "In reality, prosecutors alleged in an April indictment that Pildes compensated himself handsomely, treating SantaCon’s proceeds as a personal slush fund. He bought concert tickets and a luxury vehicle, and invested $100,000 in a friend’s boutique resort in Costa Rica, prosecutors said. He spent $3,000 on a birthday dinner at a Michelin-starred restaurant, put $124,000 toward the Manhattan lease and $365,000 toward the New Jersey renovations, prosecutors said."
+        },
+        {
+          "type": "p",
+          "text": "Actual charities saw only a fraction of the money, prosecutors said."
+        },
+        {
+          "type": "p",
+          "text": "Pildes was the president of Participatory Safety Inc, the non-profit that organized New York’s SantaCon event. At a hearing in April, US district judge Colleen McMahon referred to him as “Mr SantaCon” and “the official SantaCon guy”."
+        },
+        {
+          "type": "p",
+          "text": "As public officials put pressure on organizers over the years to clean up their act, SantaCon emphasized its charitable work, advertising that money raised from ticket sales would go to anti-poverty groups, food banks, city parks and arts foundations."
+        },
+        {
+          "type": "p",
+          "text": "New York’s SantaCon is believed to be the country’s biggest, prosecutors said."
+        },
+        {
+          "type": "p",
+          "text": "Many New Yorkers, including McMahon, stay inside or leave town to avoid the chaos the event brings to city streets and subways. Organizers have also tried to improve the event’s reputation for drunken misbehavior by instituting a “Santa code”."
+        },
+        {
+          "type": "p",
+          "text": "“Like everyone else who lives in New York City, I’m assaulted by SantaCon [each] December … and I have to stay home because I don’t like walking around the vomit that’s left by the drunken kids who are wearing Santa costumes,” McMahon said."
+        },
+        {
+          "type": "p",
+          "text": "Many participants pay $10 to $20 for tickets, and Pildes solicited dozens of bars and restaurants to act as official SantaCon stops and donate 10% to 25% of their food and beverage sales. About 40 to 60 bars were involved each year, and all of the money was supposed to go to charity, prosecutors said. The event is promoted as “a charitable, non-political, nonsensical Santa Claus convention”."
+        },
+        {
+          "type": "p",
+          "text": "Instead, prosecutors said, Pildes diverted the bulk of the proceeds to another entity he controlled, Creative Opportunities Group Inc, duping costume-wearing participants and altruistic bars and restaurants into thinking they were helping worthy causes and people in need – not an alleged real-life Grinch."
+        },
+        {
+          "type": "p",
+          "text": "“And so you say that this money found its way into the wrong pocket, the pocket being Mr Pildes’ pocket?” McMahon asked a prosecutor at the April hearing."
+        },
+        {
+          "type": "p",
+          "text": "“That is correct, your honor,” assistant US attorney Varun Gumaste said."
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "The Associated Press contributed reporting"
+          ]
         }
       ],
-      "truncated": true,
+      "truncated": false,
       "fx": 6,
-      "source_of_text": "summary",
-      "why": "direct circuit open after repeated HTTP 403"
+      "source_of_text": "page"
     },
     {
       "id": "cbc-o7qn86",
@@ -391,6 +1033,213 @@
         {
           "type": "p",
           "text": "Philip Drost is a network senior writer for CBC News based in Fredericton. You can reach him at philip.drost@cbc.ca."
+        }
+      ],
+      "truncated": false,
+      "fx": 6,
+      "source_of_text": "page"
+    },
+    {
+      "id": "cbc-4ugm8b",
+      "source": "cbc",
+      "title": "Military abandoned fix for Snowbirds escape system years after deadly crash",
+      "summary": "The Royal Canadian Air Force tried and failed to fix longstanding safety issues with the Snowbirds' planes despite being given almost $3 million to address deficiencies after a high-profile death,…",
+      "byline": "Ashley Burke",
+      "section": "News/Politics",
+      "published": "2026-12-22T19:16:25.000Z",
+      "firstSeen": "2026-12-22T20:30:46.118Z",
+      "url": "https://www.cbc.ca/news/politics/snowbird-tutor-fleet-escape-system-upgrade-safety-9.7471215?cmp=rss",
+      "image": {
+        "src": "https://i.cbc.ca/ais/7a185b37-8679-4855-818a-c48a92055ec7,1794873974915/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C402%2C7728%2C4347%29%3BResize%3D620",
+        "caption": "CBC News obtained internal government documents that show the Royal Canadian Air Force quietly cancelled a $3-million project to upgrade the Snowbirds' planes after safety issues were first flagged in 2003. (Patrick Doyle/The Canadian Press)"
+      },
+      "blocks": [
+        {
+          "type": "h",
+          "text": "Operational deficiencies internally flagged in 2003 and 2011"
+        },
+        {
+          "type": "p",
+          "text": "The Royal Canadian Air Force tried and failed to fix longstanding safety issues with the Snowbirds' planes despite being given almost $3 million to address deficiencies after a high-profile death, CBC News has learned."
+        },
+        {
+          "type": "p",
+          "text": "The government greenlit a project six years ago to improve the fleet's parachute system after Snowbird member Capt. Jennifer Casey died in a crash, putting a spotlight on the issue."
+        },
+        {
+          "type": "p",
+          "text": "The upgrade was supposed to help keep the planes flying until 2030 and improve the odds of aircrew surviving in certain conditions if they eject from the jets during an emergency."
+        },
+        {
+          "type": "p",
+          "text": "But newly released documents show Ottawa cancelled the project in 2023 after years of struggling with technician shortages, workshop capacity issues and scheduling conflicts."
+        },
+        {
+          "type": "p",
+          "text": "\"It's very disturbing if they had a fix and it wasn't put into place,\" said retired lieutenant-colonel Maryse Carmichael, a former Snowbird commander."
+        },
+        {
+          "type": "p",
+          "text": "The failed upgrade is one reason why the government is retiring the Snowbirds' fleet three years early. Ottawa said in May there are outstanding engineering issues with the planes, including with the escape system, that would require more work that's \"no longer technically feasible or practical\" because the fleet is so old."
+        },
+        {
+          "type": "p",
+          "text": "Behind the scenes of the Snowbirds' farewell tour"
+        },
+        {
+          "type": "p",
+          "text": "The CT-114 Tutor fleet has been part of the air force's inventory since the 1960s."
+        },
+        {
+          "type": "p",
+          "text": "Last month, the Snowbird demonstration squadron flew its final farewell show in the aging red-and-white Tutor planes. The iconic shows are now suspended until new planes are expected in the early 2030s."
+        },
+        {
+          "type": "h",
+          "text": "Issues flagged 2 decades ago"
+        },
+        {
+          "type": "p",
+          "text": "CBC News obtained the Royal Canadian Air Force and Department of National Defence documents through access to information requests."
+        },
+        {
+          "type": "p",
+          "text": "The internal documents reveal the air force flagged issues with the Tutor jets' escape system in 2003 and 2011 as capability deficiencies affecting aircrew survivability."
+        },
+        {
+          "type": "p",
+          "text": "The warnings were about difficulties in \"harness egress, in the event of aborted takeoffs, or in cases of power loss on final approach,\" according to the documents."
+        },
+        {
+          "type": "p",
+          "text": "Carmichael told CBC News that Snowbirds knew that the Tutor planes had to be flown at above a certain airspeed and altitude to survive ejection."
+        },
+        {
+          "type": "p",
+          "text": "\"The airplanes were safe to fly with that limitation,\" she said. \"This is one of the limitations on the airplane just like not all the cars you drive have the latest and greatest technology.\""
+        },
+        {
+          "type": "p",
+          "text": "Snowbirds to be grounded this year until new planes arrive"
+        },
+        {
+          "type": "p",
+          "text": "A military investigation report into a Snowbird crash recommended in June 2020 that the air force needed to \"reinforce\" to Snowbirds it was preferred to bail out instead of trying to relight a failed engine when flying at a low level. The report said it's optimal to eject at or above 609 metres above ground level."
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "$29.3M spent to upgrade Snowbirds jets that will now be retired early"
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Many factors contributed to what went wrong, including that there wasn't enough time for the pilot and Casey's parachutes to properly deploy, the investigation found."
+        },
+        {
+          "type": "p",
+          "text": "The pilot survived, but Casey didn't after ejecting 0.4 seconds later, 14.3 metres lower and her seat flying backward, the investigation's report said."
+        },
+        {
+          "type": "p",
+          "text": "About six months after Casey's death, the upgrade to the plane's escape system was approved to install new parachutes and torso harnesses."
+        },
+        {
+          "type": "p",
+          "text": "\"The integration of a modern parachute with a redesigned torso harness was presented as a cost-effective and efficient programmatic opportunity to address deficiencies within the CT-114 Tutor fleet until its planned End Life Expectancy of 2030,\" a DND document about the project's cancellation said in March 2024."
+        },
+        {
+          "type": "h",
+          "text": "Staffing shortages, competing priorities"
+        },
+        {
+          "type": "p",
+          "text": "But the three-stage project stalled in phase one during testing."
+        },
+        {
+          "type": "p",
+          "text": "The partially redacted documents said the Snowbirds based at CFB Moose Jaw had to focus on a deployment and had other competing priorities. They kept missing testing windows because of the Snowbirds' busy show seasons."
+        },
+        {
+          "type": "p",
+          "text": "There were also workshop capacity limits, technician shortages because of attrition and other scheduling conflicts, according to the documents."
+        },
+        {
+          "type": "p",
+          "text": "\"With all viable options exhausted, the cancellation of the project was approved … [in] October 2023,\" Brig.-Gen. Todd Balfe with DND's fighter capability office wrote in March 2024."
+        },
+        {
+          "type": "p",
+          "text": "The air force had spent just over $192,000 (about seven per cent of the budget) by 2023, the year they cancelled the project."
+        },
+        {
+          "type": "p",
+          "text": "Spectators take in the Snowbirds during a practice run ahead of the Canadian International Air Show in Toronto in September. (Evan Mitsui/CBC)"
+        },
+        {
+          "type": "p",
+          "text": "DND told CBC news the money spent was used to develop and test a redesigned quick-release harness, but found it couldn't be adapted to fit all Snowbird members."
+        },
+        {
+          "type": "p",
+          "text": "Asked why the air force kept flying the Tutors for three more airshow seasons after cancelling this safety upgrade, DND said it did risk assessments after Snowbird crashes in 2019 and 2020 and put restrictions in place to \"enhance safety\" while operating with the existing escape system."
+        },
+        {
+          "type": "p",
+          "text": "Those restrictions included banning Snowbirds from performing certain manoeuvres and formations, as well as prohibiting storing items near ejection seats. Minimum airspeeds were also put in place."
+        },
+        {
+          "type": "h",
+          "text": "Commander defends retiring fleet"
+        },
+        {
+          "type": "p",
+          "text": "DND said the changes were effective and the rest of the risk was \"deemed acceptable.\""
+        },
+        {
+          "type": "p",
+          "text": "The Snowbirds Alumni Association also said that \"many thousands of RCAF pilots have flown the Tutor with the same seat and parachute system without any reservations whatsoever.\""
+        },
+        {
+          "type": "p",
+          "text": "RCAF Commander Lt.-Gen. Jamie Speiser-Blanchet is defending the choice to retire the Tutor fleet."
+        },
+        {
+          "type": "p",
+          "text": "She said there were some \"very successful efforts\" to extend the life of the fleet and technicians made sure it \"was always safe to fly.\" But like any aging plane, she said it was difficult to replace parts as they became obsolete."
+        },
+        {
+          "type": "p",
+          "text": "\"The aircraft was 63 years old,\" Speiser-Blanchet said in an interview. \"It was absolutely time to retire that aircraft.\""
+        },
+        {
+          "type": "p",
+          "text": "Royal Canadian Air Force Commander Lt.-Gen. Jamie Speiser-Blanchet introducing the incoming Pilatus CT-157 Siskin II training aircraft that will replace the aging Tutor fleet in the early 2030s. (Adrian Wyld/The Canadian Press)"
+        },
+        {
+          "type": "p",
+          "text": "Speiser-Blanchet promised the Snowbirds will return."
+        },
+        {
+          "type": "p",
+          "text": "\"We are committed to doing that and obviously it will take some time to rebuild that,\" she said."
+        },
+        {
+          "type": "p",
+          "text": "The government is replacing the Tutor fleet with Swiss-made planes that have \"zero-zero\" ejection seats, designed to safely eject aircrew even if the plane is on the ground and not moving."
+        },
+        {
+          "type": "h",
+          "text": "ABOUT THE AUTHOR"
+        },
+        {
+          "type": "p",
+          "text": "Ashley Burke is a senior reporter with the CBC's Parliamentary Bureau in Ottawa. She was recognized with the Charles Lynch Award and was a finalist for the Michener Award for her exclusive reporting on the toxic workplace at Rideau Hall. She has also uncovered allegations of sexual misconduct in the Canadian military. You can reach her confidentially by email: ashley.burke@cbc.ca"
+        },
+        {
+          "type": "p",
+          "text": "With files from Murray Brewster"
         }
       ],
       "truncated": false,
@@ -15192,229 +16041,6 @@
       "why": "direct circuit open after repeated HTTP 403"
     },
     {
-      "id": "cbc-dtr092",
-      "source": "cbc",
-      "title": "Trump meets new Israeli PM — and may find more agreement with him than Netanyahu",
-      "summary": "On Iran, the West Bank and Gaza, the new Israeli Prime Minister Gadi Eisenkot's plans could closely align with the U.S. president's when they meet for the first time this week in Florida, just days…",
-      "byline": "Jason Markusoff",
-      "section": "News/World",
-      "published": "2026-12-22T09:00:00.000Z",
-      "firstSeen": "2026-12-22T09:31:04.830Z",
-      "url": "https://www.cbc.ca/news/world/trump-eisenkot-meeting-9.7471139?cmp=rss",
-      "image": {
-        "src": "https://i.cbc.ca/ais/d322d880-e1f1-473e-ba9e-6ee93d7f12e2,1797902574561/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C2596%2C1460%29%3BResize%3D620",
-        "caption": "New Israel prime minister Gadi Eisenkot, left, and his predecessor Benjamin Netanyahu posed for a group photo with Israeli lawmakers in early November. Netanyahu transferred power to his rival's governing coalition earlier this month. (Ohad Zwigenberg/The Associated Press)"
-      },
-      "blocks": [
-        {
-          "type": "h",
-          "text": "Gadi Eisenkot meets U.S. president in Florida, days after taking over from Benjamin Netanyahu"
-        },
-        {
-          "type": "p",
-          "text": "In his two terms as U.S. president, Donald Trump has only ever known one Israeli leader — until this point."
-        },
-        {
-          "type": "p",
-          "text": "He will host Benjamin Netanyahu's successor Gadi Eisenkot on Tuesday at his Florida resort, the first in-person meeting between Trump and Israel's new prime minister, less than two weeks after Eisenkot started in the post."
-        },
-        {
-          "type": "p",
-          "text": "While it was Netanyahu who joined Trump in waging war against Iran, analysts say the president might find more alignment with Eisenkot on what happens next, both in that conflict and in several key Middle East files."
-        },
-        {
-          "type": "p",
-          "text": "The prime minister wants it to be seen that way, said Dan Arbell, a longtime former Israeli diplomat, in an interview with CBC News."
-        },
-        {
-          "type": "p",
-          "text": "\"Eisenkot will want to show that he and the president are on the same wavelength, on the same page — that there's a relationship that is beginning to develop,\" said Arbell, who is also scholar-in-residence at the Center for Israeli Studies at the American University."
-        },
-        {
-          "type": "p",
-          "text": "Netanyahu played up his relationship with Trump during this fall's Israeli election. Politicians opposed to Netanyahu staying in power won the most seats in the Knesset, Israel's legislative house. (Ohad Zwigenberg/The Associated Press)"
-        },
-        {
-          "type": "p",
-          "text": "It's expected to be a short introductory meeting between the two at Mar-a-Lago, and Eisenkot said in a statement Monday that his main issue will be Iran."
-        },
-        {
-          "type": "p",
-          "text": "The prime minister and former military chief of staff said it's his goal and \"uncompromising position\" that Iran must be prevented from obtaining a nuclear weapon."
-        },
-        {
-          "type": "list",
-          "ordered": false,
-          "items": [
-            "Israeli Prime Minister Benjamin Netanyahu ousted from power by Gadi Eisenkot",
-            "New Israeli government approves official inquiry into Oct. 7 security failures. Here's what it could mean"
-          ]
-        },
-        {
-          "type": "p",
-          "text": "While that's a goal Eisenkot shares with Trump, Arbell says it's a \"break from Netanyahu,\" who had bigger ambitions in Iran."
-        },
-        {
-          "type": "p",
-          "text": "The former prime minister leader wanted further regime change in the country whose supreme leader, Mojtaba Khamenei, took office last spring after Israeli airstrikes killed his father, Ali Khamenei."
-        },
-        {
-          "type": "p",
-          "text": "Iranian missiles are displayed on a street in Tehran next to a banner featuring an image of Iran's Supreme Leader Mojtaba Khamenei. (Majid Asgaripour/WANA/Reuters)"
-        },
-        {
-          "type": "p",
-          "text": "Like Trump, Eisenkot has not ruled out additional military action in Iran — but he wouldn't want to act without U.S. co-ordination, unlike Netanyahu, who was willing to go it alone, Arbell said."
-        },
-        {
-          "type": "p",
-          "text": "In fact, Netanyahu — now Israel's opposition leader — claimed on Monday that he'd ordered the military to prepare a major strike on Iran just one day before he lost power to Eisenkot, but the new government cancelled those plans."
-        },
-        {
-          "type": "p",
-          "text": "Eisenkot's political party firmly disputed that there were any such military orders, and said in a statement that Netanyahu \"spreads lies and falsehoods as easily as he breathes.\""
-        },
-        {
-          "type": "h",
-          "text": "Gaza resolution"
-        },
-        {
-          "type": "p",
-          "text": "Before departing for the United States, Eisenkot met Monday with key officials in the Board of Peace that Trump established to implement his vision of a demilitarized and reconstructed Gaza."
-        },
-        {
-          "type": "p",
-          "text": "Following the Oct. 7, 2023 Hamas-led attacks on Israel that killed 1,200 people and saw 251 taken hostage, according to Israeli tallies, the Netanyahu government's prolonged retaliations have killed more than 73,000 people, according to Gaza's health ministry. In addition, the UN says that some 1.4 million people in Gaza have been forced into tents and makeshift shelters."
-        },
-        {
-          "type": "p",
-          "text": "Board of Peace representatives said Eisenkot pledged to fully implement the 20-point plan that Netanyahu previously agreed, but which analysts say he hasn't followed."
-        },
-        {
-          "type": "p",
-          "text": "Netanyahu's delays on Trump's Gaza plan even prompted Jared Kushner, the president's son-in-law and diplomatic envoy, to warn Israel against continuing \"toward global pariah status.\""
-        },
-        {
-          "type": "list",
-          "ordered": false,
-          "items": [
-            "Israeli strike on UN site in Syria kills 2 peacekeepers from Nepal",
-            "Israeli shells hit UN warehouse in Gaza killing 3, authorities say"
-          ]
-        },
-        {
-          "type": "p",
-          "text": "Eisenkot should tell Trump what parts of the president's agenda he can achieve progress on, including the Gaza plan and negotiating a new security deal with Syria, according to Dan Shapiro, a former U.S. ambassador to Israel."
-        },
-        {
-          "type": "p",
-          "text": "\"Trump and his team already concluded that prospects on this agenda would be better under Eisenkot than under more Netanyahu,\" Shapiro wrote Monday in a lengthy social media post. \"He can prove them right.\""
-        },
-        {
-          "type": "p",
-          "text": "West Bank Palestinians doubt Israeli election will bring change"
-        },
-        {
-          "type": "h",
-          "text": "Crackdown on settler violence in West Bank"
-        },
-        {
-          "type": "p",
-          "text": "Another priority that Trump and Eisenkot share is cracking down on the surge in violence by Jewish settlers against Palestinians in the West Bank."
-        },
-        {
-          "type": "p",
-          "text": "One of Israel Defence Minister Avigdor Liberman's first acts was to allow administrative detention — or holding suspects indefinitely without charges — against settlers who commit violence after his Netanyahu-era predecessor exempted Jewish Israelis from being detained that way."
-        },
-        {
-          "type": "p",
-          "text": "Mike Huckabee, the U.S. ambassador to Israel, has praised Liberman's move against settler violence."
-        },
-        {
-          "type": "p",
-          "text": "\"Everybody is disgusted with it,\" he told Fox News this week. \"But to change it, to stop this and change this behaviour, severe consequences have to happen to the people who do it.\""
-        },
-        {
-          "type": "p",
-          "text": "Moussab Mshala walks past a vehicle burned during an attack by Israeli settlers, in front of his house in the West Bank village of al-Jab'a, near Bethlehem on Nov. 18, 2025. (Leo Correa/The Associated Press)"
-        },
-        {
-          "type": "p",
-          "text": "After a recent meeting with Eisenkot, Huckabee is predicting a smooth transition and positive U.S.-Israel relations."
-        },
-        {
-          "type": "p",
-          "text": "\"I don't see any hiccup or speed bump in the relationship between the United States and Israel,\" Huckabee said. \"The policies are going to be very similar to what we've seen.\""
-        },
-        {
-          "type": "h",
-          "text": "Expect Israel-U.S. alliance to continue"
-        },
-        {
-          "type": "p",
-          "text": "A strong relationship with Trump could have domestic benefits for Eisenkot, Arbell said, since the U.S. president remains quite popular in Israel."
-        },
-        {
-          "type": "p",
-          "text": "The Mideast democracy also remains heavily reliant on continued diplomatic and defence support from the United States; Eisenkot is expected to ask Trump to extend military assistance for Israel through 2028, Israeli newspaper Haaretz is reporting, in contrast to Netanyahu's request for an early cut-off to aid."
-        },
-        {
-          "type": "p",
-          "text": "LISTEN | Front Burner on what comes next in Israel:"
-        },
-        {
-          "type": "p",
-          "text": "Front Burner26:28The end of Benjamin Netanyahu?"
-        },
-        {
-          "type": "p",
-          "text": "But as Eisenkot familiarizes himself with Trump, the new Israel prime minister must also be mindful not to alienate the Democrats, who have won control of both the U.S. Senate and House in midterm elections, and may reclaim the presidency in two years, Arbell noted."
-        },
-        {
-          "type": "p",
-          "text": "\"Netanyahu burned all bridges\" with Democrats, the analyst said, but Eisenkot should want to \"reset normalcy\" with the party, which has grown divided about relations with Israel over the course of Netanyahu's tenure and the war in Gaza."
-        },
-        {
-          "type": "p",
-          "text": "Netanyahu has not gone away quietly."
-        },
-        {
-          "type": "list",
-          "ordered": false,
-          "items": [
-            "Israel's likely coalition government is already facing threats from political rival Netanyahu"
-          ]
-        },
-        {
-          "type": "p",
-          "text": "In the 12 days since leaving power, he's repeatedly encouraged anti-government street protests, some of which have led to violence against police officers and Arab Israelis."
-        },
-        {
-          "type": "p",
-          "text": "Eisenkot ministers have denounced attacks on Arab citizens, and one called this the \"Netanyahu intifada,\" a reference to past Palestinian uprisings against Israel."
-        },
-        {
-          "type": "p",
-          "text": "A masked demonstrator waves an Israeli flag during a right-wing protest against the government of new Israeli Prime Minister Gadi Eisenkot in Tel Aviv on Sunday. (Ohad Zwigenberg/The Associated Press)"
-        },
-        {
-          "type": "p",
-          "text": "Shapiro says Trump may feel sympathy for another leader claiming that an electoral defeat is illegitimate."
-        },
-        {
-          "type": "p",
-          "text": "\"But Trump can also understand that Bibi's whipping up violent and racist protests in his desperate attempt to return to power threatens his entire Middle East agenda for the last two years of his presidency,\" he wrote."
-        },
-        {
-          "type": "p",
-          "text": "\"Eisenkot should give him reason to prefer the stability and maturity he offers.\""
-        }
-      ],
-      "truncated": false,
-      "fx": 6,
-      "source_of_text": "page"
-    },
-    {
       "id": "cbc-93eww5",
       "source": "cbc",
       "title": "Thinking of quitting cannabis? Here's what experts say can help",
@@ -16081,152 +16707,6 @@
         {
           "type": "p",
           "text": "With files from Gareth Hampshire, Jeff Lagerquist, Benjamin Lopez Steven, Kevin Maimann and Catharine Tunney"
-        }
-      ],
-      "truncated": false,
-      "fx": 6,
-      "source_of_text": "page"
-    },
-    {
-      "id": "cbc-iqdmm",
-      "source": "cbc",
-      "title": "Family of Naiomi Almeida to oppose day parole for man who killed 5-year-old in London, Ont., in 2001",
-      "summary": "The man convicted of murdering Naiomi Almeida in London, Ont., when she was five years old is seeking day parole after serving 25 years in prison. Her uncle will be among several family members…",
-      "byline": "Kate Dubinski",
-      "section": "News/Canada/London",
-      "published": "2026-12-22T09:00:00.000Z",
-      "firstSeen": "2026-12-22T20:01:01.495Z",
-      "url": "https://www.cbc.ca/news/canada/london/naiomi-almeida-convicted-man-parole-board-hearing-9.7470563?cmp=rss",
-      "image": {
-        "src": "https://i.cbc.ca/ais/9d353e0c-5024-4b08-822a-0b60888b30f0,1797877756034/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C378%2C4032%2C2268%29%3BResize%3D620",
-        "caption": "John Almeida holds a photo of his niece, Naiomi, who was murdered in 2001 by Thomas Hurst in London, Ont. Hurst is set to face a parole board hearing, and Almeida says he'll attend virtually to speak out against his release. (Kate Dubinski/CBC)"
-      },
-      "blocks": [
-        {
-          "type": "h",
-          "text": "Thomas Hurst, convicted of 1st-degree murder, seeks day parole at hearing today"
-        },
-        {
-          "type": "p",
-          "text": "WARNING: This story references sexual assault of a child."
-        },
-        {
-          "type": "p",
-          "text": "Naiomi Almeida would have turned 31 earlier this month."
-        },
-        {
-          "type": "p",
-          "text": "Her uncle imagines that the family would have been spending time together, laughing and dancing."
-        },
-        {
-          "type": "p",
-          "text": "Instead, John Almeida will address a Parole Board of Canada hearing virtually today for the man who killed his niece in 2001 in London, Ont., and plans to tell him that he should never be released from prison. Other family members will also have their statements read aloud as they make their case against his release."
-        },
-        {
-          "type": "p",
-          "text": "\"Thomas Hurst is responsible for my niece's death. He's a monster,\" Almeida told CBC News in an interview ahead of the hearing, where Hurst is seeking day parole."
-        },
-        {
-          "type": "p",
-          "text": "\"We can't bring Naiomi back and there's no way he should be out to have a second chance at life.\""
-        },
-        {
-          "type": "p",
-          "text": "John Almedia says 'there's no way' the man who killed his niece should be granted parole. (Kate Dubinski/CBC)"
-        },
-        {
-          "type": "p",
-          "text": "Naiomi was abducted while sleeping at her father's apartment in August 2001. The girl and her mother were visiting her father and brother from Saskatchewan. Her parents had hoped to reconcile and the visit was an opportunity to do that."
-        },
-        {
-          "type": "p",
-          "text": "But the next morning, her mother discovered the patio door open and Naiomi missing. About 300 volunteers joined the search for her."
-        },
-        {
-          "type": "p",
-          "text": "Hurst, who was 19 at the time, lived a few blocks away. His mother turned him in after finding Naiomi's body in a duffle bag in his bedroom. The girl had been sexually assaulted and strangled."
-        },
-        {
-          "type": "list",
-          "ordered": false,
-          "items": [
-            "Family of murdered girl remember 'little princess'"
-          ]
-        },
-        {
-          "type": "p",
-          "text": "Hurst was convicted of first-degree murder in 2003 and sentenced to life in prison with no possibility of parole for 25 years. He's reportedly in a maximum-security penitentiary on Canada's East Coast."
-        },
-        {
-          "type": "p",
-          "text": "The family never recovered from Naiomi's death, Almeida said."
-        },
-        {
-          "type": "p",
-          "text": "Family of 5-year-old murdered in London, Ont., oppose killer's parole"
-        },
-        {
-          "type": "p",
-          "text": "He said his brother, Naiomi's father, struggled with pain and depression, and turned to pills to cope. He died three years ago. Naiomi's mother returned to Saskatchewan and continues to struggle, Almeida said. Her brother, who was nine years old when his sister was abducted and killed, also battled addiction."
-        },
-        {
-          "type": "p",
-          "text": "\"It was their way of coping. None of it was easy for me, for the whole family, for the community,\" Almeida said."
-        },
-        {
-          "type": "p",
-          "text": "\"It was a very severe, tragic case that affected everyone. Thomas Hurst is also responsible for my brother's death and for what transpired with [Naiomi's mother], and for my nephew as well.\""
-        },
-        {
-          "type": "p",
-          "text": "A memorial plaque and poem written about Naiomi, who continues to be honoured by her family. (Supplied by John Almeida)"
-        },
-        {
-          "type": "h",
-          "text": "Police chief has 'serious concerns' about prospect of parole"
-        },
-        {
-          "type": "p",
-          "text": "London police Chief Thai Truong released a statement Monday, saying those in the community who remember the tragedy are not alone."
-        },
-        {
-          "type": "p",
-          "text": "\"I have very serious concerns about the prospect of Thomas Hurst, the man who abducted, sexually assaulted and murdered five-year-old Naiomi, being released into the community,\" Truong said."
-        },
-        {
-          "type": "p",
-          "text": "\"As her family prepares for the parole hearing of the man convicted of her murder, I want them to know that Naiomi has not been forgotten — neither has the profound impact her murder had on our community and the members of the London Police Service who were determined to find her and bring her killer to justice.\""
-        },
-        {
-          "type": "list",
-          "ordered": false,
-          "items": [
-            "Man charged with child's slaying"
-          ]
-        },
-        {
-          "type": "p",
-          "text": "In 2018, the Naiomi Almeida Skateboard Park, at 828 Deveron Cr. in London's Pond Mills neighbourhood, was dedicated in her honour."
-        },
-        {
-          "type": "p",
-          "text": "Naiomi's uncle wants Hurst to see his face and understand the anger he feels toward the man who took away his niece and fractured their family."
-        },
-        {
-          "type": "p",
-          "text": "\"Naiomi would have turned 31 years old on Dec. 8, but that monster took that away. She would have had her own family, her own life, children,\" Almeida said."
-        },
-        {
-          "type": "p",
-          "text": "\"We would have seen Naiomi grow up, become a woman, go to school, graduate, and all of that was taken away from her and from the family.\""
-        },
-        {
-          "type": "p",
-          "text": "The parole hearing is scheduled to start at 1 p.m. AT (noon ET in London)."
-        },
-        {
-          "type": "p",
-          "text": "If you’re in immediate danger or fear for your safety or that of others around you, please call 911. For support in your area, you can look for crisis lines and local services via the Ending Sexual Violence Association of Canada database."
         }
       ],
       "truncated": false,
@@ -17509,159 +17989,6 @@
       "why": "direct circuit open after repeated HTTP 403"
     },
     {
-      "id": "grd-1nrab4e",
-      "source": "grd",
-      "title": "Hack involving Queensland Health affects 30,000 people as cyber-attacks in Australia surge 70% in a year",
-      "summary": "<p>State Trustees Victoria and JB Hi-Fi among latest organisations to report being affected by hacks</p><ul><li><p>Get our <a…",
-      "byline": "Josh Butler, Josh Taylor and Luca Ittimani",
-      "section": "Cybercrime",
-      "published": "2026-12-22T07:12:12.000Z",
-      "firstSeen": "2026-12-22T08:00:45.502Z",
-      "url": "https://www.theguardian.com/technology/2026/dec/22/australia-cyber-attacks-national-cabinet-protect-yourself-online-albanese-warns",
-      "image": {
-        "src": "https://i.guim.co.uk/img/media/8b91abe1b26e975765b93c9f5b594e218610dc51/458_0_4583_3667/master/4583.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=fde864f782207f504db6d6a7262bd00f",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "The data of nearly 30,000 people and 6,900 businesses have been accessed in a hack involving Queensland Health as security agencies reveal cyber-attacks in Australia have surged by more than 70% compared with 2025."
-        },
-        {
-          "type": "p",
-          "text": "The latest reported cybersecurity breach, which affected Queensland Health’s third-party licensing and regulatory compliance platform, Maple, occurred between 7 and 10 December, the department said in a statement on Tuesday."
-        },
-        {
-          "type": "p",
-          "text": "An “unauthorised user” had accessed the system but it was originally assessed as a “low level” threat."
-        },
-        {
-          "type": "p",
-          "text": "This threat level was later revised and Queensland Health said it notified 28,965 individuals and 6,841 businesses of the breach on Tuesday."
-        },
-        {
-          "type": "p",
-          "text": "“Information at this stage is that names, date of birth, addresses, phone numbers, emails and licence details have been accessed by this third-party data breach,” the department said in a statement."
-        },
-        {
-          "type": "p",
-          "text": "“There is no evidence that the cyber-attack has breached the Queensland Health network and no patient or clinical records have been accessed.”"
-        },
-        {
-          "type": "p",
-          "text": "Two further hacks were revealed on Tuesday, with JB Hi-Fi telling customers their data was caught up in a third-party breach. State Trustees Victoria, a government agency responsible for wills, powers of attorney and deceased estate administration, told clients their personal data had been accessed."
-        },
-        {
-          "type": "p",
-          "text": "Earlier, the prime minister, Anthony Albanese, urged Australians to “protect yourself online” with more complicated passwords and multi-factor authentication amid a wave of recent hacks and breaches."
-        },
-        {
-          "type": "p",
-          "text": "The Australian Signals Directorate (ASD) believes it is criminal syndicates, rather than hostile nations, behind the recent spate of incidents. Following a meeting with state premiers for national cabinet on Tuesday, the prime minister again stressed Australians did not need to stockpile goods or buy more than they needed, but said people should think more carefully about their cybersecurity."
-        },
-        {
-          "type": "p",
-          "text": "“The use of AI by cybercriminals is contributing to the sharp rise of these incidents, making cyber-attacks faster and easier to scale,” national cabinet leaders said in a communique after the meeting, warning about scam messages, fake alerts and cloned voices."
-        },
-        {
-          "type": "p",
-          "text": "Businesses have also been urged to boost their cybersecurity, with the Australian Chamber of Commerce and Industry (ACCI) and the Business Council of Australia (BCA) urging companies to protect themselves and customers."
-        },
-        {
-          "type": "p",
-          "text": "Abigail Bradshaw, the director general of the ASD, briefed leaders that her agency had received 639 cyber-incident reports from 1 July to 21 December 2025; over the same period this year, it recorded 1,089, more than a 70% increase."
-        },
-        {
-          "type": "p",
-          "text": "“Most attacks have involved data theft, while some have disrupted core services,” the national cabinet communique said."
-        },
-        {
-          "type": "p",
-          "text": "While the public has been made aware of at least 60 businesses and a number of government agencies being hit with cyber-attacks in the past few weeks, the communique reveals for the first time the sheer scale of attacks on Australian businesses in recent months."
-        },
-        {
-          "type": "p",
-          "text": "In October, before the current wave of attacks, the ASD warned it was receiving a report of a cyber-attack every six minutes. The availability of AI tools to be able to exploit software vulnerabilities quicker than before meant exploitation timeframes would significantly narrow, the agency warned at the time."
-        },
-        {
-          "type": "p",
-          "text": "Bradshaw said that while some cyber-attacks in Europe had been attributed to state actors, ASD was “making progress” on Australian investigations which were not showing the same signs."
-        },
-        {
-          "type": "p",
-          "text": "“We assess that almost all cyber incidents in the public domain are caused by well-resourced and capable cybercriminals located in a variety of locations offshore. We do not believe that the increase in attacks is part of a deliberate strategy to target Australia,” she told a press conference alongside Albanese."
-        },
-        {
-          "type": "p",
-          "text": "“We have information which suggests that they are connected with criminal syndicates, not state-based actors.”"
-        },
-        {
-          "type": "p",
-          "text": "after newsletter promotion"
-        },
-        {
-          "type": "p",
-          "text": "While individual consumers can do little about breaches of large online databases, national cabinet and Albanese said Australians should do what they can to “protect yourself online”, issuing a set of recommendations including:"
-        },
-        {
-          "type": "list",
-          "ordered": false,
-          "items": [
-            "Set up passkeys or long, unique pass phrases, and turn on multi-factor authentication, keep your devices and software updated and back up important files and settings.",
-            "Keep up to date: follow official advice from government agencies and service providers.",
-            "Know where to get reliable information: visit cyber.gov.au, actnowstaysecure.gov.au, and Scamwatch for advice on staying secure and reporting concerns."
-          ]
-        },
-        {
-          "type": "p",
-          "text": "The opposition leader, Angus Taylor, on Tuesday announced a shadow ministry reshuffle, with key appointments related to AI and cyber issues. Andrew Hastie will move to spokesperson for home affairs and cybersecurity, Aaron Violi will be promoted to industry, science and AI, and Simon Kennedy will become assistant minister for cyber."
-        },
-        {
-          "type": "p",
-          "text": "Taylor criticised Albanese’s response to the cybersecurity crisis, raising concern about critical infrastructure and systems."
-        },
-        {
-          "type": "p",
-          "text": "“There is reason to be concerned about the integrity of our payment system, of our energy system, our telecommunications systems, and, of course, those empty shelves in the supermarkets are a reminder of a government that has been absolutely asleep at the wheel,” he said."
-        },
-        {
-          "type": "p",
-          "text": "“This government has been moving at a snail’s pace when it comes to cybersecurity and AI.”"
-        },
-        {
-          "type": "p",
-          "text": "Albanese told a press conference that supplies at Woolworths – which suffered a major breach, forcing key digital services and online shopping offline – had “stabilised nationally and reliability has improved”, but that some stores and products “continue to experience gaps”."
-        },
-        {
-          "type": "p",
-          "text": "“My message to Australians is, shop as you normally would, buy what you need, and treat retail workers, importantly, with respect,” he said."
-        },
-        {
-          "type": "p",
-          "text": "Albanese said governments were working “seamlessly” and “around the clock” on easing supply issues, including relaxing delivery curfews, boosting freight capacity and allowing supermarkets to share information and coordinate supplies."
-        },
-        {
-          "type": "p",
-          "text": "Asked why the government had not moved faster to legislate AI protections, as proposed by the former minister Ed Husic, Albanese said the technology was “developing week by week, hour by hour”."
-        },
-        {
-          "type": "p",
-          "text": "“We are engaging in AI. I met with the major US organisations just a week ago. And they’re cooperating very much with our agencies.”"
-        },
-        {
-          "type": "p",
-          "text": "Business groups were briefed today by the home affairs and cybersecurity minister, Tony Burke. The ACCI CEO, Andrew McKellar, said afterwards that businesses – especially those reducing staff over Christmas – should install updates and turn on multi-factor authentication."
-        },
-        {
-          "type": "p",
-          "text": "The ACCI and the BCA warned particularly about smaller businesses which may not have dedicated cybersecurity staff."
-        }
-      ],
-      "truncated": false,
-      "fx": 6,
-      "source_of_text": "page"
-    },
-    {
       "id": "mb-1asfi49",
       "source": "mb",
       "title": "PNP, Bulacan officials inspect firecracker zones",
@@ -18093,123 +18420,6 @@
       "fx": 6,
       "source_of_text": "summary",
       "why": "direct circuit open after repeated HTTP 403"
-    },
-    {
-      "id": "dw-vcw10f",
-      "source": "dw",
-      "title": "US Congress approves restrictions on AI chip exports",
-      "summary": "The measures aim to keep China from acquiring chips vital to the artificial intelligence industry. Beijing called the US measures \"egregious,\" and leaders in the EU and the Netherlands were also…",
-      "byline": "Felix Tamsut",
-      "section": "",
-      "published": "2026-12-22T06:45:00.000Z",
-      "firstSeen": "2026-12-22T07:31:03.550Z",
-      "url": "https://www.dw.com/en/us-congress-approves-restrictions-on-ai-chip-exports/a-80273290?maca=en-rss-en-all-1573-rdf",
-      "image": {
-        "src": "https://static.dw.com/image/80273502_6.jpg",
-        "caption": "Advanced chips, particularly those made by Nvidia, are seen as critical in the development of artificial intelligenceImage: Klaudia Radecka/NurPhoto/picture alliance"
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "The US House of Representatives has approved a set of measures to tighten export controls on semiconductor chips."
-        },
-        {
-          "type": "p",
-          "text": "The three bills passed on Monday are aimed at restricting China's access to the chips, a crucial technology for artificial intelligence, and come after the CEO of AI giant Nvidia, Jensen Huang, had an affair with a woman alleged to be a Chinese intelligence asset who circumvented existing export bans."
-        },
-        {
-          "type": "p",
-          "text": "The list of measures includes mechanisms to ensure any exported chip can be located and that chip makers report any irregularities. One of the three bills would also give Congress greater oversight over the decisions made by the US Commerce Department on the export of chips."
-        },
-        {
-          "type": "p",
-          "text": "According to lawmakers, who approved the measures with 331 votes in favor and 0 against, the new measures will play a crucial role in maintaining the US tech industry's advantage in AI. The US Senate unanimously passed the legislation on Sunday."
-        },
-        {
-          "type": "p",
-          "text": "Republican Senator Tom Cotton, who sponsored the bill, said China's efforts to \"buy, smuggle, steal, and copy\" US technology pose a \"direct threat\" to Washington's national security."
-        },
-        {
-          "type": "p",
-          "text": "Chuck Schumer, the Democratic leader in the US Senate, said the law's approval was a first step."
-        },
-        {
-          "type": "p",
-          "text": "\"The days of Jensen Huang and Nvidia selling out our national security to pad their profits are coming to an end,\" he wrote on X. \"This is just the first step of many we will take against Nvidia, Huang, and anyone else who sells us out by sending our most advanced chips, manufacturing equipment, and other critical technology to China.\""
-        },
-        {
-          "type": "h",
-          "text": "China calls US measures 'egregious in nature'"
-        },
-        {
-          "type": "p",
-          "text": "A Chinese Foreign Ministry spokesman said the bills were \"overstretching the concept of national security, its abuse of export controls and its arbitrary imposition of unlawful sanctions,\" adding Beijing would take \"resolute measures\" should they become law."
-        },
-        {
-          "type": "p",
-          "text": "China also called the restrictions \"egregious in nature.\""
-        },
-        {
-          "type": "p",
-          "text": "\"The US actions disregard international rules and are egregious in nature,\" a Commerce Ministry spokesperson said in a statement on Tuesday."
-        },
-        {
-          "type": "p",
-          "text": "The ministry called on Washington to \"immediately cease its wrong practices.\""
-        },
-        {
-          "type": "image",
-          "src": "https://static.dw.com/image/80029338_$%7BformatId%7D.jpg",
-          "caption": "US President Donald Trump intervened to reinstate Jensen Huang as Nvidia's CEOImage: Evan Vucci/REUTERS"
-        },
-        {
-          "type": "p",
-          "text": "The bills are now to be handed over to President Donald Trump for final approval, with the White House not commenting on whether the US leader will sign them."
-        },
-        {
-          "type": "p",
-          "text": "Trump has stood by Nvidia boss Huang and the company. Huang is a supporter of allowing chip exports to China."
-        },
-        {
-          "type": "h",
-          "text": "EU potentially affected"
-        },
-        {
-          "type": "p",
-          "text": "The European Union voiced criticism of the legislation, as the measures include restrictions on US allies' exports of chips to China."
-        },
-        {
-          "type": "p",
-          "text": "According to European Commission President Ursula von der Leyen, the measures \"would introduce extraterritorial export control measures. Even on its (the United States') closest partners.\""
-        },
-        {
-          "type": "p",
-          "text": "\"Protecting sensitive tech is [a] shared challenge, and we can do it together the right way; With multilateral cooperation that also preserves fair competition,\" she said in a statement."
-        },
-        {
-          "type": "p",
-          "text": "Von der Leyen said there was \"a window of opportunity for the EU and the US to find common ground\" before the laws are enacted, saying, \"We call on our US partners to seize this opportunity, in the spirit of our strong trans-Atlantic partnership.\""
-        },
-        {
-          "type": "p",
-          "text": "The Netherlands could be particularly affected due to the Dutch company ASML's manufacturing of tools used in advanced chip production."
-        },
-        {
-          "type": "p",
-          "text": "Calling itself a \"responsible and reliable\" partner of the United States, the Dutch government said it regrets that US lawmakers had passed the measures."
-        },
-        {
-          "type": "p",
-          "text": "\"Over the course of the year 2026, the Dutch government has engaged at all levels to avert this outcome,\" it said in a statement. \"We already have stringent, targeted measures in place. We see no justification for Congress seeking to compel allies like the Netherlands to revise its export control policy or to exert far-reaching influence over how that policy is determined.\""
-        },
-        {
-          "type": "h",
-          "text": "US-China chip war: Is Europe caught in the crossfire?"
-        }
-      ],
-      "truncated": false,
-      "fx": 6,
-      "source_of_text": "page"
     },
     {
       "id": "abs-12etgi2",
