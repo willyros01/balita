@@ -1,0 +1,25 @@
+{
+  "id": "mb-1buy2dc",
+  "source": "mb",
+  "title": "Kaspersky uncovers iPhone attacks using Coruna and DarkSword to steal cryptocurrency and hijack Instagram and Telegram accounts",
+  "summary": "Discovered in early December, the campaign illustrates how sophisticated exploitation tools originally associated with targeted cyberespionage are increasingly being repurposed for financially…",
+  "byline": "",
+  "section": "",
+  "published": "2026-12-22T00:57:00.000Z",
+  "firstSeen": "2026-12-22T01:30:43.367Z",
+  "url": "https://mb.com.ph/article/10949426/technews/kaspersky-uncovers-iphone-attacks-using-coruna-and-darksword-to-steal-cryptocurrency-and-hijack-instagram-and-telegram-accounts",
+  "image": {
+    "src": "https://mb.com.ph/manilabulletin/uploads/images/2026/12/22/155612.webp",
+    "caption": ""
+  },
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Discovered in early December, the campaign illustrates how sophisticated exploitation tools originally associated with targeted cyberespionage are increasingly being repurposed for financially motivated attacks against ordinary smartphone users. In March, Kaspersky GReAT proved that Coruna is a direct, updated iteration of the kernel exploitation framework used in Operation Triangulation — the zero-click iOS advanced persistent threat campaign that targeted the iPhones of dozens of Kaspersky employees and was first disclosed by the company in June 2023. In the latest campaign, threat actors pair Coruna, which covers iOS 13 through 17, with DarkSword, which covers the examined iOS 18 chain, to reach multiple generations of iPhones. Infection occurs silently when malicious web content loads on a vulnerable device. Kaspersky experts identified exploit kit execution originating from within the Instagram app, suggesting that malicious pages may reach victims through social media ads or shared links, though the exact delivery route has not been confirmed. While cryptocurrency theft appears to be the primary objective, technical analysis of the frameworks reveals capabilities extending far beyond a standard wallet drainer: Crypto theft and social media account hijacking: The operation targets CoinBase, MetaMask, imToken, TokenPocket, TronLink and Trust Wallet, and contains latent support for Tonkeeper. Beyond draining funds, the attackers target and have compromised victims’ Instagram and Telegram accounts, expanding the operation into social media account takeovers. Ongoing session surveillance: Both Coruna and DarkSword progress past initial browser exploitation to deploy a persistent task client that conducts ongoing data collection until the device is rebooted. Beyond wallet secrets, the implants collect audio, screenshots, photos, clipboard contents, files, protected keychain records, and device and application metadata. Modular kernel and keychain exploitation: Coruna contains seven workflow variants and 10 kernel-driver variants repackaged across payload sets for different hardware and iOS builds, embedding stolen wallet secrets directly into routine task-polling requests. On iOS 18, DarkSword escalates from browser WebContent compromise through the GPU process and media playback daemon to gain kernel access and reach SpringBoard. It then uses system services for assisted key recovery, combining keychain database acquisition with server-controlled record selection and successive decryption before exfiltrating results. Local staging and C2 architecture: Early exploit stages derive command-and-control addressing from the delivery origin or runtime configuration. Components communicate locally via loopback logging and file spooling, while the task client handles remote exfiltration. Kaspersky GReAT found signs that some versions of the malware were unfinished. While the malware deletes iOS crash and diagnostic evidence to avoid detection, it leaves plaintext wallet records, copied databases, execution results, archives and debug logs sitting on the victim’s device."
+    }
+  ],
+  "truncated": true,
+  "fx": 6,
+  "source_of_text": "summary",
+  "why": "direct circuit open after repeated HTTP 403"
+}
