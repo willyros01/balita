@@ -1,6 +1,6 @@
 {
   "version": "0.17.20",
-  "updated": "2026-12-22T02:01:10.836Z",
+  "updated": "2026-12-22T02:05:18.560Z",
   "sources": [
     {
       "id": "inq",
@@ -377,7 +377,7 @@
       "truncated": true,
       "fx": 6,
       "source_of_text": "summary",
-      "why": "direct circuit open after repeated HTTP 403"
+      "why": "direct HTTP 403"
     },
     {
       "id": "inq-r1jykp",
@@ -402,7 +402,7 @@
       "truncated": true,
       "fx": 6,
       "source_of_text": "summary",
-      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
+      "why": "doorway HTTP 403; direct HTTP 403"
     },
     {
       "id": "abs-1ipoo2q",
@@ -425,31 +425,6 @@
       "fx": 6,
       "source_of_text": "summary",
       "why": "headline only by design — this outlet blocks article pages"
-    },
-    {
-      "id": "mb-145wka6",
-      "source": "mb",
-      "title": "Smart borrowing, better spaces: Preparing the finances and home for 2027",
-      "summary": "By Danica Crisologo Holidays are coming, and they're coming fast. Filipinos have long been known to embrace the holiday season, but beyond the celebrations and the glitz and glamour, there lies the…",
-      "byline": "",
-      "section": "",
-      "published": "2026-12-22T01:31:00.000Z",
-      "firstSeen": "2026-12-22T02:00:48.443Z",
-      "url": "https://mb.com.ph/article/10949430/lifestyle/luminaries-and-life/smart-borrowing-better-spaces-preparing-the-finances-and-home-for-2027",
-      "image": {
-        "src": "https://mb.com.ph/manilabulletin/uploads/images/2026/12/22/155640.webp",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "By Danica Crisologo Holidays are coming, and they're coming fast. Filipinos have long been known to embrace the holiday season, but beyond the celebrations and the glitz and glamour, there lies the uncertainty of the coming year; hence the need to prepare for it. The school year is about to end. Checkups are due, the emergency fund still isn't where it should be, and the family vacation exists, for now, mostly as a group chat thread. Planning these things is one thing. Paying for them is another. There is much to do before 2027 settles in, and the house sits at the center of most of it. Families gather in these spaces, plan in them, argue in them, celebrate in them. And when a roof leaks or the kitchen has aged past its usefulness, the year ahead somehow feels smaller than it should. Fix the space, and the plans tend to follow. Then there is the weather, which in the Philippines waits for no one. Roofs, gutters, and drainage are best checked before the storms arrive, not after. Electricity is another quiet expense that keeps climbing, which is why solar panels have slowly moved from novelty to a practical option for many households. Smart borrowing with Metrobank Everything costs more these days. Inflation hit 7.8 percent in October 2026, and families feel it at the hardware store as much as at the grocery. Still, Filipinos have never been strangers to credit and loans. What separates good borrowing from bad is deliberation. A loan, if used well, spreads the cost of a big project across the years it will actually be enjoyed, instead of hollowing out savings in one go. Borrowing also doesn't have to mean high-stress debt. Metrobank offers a Home Equity Loan, which lets eligible homeowners put the value of their existing property to work, whether the goal is personal, family-related, or tied to the property itself. Borrowers can tap up to 70 percent of that value, payable over terms of up to 10 years. The usual route to funding a big expense has always been to sell something or drain the savings account. A home equity loan takes the other path. The house itself, often the biggest investment a Filipino family will ever make, does the heavy lifting, while savings stay where they belong: covering daily needs and emergencies. Deferred repairs, weatherproofing before the next typhoon season, solar panels that pay for themselves over time, none of it has to come at the expense of the household budget that keeps everything else running. Beyond home improvements Home improvement, however, is only part of the picture as 2027 nears. Healthcare and education remain the two expenses Filipino families never quite finish paying: annual checkups and the occasional medical scare on one side, tuition and school requirements on the other. Major purchases deserve a spot in the year-end tally, too. This is where the flexibility of the Home Equity Loan earns its keep. Since the loan draws on the property's value, it can stretch across goals, the planned ones and the ones nobody saw coming. The paperwork is straightforward: an application form, valid identification, income documents, and collateral documents, with loan approval and amounts subject to eligibility, property appraisal, and the bank's terms. Which is as good a reminder as any that every loan deserves a plan. Earlier this year, Metrobank also widened its car loan portfolio to cover hybrid vehicles, a nod to how many families now weigh fuel savings against rising transport costs. Qualified borrowers can finance up to 80 percent of a vehicle's net selling price, payable over as long as 60 months. For households plotting bigger moves next year, that is one more option on the table. In the end, Metrobank's eye stays on the Filipino family and whatever stage of life it happens to be in. Home loans, home equity loans, car loans: each exists because families at different points need different things. As 2027 approaches, the year-end is the right moment to prepare: assess the home, review the finances, and choose financing tools that turn next year's plans into reality. To learn more about the Metrobank Home Equity Loan, visit metrobank.com.ph or inquire at the nearest Metrobank branch."
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "direct circuit open after repeated HTTP 403"
     },
     {
       "id": "inq-bs46gn",
@@ -1652,7 +1627,7 @@
       "truncated": true,
       "fx": 6,
       "source_of_text": "summary",
-      "why": "doorway circuit open after repeated HTTP 403; direct HTTP 403"
+      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
     },
     {
       "id": "rap-bv7e0s",
@@ -8476,23 +8451,23 @@
       "why": "headline only by design — this outlet blocks article pages"
     },
     {
-      "id": "mb-hkcaql",
+      "id": "mb-1f9y6we",
       "source": "mb",
-      "title": "My spirit rejoices in God my savior",
-      "summary": "REFLECTIONS TODAY After years of praying for a child, Hannah recognizes that Samuel is a gift from God, and she gratefully offers him back to the Lord. Hannah’s dedication of Samuel demonstrates her…",
+      "title": "Hazing thrives where enforcement fails",
+      "summary": "FINDING ANSWERS In this season of joy, love and compassion, it really pains me to feel the anguish of parents whose son will no longer be with them this Christmas or in the years to come, his life…",
       "byline": "",
       "section": "",
       "published": "2026-12-21T16:05:00.000Z",
-      "firstSeen": "2026-12-21T16:30:50.251Z",
-      "url": "https://mb.com.ph/article/10949418/opinion/my-spirit-rejoices-in-god-my-savior",
+      "firstSeen": "2026-12-21T16:30:51.649Z",
+      "url": "https://mb.com.ph/article/10949417/opinion/hazing-thrives-where-enforcement-fails",
       "image": {
-        "src": "https://mb.com.ph/manilabulletin/uploads/images/2026/12/21/155576.webp",
+        "src": "https://mb.com.ph/manilabulletin/uploads/images/2026/12/21/155573.webp",
         "caption": ""
       },
       "blocks": [
         {
           "type": "p",
-          "text": "REFLECTIONS TODAY After years of praying for a child, Hannah recognizes that Samuel is a gift from God, and she gratefully offers him back to the Lord. Hannah’s dedication of Samuel demonstrates her trust in God’s faithfulness, acknowledging that true fulfillment comes from following his will. Her song of thanksgiving in the Responsorial Psalm resonates with this sentiment, celebrating the transformative power of God’s mercy. In the Gospel, Mary’s Magnificat becomes her song of praise and thanksgiving to God. She acknowledges his greatness and blessings, recognizing his mercy and the fulfillment of his promises to Israel. Mary’s song mirrors Hannah’s themes, emphasizing God’s faithfulness and justice. Pope Francis, in Evangelii Gaudium (n. 286), describes Mary as a model of joy and faith, stating that her Magnificat is “a perennial hymn of hope for those who suffer.” This powerful expression of joy inspires us to respond to God’s blessings with faith and gratitude. It emphasizes God’s power to lift up the lowly and transform lives, reflecting his justice and turning worldly expectations upside down. Inspired by the examples of Hannah and Mary, let us sing our own Magnificat, allowing our lives to reflect the glory of God, responding with faith, dedication, and thanksgiving. Gospel • Luke 1:46-56 Mary said: “My soul proclaims the greatness of the Lord; my spirit rejoices in God my savior, for he has looked upon his lowly servant. From this day all generations will call me blessed; the Almighty has done great things for me, and holy is his Name. He has mercy on those who fear him in every generation. He has shown the strength of his arm, and has scattered the proud in their conceit. He has cast down the mighty from their thrones and has lifted up the lowly. He has filled the hungry with good things, and the rich he has sent away empty. He has come to the help of his servant Israel for he remembered his promise of mercy, the promise he made to our fathers, to Abraham and his children for ever.” Mary remained with Elizabeth about three months and then returned to her home. Source: “365 Days with the Lord 2026,” St. Paul’s, 7708 St. Paul Rd., SAV, Makati City (Phils.); Tel.: 632-895-9701; E-mail: publishing@stpauls.ph; Website: http://www.stpauls.ph."
+          "text": "FINDING ANSWERS In this season of joy, love and compassion, it really pains me to feel the anguish of parents whose son will no longer be with them this Christmas or in the years to come, his life cut short by senseless fraternity violence that could have been prevented had the institutions responsible for protecting students done their jobs zealously. “Hihintayin pa nila na may mamatay bago sila umaksyon (Will they wait for someone to die before they act)?” The anguished question was posed by Atty. Lilian Elepaño-Roque, mother of Nico Sebastian Roque, during last week's Kapihan sa Manila Hotel forum, titled “Another life lost to hazing: Is the law failing, or is the system failing to enforce it?” “Kung nagkaroon ng masusing monitoring ang CHED at ang UP, naiwasan sana ang ganitong karahasan (Had CHED and UP conducted strict monitoring, this violence might have been averted),” she said, expressing dismay over the apparent failure of the Commission on Higher Education (CHED) to fulfill its responsibilities under the Anti-Hazing Law and its implementing rules and regulations (IRR). She has raised a valid point. Her son, a University of the Philippines student, died from injuries sustained during an activity of the Upsilon Sigma Phi fraternity. Indeed, had the institutions responsible for monitoring such activities exercised greater vigilance, perhaps this tragedy could have been prevented. Her question should be directed particularly at former CHED chairperson Prospero De Vera III, who headed the agency for most of the period since the Anti-Hazing Law was amended in 2018 and its IRR was issued in 2020. The government's anti-hazing campaign was also supposed to gain momentum with Presidential Proclamation 907, issued in February 2020, which designated the second week of February every year as National Hazing Prevention Week. It specifically directed CHED “to lead, coordinate and supervise the nationwide observance,” with other government agencies and private organizations encouraged to support the campaign. Yet, as I pointed out in a column on Feb. 18, 2025, a Google search for activities during that year's observance showed no visible signs of a coordinated government campaign, no discernible CHED initiative, and no official theme. The proclamation was meant to make hazing prevention a sustained public campaign. De Vera was at the helm of CHED when it was issued and remained in office through the February 2025 observance. For years, the campaign appeared dormant under his watch. CHED did not lack a mandate. Section 8 of RA 11053, the 2018 amendment to RA 8049, the original Anti-Hazing Law I authored in 1995, requires schools to conduct information campaigns at the beginning of every semester or trimester. Proclamation 907 gave CHED the lead role in coordinating the annual nationwide observance. At the Kapihan, CHED-NCR Regional Director Atty. Marco Cicero F. Domingo said CHED identified an implementation gap only in May 2025. Although the law's IRR had been finalized in 2020, the commission issued a more comprehensive memorandum order governing higher education institution-based organizations and hazing prevention only in 2026. CHED chairperson Dr. Shirley C. Agrupis succeeded De Vera in June 2025. To her credit, her administration issued the CHED memorandum order (CMO) in April 2026, setting out more detailed policies for regulating school-based organizations and preventing hazing. “But how come the CMO was issued only this year, 2026?” Roque asked, lamenting the long delay since the IRR took effect in 2020. That delay falls principally within De Vera's tenure. CHED oversees more than 2,000 higher education institutions (HEIs). It cannot discharge its mandate by relying on schools' assurances that they have conducted orientations or campaigns against hazing. It must demand documentation and independently verify compliance. Compliance reports should also be supported by concrete evidence, including photographs, rather than mere declarations that schools have fulfilled their responsibilities. At the Kapihan, Roque proposed that, aside from intensified public awareness campaigns during National Hazing Prevention Week, HEIs and fraternities should submit annual certifications of compliance with the Anti-Hazing Law as an accreditation requirement. She also urged CHED to conduct independent compliance audits as it strictly monitors all HEIs. CHED's accountability is crucial. If students are being exposed to dangerous initiation practices, where are the preventive interventions that should have stopped these activities before they turned fatal? RA 8049 was amended by RA 11053 that strengthened it and imposed tougher penalties, including reclusion perpetua and a ₱3-million fine when hazing results in death. In other words, the law already has teeth. What appears to be missing is the consistent enforcement that would make its provisions meaningful. A law cannot protect students if the institutions tasked with enforcing it fail to exercise the necessary zeal. And no grieving parent should ever have to ask whether the death of another child is what it takes to make institutions do their jobs more zealously. Email: finding.lina@yahoo.com"
         }
       ],
       "truncated": true,
@@ -8526,23 +8501,23 @@
       "why": "direct circuit open after repeated HTTP 403"
     },
     {
-      "id": "mb-1f9y6we",
+      "id": "mb-hkcaql",
       "source": "mb",
-      "title": "Hazing thrives where enforcement fails",
-      "summary": "FINDING ANSWERS In this season of joy, love and compassion, it really pains me to feel the anguish of parents whose son will no longer be with them this Christmas or in the years to come, his life…",
+      "title": "My spirit rejoices in God my savior",
+      "summary": "REFLECTIONS TODAY After years of praying for a child, Hannah recognizes that Samuel is a gift from God, and she gratefully offers him back to the Lord. Hannah’s dedication of Samuel demonstrates her…",
       "byline": "",
       "section": "",
       "published": "2026-12-21T16:05:00.000Z",
-      "firstSeen": "2026-12-21T16:30:51.649Z",
-      "url": "https://mb.com.ph/article/10949417/opinion/hazing-thrives-where-enforcement-fails",
+      "firstSeen": "2026-12-21T16:30:50.251Z",
+      "url": "https://mb.com.ph/article/10949418/opinion/my-spirit-rejoices-in-god-my-savior",
       "image": {
-        "src": "https://mb.com.ph/manilabulletin/uploads/images/2026/12/21/155573.webp",
+        "src": "https://mb.com.ph/manilabulletin/uploads/images/2026/12/21/155576.webp",
         "caption": ""
       },
       "blocks": [
         {
           "type": "p",
-          "text": "FINDING ANSWERS In this season of joy, love and compassion, it really pains me to feel the anguish of parents whose son will no longer be with them this Christmas or in the years to come, his life cut short by senseless fraternity violence that could have been prevented had the institutions responsible for protecting students done their jobs zealously. “Hihintayin pa nila na may mamatay bago sila umaksyon (Will they wait for someone to die before they act)?” The anguished question was posed by Atty. Lilian Elepaño-Roque, mother of Nico Sebastian Roque, during last week's Kapihan sa Manila Hotel forum, titled “Another life lost to hazing: Is the law failing, or is the system failing to enforce it?” “Kung nagkaroon ng masusing monitoring ang CHED at ang UP, naiwasan sana ang ganitong karahasan (Had CHED and UP conducted strict monitoring, this violence might have been averted),” she said, expressing dismay over the apparent failure of the Commission on Higher Education (CHED) to fulfill its responsibilities under the Anti-Hazing Law and its implementing rules and regulations (IRR). She has raised a valid point. Her son, a University of the Philippines student, died from injuries sustained during an activity of the Upsilon Sigma Phi fraternity. Indeed, had the institutions responsible for monitoring such activities exercised greater vigilance, perhaps this tragedy could have been prevented. Her question should be directed particularly at former CHED chairperson Prospero De Vera III, who headed the agency for most of the period since the Anti-Hazing Law was amended in 2018 and its IRR was issued in 2020. The government's anti-hazing campaign was also supposed to gain momentum with Presidential Proclamation 907, issued in February 2020, which designated the second week of February every year as National Hazing Prevention Week. It specifically directed CHED “to lead, coordinate and supervise the nationwide observance,” with other government agencies and private organizations encouraged to support the campaign. Yet, as I pointed out in a column on Feb. 18, 2025, a Google search for activities during that year's observance showed no visible signs of a coordinated government campaign, no discernible CHED initiative, and no official theme. The proclamation was meant to make hazing prevention a sustained public campaign. De Vera was at the helm of CHED when it was issued and remained in office through the February 2025 observance. For years, the campaign appeared dormant under his watch. CHED did not lack a mandate. Section 8 of RA 11053, the 2018 amendment to RA 8049, the original Anti-Hazing Law I authored in 1995, requires schools to conduct information campaigns at the beginning of every semester or trimester. Proclamation 907 gave CHED the lead role in coordinating the annual nationwide observance. At the Kapihan, CHED-NCR Regional Director Atty. Marco Cicero F. Domingo said CHED identified an implementation gap only in May 2025. Although the law's IRR had been finalized in 2020, the commission issued a more comprehensive memorandum order governing higher education institution-based organizations and hazing prevention only in 2026. CHED chairperson Dr. Shirley C. Agrupis succeeded De Vera in June 2025. To her credit, her administration issued the CHED memorandum order (CMO) in April 2026, setting out more detailed policies for regulating school-based organizations and preventing hazing. “But how come the CMO was issued only this year, 2026?” Roque asked, lamenting the long delay since the IRR took effect in 2020. That delay falls principally within De Vera's tenure. CHED oversees more than 2,000 higher education institutions (HEIs). It cannot discharge its mandate by relying on schools' assurances that they have conducted orientations or campaigns against hazing. It must demand documentation and independently verify compliance. Compliance reports should also be supported by concrete evidence, including photographs, rather than mere declarations that schools have fulfilled their responsibilities. At the Kapihan, Roque proposed that, aside from intensified public awareness campaigns during National Hazing Prevention Week, HEIs and fraternities should submit annual certifications of compliance with the Anti-Hazing Law as an accreditation requirement. She also urged CHED to conduct independent compliance audits as it strictly monitors all HEIs. CHED's accountability is crucial. If students are being exposed to dangerous initiation practices, where are the preventive interventions that should have stopped these activities before they turned fatal? RA 8049 was amended by RA 11053 that strengthened it and imposed tougher penalties, including reclusion perpetua and a ₱3-million fine when hazing results in death. In other words, the law already has teeth. What appears to be missing is the consistent enforcement that would make its provisions meaningful. A law cannot protect students if the institutions tasked with enforcing it fail to exercise the necessary zeal. And no grieving parent should ever have to ask whether the death of another child is what it takes to make institutions do their jobs more zealously. Email: finding.lina@yahoo.com"
+          "text": "REFLECTIONS TODAY After years of praying for a child, Hannah recognizes that Samuel is a gift from God, and she gratefully offers him back to the Lord. Hannah’s dedication of Samuel demonstrates her trust in God’s faithfulness, acknowledging that true fulfillment comes from following his will. Her song of thanksgiving in the Responsorial Psalm resonates with this sentiment, celebrating the transformative power of God’s mercy. In the Gospel, Mary’s Magnificat becomes her song of praise and thanksgiving to God. She acknowledges his greatness and blessings, recognizing his mercy and the fulfillment of his promises to Israel. Mary’s song mirrors Hannah’s themes, emphasizing God’s faithfulness and justice. Pope Francis, in Evangelii Gaudium (n. 286), describes Mary as a model of joy and faith, stating that her Magnificat is “a perennial hymn of hope for those who suffer.” This powerful expression of joy inspires us to respond to God’s blessings with faith and gratitude. It emphasizes God’s power to lift up the lowly and transform lives, reflecting his justice and turning worldly expectations upside down. Inspired by the examples of Hannah and Mary, let us sing our own Magnificat, allowing our lives to reflect the glory of God, responding with faith, dedication, and thanksgiving. Gospel • Luke 1:46-56 Mary said: “My soul proclaims the greatness of the Lord; my spirit rejoices in God my savior, for he has looked upon his lowly servant. From this day all generations will call me blessed; the Almighty has done great things for me, and holy is his Name. He has mercy on those who fear him in every generation. He has shown the strength of his arm, and has scattered the proud in their conceit. He has cast down the mighty from their thrones and has lifted up the lowly. He has filled the hungry with good things, and the rich he has sent away empty. He has come to the help of his servant Israel for he remembered his promise of mercy, the promise he made to our fathers, to Abraham and his children for ever.” Mary remained with Elizabeth about three months and then returned to her home. Source: “365 Days with the Lord 2026,” St. Paul’s, 7708 St. Paul Rd., SAV, Makati City (Phils.); Tel.: 632-895-9701; E-mail: publishing@stpauls.ph; Website: http://www.stpauls.ph."
         }
       ],
       "truncated": true,
@@ -17379,6 +17354,50 @@
       "why": "headline only by design — this outlet blocks article pages"
     },
     {
+      "id": "abs-89ssev",
+      "source": "abs",
+      "title": "OIL PRICE WATCH: Rollbacks seen before Christmas",
+      "summary": "Maagang Christmas gift, mga motorista!",
+      "byline": "",
+      "section": "",
+      "published": "2026-12-21T08:54:26.000Z",
+      "firstSeen": "2026-12-22T02:04:50.604Z",
+      "url": "https://www.abs-cbn.com/news/business/2026/12/21/oil-price-watch-rollbacks-seen-before-christmas-0952",
+      "image": null,
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Maagang Christmas gift, mga motorista!"
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "headline only by design — this outlet blocks article pages"
+    },
+    {
+      "id": "abs-10uesmy",
+      "source": "abs",
+      "title": "Socorro Ramos, National Book Store co-founder, dies at 103",
+      "summary": "Socorro Ramos, who co-founded the Philippines' largest bookstore chain, National Book Store, has died, her company announced Monday. She was 103.",
+      "byline": "",
+      "section": "",
+      "published": "2026-12-21T08:53:46.000Z",
+      "firstSeen": "2026-12-22T02:04:50.674Z",
+      "url": "https://www.abs-cbn.com/news/business/2026/12/21/socorro-ramos-national-book-store-co-founder-dies-at-103-0937",
+      "image": null,
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Socorro Ramos, who co-founded the Philippines' largest bookstore chain, National Book Store, has died, her company announced Monday. She was 103."
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "headline only by design — this outlet blocks article pages"
+    },
+    {
       "id": "rap-1tfaatj",
       "source": "rap",
       "title": "Hotel101 opens branch in Niseko winter resort area of Hokkaido, Japan",
@@ -18599,6 +18618,31 @@
         {
           "type": "p",
           "text": "The Philippine representatives won two golds and three silver medals at the Special Olympics Asia-Pacific Basketball Competition held from Dec. 5 to 8 at the Paranaque City Coliseum. The four-day tournament gathered more than 90 athletes with intellectual and developmental disabilities (IDD), alongside 18 unified partners, representing 10 Special Olympics Programs in the region. The host from the Philippines secured gold in the Traditional Women’s and Unified Women’s divisions, while also earning silver medals in Traditional Men’s Group 1 and both Unified Men’s divisions. Other gold medalists included teams from Macau and Pakistan (Traditional Men’s) as well as Mongolia and Belgium (Unified Men’s). The results added to an impressive showing by Special Olympics Pilipinas, making the occasion even more meaningful as the Philippines hosted a regional Special Olympics event for the first time in 15 years. Throughout the four-day event, athletes competed in more than 170 games, demonstrating their skills, teamwork, and competitive spirit on the regional stage. For millions of people with IDD within Asia Pacific, access to organized sports and tournaments remains limited. Events like the Special Olympics Asia Pacific 3x3 Basketball Competition create opportunities to bridge this gap and a platform to show what these athletes can do. “Hosting the first-ever Special Olympics Asia Pacific 3x3 Basketball Competition in the Philippines was a tremendous success. We wanted to give everyone a clear window into what athletes with intellectual and developmental disabilities can achieve when given the chance, and we feel blessed to have witnessed athletes from 10 countries showcase their ‘Different Abilities, One Winning Spirit.’ My hope is that this celebration of inclusion continues to echo across every school, community, and sports arena, here in the Philippines and across the Asia Pacific region,” said Akiko Thomson-Guevara, National Chairperson and President of Special Olympics Pilipinas. The competition also underscored the importance of providing athletes with access to quality sporting equipment and opportunities to compete, build confidence, and grow through sport. Through its continued support for basketball and inclusive sporting initiatives, Molten Philippines, through its official distributor SONAK Corporation, aims to help create more opportunities for athletes to experience the game and showcase what they can achieve. “SONAK and Molten Philippines helped make inclusion a reality, giving athletes with intellectual and developmental disabilities the opportunity to compete, showcase their talents, and shine,” said Armand Galicia, National Director of Special Olympics Pilipinas."
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "direct circuit open after repeated HTTP 403"
+    },
+    {
+      "id": "mb-1mw7iv7",
+      "source": "mb",
+      "title": "Teves stays in jail as Manila court defers release after DOJ motion on bail",
+      "summary": "A Manila court has deferred the release of former Negros Oriental representative Arnolfo Teves Jr. following the filing of a motion for reconsideration by the Department of Justice (DOJ) over the…",
+      "byline": "",
+      "section": "",
+      "published": "2026-12-21T07:24:00.000Z",
+      "firstSeen": "2026-12-22T02:05:02.572Z",
+      "url": "https://mb.com.ph/article/10949366/philippines/national/teves-stays-in-jail-as-manila-court-defers-release-after-doj-motion-on-bail",
+      "image": {
+        "src": "https://mb.com.ph/manilabulletin/uploads/images/2026/12/21/155516.webp",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "A Manila court has deferred the release of former Negros Oriental representative Arnolfo Teves Jr. following the filing of a motion for reconsideration by the Department of Justice (DOJ) over the grant of bail for the former solon. Teves is facing multiple counts of murder in connection with the deaths of his political rival, then-Gov. Roel Degamo, and several others during a daring attack by armed men at the latter’s home in Pamplona town in March 2023. On Friday, Dec. 18, Branch 17 of the Regional Trial Court of Manila granted bail to Teves and five others—a move some view as an indication that the evidence against the accused is weak. DOJ Secretary Fredderick Vida said prosecution lawyers themselves were surprised by the court’s decision, “The prosecution was surprised by this sort of debacle in this particular case.” “We strongly believe that the case of the government is strong. It will stand by the pieces of evidence we presented and of course we respect the processes before the court,” he added. DOJ spokesperson Polo Martinez said they earlier received an order which stated that Teves Jr. had completed all the documentary and posting requirements for his bail. “The Court, however, deferred action on his release pending the resolution of the prosecution’s Motion for Partial Reconsideration filed on the same date,” said Martinez. The Manila court allowed the posting of bail for Teves on Friday but on the same day, Vida said the panel of prosecutors filed a partial filing of motion for reconsideration for the order granting bail to the former congressman. Vida said the prosecutors will be filing the motion on Monday, Dec. 21, “We will be filing today. Everything, we studied, our panels studied the matter and we see reasonable grounds for a reconsideration.” Martinez, for his part, explained that while the filing of a motion for reconsideration by the prosecution does not automatically stay the release of an accused, the court opted to hold the release of Teves. “The Court deemed it prudent, in the interest of fairness and to afford all parties due process, to first resolve the prosecution’s Motion before directing the release of accused Teves,” said Martinez. He said the Manila court gave Teves and five other accused who were allowed to post bail five days to file their respective comments on the Motion for Partial Reconsideration."
         }
       ],
       "truncated": true,
