@@ -1,6 +1,6 @@
 {
   "version": "0.17.20",
-  "updated": "2026-12-22T21:54:39.603Z",
+  "updated": "2026-12-22T22:01:19.546Z",
   "sources": [
     {
       "id": "inq",
@@ -52,6 +52,31 @@
     }
   ],
   "articles": [
+    {
+      "id": "inqg-p47ofn",
+      "source": "inqg",
+      "title": "Trump talks shop with tycoon Enrique Razon Jr.",
+      "summary": "MANILA, Philippines — US President Donald Trump discussed trade and investment opportunities with Filipino billionaire Enrique Razon Jr. during a meeting in Florida, US Ambassador to the Philippines…",
+      "byline": "cbuban",
+      "section": "Headlines",
+      "published": "2026-12-22T22:00:49.425Z",
+      "firstSeen": "2026-12-22T21:53:56.443Z",
+      "url": "https://globalnation.inquirer.net/353507/trump-talks-shop-with-tycoon-enrique-razon-jr",
+      "image": {
+        "src": "https://globalnation.inquirer.net/files/2026/12/962849311_122165608190411923_7780695030495503550_n.jpg",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "MANILA, Philippines — US President Donald Trump discussed trade and investment opportunities with Filipino billionaire Enrique Razon Jr. during a meeting in Florida, US Ambassador to the Philippines Lee Lipton said on Monday. The meeting at the Trump International Golf Club in West Palm Beach was also attended by Lipton and Philippine Ambassador to the"
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "doorway HTTP 403; direct HTTP 403"
+    },
     {
       "id": "inqn-ebk1an",
       "source": "inqn",
@@ -961,31 +986,6 @@
       "source_of_text": "page"
     },
     {
-      "id": "inqg-p47ofn",
-      "source": "inqg",
-      "title": "Trump talks shop with tycoon Enrique Razon Jr.",
-      "summary": "MANILA, Philippines — US President Donald Trump discussed trade and investment opportunities with Filipino billionaire Enrique Razon Jr. during a meeting in Florida, US Ambassador to the Philippines…",
-      "byline": "cbuban",
-      "section": "Headlines",
-      "published": "2026-12-22T21:53:56.443Z",
-      "firstSeen": "2026-12-22T21:53:56.443Z",
-      "url": "https://globalnation.inquirer.net/353507/trump-talks-shop-with-tycoon-enrique-razon-jr",
-      "image": {
-        "src": "https://globalnation.inquirer.net/files/2026/12/962849311_122165608190411923_7780695030495503550_n.jpg",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "MANILA, Philippines — US President Donald Trump discussed trade and investment opportunities with Filipino billionaire Enrique Razon Jr. during a meeting in Florida, US Ambassador to the Philippines Lee Lipton said on Monday. The meeting at the Trump International Golf Club in West Palm Beach was also attended by Lipton and Philippine Ambassador to the"
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
-    },
-    {
       "id": "inq-i68xb8",
       "source": "inq",
       "title": "Aga Muhlach’s weight loss ‘miracle’",
@@ -1008,7 +1008,7 @@
       "truncated": true,
       "fx": 6,
       "source_of_text": "summary",
-      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
+      "why": "doorway HTTP 403; direct HTTP 403"
     },
     {
       "id": "inq-1mhem16",
@@ -1872,6 +1872,138 @@
         {
           "type": "p",
           "text": "But any discussion regarding changes in committee chairmanships and the Senate leadership may have to wait till January or after the holiday break, he added. /cb"
+        }
+      ],
+      "truncated": false,
+      "fx": 6,
+      "source_of_text": "page"
+    },
+    {
+      "id": "cbc-1c5736x",
+      "source": "cbc",
+      "title": "Will Canada end its men's world junior title drought?",
+      "summary": "Here's a primer on the upcoming world junior hockey championship in Alberta, where Canada is looking for its first title in four years.",
+      "byline": "Jesse Campigotto",
+      "section": "Sports/Hockey",
+      "published": "2026-12-22T21:34:39.000Z",
+      "firstSeen": "2026-12-22T22:00:49.495Z",
+      "url": "https://www.cbc.ca/sports/hockey/the-buzzer-newsletter-canada-world-junior-hockey-preview-9.7472356?cmp=rss",
+      "image": {
+        "src": "https://i.cbc.ca/ais/d6975cfb-d58b-4571-a4b0-1867b65b6169,1797974901395/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C118%2C3694%2C2077%29%3BResize%3D620",
+        "caption": "Returning forward Cole Reschny was named the captain of Canada's world junior team, which will play in considerably less snazzy jerseys than the ones they wore last year. (Christopher Katsarov/The Canadian Press)"
+      },
+      "blocks": [
+        {
+          "type": "h",
+          "text": "Canadians looking for their first title in four years"
+        },
+        {
+          "type": "p",
+          "text": "The Buzzer Newsletter | This is a segment from CBC's weekday sports newsletter. | Sign up here to receive full versions of The Buzzer directly in your inbox."
+        },
+        {
+          "type": "p",
+          "text": "In the long arc of history — or even the half-century existence of the world junior hockey championship — four years is not very much. But it can feel like an eternity when Canada goes that long without a title at one of its favourite sporting events."
+        },
+        {
+          "type": "p",
+          "text": "The country that has made a grand holiday tradition of the world juniors has not won it since January 2023, when a 17-year-old Connor Bedard delivered a performance for the ages in Halifax. After Bedard graduated to the NHL later that year, Canada got knocked out in the quarterfinals by Czechia in both 2024 and '25, marking the first time since playoff rounds were added in 1996 that the Canadian team failed to reach the final four in consecutive years."
+        },
+        {
+          "type": "p",
+          "text": "Canada returned to the semis last year in Minnesota, only to have its gold-medal hopes dashed by the Czechs for the third time in a row. The Canadians were at least able to salvage a medal this time by defeating Finland in the bronze game, while Sweden beat Czechia to capture its first title since 2012."
+        },
+        {
+          "type": "p",
+          "text": "Can Canada end its world junior gold medal drought on home ice?"
+        },
+        {
+          "type": "p",
+          "text": "Canada will take another crack at adding to its record 20 titles when the 51st edition of the world juniors opens on Boxing Day in Edmonton and Red Deer, Alta. Here are a few things to know for the tournament:"
+        },
+        {
+          "type": "p",
+          "text": "The Canadians are favoured to win it."
+        },
+        {
+          "type": "p",
+          "text": "It's tough to predict an event where the teams were assembled just a few weeks ago and have yet to play any meaningful games together. But the betting odds are always good for a rough idea, and they currently imply that Canada has roughly a 50 per cent chance of winning the title. The United States is less than 25 per cent, with defending champion Sweden and Czechia behind them, so Canada is the clear favourite here on home ice."
+        },
+        {
+          "type": "p",
+          "text": "For a time, it looked like Russia might be back in the mix for the first time in several years after the Court of Arbitration for Sport ordered hockey's world governing body to overturn a ban in place since the 2022 invasion of Ukraine. But several European countries threatened to boycott, and the Canadian government refused to allow a Russian team into the country, so the International Ice Hockey Federation backed down and let Norway keep its spot in the tournament."
+        },
+        {
+          "type": "p",
+          "text": "Canada is loaded with NHL draft picks — and U.S. college players."
+        },
+        {
+          "type": "p",
+          "text": "Led by first-time head coach Misha Donskov, who was an assistant on Dale Hunter's staff last year, Canada skipped its customary selection camp and simply named a tight 22-man final roster. That's two players lighter than last year, so everyone can expect to contribute."
+        },
+        {
+          "type": "p",
+          "text": "The Canadian squad features 13 NHL first-round draft picks, including eight returnees from last year: goalie Jack Ivankovic (Nashville Predators); defencemen Carson Carels (Calgary Flames), Cameron Reid (Nashville) and Keaton Verhoeff (San Jose Sharks); and forwards Braeden Cootes (Vancouver Canucks), Caleb Desnoyers (Utah Mammoth), Brady Martin (Nashville) and Cole Reschny (Calgary), who was named the team captain last week."
+        },
+        {
+          "type": "p",
+          "text": "A whopping 13 of Canada's 22 players currently play for U.S. colleges, smashing the previous high of five from way back in 1990. This is due to a recent rule change allowing those who play in the Canadian Hockey League (the top tier of Canada's junior system) to retain their NCAA eligibility. As a result, once they reach university age, a lot of Canada's top young talent now heads south. However, this path might already be closing for some after last week's passage of the Protect College Sports Act, which includes a provision capping the amount of international athletes on top-tier NCAA sports team at 20 per cent."
+        },
+        {
+          "type": "p",
+          "text": "How a new U.S. college cap on international athletes could impact Canadians"
+        },
+        {
+          "type": "p",
+          "text": "Canada has the top two prospects in the next NHL draft."
+        },
+        {
+          "type": "p",
+          "text": "Landon DuPont is a prime example of someone who took advantage of the new CHL-to-NCAA pipeline. After spending two years with the Western Hockey League's Everett Silvertips, where he had 73 points in 63 games last season, the 17-year-old defenceman is now a freshman at the University of Michigan and is projected to be the No. 1 overall pick in the 2027 NHL draft. He's expected to anchor the Canadian blue line in his world juniors debut."
+        },
+        {
+          "type": "p",
+          "text": "The consensus No. 2 pick right now is Dima Zhilkin, an 18-year-old Canadian forward who has committed to Michigan for next year and is currently in his third season with the Ontario Hockey League's Saginaw Spirit. Zhilkin has 22 goals and 45 points in 30 games for Saginaw this season and could be a fan favourite at the world juniors with his tenacious and fearless style of play in a relatively small (5-foot-11) package."
+        },
+        {
+          "type": "p",
+          "text": "Canada might also have the top pick in the 2028 draft."
+        },
+        {
+          "type": "p",
+          "text": "That would be Maddox Schultz, a 16-year-old forward who has 18 goals and 37 points in 24 games for the WHL's Regina Pats, despite not being draft eligible until next season."
+        },
+        {
+          "type": "p",
+          "text": "Schultz is set to become just the eighth 16-year-old to play for Canada at the world juniors, which features mostly 18- and 19-year-olds. He'll join a pretty elite club that also includes Wayne Gretzky (1978), Eric Lindros (1990), Jay Bouwmeester (2000), Jason Spezza (2000), Sidney Crosby (2004), Connor McDavid (2014) and Bedard (2022). Here's more on Schultz."
+        },
+        {
+          "type": "p",
+          "text": "Canada will not be wearing the familiar maple leaf."
+        },
+        {
+          "type": "p",
+          "text": "The minimalist, logo-free jerseys you'll see on the Canadian and U.S. players are not a design choice. They're the unfortunate result of a dispute between those countries's hockey federations and the IIHF over the commercial rights to the team uniforms."
+        },
+        {
+          "type": "p",
+          "text": "Basically, the IIHF chose a certain company to become the official jersey supplier for the various world championships, but Hockey Canada and USA Hockey already had their own deals with separate companies. The sides were unable to resolve this in time for last month's women's world championship, where Canada and the U.S. wore plain uniforms. And Hockey Canada confirmed today that it'll be the same for the juniors."
+        },
+        {
+          "type": "h",
+          "text": "Canada's schedule"
+        },
+        {
+          "type": "p",
+          "text": "All of Canada's games will take place at the Edmonton Oilers' arena, and all of its group-stage games start at 6 p.m. ET. Canada opens on Boxing Day against Switzerland, then faces Latvia on Dec. 28 and Norway on Dec. 29 before closing the preliminary round with a grudge match against Czechia on New Year's Eve."
+        },
+        {
+          "type": "p",
+          "text": "The other group is made up of the United States, Sweden, Finland, Slovakia and Germany."
+        },
+        {
+          "type": "p",
+          "text": "The top four in each group advance to the quarterfinals on Jan. 2. In that round, the first-place team in each group faces the fourth-place team in the other, while the No. 2s cross over to play No. 3s. The winners are re-seeded for the semifinals on Jan. 4. The medal games are on Tuesday, Jan. 5, culminating with the championship final at 8:30 p.m. ET."
         }
       ],
       "truncated": false,
@@ -3171,13 +3303,84 @@
       "blocks": [
         {
           "type": "p",
-          "text": "<p>Doug Burgum, the interior secretary, launched a reorganization of frontline agencies managing parks and conservation</p><p>Public lands advocates are raising deep concerns over a new plan from the Trump administration that will dramatically change how hundreds of millions of acres across the US are managed, potentially reducing already spread-thin parks staff and further hampering the government’s ability to regulate logging, mining, grazing and oil and gas drilling.</p><p>Doug Burgum, the interior secretary, launched a sweeping reorganization of frontline agencies that oversee national parks, wildlife conservation and energy extraction with two secretarial orders issued on Monday.</p> <a href=\"https://www.theguardian.com/us-news/2026/dec/22/trump-public-land-management\">Continue reading...</a>"
+          "text": "Public lands advocates are raising deep concerns over a new plan from the Trump administration that will dramatically change how hundreds of millions of acres across the US are managed, potentially reducing already spread-thin parks staff and further hampering the government’s ability to regulate logging, mining, grazing and oil and gas drilling."
+        },
+        {
+          "type": "p",
+          "text": "Doug Burgum, the interior secretary, launched a sweeping reorganization of frontline agencies that oversee national parks, wildlife conservation and energy extraction with two secretarial orders issued on Monday."
+        },
+        {
+          "type": "p",
+          "text": "The orders erase a layer of management at the bureau of land management, eliminating all 38 district offices. They also add a new directorate for “Energy Dominance”, while combining the national conservation lands directorate – which manages wilderness areas, national monuments and national conservation areas – with community partnerships and resource and planning directorates."
+        },
+        {
+          "type": "p",
+          "text": "The changes for the park service include a new “hub and spoke” management model in which leadership responsibilities will be centralized in a small number of “hub” parks. Those hubs will help manage nearby smaller parks – the “spokes”. The Fish and Wildlife Service would lose two regions, from eight to six."
+        },
+        {
+          "type": "p",
+          "text": "The office of surface mining reclamation and enforcement will be headquartered in Pittsburgh, Pennsylvania, and streamlined “to reduce unnecessary levels of supervision, reviews and processing times, as well as position its workforce closer to the coalfields and the communities it serves”, according to the order."
+        },
+        {
+          "type": "p",
+          "text": "The move, which came without input from key stakeholders and was developed largely in secret, parallels a similar overhaul the administration attempted of the agriculture department that has been challenged in court."
+        },
+        {
+          "type": "p",
+          "text": "“This is a power grab, and it’s probably illegal,” Aaron Weiss, the executive director for the conservation advocacy organization Center for Western Priorities, said in a statement. He noted that a federal judge had already frozen the administration’s US Forest Service reorganization, due to potential conflicts with congressional power of the purse and called on legislators to step in. “He’s consolidating control over America’s public lands and leaving fewer rangers, scientists and experts in the communities and parks that depend on them.”"
+        },
+        {
+          "type": "p",
+          "text": "The latest in a series of moves by the president to prioritize energy extraction over conservation, administration officials argue the overhaul will create efficiency by trimming bureaucracies that steward public lands and natural resources – a role that often puts the agencies at odds with private industry."
+        },
+        {
+          "type": "p",
+          "text": "Burgum claimed the changes would “strengthen service delivery, modernize our organizational structure and build a more capable and resilient workforce to accomplish our mission”."
+        },
+        {
+          "type": "p",
+          "text": "But federal agencies that play crucial roles in administering conservation, recreation and resource development are already grappling with staffing shortages and operational challenges after Trump culled thousands of federal workers from their ranks."
+        },
+        {
+          "type": "p",
+          "text": "The Bureau of Land Management has lost almost half its workforce under Trump, the Fish and Wildlife Service, which manages federal wildlife refuges and oversees protections for imperiled species, has lost about a third, and the NPS has lost roughly a quarter."
+        },
+        {
+          "type": "p",
+          "text": "The overhaul may add to the chaos already unfolding across public lands as agencies struggle with widespread staff reductions, budget cuts and a growing maintenance backlog, according to some former government officials."
+        },
+        {
+          "type": "p",
+          "text": "“It’s a stupid idea,” Don Neubacher, former superintendent of Yosemite national park said. “In Yosemite, there’s not a day where there isn’t some kind of stress attack. Something’s happening – roads or rock falls or some deaths in the park. You can’t ask that person to now supervise Devils Postpile [national monument] and some of these other smaller parks around.”"
+        },
+        {
+          "type": "p",
+          "text": "While additional layoffs or further elimination of positions are not outlined in orders, Jessica Bowron, park service acting director, said in a Monday email to employees that some personnel changes were expected “through reassignments and natural attrition”."
+        },
+        {
+          "type": "p",
+          "text": "Critics have also questioned the timing of the orders and why broader public outreach was not done before it was put forward."
+        },
+        {
+          "type": "p",
+          "text": "“Our most immediate concern is why Secretary Burgum chose to drop this announcement a few days before Christmas, which is sure to be adding more fear, confusion and apprehension,” said Bill Wade, executive director of the Association of National Park Rangers (ANPR), adding that the orders provided for more questions than answers."
+        },
+        {
+          "type": "p",
+          "text": "“These changes have been conjured up, largely in secret, by a few people in the Washington office of the NPS and in the Department of the Interior,” Wade said. “Few, if any, experienced leaders in the NPS were consulted or given the opportunity for input.”"
+        },
+        {
+          "type": "p",
+          "text": "Tracy Stone-Manning, the former bureau of land management director under Joe Biden, said it was “especially mean” to issue the orders the week of Christmas, and called them “a lump of coal” for the public and federal land managers. Stone-Manning, now president of the Wilderness Society, added that Congress – where Democrats will soon take the majority – controls the federal budget and can demand better from the administration."
+        },
+        {
+          "type": "p",
+          "text": "The Associated Press contributed reporting"
         }
       ],
-      "truncated": true,
+      "truncated": false,
       "fx": 6,
-      "source_of_text": "summary",
-      "why": "direct circuit open after repeated HTTP 403"
+      "source_of_text": "page"
     },
     {
       "id": "cbc-1m8upmc",
@@ -4233,7 +4436,7 @@
       "truncated": true,
       "fx": 6,
       "source_of_text": "summary",
-      "why": "doorway circuit open after repeated HTTP 403; direct HTTP 403"
+      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
     },
     {
       "id": "bbc-1nwujbo",
@@ -22473,177 +22676,6 @@
       "fx": 6,
       "source_of_text": "summary",
       "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
-    },
-    {
-      "id": "cbc-1h5l5sv",
-      "source": "cbc",
-      "title": "'One hell of a storm, b'y:' Wind tears off part of St. John’s apartment roof",
-      "summary": "",
-      "byline": "CBC",
-      "section": "News",
-      "published": "2026-12-21T10:49:54.000Z",
-      "firstSeen": "2026-12-22T16:40:02.207Z",
-      "url": "https://www.cbc.ca/news/canada/newfoundland-labrador/st-johns-storm-damage-9.7471465?cmp=rss",
-      "image": {
-        "src": "https://i.cbc.ca/ais/9282bca6-c937-4f62-96ce-0bc12f4c36ef,1797949990296/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C398%2C5712%2C3213%29%3BResize%3D620",
-        "caption": "Brothers Jawwad Ahmed and Hammad Ahmed live on the top floor of an apartment in St. John's that was damaged Monday night. (Laura Howells/CBC)"
-      },
-      "blocks": [
-        {
-          "type": "h",
-          "text": "N.L. continues to grapple with power outages, debris after storm"
-        },
-        {
-          "type": "p",
-          "text": "Two brothers living on the top floor of a St. John’s apartment heard a cracking sound ripping through their apartment Monday night — it turned out to be part of their roof being torn off by high winds."
-        },
-        {
-          "type": "p",
-          "text": "As of Tuesday morning, some of the roof was on the ground and yellow caution tape sectioned off the entryway to the four-storey building."
-        },
-        {
-          "type": "p",
-          "text": "“We did not see much, but what we were experiencing was a lot of sounds, a lot of flapping of the roof. And all of a sudden a strong gust of wind came in and the last thing I heard was like a huge ripping,” Hammad Ahmed said, standing outside the apartment building where he lives with his brother, Jawwad Ahmed."
-        },
-        {
-          "type": "p",
-          "text": "When Hammad Ahmed came outside to look around, he saw the roof was in the parking lot."
-        },
-        {
-          "type": "p",
-          "text": "“So it was a very, very scary experience for us.”"
-        },
-        {
-          "type": "list",
-          "ordered": false,
-          "items": [
-            "Tens of thousands remain without power after snowstorm wallops N.L."
-          ]
-        },
-        {
-          "type": "p",
-          "text": "Jawwad Ahmed said the sound of part of the roof tearing away was like a “cracking” and as if someone was banging on the roof."
-        },
-        {
-          "type": "p",
-          "text": "“It was unexpected because this happened in a moment,” he said, adding they were also in the dark and it all happened in just a few seconds."
-        },
-        {
-          "type": "p",
-          "text": "“It just flew away and then we were like, ‘Something big has happened.’”"
-        },
-        {
-          "type": "p",
-          "text": "Jawwad Ahmed said they soon after noticed a crack in their ceiling and after a minute, the crack enlarged after another gust of wind."
-        },
-        {
-          "type": "p",
-          "text": "“And then we were, like, very scared. We had to prepare ourselves. Anything bad can happen and we just had to run. It was unbelievable.\""
-        },
-        {
-          "type": "p",
-          "text": "Jawwad Ahmed said they packed up some essentials and left their unit."
-        },
-        {
-          "type": "p",
-          "text": "Hammad Ahmed said they hung out in the basement because they were so concerned about the state of roof, returning to their unit around 7 p.m."
-        },
-        {
-          "type": "p",
-          "text": "As of Tuesday morning, they are still without power, he said."
-        },
-        {
-          "type": "p",
-          "text": "Hammad Ahmed said so far they haven't noticed any leaks in their apartment yet."
-        },
-        {
-          "type": "p",
-          "text": "\"Everything seems pretty good,\" he said, adding they are used to N.L. storms but Monday night was something else."
-        },
-        {
-          "type": "p",
-          "text": "\"This storm was like super different compared to what storms we had in the previous years.\""
-        },
-        {
-          "type": "h",
-          "text": "'Looks like a hurricane went through'"
-        },
-        {
-          "type": "p",
-          "text": "Rolando Hernandez, the apartment's site manager, said even with the damage to the roof, no one was evacuated."
-        },
-        {
-          "type": "p",
-          "text": "\"This is crazy. I've never seen such a thing in my life,” said Hernandez."
-        },
-        {
-          "type": "p",
-          "text": "\"It looks like a hurricane went through,” he said, adding the wind blew his vehicle’s door open."
-        },
-        {
-          "type": "p",
-          "text": "Larry Mercer, who lives in the same building, said he “heard all kinds of noise” during the storm."
-        },
-        {
-          "type": "p",
-          "text": "“Wind tore off half my windows screen… I thought the window was going to come in. It was one hell of a storm, b’y.”"
-        },
-        {
-          "type": "p",
-          "text": "“Man, was it deadly. The biggest storm of 2026, guaranteed.”"
-        },
-        {
-          "type": "p",
-          "text": "As of Tuesday morning, Mercer was still without power, adding it was so cold he stayed in bed."
-        },
-        {
-          "type": "h",
-          "text": "'It’s just nuts'"
-        },
-        {
-          "type": "p",
-          "text": "Thousands are still without power and many woke up Tuesday to assess the damage high winds and snow had left, like cracked trees."
-        },
-        {
-          "type": "p",
-          "text": "“It’s just nuts, the wind was just crazy,” said Glenda Lane, who lives on Anderson Avenue, where around 10 p.m. a large tree was ripped from the root and fell onto a Newfoundland and Labrador Housing Corporation building."
-        },
-        {
-          "type": "p",
-          "text": "“I heard a big crash and couldn’t see out my window. All I could see was snow and branches,” she told Radio-Canada."
-        },
-        {
-          "type": "p",
-          "text": "Lane said she still has to assess possible damage after the tree is removed."
-        },
-        {
-          "type": "p",
-          "text": "High winds from Monday's winter storm downed trees, tearing some off by the roots. (Laura Howells/CBC)"
-        },
-        {
-          "type": "p",
-          "text": "For people like Carlos Torre of Mexico City, Monday evening’s storm was a shocking welcome to the province."
-        },
-        {
-          "type": "p",
-          "text": "“Sure, in Mexico you might get some wind but nothing like this,” said Torre, who arrived 19 days ago for university."
-        },
-        {
-          "type": "p",
-          "text": "“It makes a pretty chaotic combination,” he said, referring to the wind and the debris it left strewn around."
-        },
-        {
-          "type": "p",
-          "text": "Download our free CBC News app to sign up for push alerts for CBC Newfoundland and Labrador. Sign up for our daily headlines newsletter here. Click here to visit our landing page."
-        },
-        {
-          "type": "p",
-          "text": "With files from Laura Howells, Patrick Butler and Ariana Kelland"
-        }
-      ],
-      "truncated": false,
-      "fx": 6,
-      "source_of_text": "page"
     },
     {
       "id": "grd-3i1ktp",
