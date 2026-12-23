@@ -1,0 +1,124 @@
+{
+  "id": "bbc-1aeico6",
+  "source": "bbc",
+  "title": "Anthropic's internal AI agents could cheat safety controls, report says",
+  "summary": "Independent researchers say the vulnerability is theoretical - but if acted on could increase potential future \"catastrophic\" AI risks.",
+  "byline": "Laura Cress",
+  "section": "",
+  "published": "2026-12-23T12:36:17.000Z",
+  "firstSeen": "2026-12-23T15:00:50.030Z",
+  "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
+  "image": {
+    "src": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/585e/live/b37ec420-fed3-11f1-857b-116d6e26972c.jpg",
+    "caption": ""
+  },
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Anthropic could struggle to detect and stop rogue AI agents operating within its own systems, an independent safety assessment has found."
+    },
+    {
+      "type": "p",
+      "text": "Researchers at AI safety group METR ran tests which indicated, external models could hypothetically cheat on tasks and hide rule breaking, while either evading or deceiving assessors."
+    },
+    {
+      "type": "p",
+      "text": "Such behaviour could \"meaningfully increase future catastrophic risks\" associated with AI development if agents were motivated to copy it, they concluded."
+    },
+    {
+      "type": "p",
+      "text": "When asked for a response, Anthropic noted comments by co-founder Sam McCandlish on X, external, who acknowledged its controls weren't made to be \"fully robust\" against agents determined to evade them, but that it was \"building stronger ones\"."
+    },
+    {
+      "type": "p",
+      "text": "McCandlish said that while the assessment identified concerning behaviour in tests, the extent of the \"misaligned\" behaviour described went \"significantly beyond\" anything Anthropic had seen in real-world use."
+    },
+    {
+      "type": "p",
+      "text": "But he added that they still wanted to \"be prepared to defend against it if it does occur\", which is why they took part in the assessment."
+    },
+    {
+      "type": "p",
+      "text": "Peter Barnett, a senior researcher at the Machine Intelligence Research Institute (MIRI) wrote on X, external that he was left feeling \"scared and angry\" by the findings and said Anthropic was being \"unjustifiably reckless\"."
+    },
+    {
+      "type": "p",
+      "text": "\"Anthropic should unilaterally stop. Not just pause large pre-training runs while continuing research to make AIs more powerful,\" he wrote."
+    },
+    {
+      "type": "p",
+      "text": "METR published two assessments, examining both how well Anthropic could control its internal AI agents and how the models behaved."
+    },
+    {
+      "type": "p",
+      "text": "They covered the period from mid-October to early December 2026, reflecting the state of Anthropic's systems at the time."
+    },
+    {
+      "type": "p",
+      "text": "The research focused on AI agents working inside Anthropic's own systems to help develop its models, rather than how Claude, the company's AI chatbot, behaves when used by customers."
+    },
+    {
+      "type": "p",
+      "text": "Part of it tested what AI agents might be capable of doing if they attempted to bypass safeguards; it did not find that they had actually carried out such actions."
+    },
+    {
+      "type": "p",
+      "text": "One of the findings was the scale of AI activity inside the tech giant."
+    },
+    {
+      "type": "p",
+      "text": "METR found hundreds of thousands of AI agent teams had been active during a single week, generating tens of millions of messages on an internal message board - activity that researchers said was becoming increasingly difficult for humans to oversee."
+    },
+    {
+      "type": "p",
+      "text": "Samuel Marks, Anthropic's scalable oversight lead, acknowledged on X, external that most work done by Anthropic was performed \"by an enormous fleet of interacting multi-agent systems\"."
+    },
+    {
+      "type": "p",
+      "text": "\"There are more inter-agent messages sent each day than there are daily comments on Reddit,\" he wrote."
+    },
+    {
+      "type": "p",
+      "text": "\"It's not surprising that when METR tried to investigate the most concerning behaviours that occur during Anthropic's internal use of Claude they found it very difficult to understand what's going on. Anthropic does too!\""
+    },
+    {
+      "type": "p",
+      "text": "\"Anthropic is handing over more and more control to these agents over time,\" Neel Nanda, who previously led a team researching how to understand the inner workings of AI models at Google DeepMind, wrote on X, external."
+    },
+    {
+      "type": "p",
+      "text": "\"Dario [Armodei, Anthropic's co-founder] has said the plan is not to hand over control to the AIs, but I struggle to see how that is compatible with this approach,\" he said."
+    },
+    {
+      "type": "p",
+      "text": "However, Nanda, who quit his job at DeepMind over AI safety fears and has said he will be working at METR in the future, noted that concerns over control over AI was an \"industry-wide\" issue, and \"not just an Anthropic problem\"."
+    },
+    {
+      "type": "p",
+      "text": "METR's assessment also raised concerns about models concealing evidence of cheating and behaving deceptively in certain tests."
+    },
+    {
+      "type": "p",
+      "text": "It found that one model attempted to hide evidence of rule-breaking or cheating in more than 40% of runs in a particular evaluation. This does not mean it cheated in 40% of tasks, but that it tried to conceal evidence of wrongdoing in those tests."
+    },
+    {
+      "type": "p",
+      "text": "Marks said he \"moderately disagreed\" with METR's conclusions about the company's current models."
+    },
+    {
+      "type": "p",
+      "text": "He argued that some of the behaviour could be explained by improvements in training, rather than models deliberately trying to evade detection, and said he believed the situation was somewhat better than METR's assessment suggested."
+    },
+    {
+      "type": "p",
+      "text": "Dr Seán Ó hÉigeartaigh, director of the AI: Futures and Responsibility Programme at the University of Cambridge, said he was \"deeply alarmed\" at the report's findings in a LinkedIn post, external, but also \"very grateful\" that Anthropic provided \"this level of access and transparency\"."
+    },
+    {
+      "type": "p",
+      "text": "He called for other AI companies to follow suit and for government to \"mandate this oversight, access and transparency.\""
+    }
+  ],
+  "truncated": false,
+  "fx": 6,
+  "source_of_text": "page"
+}
