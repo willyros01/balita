@@ -1,6 +1,6 @@
 {
   "version": "0.17.20",
-  "updated": "2026-12-23T03:01:08.682Z",
+  "updated": "2026-12-23T03:31:03.283Z",
   "sources": [
     {
       "id": "inq",
@@ -59,7 +59,7 @@
       "summary": "MANILA, Philippines — US President Donald Trump discussed trade and investment opportunities with Filipino billionaire Enrique Razon Jr. during a meeting in Florida, US Ambassador to the Philippines…",
       "byline": "cbuban",
       "section": "Headlines",
-      "published": "2026-12-23T03:00:54.037Z",
+      "published": "2026-12-23T03:30:49.650Z",
       "firstSeen": "2026-12-22T21:53:56.443Z",
       "url": "https://globalnation.inquirer.net/353507/trump-talks-shop-with-tycoon-enrique-razon-jr",
       "image": {
@@ -84,10 +84,13 @@
       "summary": "SEOUL &#8212; North Korea slammed Tokyo&#8217;s new security strategy as a &#8220;reckless&#8221; military buildup and warned that it could make Japan a target, the country&#8217;s state news agency…",
       "byline": "dlejano",
       "section": "Asia",
-      "published": "2026-12-23T03:00:52.222Z",
+      "published": "2026-12-23T03:30:47.697Z",
       "firstSeen": "2026-12-23T01:00:48.029Z",
       "url": "https://globalnation.inquirer.net/353513/north-korea-threatens-to-target-japan-over-military-buildup-kcna",
-      "image": null,
+      "image": {
+        "src": "https://globalnation.inquirer.net/files/2026/12/North-Korea-threatens-to-target-Japan-over-military-buildup-___-KCNA-scaled.jpg",
+        "caption": ""
+      },
       "blocks": [
         {
           "type": "p",
@@ -106,7 +109,7 @@
       "summary": "KABUL &#8212; Cut off from qualifying as doctors, nurses, midwives and more, Afghan women have turned to clandestine learning or sought to escape their country, an AFP investigation found. The…",
       "byline": "dlejano",
       "section": "Latest Global Nation Stories",
-      "published": "2026-12-23T03:00:50.179Z",
+      "published": "2026-12-23T03:30:45.863Z",
       "firstSeen": "2026-12-23T02:12:44.368Z",
       "url": "https://globalnation.inquirer.net/353516/how-afghan-women-are-resisting-medical-school-ban",
       "image": {
@@ -123,6 +126,1061 @@
       "fx": 6,
       "source_of_text": "summary",
       "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
+    },
+    {
+      "id": "inqn-5sln7u",
+      "source": "inqn",
+      "title": "PCG: Over 43,000 passengers monitored across PH ports",
+      "summary": "MANILA, Philippines — The Philippine Coast Guard recorder over 43,000 passengers across all ports nationwide on Wednesday amid the Christmas holiday travel influx. From 12 a.m. to 6 a.m., the PCG…",
+      "byline": "ctulipat",
+      "section": "Latest new stories",
+      "published": "2026-12-23T03:30:45.863Z",
+      "firstSeen": "2026-12-23T03:30:45.863Z",
+      "url": "https://newsinfo.inquirer.net/2362227/pcg-over-43000-passengers-monitored-across-ph-ports",
+      "image": {
+        "src": "https://newsinfo.inquirer.net/files/2026/11/Batangas-Southern-Luzon-ports-see-passenger-surge-as-ASEAN-long-weekend-begins-.png",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "MANILA, Philippines — The Philippine Coast Guard recorder over 43,000 passengers across all ports nationwide on Wednesday amid the Christmas holiday travel influx."
+        },
+        {
+          "type": "p",
+          "text": "From 12 a.m. to 6 a.m., the PCG logged 22,405 outbound and 21,447 inbound passengers, adding that it also inspected 168 vessels and 57 motorbancas."
+        },
+        {
+          "type": "p",
+          "text": "The PCG also shared that all of its districts, stations, and sub-stations were placed on heightened alert from December 18, 2026 to January 5, 2027, “in anticipation of the increased volume of passengers traveling for Pasko 2026.”"
+        },
+        {
+          "type": "p",
+          "text": "The agency then encouraged the seafaring public to contact it agency through its official Facebook page or the Coast Guard Public Affairs Service at 0927-560-7729 with any concerns or queries."
+        },
+        {
+          "type": "p",
+          "text": "Meanwhile, the Parañaque Integrated Terminal Exchange (PITX) said that it logged 1,007,629 passengers from December 18 to 22, 2026. Of this figure, the highest single-day volume was recorded on December 22 with 205,842 passengers."
+        },
+        {
+          "type": "p",
+          "text": "PITX added that 66,131 passengers were recorded in the terminal as of 10 a.m. Wednesday./ts"
+        }
+      ],
+      "truncated": false,
+      "fx": 6,
+      "source_of_text": "page"
+    },
+    {
+      "id": "inqg-15qjbus",
+      "source": "inqg",
+      "title": "Russian attacks kill 7 in Ukraine hours before Christmas truce",
+      "summary": "KYIV &#8212; Russia launched ballistic missiles at Ukraine, killing at least seven people, Ukrainian authorities said Wednesday, hours before a Christmas truce was set to take effect. In Kyiv,…",
+      "byline": "dlejano",
+      "section": "Europe",
+      "published": "2026-12-23T03:30:45.756Z",
+      "firstSeen": "2026-12-23T03:00:50.120Z",
+      "url": "https://globalnation.inquirer.net/353519/russian-attacks-kill-7-in-ukraine-hours-before-christmas-truce",
+      "image": {
+        "src": "https://globalnation.inquirer.net/files/2026/12/Russian-attacks-kill-7-in-Ukraine-hours-before-Christmas-truce.jpg",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "KYIV &#8212; Russia launched ballistic missiles at Ukraine, killing at least seven people, Ukrainian authorities said Wednesday, hours before a Christmas truce was set to take effect. In Kyiv, rescuers found one person dead in the courtyard of an apartment block where a fire broke out after a nighttime strike, the State Emergency Service of"
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "doorway HTTP 403; direct HTTP 403"
+    },
+    {
+      "id": "inqn-1lw7n5a",
+      "source": "inqn",
+      "title": "Sotto says Go, Padilla have no legal standing to block his VP nomination",
+      "summary": "MANILA, Philippines — Senate President Pro Tempore Vicente “Tito” Sotto III on Wednesday said Senators Christopher “Bong” Go and Robin Padilla have no legal standing to ask the Supreme Court (SC) to…",
+      "byline": "arlenelim",
+      "section": "Latest news",
+      "published": "2026-12-23T03:30:45.756Z",
+      "firstSeen": "2026-12-23T03:30:45.756Z",
+      "url": "https://newsinfo.inquirer.net/2362231/sotto-says-go-padilla-have-no-legal-standing-to-block-his-vp-nomination",
+      "image": {
+        "src": "https://newsinfo.inquirer.net/files/2026/12/tito-sotto2-21dec2026.jpg",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "MANILA, Philippines — Senate President Pro Tempore Vicente “Tito” Sotto III on Wednesday said Senators Christopher “Bong” Go and Robin Padilla have no legal standing to ask the Supreme Court (SC) to stop Congress from confirming his nomination as vice president."
+        },
+        {
+          "type": "p",
+          "text": "“They are not the parties in interest. The issue was already dismissed by the SC before even the issue of membership. They should be aware of the meaning of separation of powers,” Sotto said in a message sent to reporters."
+        },
+        {
+          "type": "p",
+          "text": "His remarks came as Go and Padilla, through their legal counsel Atty. Israelito Torreon, on Tuesday filed an urgent manifestation before the high court, seeking a temporary restraining order (TRO) or status quo ante order against the confirmation of Sotto’s nomination."
+        },
+        {
+          "type": "p",
+          "text": "President Ferdinand Marcos Jr. had nominated Sotto to succeed Sara Duterte as vice president on Monday."
+        },
+        {
+          "type": "p",
+          "text": "His nomination requires confirmation by both the Senate and the House of Representatives, voting separately."
+        },
+        {
+          "type": "p",
+          "text": "Congress is scheduled to vote on Sotto’s nomination on Wednesday."
+        },
+        {
+          "type": "p",
+          "text": "However, Go and Padilla argued that there was no vacancy in the Office of the Vice President, maintaining that Duterte was not validly convicted during her impeachment trial."
+        },
+        {
+          "type": "p",
+          "text": "They questioned the Senate impeachment court’s decision to use 14 votes, or two-thirds of the 20 senator-judges who participated in the proceedings, as the threshold for conviction, instead of the 16 votes they said were required under the 1987 Constitution."
+        },
+        {
+          "type": "p",
+          "text": "Duterte was convicted on Dec. 17 after 15 senator-judges voted to find her guilty of culpable violation of the Constitution and betrayal of public trust, resulting in her removal from office and disqualification from holding public office."
+        },
+        {
+          "type": "p",
+          "text": "In their latest filing, Go and Padilla insisted that the conviction was void because it fell short of the 16 votes they believed were constitutionally required."
+        },
+        {
+          "type": "p",
+          "text": "The senators also asked the SC to act on their pending motion for reconsideration of its Dec. 9 decision dismissing their earlier petitions challenging the Senate impeachment court’s voting threshold."
+        },
+        {
+          "type": "p",
+          "text": "The high court had previously ruled that the consolidated petitions involved a political question."
+        },
+        {
+          "type": "p",
+          "text": "Upon Sotto’s nomination Monday, Padilla likewise expressed that it would be better for the senator-judges who did not vote for Duterte’s conviction to abstain from the confirmation proceedings for Sotto’s nomination."
+        },
+        {
+          "type": "p",
+          "text": "In response to Padilla’s remarks, Sotto said he completely understood where Padilla was coming from."
+        },
+        {
+          "type": "p",
+          "text": "Sotto also said that he, too, would abstain from his own confirmation as the nominee. /apl"
+        }
+      ],
+      "truncated": false,
+      "fx": 6,
+      "source_of_text": "page"
+    },
+    {
+      "id": "abs-wgeayi",
+      "source": "abs",
+      "title": "PNP on alert ahead of CPP anniversary, warns vs possible rebel attacks",
+      "summary": "The Philippine National Police (PNP) has heightened security in areas with known communist rebel presence ahead of the Communist Party of the Philippines' (CPP) anniversary on Dec. 26 over concerns…",
+      "byline": "",
+      "section": "",
+      "published": "2026-12-23T03:28:01.000Z",
+      "firstSeen": "2026-12-23T03:30:45.757Z",
+      "url": "https://www.abs-cbn.com/news/nation/2026/12/23/pnp-on-alert-ahead-of-cpp-anniversary-warns-vs-possible-rebel-attacks-1128",
+      "image": null,
+      "blocks": [
+        {
+          "type": "p",
+          "text": "The Philippine National Police (PNP) has heightened security in areas with known communist rebel presence ahead of the Communist Party of the Philippines' (CPP) anniversary on Dec. 26 over concerns on possible attacks and other hostile activities."
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "headline only by design — this outlet blocks article pages"
+    },
+    {
+      "id": "abs-jzrpr7",
+      "source": "abs",
+      "title": "BINI looks back on landmark 2026 in year-end diary special",
+      "summary": "Trailer for 'BINI Diaries:2026 Year-End Edition' released",
+      "byline": "",
+      "section": "",
+      "published": "2026-12-23T03:27:30.000Z",
+      "firstSeen": "2026-12-23T03:30:46.513Z",
+      "url": "https://www.abs-cbn.com/entertainment/showbiz/music/2026/12/23/bini-looks-back-on-landmark-2026-in-year-end-diary-special-1127",
+      "image": null,
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Trailer for 'BINI Diaries:2026 Year-End Edition' released"
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "headline only by design — this outlet blocks article pages"
+    },
+    {
+      "id": "gma-17odx0b",
+      "source": "gma",
+      "title": "Tito Sotto says Padilla, Go's bid to stop VP confirmation has no legal standing",
+      "summary": "Senate President Pro Tempore and nominated vice president Vicente \"Tito\" Sotto III on Wednesday shrugged off the motion by Senators Robin Padilla and Bong Go for the Supreme Court (SC) to issue a…",
+      "byline": "GISELLE OMBAY, GMA News",
+      "section": "",
+      "published": "2026-12-23T03:22:36.000Z",
+      "firstSeen": "2026-12-23T03:30:45.841Z",
+      "url": "https://www.gmanetwork.com/news/topstories/nation/1013480/tito-sotto-says-padilla-go-s-bid-to-stop-vp-confirmation-has-no-legal-standing/story/",
+      "image": {
+        "src": "https://images.gmanews.tv/webpics/2026/12/Screenshot_2026-12-21_170459_2026_12_21_17_06_27.jpg",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Published December 23, 2026 11:22am"
+        },
+        {
+          "type": "p",
+          "text": "Senate President Pro Tempore and nominated vice president Vicente \"Tito\" Sotto III on Wednesday shrugged off the motion by Senators Robin Padilla and Bong Go for the Supreme Court (SC) to issue a temporary restraining order against his confirmation."
+        },
+        {
+          "type": "p",
+          "text": "Sotto, whose nomination as vice president is set to be acted on by Congress this afternoon, said the bid of two of his colleagues has “no legal standing.”"
+        },
+        {
+          "type": "p",
+          "text": "“They are not the parties in interest. The issue was already dismissed by the SC before even the issue of membership,” Sotto said."
+        },
+        {
+          "type": "p",
+          "text": "“They should be aware of the meaning of separation of powers,” he added."
+        },
+        {
+          "type": "p",
+          "text": "Meanwhile, in a post on X, formerly Twitter, Senator Panfilo Lacson expressed hope that Padilla and Go \"would at least respect the decision of the Impeachment Court, the Supreme Court, and the President’s prerogative under the Constitution.\""
+        },
+        {
+          "type": "quote",
+          "text": "@gmanews Without questioning my two colleagues’ right to exercise this option, sana naman i-respeto na lang ang decision ng Impeachment Court, Supreme Court at prerogative ng Pangulo sa ilalim ng Saligang Batas.— PING LACSON (@iampinglacson) December 23, 2026"
+        },
+        {
+          "type": "p",
+          "text": "In an urgent motion, Padilla and Go, through their legal counsel, Israelito Torreon, argued that there is no vacancy in the Office of the Vice President."
+        },
+        {
+          "type": "p",
+          "text": "Torreon said the \"very urgent motion for reconsideration\" filed by Padilla and Go on December 14 regarding the December 9 ruling of the SC on the voting threshold required to convict former vice president Sara Duterte \"remains unresolved.\""
+        },
+        {
+          "type": "p",
+          "text": "The Senate impeachment court on December 17 convicted Duterte, with a vote of 15-4-1, on charges of unexplained wealth. The verdict ousted her as vice president and permanently disqualified her from holding public office."
+        },
+        {
+          "type": "p",
+          "text": "Article VII, Section 9 of the 1987 Philippine Constitution states that: Whenever there is a vacancy in the Office of the Vice President during the term for which he was elected, the President shall nominate a Vice President from among the members of the Senate and the House of Representatives who shall assume office upon confirmation by a majority vote of all the members of both Houses of the Congress, voting separately. —AOL, GMA News"
+        }
+      ],
+      "truncated": false,
+      "fx": 6,
+      "source_of_text": "page"
+    },
+    {
+      "id": "rap-5lpnu6",
+      "source": "rap",
+      "title": "Clint Eastwood, famed tough guy actor and Oscar-winning director, dies at 96",
+      "summary": "A spokesperson for the Eastwood family confirms that the actor died of natural causes",
+      "byline": "Reuters",
+      "section": "Celebrities",
+      "published": "2026-12-23T03:19:58.000Z",
+      "firstSeen": "2026-12-23T03:30:45.757Z",
+      "url": "https://www.rappler.com/people/obituary/clint-eastwood-dies/",
+      "image": {
+        "src": "https://www.rappler.com/tachyon/2025/05/clint-PEOPLE-CLINT-EASTWOOD.jpg",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Actor and director Clint Eastwood attends the AFI 2019 Awards luncheon in Los Angeles, California, US, January 3, 2020."
+        },
+        {
+          "type": "p",
+          "text": "A spokesperson for the Eastwood family confirms that the actor died of natural causes"
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "Clint Eastwood, the iconic actor and Oscar-winning director, passed away at the age of 96 due to natural causes.",
+            "He was known for his roles in films like 'Dirty Harry' and 'the Man with No Name', and won multiple Academy Awards for directing and producing films such as 'Unforgiven' and 'Million Dollar Baby'.",
+            "In addition to his film career, Eastwood served as the mayor of Carmel, California, and was recognized for his contributions to both cinema and politics."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "This is AI-generated. Read the article for full context. Report any errors."
+        },
+        {
+          "type": "p",
+          "text": "Clint Eastwood, who defined movie-screen machismo portraying steely characters such as Dirty Harry and “the Man with No Name” before becoming an Oscar-winning director, has died at the age of 96."
+        },
+        {
+          "type": "p",
+          "text": "Susie Arons, a spokesperson for the Eastwood family, confirmed that the actor died of natural causes."
+        },
+        {
+          "type": "p",
+          "text": "Age had done little to slow Eastwood, who carried on making movies well into his 90s. In 2024, he directed “Juror No. 2,” a courtroom drama. Three years earlier, he directed and starred in “Cry Macho,” a Western about a former rodeo star who travels to Mexico to locate the teenage son of a rancher."
+        },
+        {
+          "type": "p",
+          "text": "Such roles playing rugged cowboys — or hard-nosed cops — were Eastwood’s quintessential parts. But acting tough was not his only Hollywood skill, and he had the Oscars to prove it. He won Academy Awards for producing and directing the 1992 Western “Unforgiven” and two more for producing and directing 2004’s “Million Dollar Baby,” the moving tale of an underdog boxer. He was nominated for seven other Oscars and was also given a lifetime achievement award."
+        },
+        {
+          "type": "p",
+          "text": "He even made a foray into politics in 1986 when he was elected mayor of Carmel, California, the small oceanside town where he owned a restaurant."
+        },
+        {
+          "type": "p",
+          "text": "Eastwood was a college dropout when he began his acting career in 1955 with small, often uncredited roles in forgettable movies like “Revenge of the Creature.”"
+        },
+        {
+          "type": "p",
+          "text": "He started building his strong-silent-type image by playing cowboy Rowdy Yates on the television series “Rawhide” in 1959, which led to even stronger and more silent types as the star of the Sergio Leone-directed Westerns “A Fistful of Dollars,” “For a Few Dollars More” and “The Good, the Bad and the Ugly” in the mid-1960s."
+        },
+        {
+          "type": "p",
+          "text": "Leone’s “spaghetti Westerns” — so called because they were financed by Italian studios — made Eastwood a movie star. He was “the Man with No Name,” clad in a serape and flat-brimmed hat, squinting as he gnawed a ragged, skinny cigar, and brandishing a long-barreled revolver that he was not the slightest bit reluctant to use."
+        },
+        {
+          "type": "p",
+          "text": "A few years later Eastwood had another character just as memorable as his Western gunslinger and just as stoic, intense and prone to gunplay — and only slightly more talkative."
+        },
+        {
+          "type": "p",
+          "text": "Harry Callahan was a fearless San Francisco Police Department inspector who was equally intolerant of bureaucracy and crime. Eastwood portrayed him in five movies, starting with “Dirty Harry” in 1971. The character summed up his approach to law enforcement in 1973’s “Magnum Force” by saying: “Nothing wrong with shooting as long as the right people get shot.”"
+        },
+        {
+          "type": "p",
+          "text": "In “Dirty Harry” he took aim at a suspect who seemed to be assessing his chances against Callahan and his revolver, and intoned: “Being as this is a .44 Magnum, the most powerful handgun in the world and would blow your head clean off, you’ve got to ask yourself one question: Do I feel lucky? Well, do ya, punk?”"
+        },
+        {
+          "type": "p",
+          "text": "But perhaps his most famous quote came when he dared a lowlife to shoot a hostage in “Sudden Impact” in 1983. Callahan took aim with his own gun and calmly said, “Go ahead, make my day.”"
+        },
+        {
+          "type": "p",
+          "text": "Eastwood went on to play many more gunslingers and Old West figures in “Hang ‘Em High,” “Joe Kidd,” “High Plains Drifter,” “The Outlaw Josey Wales,” “Pale Rider,” “Unforgiven” and “Paint Your Wagon,” a musical in which he had an unlikely singing role."
+        },
+        {
+          "type": "p",
+          "text": "So linked with Westerns was he that in 1990’s “Back to the Future III,” when Michael J. Fox’s Marty McFly travels back to 1885, he gives his name as “Clint Eastwood.”"
+        },
+        {
+          "type": "p",
+          "text": "“I never considered myself a cowboy because I wasn’t,” Eastwood once said. “But I guess when I got into cowboy gear I looked enough like one to convince people that I was.”"
+        },
+        {
+          "type": "p",
+          "text": "Eastwood made his directing debut with “Play Misty for Me” in 1971. By the 1990s he was just as likely to be directing and producing a movie as starring in one. In some three dozen feature films, he built a reputation as a straightforward director who did not brood over each scene, needed few takes to get what he wanted and finished his movies on schedule and on budget."
+        },
+        {
+          "type": "p",
+          "text": "In addition to winning the directorial Oscar for “Million Dollar Baby,” Eastwood was nominated for a best actor award for playing the trainer of an ill-fated boxer in the film. He also had a nomination for lead actor, playing a hired gun who comes out of retirement, when “Unforgiven” won him his first directing Oscar."
+        },
+        {
+          "type": "p",
+          "text": "Eastwood’s “Mystic River” in 2003 earned him a directing nomination and was up for best picture. He directed Sean Penn and Tim Robbins to Oscar-winning performances in the movie."
+        },
+        {
+          "type": "p",
+          "text": "Eastwood also slipped into comedy, playing opposite an orangutan in “Every Which Way but Loose” in 1978 and “Any Which Way You Can” in 1980. He indulged his lifelong love of jazz by directing “Bird,” the story of saxophonist Charlie Parker, in 1988 and showed a softer side in the romance “The Bridges of Madison County” in 1995."
+        },
+        {
+          "type": "p",
+          "text": "In 2006 Eastwood took on an ambitious project — making two movies about the battle of Iwo Jima in World War Two. One film, “Flags of Our Fathers,” was about the American servicemen who raised the flag on the Pacific island; the other, “Letters From Iwo Jima,” told the story of the battle from the Japanese perspective. The latter led to Oscar nominations for best picture and for Eastwood’s directing."
+        },
+        {
+          "type": "p",
+          "text": "Later projects included “Gran Torino,” a drama about a cranky old man in a changing neighborhood; “Invictus,” about the 1995 South African rugby team; “J. Edgar” about former FBI Director J. Edgar Hoover; “Jersey Boys,” the musical story of the Four Seasons; “Sully” about a heroic airline pilot; and 2014’s “American Sniper,” a biographical film about military sniper Chris Kyle, which became one of Eastwood’s biggest commercial successes and received an Oscar nomination for best picture."
+        },
+        {
+          "type": "p",
+          "text": "Politically, he spent two years as mayor of Carmel. A self-described libertarian, he usually backed moderate Republicans. His biggest political moment came when he spoke at the 2012 Republican National Convention, mocking President Barack Obama by addressing an empty chair."
+        },
+        {
+          "type": "p",
+          "text": "Eastwood was born in San Francisco on May 31, 1930. His first exposure to the movie business was as a delivery man who happened to have the Universal film studio on his route. A friend who worked there got him an audition, which led to a contract."
+        },
+        {
+          "type": "p",
+          "text": "Eastwood had eight children and was married twice. He also had a long-term relationship with Sondra Locke, who starred with him in several movies. – Rappler.com"
+        }
+      ],
+      "truncated": false,
+      "fx": 6,
+      "source_of_text": "page"
+    },
+    {
+      "id": "abs-1fqeya",
+      "source": "abs",
+      "title": "Zanjoe Marudo, Ria Atayde mark first church wedding anniversary",
+      "summary": "Celebrity couple Ria Atayde and Zanjoe Marudo marked their first church wedding anniversary.",
+      "byline": "",
+      "section": "",
+      "published": "2026-12-23T03:17:25.000Z",
+      "firstSeen": "2026-12-23T03:30:47.742Z",
+      "url": "https://www.abs-cbn.com/entertainment/showbiz/celebrities/2026/12/23/zanjoe-marudo-ria-atayde-mark-first-church-wedding-anniversary-1117",
+      "image": null,
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Celebrity couple Ria Atayde and Zanjoe Marudo marked their first church wedding anniversary."
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "headline only by design — this outlet blocks article pages"
+    },
+    {
+      "id": "abs-1p4no9y",
+      "source": "abs",
+      "title": "Ronnie Liang spreads Christmas cheer on the streets",
+      "summary": "Singer and pilot Ronnie Liang performed Christmas carols on the streets, and instead of receiving gifts, he distributed groceries and cash to ordinary Filipinos.",
+      "byline": "",
+      "section": "",
+      "published": "2026-12-23T03:16:36.000Z",
+      "firstSeen": "2026-12-23T03:30:50.205Z",
+      "url": "https://www.abs-cbn.com/entertainment/showbiz/celebrities/2026/12/23/ronnie-liang-spreads-christmas-cheer-on-streets-1116",
+      "image": null,
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Singer and pilot Ronnie Liang performed Christmas carols on the streets, and instead of receiving gifts, he distributed groceries and cash to ordinary Filipinos."
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "headline only by design — this outlet blocks article pages"
+    },
+    {
+      "id": "inq-5qxoio",
+      "source": "inq",
+      "title": "Sotto says Go, Padilla have no legal standing to block his VP nomination",
+      "summary": "MANILA, Philippines — Senate President Pro Tempore Vicente “Tito” Sotto III on Wednesday said Senators Christopher “Bong” Go and Robin Padilla have no legal standing to ask the Supreme Court (SC) to…",
+      "byline": "Isabelle Pechay",
+      "section": "",
+      "published": "2026-12-23T03:15:10.000Z",
+      "firstSeen": "2026-12-23T03:30:45.756Z",
+      "url": "https://newsinfo.inquirer.net/2362231/sotto-says-go-padilla-have-no-legal-standing-to-block-his-vp-nomination",
+      "image": {
+        "src": "https://newsinfo.inquirer.net/files/2026/12/tito-sotto2-21dec2026-620x411.jpg",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "MANILA, Philippines — Senate President Pro Tempore Vicente “Tito” Sotto III on Wednesday said Senators Christopher “Bong” Go and Robin Padilla have no legal standing to ask the Supreme Court (SC) to stop Congress from confirming his nomination as vice president."
+        },
+        {
+          "type": "p",
+          "text": "“They are not the parties in interest. The issue was already dismissed by the SC before even the issue of membership. They should be aware of the meaning of separation of powers,” Sotto said in a message sent to reporters."
+        },
+        {
+          "type": "p",
+          "text": "His remarks came as Go and Padilla, through their legal counsel Atty. Israelito Torreon, on Tuesday filed an urgent manifestation before the high court, seeking a temporary restraining order (TRO) or status quo ante order against the confirmation of Sotto’s nomination."
+        },
+        {
+          "type": "p",
+          "text": "President Ferdinand Marcos Jr. had nominated Sotto to succeed Sara Duterte as vice president on Monday."
+        },
+        {
+          "type": "p",
+          "text": "His nomination requires confirmation by both the Senate and the House of Representatives, voting separately."
+        },
+        {
+          "type": "p",
+          "text": "Congress is scheduled to vote on Sotto’s nomination on Wednesday."
+        },
+        {
+          "type": "p",
+          "text": "However, Go and Padilla argued that there was no vacancy in the Office of the Vice President, maintaining that Duterte was not validly convicted during her impeachment trial."
+        },
+        {
+          "type": "p",
+          "text": "They questioned the Senate impeachment court’s decision to use 14 votes, or two-thirds of the 20 senator-judges who participated in the proceedings, as the threshold for conviction, instead of the 16 votes they said were required under the 1987 Constitution."
+        },
+        {
+          "type": "p",
+          "text": "Duterte was convicted on Dec. 17 after 15 senator-judges voted to find her guilty of culpable violation of the Constitution and betrayal of public trust, resulting in her removal from office and disqualification from holding public office."
+        },
+        {
+          "type": "p",
+          "text": "In their latest filing, Go and Padilla insisted that the conviction was void because it fell short of the 16 votes they believed were constitutionally required."
+        },
+        {
+          "type": "p",
+          "text": "The senators also asked the SC to act on their pending motion for reconsideration of its Dec. 9 decision dismissing their earlier petitions challenging the Senate impeachment court’s voting threshold."
+        },
+        {
+          "type": "p",
+          "text": "The high court had previously ruled that the consolidated petitions involved a political question."
+        },
+        {
+          "type": "p",
+          "text": "Upon Sotto’s nomination Monday, Padilla likewise expressed that it would be better for the senator-judges who did not vote for Duterte’s conviction to abstain from the confirmation proceedings for Sotto’s nomination."
+        },
+        {
+          "type": "p",
+          "text": "In response to Padilla’s remarks, Sotto said he completely understood where Padilla was coming from."
+        },
+        {
+          "type": "p",
+          "text": "Sotto also said that he, too, would abstain from his own confirmation as the nominee. /apl"
+        }
+      ],
+      "truncated": false,
+      "fx": 6,
+      "source_of_text": "page"
+    },
+    {
+      "id": "inq-1jmlgph",
+      "source": "inq",
+      "title": "Cebu North Bus Terminal: Fewer passengers expected because...",
+      "summary": "LAPU-LAPU CITY, Cebu — Fewer passengers are expected at the Cebu North Bus Terminal (CNBT) as Ceres bus operations serving Northern Cebu gradually move to a new facility in Mandaue City. Ahmed…",
+      "byline": "dsingson",
+      "section": "",
+      "published": "2026-12-23T03:14:45.000Z",
+      "firstSeen": "2026-12-23T03:30:45.862Z",
+      "url": "https://cebudailynews.inquirer.net/796522/cebu-north-bus-terminal-fewer-passengers-expected-because",
+      "image": {
+        "src": "https://cebudailynews.inquirer.net/files/2026/10/IMG_8585-620x349.jpg",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "LAPU-LAPU CITY, Cebu — Fewer passengers are expected at the Cebu North Bus Terminal (CNBT) as Ceres bus operations serving Northern Cebu gradually move to a new facility in Mandaue City."
+        },
+        {
+          "type": "p",
+          "text": "Ahmed Cuizon, general manager of CNBT and the Cebu South Bus Terminal (CSBT), said half of Ceres’ bus fleet had already relocated to the Ayala Malls Gatewalk Bus Terminal."
+        },
+        {
+          "type": "p",
+          "text": "The remaining units will continue operating at CNBT until the end of the year."
+        },
+        {
+          "type": "p",
+          "text": "Cuizon said the transfer would likely reduce the number of commuters using the provincial terminal."
+        },
+        {
+          "type": "p",
+          "text": "“Mo-minus na siguro ang gidaghanon sa mga pasahero dira sa Cebu North Bus Terminal tungod kay 50 porsyento sa mga buses sa Ceres gibalhin naman didto sa [Ayala] Gatewalk,” Cuizon told reporters."
+        },
+        {
+          "type": "p",
+          "text": "(The number of passengers at the Cebu North Bus Terminal may decrease, as 50 percent of Ceres buses have already been transferred to [Ayala] Gatewalk.)"
+        },
+        {
+          "type": "p",
+          "text": "Earlier reports said the relocation is being carried out in phases, covering Ceres services to Northern Cebu and inter-island destinations, with full migration expected to begin on Jan. 4, 2027."
+        },
+        {
+          "type": "p",
+          "text": "CNBT is situated in the North Reclamation Area beside SM City Cebu, while the Ayala Malls Gatewalk Transport Terminal is located in Subangdaku, Mandaue City."
+        },
+        {
+          "type": "h",
+          "text": "Terminal fees"
+        },
+        {
+          "type": "p",
+          "text": "Cuizon acknowledged that the departure of some Ceres buses could affect CNBT’s revenue but said generating income was not the provincial government’s primary concern."
+        },
+        {
+          "type": "p",
+          "text": "“Sa pagkakaron, we’re not even counting the income. Wa ta magkwenta sa kita sa terminal tungod kay serbisyo man atong giapas, dili mga income,” Cuizon said."
+        },
+        {
+          "type": "p",
+          "text": "(For now, we’re not even considering the income generated. We are not calculating the terminal’s earnings because our priority is to provide a service, not to generate income.)"
+        },
+        {
+          "type": "p",
+          "text": "He said Gov. Pamela Baricuatro ordered the suspension of terminal fee collections after bus operators requested a rollback of the charges."
+        },
+        {
+          "type": "p",
+          "text": "The Provincial Economic Enterprise Council (EEC) formalized the suspension through a resolution, which remains effective until further notice."
+        },
+        {
+          "type": "p",
+          "text": "Cuizon added that the province were not anticipating collecting terminal fees during the holiday season."
+        },
+        {
+          "type": "p",
+          "text": "Despite the transfer, he said Ceres could continue stationing some buses at CNBT for commuters who prefer using the existing terminal."
+        },
+        {
+          "type": "p",
+          "text": "The provincial government also encouraged the company to retain units servicing the northernmost destinations, particularly Daanbantayan."
+        },
+        {
+          "type": "p",
+          "text": "This would ensure that passengers in towns and cities along the route could still board and disembark at their usual stops."
+        },
+        {
+          "type": "h",
+          "text": "South terminal’s influx of passengers"
+        },
+        {
+          "type": "p",
+          "text": "Meanwhile, Ceres buses will remain at the CSBT, where passenger traffic is expected to stay high throughout the holiday season."
+        },
+        {
+          "type": "p",
+          "text": "“Magpabilin na daghan gihapon kay magdagsa ang mga pasahero adto (The terminal is still expected to be crowded as passengers continue to flock there),” Cuizon said."
+        },
+        {
+          "type": "p",
+          "text": "According to Cuizon, the CSBT normally serves more than 20,000 passengers daily during peak travel seasons."
+        },
+        {
+          "type": "p",
+          "text": "The CNBT is projected to accommodate roughly half of that daily passenger volume."
+        },
+        {
+          "type": "p",
+          "text": "He identified Dec. 21 to 23 and Dec. 28 to 30 as the expected busiest travel periods this holiday season."
+        },
+        {
+          "type": "p",
+          "text": "To accommodate holiday commuters, the Cebu Provincial Government has also brought back its Libreng Sakay program at both terminals."
+        },
+        {
+          "type": "p",
+          "text": "The free transportation service will operate on selected dates from Dec. 22 to 31, 2026, helping reduce travel expenses and provide assistance to vulnerable passengers during the holiday rush. / with a report by Lyle Andales"
+        }
+      ],
+      "truncated": false,
+      "fx": 6,
+      "source_of_text": "page"
+    },
+    {
+      "id": "abs-11gysvu",
+      "source": "abs",
+      "title": "Train derails in Tokyo, injuring 5",
+      "summary": "A train derailed in Tokyo on Wednesday and left five people injured, officials said, a rare occurrence in a country known for its excellent rail safety record.",
+      "byline": "",
+      "section": "",
+      "published": "2026-12-23T03:13:18.000Z",
+      "firstSeen": "2026-12-23T03:30:53.673Z",
+      "url": "https://www.abs-cbn.com/news/world/2026/12/23/train-derails-in-tokyo-media-1057",
+      "image": null,
+      "blocks": [
+        {
+          "type": "p",
+          "text": "A train derailed in Tokyo on Wednesday and left five people injured, officials said, a rare occurrence in a country known for its excellent rail safety record."
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "headline only by design — this outlet blocks article pages"
+    },
+    {
+      "id": "inq-13u98sk",
+      "source": "inq",
+      "title": "PCG: Over 43,000 passengers monitored across PH ports",
+      "summary": "MANILA, Philippines — The Philippine Coast Guard recorder over 43,000 passengers across all ports nationwide on Wednesday amid the Christmas holiday travel influx. From 12 a.m. to 6 a.m., the PCG…",
+      "byline": "Dianne Sampang",
+      "section": "",
+      "published": "2026-12-23T03:11:06.000Z",
+      "firstSeen": "2026-12-23T03:30:46.836Z",
+      "url": "https://newsinfo.inquirer.net/2362227/pcg-over-43000-passengers-monitored-across-ph-ports",
+      "image": {
+        "src": "https://newsinfo.inquirer.net/files/2026/11/Batangas-Southern-Luzon-ports-see-passenger-surge-as-ASEAN-long-weekend-begins--620x349.png",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "MANILA, Philippines — The Philippine Coast Guard recorder over 43,000 passengers across all ports nationwide on Wednesday amid the Christmas holiday travel influx."
+        },
+        {
+          "type": "p",
+          "text": "From 12 a.m. to 6 a.m., the PCG logged 22,405 outbound and 21,447 inbound passengers, adding that it also inspected 168 vessels and 57 motorbancas."
+        },
+        {
+          "type": "p",
+          "text": "The PCG also shared that all of its districts, stations, and sub-stations were placed on heightened alert from December 18, 2026 to January 5, 2027, “in anticipation of the increased volume of passengers traveling for Pasko 2026.”"
+        },
+        {
+          "type": "p",
+          "text": "The agency then encouraged the seafaring public to contact it agency through its official Facebook page or the Coast Guard Public Affairs Service at 0927-560-7729 with any concerns or queries."
+        },
+        {
+          "type": "p",
+          "text": "Meanwhile, the Parañaque Integrated Terminal Exchange (PITX) said that it logged 1,007,629 passengers from December 18 to 22, 2026. Of this figure, the highest single-day volume was recorded on December 22 with 205,842 passengers."
+        },
+        {
+          "type": "p",
+          "text": "PITX added that 66,131 passengers were recorded in the terminal as of 10 a.m. Wednesday./ts"
+        }
+      ],
+      "truncated": false,
+      "fx": 6,
+      "source_of_text": "page"
+    },
+    {
+      "id": "abs-shzsw6",
+      "source": "abs",
+      "title": "'PBB' teases visit of Ong family for Jeo's birthday",
+      "summary": "The Ong family visited the Pinoy Big Brother house to surprise Kapamilya housemate Jeo Ong on his birthday.",
+      "byline": "",
+      "section": "",
+      "published": "2026-12-23T03:07:21.000Z",
+      "firstSeen": "2026-12-23T03:30:53.802Z",
+      "url": "https://www.abs-cbn.com/entertainment/showbiz/movies-series/2026/12/23/-pbb-teases-visit-of-ong-family-for-jeo-s-birthday-1107",
+      "image": null,
+      "blocks": [
+        {
+          "type": "p",
+          "text": "The Ong family visited the Pinoy Big Brother house to surprise Kapamilya housemate Jeo Ong on his birthday."
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "headline only by design — this outlet blocks article pages"
+    },
+    {
+      "id": "abs-1esdvwc",
+      "source": "abs",
+      "title": "Metro's Holiday Food List: The Best Gifts for People Who Love Savory Things",
+      "summary": "Discover Manila's best savory holiday food gifts, from artisanal Negros cheeses and gourmet dips to Filipino pantry staples, bottled condiments, focaccia, and thoughtfully curated food hampers.",
+      "byline": "",
+      "section": "",
+      "published": "2026-12-23T03:07:20.000Z",
+      "firstSeen": "2026-12-23T03:30:53.807Z",
+      "url": "https://www.abs-cbn.com/food/2026/12/18/metros-holiday-food-list-the-best-gifts-for-people-who-love-savory-things-1110",
+      "image": null,
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Discover Manila's best savory holiday food gifts, from artisanal Negros cheeses and gourmet dips to Filipino pantry staples, bottled condiments, focaccia, and thoughtfully curated food hampers."
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "headline only by design — this outlet blocks article pages"
+    },
+    {
+      "id": "abs-1bzl6i5",
+      "source": "abs",
+      "title": "PNP tracks possible online network preying on Filipino children",
+      "summary": "The Philippine National Police (PNP) on Wednesday said it was investigating whether a wider network was using online platforms to groom Filipino children and influence them to commit acts of violence…",
+      "byline": "",
+      "section": "",
+      "published": "2026-12-23T03:04:35.000Z",
+      "firstSeen": "2026-12-23T03:30:54.322Z",
+      "url": "https://www.abs-cbn.com/news/nation/2026/12/23/pnp-tracks-possible-online-network-preying-on-filipino-children-1104",
+      "image": null,
+      "blocks": [
+        {
+          "type": "p",
+          "text": "The Philippine National Police (PNP) on Wednesday said it was investigating whether a wider network was using online platforms to groom Filipino children and influence them to commit acts of violence following the arrest of a 12-year-old British national in London."
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "headline only by design — this outlet blocks article pages"
+    },
+    {
+      "id": "inq-1eoq6gg",
+      "source": "inq",
+      "title": "The way home for Christmas: Cebu's Christmas tables bring loved ones together for the holidays",
+      "summary": "For Filipinos, Christmas is a season of coming home, reuniting with family, and making time for the people who matter. Across Cebu, Bohol, and Panglao, hotels and resorts are preparing festive dining…",
+      "byline": "fvistal",
+      "section": "",
+      "published": "2026-12-23T03:03:24.000Z",
+      "firstSeen": "2026-12-23T03:30:47.746Z",
+      "url": "https://cebudailynews.inquirer.net/796479/cebu-christmas-dining-and-holiday-food-offers-for-2026",
+      "image": {
+        "src": "https://cebudailynews.inquirer.net/files/2026/12/1223WAYHOMEXMASARTICLECP-620x349.png",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "For Filipinos, Christmas is a season of coming home, reuniting with family, and making time for the people who matter."
+        },
+        {
+          "type": "p",
+          "text": "The dishes may change, the destinations may differ, and the celebrations may take place around different tables, but the reason for coming together stays the same."
+        },
+        {
+          "type": "p",
+          "text": "Across Cebu, Bohol, and Panglao, hotels and resorts are preparing festive dining experiences for the 2026 holiday season, giving families, friends, and loved ones different ways to celebrate through shared meals, familiar traditions, and new experiences."
+        },
+        {
+          "type": "p",
+          "text": "From traditional Filipino delicacies and Noche Buena feasts to international cuisine and seaside dinners, these gatherings reflect why coming together remains one of the most meaningful parts of Christmas."
+        },
+        {
+          "type": "h",
+          "text": "The journey home means coming together again"
+        },
+        {
+          "type": "p",
+          "text": "For many Cebuanos, the holidays bring a welcome pause from the routines and responsibilities that keep families apart throughout the year. Some travel back to their hometowns after working in other cities or provinces, while others make time for relatives they rarely see because of demanding schedules and everyday commitments."
+        },
+        {
+          "type": "p",
+          "text": "Behind every reunion are journeys, sacrifices, and the anticipation of finally sitting around the same table again."
+        },
+        {
+          "type": "p",
+          "text": "Food has always been part of this experience. In Filipino households, preparing Noche Buena, sharing favorite dishes, and serving traditional Christmas delicacies are ways of expressing care and preserving family traditions. Even the simplest meal can become meaningful when shared with people who have been missed."
+        },
+        {
+          "type": "image",
+          "src": "https://cebudailynews.inquirer.net/files/2026/12/1223WAYHOMEXMASARTICLEWATERFRONT-1200x740.png",
+          "caption": "Madeleine brings back Filipino Christmas flavors through Pamanit sa Simbang Gabi, featuring traditional holiday delicacies starting at ₱40 nett from December 16 to 24. | Photo by Waterfront Cebu City Hotel & Casino"
+        },
+        {
+          "type": "p",
+          "text": "This is also why Christmas dining continues to take different forms across Cebu. At Waterfront Cebu City Hotel & Casino, Madeleine brings back the familiar flavors of the season through Pamanit sa Simbang Gabi, featuring traditional Filipino holiday delicacies from December 16 to 24, starting at ₱40 nett."
+        },
+        {
+          "type": "image",
+          "src": "https://cebudailynews.inquirer.net/files/2026/12/1223WAYHOMEXMASARTICLEBAI-1200x740.png",
+          "caption": "Café bai’s Unwrap the Piso Magic offers Christmas Day lunch and dinner buffets, with one companion dining for just ₱1 when accompanied by a full-paying adult. | Photo by The Reef Resort Mactan bai Hotel Cebu"
+        },
+        {
+          "type": "p",
+          "text": "Meanwhile, bai Hotel Cebu offers families another reason to gather on Christmas Day through Café bai’s Unwrap the Piso Magic. Its December 25 lunch buffet costs ₱1,888 nett per person, while dinner is priced at ₱2,288 nett, with the promotional offer allowing a companion to dine for just ₱1 when accompanied by one full-paying adult."
+        },
+        {
+          "type": "h",
+          "text": "Different tables, one reason to celebrate"
+        },
+        {
+          "type": "p",
+          "text": "While some families look forward to traditional Christmas meals, others welcome the opportunity to explore different flavors and settings. Across Cebu and nearby island destinations, festive dining experiences offer alternatives for those planning reunions, treating loved ones, or simply making the most of their time together."
+        },
+        {
+          "type": "p",
+          "text": "At Radisson RED Cebu, RED OUIBAR Kitchen presents three opportunities to gather: Very RED Christmas Eve on December 24 at ₱2,500 per adult, followed by Merry RED Christmas Brunch on December 25 at ₱2,000 and A Night of RED Christmas Cheer that evening at ₱2,200."
+        },
+        {
+          "type": "image",
+          "src": "https://cebudailynews.inquirer.net/files/2026/12/1223WAYHOMEXMASARTICLERADRED-1200x740.png",
+          "caption": "Radisson RED Cebu serves up festive Christmas Eve dinner and Christmas Day brunch and dinner buffets at RED OUIBAR Kitchen for memorable holiday gatherings. | Photo by Radisson RED Cebu"
+        },
+        {
+          "type": "p",
+          "text": "BE Resort Mactan, meanwhile, brings a family-oriented touch to Christmas Eve through A Jingle & Jam Christmas with Benny at SALT Restaurant & Bar, featuring a Noche Buena buffet, acoustic music, holiday activities, a photo booth, and a Christmas movie night by the beach. The first 10 registrants also receive a free Benny the Bear plush."
+        },
+        {
+          "type": "p",
+          "text": "For those spending the holidays in Bohol, BE Grand Resort Bohol offers a Grand Noche Buena on December 24, from 6 PM to 10 PM, at ₱3,500 nett per adult. South Palms Panglao gives diners two distinct reasons to gather at Tiya’s House, with Brazilian Churrasco Night on December 23 and Tides and Flavors: Sea-to-table Dining Experience on December 25. Both dinner experiences run from 6 PM to 10 PM and cost ₱2,500 nett per person."
+        },
+        {
+          "type": "p",
+          "text": "In Mactan, Shangri-La Mactan brings together different culinary traditions through its festive dining offerings. Families can enjoy Filipino specialties and cultural performances at Buko Bar, a five-course Italian Christmas experience at Acqua, international selections at Tides, or Chinese dining at Tea of Spring. Its broader holiday offerings also include Christmas bakes such as Panettone, Stollen Bread, and Bûche de Noël, giving families additional treats to bring home and share."
+        },
+        {
+          "type": "image",
+          "src": "https://cebudailynews.inquirer.net/files/2026/12/1223WAYHOMEXMASARTICLETHEREEF-1200x740.png",
+          "caption": "Celebrate Christmas Eve by the sea with HWR8’s Seaside Holiday Feast, featuring a Spanish-Filipino dinner buffet on December 24. | Photo by The Reef Resort Mactan"
+        },
+        {
+          "type": "p",
+          "text": "The Reef Island Resort Mactan adds a seaside setting to Christmas Eve through its Seaside Holiday Feast at HWR8 Southeast Asian Cuisine. The Spanish-Filipino dinner buffet on December 24 runs from 5:30 PM to 9:30 PM and costs ₱2,495 per person, inclusive of VAT and subject to a 10% service charge."
+        },
+        {
+          "type": "p",
+          "text": "At Mövenpick Hotel Mactan Island Cebu, the Festive Night Use Package combines a Balearic Lifestyle Dining Experience at Forum with access to resort amenities, leisure activities, and the hotel’s Chocolate Hour. Available daily until December 30, the package costs ₱3,450 nett."
+        },
+        {
+          "type": "image",
+          "src": "https://cebudailynews.inquirer.net/files/2026/12/1223WAYHOMEXMASARTICLEHOLIDAYINN-1200x740.png",
+          "caption": "Celebrate with European-inspired holiday flavors at Sevii Christkindlmarkt, a festive dinner buffet available on December 24 and 25. | Photo by Holiday Inn Cebu City"
+        },
+        {
+          "type": "p",
+          "text": "Holiday Inn Cebu City also brings an international holiday tradition closer to home through Sevii Christkindlmarkt, a European Christmas market-inspired dinner buffet. Available on December 24 and 25 from 6 PM to 10 PM, the experience costs ₱1,677 nett per person on Christmas Eve and ₱1,377 nett on Christmas Day."
+        },
+        {
+          "type": "p",
+          "text": "At NUSTAR Resort Cebu, Your Holiday Village at NUSTAR brings together different dining experiences across its restaurants and lounges. Guests can explore Filipino set menus at Fina, a six-course Italian celebration at Il Primo, Chinese specialties at Xin Tian Di and Mott 32 Cebu, and Japanese grill selections at Umishō. Fili Café offers a festive buffet, while the Fili Lobby Lounge and NUSTAR Lobby Lounge provide afternoon tea experiences. For larger gatherings, festive buffet, family-style, and set-menu packages start at ₱2,500."
+        },
+        {
+          "type": "p",
+          "text": "Beyond hotels and resorts, Cebu’s shopping destinations are also giving families more ways to make their holiday tables special."
+        },
+        {
+          "type": "p",
+          "text": "At Ayala Malls Central Bloc, Abacá Baking Company offers a Holiday Gift Box for ₱1,295, featuring approximately 75 pieces of handcrafted baked treats, while Bigby’s Christmas Ham, Yang Hero’s free 1.5-liter Coke with orders of at least 1,000 grams of malatang, and Brique Modern Kitchen’s free brownie with a minimum ₱1,500 spend add to the season’s offerings. At Ayala Center Cebu, families can bring home a familiar Filipino favorite in a new form through Manila Creamery’s vegan, dairy-free Biko Gelato or pick up cakes and desserts from Dessert Factory for sharing."
+        },
+        {
+          "type": "image",
+          "src": "https://cebudailynews.inquirer.net/files/2026/12/1223WAYHOMEXMASARTICLECENTRALBLOC-1200x740.png",
+          "caption": "From Abacá Baking Company’s handcrafted Holiday Gift Box to festive treats from Bigby’s, Yang Hero, and Brique Modern Kitchen, Ayala Malls Central Bloc brings more flavors to the Christmas table. | Photo by Ayala Malls Central Bloc"
+        },
+        {
+          "type": "p",
+          "text": "Meanwhile, the newly opened Ayala Malls Gatewalk in Mandaue City adds another gathering destination, with dining choices including House of Lechon, Chika-an, Yappari Steak, Dai Pa Dong, Yang Hero, Brique Modern Kitchen, and other local and international food establishments."
+        },
+        {
+          "type": "p",
+          "text": "These offerings bring the spirit of sharing beyond the traditional Christmas feast, making even a simple mall visit an opportunity to enjoy good food and spend time together."
+        },
+        {
+          "type": "h",
+          "text": "Making memories beyond the Christmas feast"
+        },
+        {
+          "type": "p",
+          "text": "The variety of holiday dining experiences across Cebu and neighboring destinations reflects how families celebrate Christmas differently. Some prefer the familiarity of Filipino dishes, while others look forward to exploring new cuisines or spending the occasion in a resort setting. What connects these experiences is the opportunity to make time for one another."
+        },
+        {
+          "type": "p",
+          "text": "For Cebuanos, these offerings also provide practical alternatives for organizing reunions, especially for families whose members return from different parts of the country or abroad. Restaurants, hotels, and resorts become additional gathering places where relatives and friends can reconnect without having to plan every detail of a celebration themselves."
+        },
+        {
+          "type": "image",
+          "src": "https://cebudailynews.inquirer.net/files/2026/12/1223WAYHOMEXMASARTICLECP-1200x740.png",
+          "caption": "Explore Cebu and nearby destinations’ 2026 Christmas dining experiences, where festive food, family reunions, and shared holiday moments come together. | Photo by bai Hotel Cebu, The Reef Resort Mactan, and Waterfront Cebu City Hotel & Casino"
+        },
+        {
+          "type": "p",
+          "text": "But beyond the food, decorations, and festive activities, the most meaningful part of any Christmas gathering remains the people who make the effort to be there. The dishes may change, the destinations may differ, and the celebrations may take place around different tables, but the reason for coming together stays the same."
+        },
+        {
+          "type": "p",
+          "text": "This Christmas, the greatest journey is the one that brings us back to each other."
+        },
+        {
+          "type": "image",
+          "src": "https://cebudailynews.inquirer.net/files/2026/06/Footer-CDN-BrandRoom.png",
+          "caption": "CDN Brand"
+        }
+      ],
+      "truncated": false,
+      "fx": 6,
+      "source_of_text": "page"
+    },
+    {
+      "id": "inq-rz2r3r",
+      "source": "inq",
+      "title": "Fair weather expected across Visayas; heat index to hit 39°C mid-week",
+      "summary": "LAPU-LAPU CITY, Cebu — Generally fair weather is expected across the Visayas on Wednesday, Dec. 23, although residents may still experience hot and humid conditions, the state weather bureau said.…",
+      "byline": "dbongcac",
+      "section": "",
+      "published": "2026-12-23T03:02:00.000Z",
+      "firstSeen": "2026-12-23T03:30:50.210Z",
+      "url": "https://cebudailynews.inquirer.net/796544/fair-weather-expected-across-visayas-heat-index-to-hit-39c-mid-week",
+      "image": {
+        "src": "https://cebudailynews.inquirer.net/files/2026/12/12-23-Cebu-weather-620x341.jpeg",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "LAPU-LAPU CITY, Cebu — Generally fair weather is expected across the Visayas on Wednesday, Dec. 23, although residents may still experience hot and humid conditions, the state weather bureau said."
+        },
+        {
+          "type": "p",
+          "text": "The Pagasa Visayas Regional Services Division (PRSD) said in its daily weather outlook that partly cloudy to cloudy skies, with isolated rain showers or thunderstorms, will prevail across the region due to the Easterlies."
+        },
+        {
+          "type": "p",
+          "text": "Similar weather conditions are expected in Palawan, including the Kalayaan Islands, and Occidental Mindoro."
+        },
+        {
+          "type": "p",
+          "text": "Winds across the Visayas will remain light to moderate, coming from the east to northeast, while coastal waters are expected to be slight to moderate."
+        },
+        {
+          "type": "h",
+          "text": "Heat index"
+        },
+        {
+          "type": "p",
+          "text": "Despite the generally fair weather, heat indices in several parts of the Visayas could climb to 39 degrees Celsius (°C), placing residents under conditions that require extreme caution."
+        },
+        {
+          "type": "p",
+          "text": "The following are the projected heat indices at Pagasa’s monitoring stations:"
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "Roxas, Capiz – 38°C",
+            "Iloilo – 37°C",
+            "La Granja, Negros Occidental – 38°C",
+            "Dumaguete, Negros Oriental – 38°C",
+            "Mactan, Cebu – 37°C",
+            "Panglao, Bohol – 39°C",
+            "Siquijor – 37°C",
+            "Catbalogan, Samar – 37°C",
+            "Guiuan, Eastern Samar – 39°C",
+            "Tacloban, Leyte – 38°C",
+            "Maasin, Southern Leyte – 36°C"
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Pagasa warned that prolonged exposure to these heat conditions could lead to heat cramps and exhaustion, which may progress to heat stroke."
+        },
+        {
+          "type": "p",
+          "text": "To reduce the risk of heat-related illnesses, the public was advised to drink plenty of water and wear lightweight, breathable clothing."
+        },
+        {
+          "type": "p",
+          "text": "Residents were also encouraged to avoid hot beverages and limit strenuous outdoor activities during the hottest hours of the day."
+        },
+        {
+          "type": "p",
+          "text": "The heat index refers to how hot the body feels when actual air temperature and relative humidity are considered together."
+        },
+        {
+          "type": "h",
+          "text": "Weather systems"
+        },
+        {
+          "type": "p",
+          "text": "Meanwhile, Pagasa reported that no low-pressure area (LPA) was being monitored inside or outside the Philippine Area of Responsibility as of 5 a.m. Wednesday."
+        },
+        {
+          "type": "p",
+          "text": "Earlier reports said no LPA is expected to develop for the remainder of the year."
+        },
+        {
+          "type": "p",
+          "text": "Meanwhile, the Northeast Monsoon, locally known as Amihan, continues to affect Extreme Northern Luzon."
+        },
+        {
+          "type": "p",
+          "text": "The Easterlies, or warm winds originating from the Pacific Ocean, will bring partly cloudy to cloudy skies with isolated rain showers or thunderstorms to the rest of the country."
+        },
+        {
+          "type": "p",
+          "text": "Generally fair weather is likewise expected across the Visayas during the Christmas and New Year holidays."
+        }
+      ],
+      "truncated": false,
+      "fx": 6,
+      "source_of_text": "page"
     },
     {
       "id": "inqn-1wy5s44",
@@ -326,51 +1384,242 @@
       "source_of_text": "page"
     },
     {
-      "id": "inqg-15qjbus",
-      "source": "inqg",
-      "title": "Russian attacks kill 7 in Ukraine hours before Christmas truce",
-      "summary": "KYIV &#8212; Russia launched ballistic missiles at Ukraine, killing at least seven people, Ukrainian authorities said Wednesday, hours before a Christmas truce was set to take effect. In Kyiv,…",
-      "byline": "dlejano",
-      "section": "Europe",
-      "published": "2026-12-23T03:00:50.120Z",
-      "firstSeen": "2026-12-23T03:00:50.120Z",
-      "url": "https://globalnation.inquirer.net/353519/russian-attacks-kill-7-in-ukraine-hours-before-christmas-truce",
+      "id": "inq-w0tyl5",
+      "source": "inq",
+      "title": "LTFRB orders bus firms to explain terminal lapses amid Christmas rush",
+      "summary": "MANILA, Philippines — The Land Transportation Franchising and Regulatory Board (LTFRB) has ordered bus operators to explain deficiencies in their terminals after surprise inspections found passengers…",
+      "byline": "Dexter Cabalza",
+      "section": "",
+      "published": "2026-12-23T03:00:33.000Z",
+      "firstSeen": "2026-12-23T03:30:53.680Z",
+      "url": "https://newsinfo.inquirer.net/2362222/ltfrb-orders-bus-firms-to-explain-terminal-lapses-amid-christmas-rush",
       "image": {
-        "src": "https://globalnation.inquirer.net/files/2026/12/Russian-attacks-kill-7-in-Ukraine-hours-before-Christmas-truce.jpg",
+        "src": "https://newsinfo.inquirer.net/files/2026/04/Passengers-Bus-terminal-Holy-week-05April2026_3-620x413.jpg",
         "caption": ""
       },
       "blocks": [
         {
           "type": "p",
-          "text": "KYIV &#8212; Russia launched ballistic missiles at Ukraine, killing at least seven people, Ukrainian authorities said Wednesday, hours before a Christmas truce was set to take effect. In Kyiv, rescuers found one person dead in the courtyard of an apartment block where a fire broke out after a nighttime strike, the State Emergency Service of"
+          "text": "MANILA, Philippines — The Land Transportation Franchising and Regulatory Board (LTFRB) has ordered bus operators to explain deficiencies in their terminals after surprise inspections found passengers suffering from heat and long lines as they tried to get home for Christmas."
+        },
+        {
+          "type": "p",
+          "text": "“During our inspections, we saw passengers enduring the heat, crowded waiting areas and long queues as they tried to secure a bus ride home, yet their concerns were not immediately addressed by some bus operators,” acting LTFRB chair Greg Pua Jr. said in a statement on Wednesday."
+        },
+        {
+          "type": "p",
+          "text": "The LTFRB said it issued show-cause orders (SCOs) requiring the operators to explain their failure to comply with prescribed facility standards and submit supporting documents for the board’s evaluation."
+        },
+        {
+          "type": "p",
+          "text": "The regulator, however, did not identify the bus operators or disclose how many were issued the SCOs. It also did not specify the deficiencies found at each terminal."
+        },
+        {
+          "type": "p",
+          "text": "Pua, who led the surprise inspections, said the agency checked the terminals’ booking systems, restrooms and passenger waiting areas, as well as the roadworthiness of buses."
+        },
+        {
+          "type": "p",
+          "text": "“We must always put ourselves in the shoes of our passengers, who only want to travel home to their provinces safely and comfortably. Let us ensure that they receive the proper service and care they deserve for the fares they pay,” he said."
+        },
+        {
+          "type": "p",
+          "text": "According to Pua, the early processing of special permits had given bus operators ample time to prepare for the holiday rush and deploy enough buses to meet passenger demand."
+        },
+        {
+          "type": "p",
+          "text": "Earlier this month, the LTFRB approved more than 1,270 special permits for buses to accommodate the expected surge in travelers, particularly students and families."
+        },
+        {
+          "type": "p",
+          "text": "“Hindi nagkulang ang ahensya sa pagbibigay ng mga babala at paalala sa lahat ng mga operator. Kaya naman, asahan na ang mga mapatutunayang lumabag sa ating mga regulasyon ay agad na mapaparusahan alinsunod sa umiiral na batas,” Pua said."
+        },
+        {
+          "type": "p",
+          "text": "(The agency has issued ample warnings and reminders to all operators. Those found to have violated our regulations can expect to be penalized immediately in accordance with existing laws.)"
+        },
+        {
+          "type": "p",
+          "text": "Pua also directed all LTFRB regional directors to personally conduct inspections and step up monitoring of bus terminals in their jurisdictions."
+        },
+        {
+          "type": "p",
+          "text": "He urged passengers to report transportation-related complaints through the LTFRB’s 24-hour hotline 1342 or its official social media accounts and provide photos or videos to help the agency verify their complaints. /apl"
         }
       ],
-      "truncated": true,
+      "truncated": false,
       "fx": 6,
-      "source_of_text": "summary",
-      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
+      "source_of_text": "page"
     },
     {
-      "id": "abs-11gysvo",
-      "source": "abs",
-      "title": "Train derails in Tokyo—media",
-      "summary": "A train derailed in Tokyo on Wednesday, local media said, a rare occurrence in a country renowned for its excellent rail safety record.",
+      "id": "mb-1uuplyh",
+      "source": "mb",
+      "title": "Redefining family, being a parent",
+      "summary": "Dan Villegas directs from a screenplay by Therese Cayaba and Chris Martinez. Starring Kim Chiu as Mara and Paulo Avelino as Joel, we are welcomed into the world of “A Perfect Marriage.” It is the…",
       "byline": "",
       "section": "",
-      "published": "2026-12-23T02:59:38.000Z",
-      "firstSeen": "2026-12-23T03:00:50.120Z",
-      "url": "https://www.abs-cbn.com/news/world/2026/12/23/train-derails-in-tokyo-media-1059",
-      "image": null,
+      "published": "2026-12-23T02:58:00.000Z",
+      "firstSeen": "2026-12-23T03:30:45.841Z",
+      "url": "https://mb.com.ph/article/10949575/entertainment/movies-and-tv/redefining-family-being-a-parent",
+      "image": {
+        "src": "https://mb.com.ph/manilabulletin/uploads/images/2026/12/23/155900.webp",
+        "caption": ""
+      },
       "blocks": [
         {
           "type": "p",
-          "text": "A train derailed in Tokyo on Wednesday, local media said, a rare occurrence in a country renowned for its excellent rail safety record."
+          "text": "Dan Villegas directs from a screenplay by Therese Cayaba and Chris Martinez. Starring Kim Chiu as Mara and Paulo Avelino as Joel, we are welcomed into the world of “A Perfect Marriage.” It is the official Metro Manila Film Festival entry of Quantum Films, and it is a smart, entertaining slow-burn of a film that explores the meaning of both “perfect” and “marriage,” while asking us to redefine family, parenting, relationships, and happiness. The film opens December 25, and right here, I’ll say it’s a great example of mature storytelling. I loved the restraint in the main stars’ portrayals. We open the film with Mara (Kim Chiu) harvesting her eggs for an IVF procedure. We meet Joel (Paulo Avelino), her husband, and are made to understand that this is their third attempt. They badly want to be parents to help define and punctuate their marriage, and there’s talk about the high cost of these procedures and how they’re equivalent to the down payment on a condo. He works in construction, while she is in healthcare and therapy. With two eggs becoming fertile, Mara is advised to undergo complete bed rest. It’s only by chance that their help, Lorna, has stepped out for a while when someone starts ringing the bell at the gate with dogged determination. Forced to head to the driveway and answer the bell, Mara is confronted by a young boy named Gab (Zac Sibug, whose first acting job was last year’s “UnMarry”). Of Grade 9 age, he explains that his mother, Grace Santillan, just passed away in Bacolod, and he flew to Manila on his own to look for Joel. There’s obviously some history between Grace and Joel, and it’s uncanny how Mara is actually the more understanding one at the outset, showing sympathy for Gab and his plight. Confused as to why he even showed up at their home, the first true emotional moments come from the sensitive acting of Sibug as Gab. Immediately, his character resonates, and we care about him and are curious about his “truth.” Bebot, Gab’s aunt in Bacolod, is played by Eugene Domingo, who provides much of the comic relief and shafts of humor. There’s also Gab’s cooking kimchi rice as a source of some comedy and lightness. Flashbacks of Grace (Jasmine Curtis-Smith) occur, as both Joel and Gab have their respective sets of memories about her. No spoilers here, just the guarantee that the storyline is painfully true and will tear your insides out as we appreciate what the three — Mara, Joel, and Gab — are going through, with so much uncertainty in the air, blended with what they want, can’t have, or may reach out for. Themes of paternity and nature vs. nurture have their day in the film’s spotlight. We get to discover the secret desires of Mara and Joel, and what little lies they’re ready to accept to make certain circumstances come true. Perfecting restraint, I have nothing but high praise for Paulo’s portrayal of Joel. Through most of the film, he verges on being distant or even “manhid,” so you know that if he breaks down, it will be so impactful. The film works because you care about each of them, even the couple who don’t communicate that well with each other. And then there’s the boy who is desperately seeking connection. Zac is my early favorite for this MMFF’s Best Supporting Actor. Ultimately, the film asks Mara and Joel to discover each other and accept what really counts when some of the things you aspired for don’t happen. Strong acting, a compelling screenplay, and a different approach to defining what makes a romance film."
         }
       ],
       "truncated": true,
       "fx": 6,
       "source_of_text": "summary",
-      "why": "headline only by design — this outlet blocks article pages"
+      "why": "direct circuit open after repeated HTTP 403"
+    },
+    {
+      "id": "mb-1v6zdpp",
+      "source": "mb",
+      "title": "PNP pushes stronger anti-deepfake drive after viral AI-generated video call scam",
+      "summary": "As netizens were shocked by a viral video showing an elderly woman witnessing how deepfakes work during a video call with her friend, the Philippine National Police (PNP) wants to do more to protect…",
+      "byline": "",
+      "section": "",
+      "published": "2026-12-23T02:57:00.000Z",
+      "firstSeen": "2026-12-23T03:30:46.514Z",
+      "url": "https://mb.com.ph/article/10949576/philippines/national/pnp-pushes-stronger-anti-deepfake-drive-after-viral-ai-generated-video-call-scam",
+      "image": {
+        "src": "https://mb.com.ph/manilabulletin/uploads/images/2026/12/23/155901.webp",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "As netizens were shocked by a viral video showing an elderly woman witnessing how deepfakes work during a video call with her friend, the Philippine National Police (PNP) wants to do more to protect the public against artificial intelligence-generated faces and voices. PNP chief Gen. Jose Melencio C. Nartatez Jr. emphasized the need for a strong alliance among government agencies to boost public information campaigns on how people can protect themselves from cybercriminals and online scammers. “Scammers are now using technology to make deception look and sound real. We must strengthen public awareness so that Filipinos know how to recognize these schemes, verify suspicious requests, and protect themselves before becoming victims,” Nartatez said. He issued the statement after that viral video wherein the victim herself personally witnessed how online scammers generated the exact face and voice of herself in trying to dupe her friend who was sitting next to her when the video call was made. In that video, the scammer was asking her friend for a P17,000 for an alleged urgent need. The scammers also reportedly sent voice messages imitating the victim and contacted her friends and neighbors to obtain their mobile numbers, full names, and addresses under the pretense of enrolling them in a Department of Social Welfare and Development (DSWD) assistance program. Nartatez said the Anti-Cybercrime Group (ACG) has been stepping up coordination with local police units and community leaders to widen the reach of its campaign. He stressed the need to educate the public on how to spot deepfake videos, voice cloning, social media account takeovers, and other forms of identity theft. “The ACG should ensure that our cybercrime prevention campaign reaches the people most vulnerable to these schemes, not just those who regularly follow police advisories online,” said Nartatez. “Through stronger coordination with local police units and community leaders, we can build a public that is informed, alert, and harder to deceive,” he added."
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "direct circuit open after repeated HTTP 403"
+    },
+    {
+      "id": "grd-1ypbglp",
+      "source": "grd",
+      "title": "Jess Wilson fails in bid to pass protest laws ahead of Invasion Day rally as Victorian Greens, Labor and One Nation join forces",
+      "summary": "<p>Debate on move-on laws delayed as Coalition government’s plan to ram through six pieces of legislation before Christmas falters</p><ul><li><p>Get our <a…",
+      "byline": "Benita Kolovos Victorian state correspondent",
+      "section": "Victorian politics",
+      "published": "2026-12-23T02:50:06.000Z",
+      "firstSeen": "2026-12-23T03:30:45.855Z",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/23/jess-wilson-protest-laws-invasion-day-rally-as-greens-labor-one-nation-join-forces-ntwnfb",
+      "image": {
+        "src": "https://i.guim.co.uk/img/media/24bcfbab1ebb82232b28ccb598b13462af1b999a/994_0_5040_4032/master/5040.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=be5fc5cc1786a4cf42043ad6ac3e8aec",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "The Victorian Coalition government’s plan to introduce move-on laws for protesters ahead of the Invasion Day rally on 26 January has been derailed, after the Greens, Labor and One Nation joined forces to delay debate on the bill until February."
+        },
+        {
+          "type": "p",
+          "text": "The summary offences amendment (move-on powers and exclusion orders) bill was one of six pieces of legislation the new government introduced to parliament this week, with plans to sit through Christmas Eve to pass them."
+        },
+        {
+          "type": "p",
+          "text": "It was not the only bill to hit a roadblock on Wednesday, with the government yet to secure support for its tougher bail laws, as One Nation pushed for even harsher measures, calling for prisoners to be packed into jails like “sardines in a room”."
+        },
+        {
+          "type": "p",
+          "text": "The move-on bill would have reintroduced laws from the Coalition’s previous term in government, which give police and protective services officers significantly greater powers to break up demonstrations."
+        },
+        {
+          "type": "p",
+          "text": "Human rights advocates, legal groups and the Victorian Trades Hall Council had all raised concerns the laws would undermine the right to protest and were being rushed through parliament without proper consultation."
+        },
+        {
+          "type": "p",
+          "text": "The Greens, Labor and One Nation each raised concerns in the upper house on Wednesday that MPs had not been given adequate time to consider the bill, before joining forces to adjourn debate until 2 February."
+        },
+        {
+          "type": "p",
+          "text": "The opposition and Greens leader, Ellen Sandell, said the delay was a win for democracy and workers."
+        },
+        {
+          "type": "p",
+          "text": "“In her first sitting week as premier, Jess Wilson tried to attack both in one fell swoop and she failed,” Sandell said."
+        },
+        {
+          "type": "p",
+          "text": "“The Greens opposition will be working alongside the union movement and civil society to ensure these draconian laws are not just delayed, but defeated.”"
+        },
+        {
+          "type": "p",
+          "text": "Liberty Victoria’s Gemma Cafarella said Victoria had a “a proud history of protest” and she hoped the government would use the delay to reconsider the legislation, which she said would have an “unjust impact” on the right to protest and the ability of ordinary people to have a say on issues affecting them."
+        },
+        {
+          "type": "p",
+          "text": "Wilson, however, was defiant and told reporters on Wednesday it was “disappointing” the legislation would not be in place prior to Melbourne’s annual 26 January Invasion Day rally, which typically draws large crowds. She claimed such protests “can turn violent”."
+        },
+        {
+          "type": "p",
+          "text": "“The reason why we put these move-on laws to the parliament this side of Christmas, and it was a commitment of ours to do so before the election, is because we have serious concerns about potential protests on Australia Day and those protests becoming violent,” she said."
+        },
+        {
+          "type": "p",
+          "text": "“It’s disappointing that One Nation in particular teamed up with the Greens and Labor … to push these laws into February after Australia Day, and hope we do not see violent protests where Victoria police do not have the powers to keep families in the CBD safe, to help keep businesses thriving, on a day that should be a celebration.”"
+        },
+        {
+          "type": "p",
+          "text": "Wilson has previously criticised the City of Melbourne for calling for the date of Australia Day to be changed and told the council to “stay in your lane”."
+        },
+        {
+          "type": "p",
+          "text": "after newsletter promotion"
+        },
+        {
+          "type": "p",
+          "text": "On Wednesday, she said she was confident the remaining five bills could be passed before Christmas."
+        },
+        {
+          "type": "p",
+          "text": "The upper house was due to debate its proposed “adult time for adult crime” laws on Wednesday, alongside legislation expanding the previous Labor government’s workplace protection order scheme. Both were expected to pass."
+        },
+        {
+          "type": "p",
+          "text": "Tougher bail laws were scheduled for debate on Thursday but the government was yet to reach an agreement with any of the three parties in the upper house to secure their passage."
+        },
+        {
+          "type": "p",
+          "text": "One Nation has been calling for the bail laws to go further – a move that the attorney general, James Newbury, has said would be disproportionate."
+        },
+        {
+          "type": "p",
+          "text": "“I don’t think the response to every form of crime is for people to go to jail,” he said on 3AW on Wednesday."
+        },
+        {
+          "type": "p",
+          "text": "However, One Nation’s leader, Colleen Harkin, said the government should build more prisons if capacity was a concern."
+        },
+        {
+          "type": "p",
+          "text": "“Rack them [prisoners] up like sardines in a room, whatever, put in double bunks,” she said. “I’m not talking El Salvador style, but I am talking put two people in a room, for example.”"
+        },
+        {
+          "type": "p",
+          "text": "Debate on the government’s proposed tax cuts has yet to be scheduled, after the legislation passed the lower house on Wednesday. The lower house was on Wednesday debating Aidan’s law, designed to toughen sentencing for attacks on people who step in to protect others."
+        },
+        {
+          "type": "p",
+          "text": "The law is named after 22-year-old Aidan Becker, who was fatally stabbed at Mernda station after stepping in to protect a 14-year-old during an alleged violent robbery. His mother, Nathalie, said the proposed law, which was expected to pass, would create a lasting legacy for her son."
+        },
+        {
+          "type": "p",
+          "text": "“No law will bring Aidan back, and we will continue to live this nightmare for the rest of our lives. But we hope that Aidan is always remembered for his courage and compassion,” she told reporters on Wednesday."
+        }
+      ],
+      "truncated": false,
+      "fx": 6,
+      "source_of_text": "page"
     },
     {
       "id": "inq-12janr7",
@@ -581,6 +1830,31 @@
       "why": "direct circuit open after repeated HTTP 403"
     },
     {
+      "id": "mb-11q92p3",
+      "source": "mb",
+      "title": "Cavite: Where a masterplan meets enhanced connectivity",
+      "summary": "Cavite is entering an exciting phase of property development. Beyond its established reputation as a residential destination south of Metro Manila, the province is increasingly positioning itself as…",
+      "byline": "",
+      "section": "",
+      "published": "2026-12-23T02:37:00.000Z",
+      "firstSeen": "2026-12-23T03:30:50.205Z",
+      "url": "https://mb.com.ph/article/10949574/property-and-living/cavite-where-a-masterplan-meets-enhanced-connectivity",
+      "image": {
+        "src": "https://mb.com.ph/manilabulletin/uploads/images/2026/12/23/155893.webp",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Cavite is entering an exciting phase of property development. Beyond its established reputation as a residential destination south of Metro Manila, the province is increasingly positioning itself as a dynamic investment corridor where infrastructure expansion, rising property values, and emerging commercial opportunities converge. The next chapter of Cavite's growth will not simply be about building more homes. It will be about creating communities, unlocking land values, and transforming strategic locations into thriving economic centers. Cavite has stepped out of its previous stature as a suburban support area to Metro Manila. With its relatively cheaper housing costs, Cavite has drawn hundreds of thousands to settle within its boundaries, and yet many still commute daily to their jobs within Metro Manila. But the improvement of road networks in the South enabled Cavite to come to its own as an urban center and rise from its previous image as a mere suburban support area to Metro Manila. We see Cavite’s further development as a major property investment destination given the key infrastructure projects launched recently, such as the LRT 1 extension, LRT 6, and the Cavite-Laguna Expressway (CALAX). These projects should provide necessary access to growth areas in Cavite. Connecting Cavite to greater opportunities Infrastructure will remain a major catalyst for Cavite's property market. The Cavite-Laguna Expressway (CALAX), LRT-1 Cavite Extension, Cavite Bus Rapid Transit, and proposed Bataan-Cavite Interlink Bridge are expected to improve mobility and strengthen the province's connections with Metro Manila and neighboring growth centers. Based on the public projects’ infrastructure timelines, CALAX is targeted for completion in 2026, while the Cavite Bus Rapid Transit is scheduled for 2028. Other major projects, including the remaining LRT-1 Cavite Extension phases and the Bataan-Cavite Interlink Bridge, have longer development horizons. Improved accessibility should encourage developers to explore locations beyond established residential districts. Areas such as General Trias, Tanza, Trece Martires, Silang, and Naic could attract greater development interest as connectivity improves. Property appreciation: From accessibility to asset value Cavite's residential market already provides compelling evidence of sustained property demand. Colliers Philippines recorded a 96 percent cumulative take-up rate for house-and-lot developments and 94 percent for residential lot-only projects in Cavite as of the end of Q2 2026. Condominium developments also registered a healthy 92 percent take-up rate. These figures highlight the province's established residential market and provide a foundation for future expansion. Colliers Philippines data show that selected Cavite residential lot projects recorded annual price appreciation ranging from 4 percent to 7 percent, while certain house-and-lot developments registered increases of 3 percent to 17 percent annually. These historical gains demonstrate the potential for capital appreciation, although performance varies across projects and locations. Beyond housing: Cavite's flourishing economic landscape Cavite’s residential expansion creates opportunities for neighborhood retail, healthcare facilities, educational campuses, hospitality establishments, and business parks. Developers should capitalize on these opportunities by introducing mixed-use communities that combine residential, commercial, recreational, and institutional components. The province's proximity to Metro Manila, established industrial base, and expanding population provide opportunities to create more self-sustaining communities. Instead of developing purely residential enclaves, property firms should consider projects that accommodate changing lifestyles, evolving employment patterns, and growing demand for convenience. Cavite's long-term competitiveness will increasingly depend on its ability to generate economic activity within the province rather than merely accommodating workers commuting to Metro Manila. Moving forward, we expect more expansive and differentiated masterplanned communities in Cavite."
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "direct circuit open after repeated HTTP 403"
+    },
+    {
       "id": "inq-1js8oq6",
       "source": "inq",
       "title": "NY Buffalo Brad's Hot Wings opens 10th branch at Ayala Center Cebu",
@@ -732,7 +2006,32 @@
       "truncated": true,
       "fx": 6,
       "source_of_text": "summary",
-      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
+      "why": "doorway HTTP 403; direct HTTP 403"
+    },
+    {
+      "id": "mb-1jfpyo1",
+      "source": "mb",
+      "title": "5 Yves Rocher perfumes worth adding to your fragrance shelf",
+      "summary": "As we prepare to welcome a new year, it might be time to give our vanity kits a little refresh. Whether you're looking to switch up your skincare routine, experiment with new makeup, or find a…",
+      "byline": "",
+      "section": "",
+      "published": "2026-12-23T02:31:00.000Z",
+      "firstSeen": "2026-12-23T03:30:53.803Z",
+      "url": "https://mb.com.ph/article/10949573/lifestyle/fashion-and-beauty/5-yves-rocher-perfumes-worth-adding-to-your-fragrance-shelf",
+      "image": {
+        "src": "https://mb.com.ph/manilabulletin/uploads/images/2026/12/23/155897.webp",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "As we prepare to welcome a new year, it might be time to give our vanity kits a little refresh. Whether you're looking to switch up your skincare routine, experiment with new makeup, or find a fragrance that better captures your personality, a new scent can be a good place to start. If you're looking to expand your perfume collection, French beauty brand Yves Rocher has a selection of fragrances worth exploring. From fresh and floral to warm and woody, here are five scents that deserve a spot on your fragrance shelf. For the floral scent lover If floral fragrances are your go-to, you can never go wrong with Garden Party. Its blend of citrus, white flowers, and musk creates a sophisticated floral scent that strikes a balance between fresh and elegant without being too overpowering. During our wear test, we also found that its character makes it versatile enough for anyone to enjoy, regardless of gender. Plus, its Eau de Parfum formulation gives it lasting power, making it a good companion for long days and special occasions. For a light and breezy freshness Looking for something light and refreshing that you can wear all year round? Sel d'Azur might be the fragrance for you. Imagine taking a leisurely walk along the beach on a sunny day, with a cool breeze brushing against your skin. That's the kind of feeling this fragrance evokes. Its vibrant citrus notes deliver a refreshing burst of freshness, making it an easy choice for everyday wear. For a flirty and sensual trail Searching for a signature scent for your next date night? Oriental Vanille deserves a spot on your list. As its name suggests, vanilla takes center stage, offering an addictive sweetness complemented by cocoa notes. But it's not all about being sweet. The addition of leather notes lends the fragrance a deeper, more mysterious character. The result is a flirty yet sophisticated scent that leaves a memorable impression. For a fresh, green escape If you prefer something green, clean, and familiar, Naturelle Eau de Toilette is one to try. Think of waking up in the province, surrounded by lush greenery and breathing in the crisp morning air. That's the refreshing experience this fragrance brings to mind. Its bergamot notes provide a bright, citrusy opening, while jasmine and cedar add a contrasting floral and woody character. It's a lovely pick for those who enjoy understated, nature-inspired fragrances. For a woody and spicy statement If you're leaning toward a more traditionally masculine fragrance, Yves Rocher also has plenty of options to explore. One of our favorites is Ambre Noir, which delivers a bold, woody and spicy character. It has a commanding presence, much like the confident guy in the room who knows exactly what he wants. Rich and distinctive, it's a scent for those who prefer their fragrance to make a statement. Whether you're drawn to fresh citrus notes, romantic florals, sweet vanilla, or bold woody blends, finding the right fragrance is all about discovering a scent that speaks to your personality. As you welcome another year, why not make it an opportunity to explore something new? After all, the right perfume does more than leave a lasting impression on others—it can also become a little part of how you express yourself every day."
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "direct circuit open after repeated HTTP 403"
     },
     {
       "id": "inqn-27pp0c",
@@ -817,6 +2116,31 @@
       "why": "direct circuit open after repeated HTTP 403"
     },
     {
+      "id": "mb-2ur38p",
+      "source": "mb",
+      "title": "Taguig hails young athletes for 32-medal haul in Batang Pinoy",
+      "summary": "The Taguig City government hailed its young athletes for making the city proud after winning 32 medals at the 2026 Batang Pinoy National Finals in Bacolod City. The Taguig delegation secured six…",
+      "byline": "",
+      "section": "",
+      "published": "2026-12-23T02:26:00.000Z",
+      "firstSeen": "2026-12-23T03:30:53.807Z",
+      "url": "https://mb.com.ph/article/10949577/philippines/metro-manila/span-stylecolor-rgb8-8-9-font-family-arial-sans-serif-font-size-146667px-font-weight-400-text-align-start-display-inline-importantspan-stylecolor-rgb0-0-0-font-family-arial-sans-serif-display-inline-importanttaguig-hails-young-athletes-for-32-medal-haul-in-batang-pinoyspan-span",
+      "image": {
+        "src": "https://mb.com.ph/manilabulletin/uploads/images/2026/12/23/155884.webp",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "The Taguig City government hailed its young athletes for making the city proud after winning 32 medals at the 2026 Batang Pinoy National Finals in Bacolod City. The Taguig delegation secured six gold, 10 silver, and 16 bronze medals across various sporting events, placing 50th overall in the medal standings. The city government congratulated the athletes for their achievements, recognizing their dedication, perseverance, and hard work throughout the competition. “Your achievements reflect the passion and perseverance you have poured into your respective sports. You have given your fellow Taguigeños another reason to celebrate and take pride in our city's young sporting talents,” the city government said in a Facebook post. “Congratulations as well to the coaches, trainers, parents, and everyone who supported our athletes throughout their journey!,” it added. Gold medalists Among the gold medalists were Oberon Owen M. Anterola in arnis, Audrey Grace Aytona in badminton, and Bharbie Lhyn Tacalan and Queency Kaye Balitian in pencak silat. The pencak silat team composed of Aaron Kyle S. Balleta, Kzzy Crisonver M. Bermoy, and Arvin Jayden M. Villegas also captured gold in the pre-junior regu category. Taguig's under-15 baseball team likewise secured a gold medal. The team included Jarod Matthew C. Sepagan, Ergene Eliam C. Mojica, Christian T. Milla, Cyrus L. Mendoza, Ysaiah Bhryll Vladimer E. Lapag, Melbert B. Guillermo, John Paul S. Guillermo, Jess Mar M. Geronimo, Prince Jhay A. Conde, Markus Joachim D. Blanco, Craig Thurdee C. Bangayan, and Xian Rylie Aguinaldo. Silver medalists Taguig also earned 10 silver medals, with Michael Anthony R. Baguio winning in swimming and Jairah-Grace R. Cari-An securing a podium finish in arnis. Fatima Ayesha L. Ladja bagged silver in karate, while Princess Aquisha P. Acebes, Ana Fatima B. Bido, Jacob Xavier M. Tuburan, and Fhrynz Angelo S. Dolfo won silver medals in pencak silat. In wrestling, Jerrico Matthew R. Angana secured silver in the freestyle under-11 category, while Ayesha Jian M. Delos Reyes claimed two silver medals in freestyle and no-gi grappling. Bronze medalists Meanwhile, 16 bronze medals were awarded to Taguig athletes competing in arnis, karate, pencak silat, taekwondo, wrestling, and dancesport. Russel Rey D. Caharían won bronze in arnis, while Skye Georgette S. Noto, Sebastian Reign H. Cabejo, and Mohammad Hafeez L. Ladja earned bronze medals in karate. In pencak silat, bronze medalists included Kzzy Crisonver M. Bermoy, Aaron Kyle S. Balleta, Gavin Christian Punzalan, Kean Gabriel P. Marcial, and Rhian Faith D. Aguellon. The pencak silat junior regu team of Cloyd Anthony I. Bongabong, Gavin Christian Punzalan, and Jacob Xavier M. Tuburan also secured bronze, along with the pre-junior ganda pair of Ana Fatima B. Bido and Bharbie Lhyn B. Tacalan. Arya J. Antrajenda and Shane Kryzelle J. Gaan contributed bronze medals in taekwondo. In wrestling, Silva Faith Stephen and Jerrico Matthew R. Angana earned bronze medals in their respective no-gi grappling events. Completing Taguig's medal haul were dancesport athletes Ma. Rheigne Amyrr R. Atanque and Josh V. Duran, who won bronze in the Junior 1 Standard Grade B category."
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "direct circuit open after repeated HTTP 403"
+    },
+    {
       "id": "inq-11z2asa",
       "source": "inq",
       "title": "Derrick Rose, Taurasi among 1st-time Hall of Fame candidates",
@@ -839,7 +2163,7 @@
       "truncated": true,
       "fx": 6,
       "source_of_text": "summary",
-      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
+      "why": "doorway HTTP 403; direct HTTP 403"
     },
     {
       "id": "inq-149bc5u",
@@ -896,7 +2220,7 @@
       "truncated": true,
       "fx": 6,
       "source_of_text": "summary",
-      "why": "doorway circuit open after repeated HTTP 403; direct HTTP 403"
+      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
     },
     {
       "id": "inq-1rhvu1x",
@@ -1453,7 +2777,7 @@
       "firstSeen": "2026-12-23T02:12:44.368Z",
       "url": "https://globalnation.inquirer.net/353516/how-afghan-women-are-resisting-medical-school-ban",
       "image": {
-        "src": "https://www.inquirer.net/wp-content/uploads/2016/08/inquirer_def_img.jpg",
+        "src": "https://globalnation.inquirer.net/files/2026/12/How-Afghan-women-are-resisting-medical-school-ban-620x413.jpg",
         "caption": ""
       },
       "blocks": [
@@ -2531,102 +3855,6 @@
       "source_of_text": "page"
     },
     {
-      "id": "inq-h6zsdk",
-      "source": "inq",
-      "title": "NBA awards expansion franchise to Las Vegas",
-      "summary": "Las Vegas&#8217; decades-long pursuit of an NBA franchise is finally over, after the league&#8217;s board of governors unanimously voted Tuesday to accept a $13 billion bid from a group led by…",
-      "byline": "dsingson",
-      "section": "",
-      "published": "2026-12-23T01:36:03.000Z",
-      "firstSeen": "2026-12-23T02:00:57.094Z",
-      "url": "https://cebudailynews.inquirer.net/796517/nba-awards-expansion-franchise-to-las-vegas",
-      "image": {
-        "src": "https://cebudailynews.inquirer.net/files/2026/12/AFP__20261212__2309429894__v1__HighRes__ChampionshipEmiratesNbaCup2026-620x413.jpg",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "Las Vegas’ decades-long pursuit of an NBA franchise is finally over, after the league’s board of governors unanimously voted Tuesday to accept a $13 billion bid from a group led by Walmart heiress Nancy Walton Laurie and her husband, Bill Laurie, to bring a team to the U.S. casino capital."
-        },
-        {
-          "type": "p",
-          "text": "The new team will begin play in the 2029-30 season. The bid includes a $10.5 billion expansion fee and $2.5 billion for the construction of a new arena."
-        },
-        {
-          "type": "p",
-          "text": "“Las Vegas is one of the world’s most dynamic sports and entertainment markets, and we are thrilled to bring an NBA franchise to the city,” NBA Commissioner Adam Silver said. “Nancy and Bill Laurie bring valuable experience as team owners and have deep ties to the Las Vegas community, which they have called home for two decades. They share our commitment to building a first-class organization and delivering an exceptional experience for fans in a new arena designed specifically for NBA basketball.”"
-        },
-        {
-          "type": "p",
-          "text": "Tuesday’s vote led to the first expansion of the NBA in 24 years. The league awarded a team to Charlotte, North Carolina, on Dec. 18, 2002, and it began play as the Bobcats in the 2004-05 season. That pushed the league to 30 franchises, where it stayed — until now."
-        },
-        {
-          "type": "p",
-          "text": "Team owners decided last week that they had enough information to bring the Las Vegas bid to a vote, which long had been expected."
-        },
-        {
-          "type": "p",
-          "text": "“Bringing an NBA franchise to Las Vegas is a tremendous honor,” the Lauries said in a statement. “We are grateful to NBA Commissioner Adam Silver and the NBA Board of Governors for their confidence in our group. Las Vegas is one of the world’s premier sports destinations, and we look forward to building an organization that reflects the energy, passion and spirit of this incredible community.”"
-        },
-        {
-          "type": "p",
-          "text": "Next up for the league: a decision on whether to bring a team back to Seattle, with $8 billion the likely expansion fee there. A group led by Samantha Holloway, owner of the NHL’s Seattle Kraken, is the front-runner for that franchise. Las Vegas was prioritized because of the time that will be needed there for arena construction, the league repeatedly has said."
-        },
-        {
-          "type": "p",
-          "text": "If approved — and there is momentum toward a vote early in the coming year — the Seattle team also would join the NBA for 2029-30."
-        },
-        {
-          "type": "p",
-          "text": "But Tuesday belonged to Las Vegas, which already has the NFL, NHL, WNBA and Professional Women’s Hockey Association, is in line to have Major League Baseball’s Athletics in 2028 and next will be getting the NBA."
-        },
-        {
-          "type": "p",
-          "text": "If past form holds, the NBA will hold an expansion draft in the summer of 2029 to help stock the new franchise’s first roster with players left unprotected from existing teams."
-        },
-        {
-          "type": "p",
-          "text": "Expansion has been a major topic for the NBA for years, with a slew of cities — Las Vegas and Seattle, of course, along with places like Mexico City; Louisville, Kentucky; Kansas City, Missouri; Nashville, Tennessee; and Montreal — all mentioned along the way as potential targets."
-        },
-        {
-          "type": "p",
-          "text": "In March, the NBA said it would focus solely on Las Vegas and Seattle as the candidates for expansion this time around. The league’s hope was to decide on whether to expand by the end of 2026; it wasn’t a fixed deadline, but the vote on Vegas came with the calendar flip to 2027 just over a week away."
-        },
-        {
-          "type": "p",
-          "text": "Adding a team — or two, if Seattle comes back — gives the NBA a chance for other moves, such as realigning the conference lineups (which seems certain) and perhaps even reimagining the playoff bracket."
-        },
-        {
-          "type": "p",
-          "text": "“I think it gives us an opportunity .., (to) really just holistically think about the best way to present the competition,” Silver said earlier this month. “You’ve been hearing discussions for years about thinking about different playoff formats and everything else. I think once we establish these teams and a timeline for them to begin play, I think this gives us an opportunity with our Competition Committee and our general managers to really think about what competition should look like going forward.”"
-        },
-        {
-          "type": "p",
-          "text": "Las Vegas has a long history with the NBA, going back to 1983-84 when the Utah Jazz played 11 home games at UNLV — including the game where Kareem Abdul-Jabbar of the Los Angeles Lakers passed Wilt Chamberlain and became the league’s all-time scoring leader."
-        },
-        {
-          "type": "p",
-          "text": "The NBA’s Summer League started play in Las Vegas in 2004 and is now the centerpiece of the league’s offseason. The Aces are one of the WNBA’s elite teams, the NBA held its All-Star Game in Vegas in 2007 and the city played host to the NBA Cup title games in 2023, 2024 and 2025."
-        },
-        {
-          "type": "p",
-          "text": "The vote Tuesday ended a pursuit with roots tracing back to at least 1999, when then-Las Vegas Mayor Oscar Goodman went to New York and visited with then-NBA Commissioner David Stern and laid out the city’s case for a team."
-        },
-        {
-          "type": "p",
-          "text": "At the time, it seemed unlikely. Vegas had no teams. Being a gambling hotbed raised questions about if that would ever change."
-        },
-        {
-          "type": "p",
-          "text": "Many years and many attempts later, officially, it can be said: Las Vegas, welcome to the NBA."
-        }
-      ],
-      "truncated": false,
-      "fx": 6,
-      "source_of_text": "page"
-    },
-    {
       "id": "abs-97h6kh",
       "source": "abs",
       "title": "Lalaki, nagparada ng motorsiklo sa harap ng altar sa gitna ng Simbang Gabi",
@@ -3309,114 +4537,6 @@
       "source_of_text": "page"
     },
     {
-      "id": "inq-ipjbbv",
-      "source": "inq",
-      "title": "Kanlaon volcano alert level raised as quake swarm recorded - Phivolcs",
-      "summary": "BACOLOD CITY, NEGROS OCCIDENTAL, Philippines — Kanlaon Volcano’s alert status has been raised to level 3 on Tuesday evening, Dec. 22 by the Philippine Institute of Volcanology and Seismology…",
-      "byline": "dsingson",
-      "section": "",
-      "published": "2026-12-23T01:00:00.000Z",
-      "firstSeen": "2026-12-23T01:30:51.543Z",
-      "url": "https://cebudailynews.inquirer.net/796507/kanlaon-volcano-alert-level-raised-as-quake-swarm-recorded-phivolcs",
-      "image": {
-        "src": "https://cebudailynews.inquirer.net/files/2026/12/Kanlaon-12october2026-2048x1262-1-620x382.jpg",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "BACOLOD CITY, NEGROS OCCIDENTAL, Philippines — Kanlaon Volcano’s alert status has been raised to level 3 on Tuesday evening, Dec. 22 by the Philippine Institute of Volcanology and Seismology (Phivolcs)."
-        },
-        {
-          "type": "p",
-          "text": "It cited a high level of volcanic unrest following a swarm of volcano-tectonic (VT) earthquakes that could lead to a magmatic eruption for raising the alert level."
-        },
-        {
-          "type": "p",
-          "text": "Office of Civil Defense (OCD) Regional Director Donato Sermeno III said the preemptive evacuation of residents within the volcano’s 6-kilometer permanent danger zone (PDZ) will be undertaken and announced an emergency meeting among agencies on Wednesday morning ."
-        },
-        {
-          "type": "p",
-          "text": "The preemptive evacuations will cover parts of La Castellana, La Carlota City, and Bago City in Negros Occidental, as well as Canlaon City in Negros Oriental, Sermeno said."
-        },
-        {
-          "type": "p",
-          "text": "Phivolcs recommended the evacuation of communities within a 6-kilometer radius of the summit crater due to the threat of lava flows, rockfalls, pyroclastic density currents (PDCs), and related hazards."
-        },
-        {
-          "type": "p",
-          "text": "Local government units were also urged to prepare communities within the PDC hazard zone for potential subsequent evacuation in case unrest escalates and an explosive eruption becomes imminent."
-        },
-        {
-          "type": "p",
-          "text": "Phivolcs elevated the alert level at 11 p.m. after a swarm of VT earthquakes began at 9:24 p.m. beneath the volcano’s eastern flank."
-        },
-        {
-          "type": "p",
-          "text": "The tremors ranged in magnitude from 2.5 to 4.3, with the strongest felt at Intensity V in Barangay Malaiba and the city proper of Canlaon City, La Carlota City, and La Castellana."
-        },
-        {
-          "type": "p",
-          "text": "Sulfur fumes over La Carlota City and Canlaon City have been reported in recent days, with sulfur dioxide (SO2) emissions persistently elevated since June 3 at an average of 2,504 tons per day, Phivolcs said."
-        },
-        {
-          "type": "p",
-          "text": "The agency added that continuous and intensifying VT earthquake activity warns of progressive rock-fracturing beneath the volcano as ascending magma drives a path toward the surface."
-        },
-        {
-          "type": "p",
-          "text": "“This means that Kanlaon is exhibiting increasing signs of potential magmatic eruption that could threaten communities on the volcanic slopes with life-threatening volcanic hazards,” Phivolcs said."
-        },
-        {
-          "type": "p",
-          "text": "The agency strongly advised increased vigilance against potential syn-eruption lahars and sediment-laden streamflows in channels draining the edifice should intense rains occur during eruptive unrest."
-        },
-        {
-          "type": "p",
-          "text": "Phivolcs also reminded civil aviation authorities to advise pilots against flying close to the volcano’s summit, noting that ash from any sudden eruption poses hazards to aircraft."
-        },
-        {
-          "type": "p",
-          "text": "Based on prevailing wind patterns, any ash produced by eruptive activity will likely drift southwest or generally east of the summit crater, it added."
-        },
-        {
-          "type": "p",
-          "text": "“Tonight, we have experienced a series of earthquakes. I urge everyone to exercise extra caution—especially our fellow citizens in the uplands and those living near the volcano—and to remain vigilant. To those near large buildings, please take the necessary precautionary measures,” Canlaon City Mayor Jose Chubasco “Batchuk” B. Cardenas said."
-        },
-        {
-          "type": "p",
-          "text": "“Please stay calm, but always remain alert. If you need assistance, please coordinate with your respective barangays,” he said."
-        },
-        {
-          "type": "p",
-          "text": "La Castellana Mayor Rhummyla Mangilimutan also said an emergency meeting would be convened in her town to comply with instructions from Phivolcs."
-        },
-        {
-          "type": "p",
-          "text": "She said it is sad that this is occurring during Christmas."
-        },
-        {
-          "type": "p",
-          "text": "Between 9:24 p.m. and 11:57 p.m. Tuesday, 28 earthquakes occurred in Negros Island, heavily clustered around Canlaon City in Negros Oriental."
-        },
-        {
-          "type": "p",
-          "text": "Negros Oriental accounted for 21 of the tremors, 20 near Canlaon City and one near Basay,"
-        },
-        {
-          "type": "p",
-          "text": "Negros Occidental experienced seven , with three near Moises Padilla, two near La Castellana, and one each near Salvador Benedicto and Candoni."
-        },
-        {
-          "type": "p",
-          "text": "The earthquakes ranged in magnitude from 1.4 to 4.3. /cb"
-        }
-      ],
-      "truncated": false,
-      "fx": 6,
-      "source_of_text": "page"
-    },
-    {
       "id": "mb-1wv9clz",
       "source": "mb",
       "title": "The gift of better health: A healthier you this holiday season",
@@ -3491,46 +4611,6 @@
         {
           "type": "p",
           "text": "“Secretary Rubio’s directive takes a wrecking ball to that commitment, violates the law, is racist, and is an affront to the best of our nation’s values,” she said in a statement."
-        }
-      ],
-      "truncated": false,
-      "fx": 6,
-      "source_of_text": "page"
-    },
-    {
-      "id": "inq-1xnqfou",
-      "source": "inq",
-      "title": "Bicam signs P7.2-T 2027 national budget report",
-      "summary": "MANILA, Philippines — The bicameral report for the P7.2 trillion national budget for 2027 was signed on Wednesday at the Philippine International Convention Center (PICC). Committee representatives…",
-      "byline": "John Eric Mendoza",
-      "section": "",
-      "published": "2026-12-23T00:54:48.000Z",
-      "firstSeen": "2026-12-23T01:00:48.028Z",
-      "url": "https://newsinfo.inquirer.net/2362157/bicam-signs-p7-2-t-2027-national-budget-report",
-      "image": {
-        "src": "https://newsinfo.inquirer.net/files/2026/12/Bicam-16december2026-620x389.jpg",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "MANILA, Philippines — The bicameral report for the P7.2 trillion national budget for 2027 was signed on Wednesday at the Philippine International Convention Center (PICC)."
-        },
-        {
-          "type": "p",
-          "text": "Committee representatives from the House and Senate signed the budget report, and both chambers are expected to ratify it the same day."
-        },
-        {
-          "type": "p",
-          "text": "It will then be transmitted to Malacañang for President Ferdinand Marcos Jr.’s signature."
-        },
-        {
-          "type": "p",
-          "text": "Marcos is expected to sign the ratified General Appropriations Bill before Jan. 1, 2027."
-        },
-        {
-          "type": "p",
-          "text": "To recall, the three day-deliberation of the House Bill No. 10858, or the 2027 GAB, concluded at around 3 a.m. on Dec. 15./ts"
         }
       ],
       "truncated": false,
@@ -3692,95 +4772,6 @@
       "source_of_text": "page"
     },
     {
-      "id": "inq-1brt7by",
-      "source": "inq",
-      "title": "Romblon sea turtle deaths hit 254, including 209 green turtles",
-      "summary": "CALAPAN CITY, Oriental Mindoro — The number of dead sea turtles recovered along the coastlines of Romblon province has risen to 254&#8212;among them 209 green sea turtles&#8212;as authorities…",
-      "byline": "Madonna T Virola",
-      "section": "",
-      "published": "2026-12-23T00:48:29.000Z",
-      "firstSeen": "2026-12-23T01:00:48.089Z",
-      "url": "https://newsinfo.inquirer.net/2362174/romblon-sea-turtle-deaths-hit-254-including-209-green-turtles",
-      "image": {
-        "src": "https://newsinfo.inquirer.net/files/2026/12/Romblon-seeks-probe-into-rising-sea-turtle-deaths--620x349.jpg",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "CALAPAN CITY, Oriental Mindoro — The number of dead sea turtles recovered along the coastlines of Romblon province has risen to 254—among them 209 green sea turtles—as authorities continue investigating the mass mortality involving three identified species."
-        },
-        {
-          "type": "p",
-          "text": "The latest tally as of 5 p.m. on December 22 showed seven additional carcasses reported since the previous count of 247, with six recovered in Romblon town and one in the munipality of Magdiwang, according to conservation group Bayay Sibuyanon Inc., citing records from the Office of the Provincial Veterinarian."
-        },
-        {
-          "type": "p",
-          "text": "The group clarified that the seven newly reported carcasses were not necessarily turtles that died on Tuesday."
-        },
-        {
-          "type": "p",
-          "text": "Magdiwang recorded the highest number of deaths at 102, followed by the municipalities of Romblon with 98 and Cajidiocan with 28."
-        },
-        {
-          "type": "p",
-          "text": "Calatrava, San Agustin, and San Fernando logged six deaths each, while Ferrol had four, Alcantara had two, and Corcuera and Santa Fe reported one each."
-        },
-        {
-          "type": "p",
-          "text": "Of the 254 carcasses, 209 were identified as green sea turtles, 14 as hawksbill turtles, and two as olive ridley turtles. The species of the remaining 29 have yet to be determined."
-        },
-        {
-          "type": "p",
-          "text": "The figures were consolidated from reports submitted by responders through municipal agriculture offices, with further encoding in the online monitoring system to follow, Bayay Sibuyanon said."
-        },
-        {
-          "type": "p",
-          "text": "The group cautioned that sea turtle carcasses washing up long Romblon’s shores do not necessarily mean the animals died in the province, as winds and ocean currents can carry them to other areas."
-        },
-        {
-          "type": "p",
-          "text": "The Department of Environment and Natural Resources has been conducting ocean-current modeling to trace the possible origins of the stranded turtles and to guide field investigations."
-        },
-        {
-          "type": "p",
-          "text": "The agency has identified waters off northern Magdiwang in Sibuyan Island and the western and southwestern coasts of Burias Island in Masbate as possible source areas for some carcasses. However, the modeling cannot determine what killed the turtles."
-        },
-        {
-          "type": "p",
-          "text": "On Tuesday, a rescued green sea turtle named Oprah was returned to the waters off Barangay Agpanabat in Romblon town after five days of care and rehabilitation. She was found on Dec. 17 and was not included in the mortality tally. /ts"
-        }
-      ],
-      "truncated": false,
-      "fx": 6,
-      "source_of_text": "page"
-    },
-    {
-      "id": "inq-1ryhud5",
-      "source": "inq",
-      "title": "North Korea threatens to target Japan over military buildup – KCNA",
-      "summary": "SEOUL &#8212; North Korea slammed Tokyo&#8217;s new security strategy as a &#8220;reckless&#8221; military buildup and warned that it could make Japan a target, the country&#8217;s state news agency…",
-      "byline": "",
-      "section": "",
-      "published": "2026-12-23T00:47:57.000Z",
-      "firstSeen": "2026-12-23T01:00:49.642Z",
-      "url": "https://globalnation.inquirer.net/353513/north-korea-threatens-to-target-japan-over-military-buildup-kcna",
-      "image": {
-        "src": "https://www.inquirer.net/wp-content/uploads/2016/08/inquirer_def_img.jpg",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "SEOUL &#8212; North Korea slammed Tokyo&#8217;s new security strategy as a &#8220;reckless&#8221; military buildup and warned that it could make Japan a target, the country&#8217;s state news agency reported Wednesday. &#8220;As regards Japan&#8217;s reckless military moves, the DPRK has already warned that it can not but inevitably set the areas, where long-range attack weapons&#8230; are deployed, as important targets of the strategic weapon systems of the DPRK,&#8221; a Foreign Ministry spokesperson was quoted as saying by the KCNA news agency. The statement continued: &#8220;If Japan, a war criminal state, persists in realizing anachronistic daydream and escalating military tension in the region, [&hellip;]... Keep on reading: North Korea threatens to target Japan over military buildup – KCNA"
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
-    },
-    {
       "id": "grd-1fl1h3h",
       "source": "grd",
       "title": "Chile charges Anglo American executives over copper mine river spill",
@@ -3883,66 +4874,6 @@
         {
           "type": "p",
           "text": "Los Bronces holds 2% of the world’s copper reserves."
-        }
-      ],
-      "truncated": false,
-      "fx": 6,
-      "source_of_text": "page"
-    },
-    {
-      "id": "inq-11me5hw",
-      "source": "inq",
-      "title": "3-vehicle crash in Cebu City street: 2 hurt",
-      "summary": "CEBU CITY — A motorcycle-for-hire driver and his 17-year-old passenger were slightly injured after the motorcycle they were riding was involved in a three-vehicle crash along N. Escario St. in…",
-      "byline": "dsingson",
-      "section": "",
-      "published": "2026-12-23T00:42:40.000Z",
-      "firstSeen": "2026-12-23T01:00:50.152Z",
-      "url": "https://cebudailynews.inquirer.net/796509/3-vehicle-crash-in-cebu-city-street-2-hurt",
-      "image": {
-        "src": "https://cebudailynews.inquirer.net/files/2026/12/957152105_1569906171855981_3577743563252738593_n-620x465.jpg",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "CEBU CITY — A motorcycle-for-hire driver and his 17-year-old passenger were slightly injured after the motorcycle they were riding was involved in a three-vehicle crash along N. Escario St. in Barangay Kamputhaw this morning, Dec. 23."
-        },
-        {
-          "type": "p",
-          "text": "The crash involved a motorcycle, a passenger bus and a car."
-        },
-        {
-          "type": "p",
-          "text": "Initial investigation showed that the habal-habal driver lost control of his vehicle after the motorcycle’s handlebar allegedly got hit or was sideswiped by the side of the passenger bus."
-        },
-        {
-          "type": "p",
-          "text": "This caused the motorcycle to swerve and land at the front of a car traveling in another lane."
-        },
-        {
-          "type": "p",
-          "text": "The driver of the car said he tried to apply the brakes, but the it happened so quickly that he was unable to avoid hitting the motorcycle."
-        },
-        {
-          "type": "p",
-          "text": "The bus driver told CDN Digital that he was unaware of any contact, noting the no one on board heard any sound of impact or collision."
-        },
-        {
-          "type": "p",
-          "text": "The habal-habal driver and his passenger suffered cuts on their arms and refused to go to the hospital."
-        },
-        {
-          "type": "p",
-          "text": "They were, however, treated at the accident scene by emergency medical responders."
-        },
-        {
-          "type": "p",
-          "text": "The road accident caused traffic in the area."
-        },
-        {
-          "type": "p",
-          "text": "Authorities continue their investigation into the 3-vehicle crash."
         }
       ],
       "truncated": false,
@@ -7292,98 +8223,6 @@
         {
           "type": "p",
           "text": "Additional reporting by Reuters"
-        }
-      ],
-      "truncated": false,
-      "fx": 6,
-      "source_of_text": "page"
-    },
-    {
-      "id": "inqn-1puv5v9",
-      "source": "inqn",
-      "title": "Caap suspends license of pilot in chopper crash",
-      "summary": "MANILA, Philippines — The Civil Aviation Authority of the Philippines (Caap) on Tuesday said it suspended the commercial license of the pilot of the Bell 505 helicopter that crashed at the Madrigal…",
-      "byline": "cbuban",
-      "section": "Headlines",
-      "published": "2026-12-22T21:30:46.565Z",
-      "firstSeen": "2026-12-22T21:30:46.565Z",
-      "url": "https://newsinfo.inquirer.net/2362072/caap-suspends-license-of-pilot-in-chopper-crash",
-      "image": {
-        "src": "https://newsinfo.inquirer.net/files/2023/10/CAAP-LOGO-AIRPLANE-e1721718439822.png",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "MANILA, Philippines — The Civil Aviation Authority of the Philippines (Caap) on Tuesday said it suspended the commercial license of the pilot of the Bell 505 helicopter that crashed at the Madrigal Business Park in Alabang, Muntinlupa, on Dec. 13, leaving five people injured."
-        },
-        {
-          "type": "p",
-          "text": "“The suspension takes effect immediately as a preventive aviation safety measure, without prejudice to the outcome of the administrative investigation into possible violations of the Philippine Civil Aviation Regulations, including compliance with medical certification, license limitations and proficiency check requirement,” Caap said in a statement."
-        },
-        {
-          "type": "p",
-          "text": "“The suspension does not constitute a final finding of regulatory violation,” it added."
-        },
-        {
-          "type": "p",
-          "text": "Caap said a separate administrative investigation would still be conducted to determine compliance with applicable civil aviation regulations and establish whether further enforcement action was warranted. —Zacarian Sarao"
-        }
-      ],
-      "truncated": false,
-      "fx": 6,
-      "source_of_text": "page"
-    },
-    {
-      "id": "inqn-833lwo",
-      "source": "inqn",
-      "title": "Lopez: 10 DPWH officials face axe for recycled project photos",
-      "summary": "MANILA, Philippines — At least 10 project engineers of the Department of Public Works and Highways (DPWH) will be dismissed in January 2027 due to fraudulent work practices, according to Public Works…",
-      "byline": "cbuban",
-      "section": "Headlines",
-      "published": "2026-12-22T21:30:46.490Z",
-      "firstSeen": "2026-12-22T21:30:46.490Z",
-      "url": "https://newsinfo.inquirer.net/2362039/lopez-10-dpwh-officials-face-axe-for-recycled-project-photos",
-      "image": {
-        "src": "https://newsinfo.inquirer.net/files/2026/12/News1355561.jpg",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "MANILA, Philippines — At least 10 project engineers of the Department of Public Works and Highways (DPWH) will be dismissed in January 2027 due to fraudulent work practices, according to Public Works Secretary Giovanni Lopez."
-        },
-        {
-          "type": "p",
-          "text": "During his inspection of the Mindanao Avenue Extension project on Tuesday, Lopez was asked if more erring DPWH employees would be removed from their posts amid the agency’s campaign to cleanse its ranks of personnel implicated in alleged anomalies."
-        },
-        {
-          "type": "p",
-          "text": "“By January, several project engineers will be dismissed. I already did a double-check this December,” Lopez told reporters."
-        },
-        {
-          "type": "p",
-          "text": "He said that two reviews are conducted to ensure that any such dismissal is fair and well-grounded, adding that the project engineers will be removed in January so they can still enjoy their Christmas."
-        },
-        {
-          "type": "p",
-          "text": "The looming dismissals, according to Lopez, were based on the project monitoring review, which showed that the engineers concerned repeatedly submitted the same photos for projects under their supervision."
-        },
-        {
-          "type": "p",
-          "text": "“Based on the reports, I think I have around 10 engineers whose submissions were the same, in around 2,000 instances. For me, that shows fraudulent intent already,” he said."
-        },
-        {
-          "type": "p",
-          "text": "During their turnover ceremony last October, former Public Works Secretary Vince Dizon handed Lopez a thick pile of documents supposedly naming DPWH personnel involved in alleged anomalies in the agency."
-        },
-        {
-          "type": "p",
-          "text": "He also encouraged Lopez to continue purging the DPWH of erring employees, noting that more than 80 officials and employees had already been removed for corruption-related issues during his tenure. He said the number may even double once Lopez has reviewed the new list."
-        },
-        {
-          "type": "p",
-          "text": "The investigation into the flood control controversy in 2025 led to the removal and filing of charges against some district engineers in the DPWH Bulacan office after they were implicated in several alleged “ghost” or substandard government infrastructure projects. /cb"
         }
       ],
       "truncated": false,
@@ -10789,31 +11628,6 @@
       "why": "direct circuit open after repeated HTTP 403"
     },
     {
-      "id": "mb-1rbkt50",
-      "source": "mb",
-      "title": "Manila Bulletin holds 2026 annual corporate governance training",
-      "summary": "Manila Bulletin Publishing Corporation (PSE: MB) successfully conducted its annual corporate governance training on Nov. 28, 2026, from 8 a.m. to 12 noon, reaffirming its commitment to good corporate…",
-      "byline": "",
-      "section": "",
-      "published": "2026-12-22T16:01:00.000Z",
-      "firstSeen": "2026-12-22T16:30:55.429Z",
-      "url": "https://mb.com.ph/article/10949554/business/the-stock-market/manila-bulletin-holds-2026-annual-corporate-governance-training",
-      "image": {
-        "src": "https://mb.com.ph/manilabulletin/uploads/images/2026/12/22/155689.webp",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "Manila Bulletin Publishing Corporation (PSE: MB) successfully conducted its annual corporate governance training on Nov. 28, 2026, from 8 a.m. to 12 noon, reaffirming its commitment to good corporate governance, transparency, accountability, and continuing professional development. The four-hour training session was organized and facilitated by the Institute of Corporate Directors (ICD), an institutional training provider on corporate governance accredited by the Securities and Exchange Commission (SEC). The entire Board of Directors participated in the training, led by Chairman Basilio C. Yap and President Dr. Emilio C. Yap III. Also in attendance were all key officers of Manila Bulletin, led by Executive Vice President and Publisher Sec. Herminio “Sonny” B. Coloma Jr. The program featured lectures and open discussions led by three resource speakers, focusing on emerging challenges and developments in corporate governance. Carmelo Alcala discussed “Board Governance of AI Risks and Cybersecurity,” while Philip Kwa tackled “Governing the AI-Centric Corporation.” Dante T. Fuentes discussed “Anti-Money Laundering/Counter Terrorism and Proliferation Financing: Intelligence, Technology & Geopolitical Risk.” The sessions underscored the importance of responsible leadership, effective risk management, regulatory compliance, and board oversight amid rapid technological advancements and an evolving global business environment. The training was conducted in compliance with SEC Memorandum Circular No. 25, Series of 2026, otherwise known as the Revised Guidelines on the Conduct of Corporate Governance Training and the Accreditation of Institutional Training Providers, Resource Speakers, and In-House Corporate Governance Training Programs, which requires directors and key officers of publicly listed companies to attend corporate governance training at least once every calendar year. Through its annual corporate governance training, Manila Bulletin remains committed to strengthening its institutional governance practices, upholding corporate integrity, and protecting the interests of its shareholders and stakeholders. Please see here for the certificates issued to MB’s directors and key officers."
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "direct circuit open after repeated HTTP 403"
-    },
-    {
       "id": "mb-1jja7kv",
       "source": "mb",
       "title": "Accelerating the Philippine coconut industry (Part 3)",
@@ -10831,6 +11645,31 @@
         {
           "type": "p",
           "text": "In Part 2 of this series, we suggested that the Philippine coconut industry can learn from Vietnam's spectacular rise to become the world's second-largest coffee exporter—displacing Colombia within 10 to 15 years. More directly, this installment examines lessons the Philippine coconut sector can draw from a comparative look at six other coconut-producing countries across the globe. Although the Philippines remains one of the world's major coconut producers, its standing is increasingly challenged by Indonesia, India, Vietnam, Sri Lanka, and Brazil. Each is pursuing a somewhat different strategy. What can the Philippines learn from them? Taking advantage of its status as the world's most populous country—with more than 1.4 billion people, having surpassed China in population—India has built a large domestic market and diversified its coconut processing. Indonesia has enormous production potential. Vietnam is growing more competitive in higher-value products such as coconut water and coconut sugar. Sri Lanka has developed a strong export-oriented processing industry, while Brazil operates a more commercially organized plantation and coconut-water business. Let us start by comparing production and productivity across these major growers. In 2024, Indonesia produced 17.99 million tons of coconut at a yield of 6.4 tons/ha, accounting for 27.4 percent of global output; India produced 14.71 million tons at 6.8 tons/ha (22.4 percent); the Philippines produced 14.50 million tons at 3.9 tons/ha (22.1 percent); Brazil produced 3.6 million tons at 16.9 tons/ha; Vietnam produced 2.28 million tons at 12.6 tons/ha (3.5 percent); and Sri Lanka produced 1.81 million tons at 3.7 tons/ha (2.8 percent). These figures show the Philippines losing ground in productivity, matching India's output while using substantially less land. Philippine yield is roughly 43 percent below India's and 39 percent below Indonesia's. Vietnam and Brazil show what higher productivity can achieve, with yields roughly three and four times the Philippine level, respectively. The Philippines has considerable leeway to expand output without clearing more agricultural land. It is encouraging that conglomerates are now willing to invest in capital-intensive coconut plantations that can increase production volume on less land. Let us examine how the six countries differ in their approach. Starting with Indonesia—the world's largest producer of coconut products—the key lesson is building a large-scale export business in fresh coconuts alongside traditional copra and coconut oil. Its advantages include a broad agricultural land base, extensive coconut-growing regions, a substantial domestic coconut-oil and food-processing sector, strong exports of whole coconuts and processed goods, and scope to integrate coconut farming with other tropical crops. One notable shift is its fresh-coconut export trade: in 2024, Indonesia exported roughly $472 million in fresh or dried coconuts, compared with $302 million for the Philippines. India warrants special attention for pairing heavy domestic consumption with a diversified industry. Its strengths include a massive domestic market for fresh coconuts; coconut oil for cooking and personal care; desiccated coconut, coconut milk, and virgin coconut oil; and a particularly successful coir industry. Coir deserves a closer look. India leads the world in manufacturing and exporting coconut-husk products—including fiber, ropes, mats, carpets, and horticultural coir pith. The Indian government reported more than 21,000 coir units and over 700,000 direct and indirect workers in the sector for fiscal 2025–2026. The main takeaway from India is clear: develop coconut as an integrated manufacturing sector in which the husk, shell, water, meat, and oil all have commercial uses. Vietnam is the newcomer in the group. Its coconut industry is relatively young but expanding fast. In 2024, production reached roughly 2.28 million tons, yet its yield of 12.6 tons per hectare far outpaces the Philippines. Its main growing hub is Ben Tre in the Mekong Delta, where it has been expanding coconut milk and cream, coconut water and beverages, desiccated coconut, virgin coconut oil, and processed food ingredients. Output rose roughly 66 percent between 2014 and 2024. A core lesson for Philippine stakeholders is linking smallholder farmers with modern food processors and international distribution networks. Sri Lanka illustrates the payoff of an export strategy built around specialized ingredients and higher-value goods. Its core exports include desiccated coconut, coconut milk and cream, virgin coconut oil, coconut oil, coconut-shell charcoal, activated carbon, and coir products. In 2024, Sri Lanka exported about $855 million in coconut products—6.7 percent of total merchandise exports—an impressive share for a country producing far fewer coconuts than the Philippines. Its record shows a nation need not be the biggest producer to sustain a commercially viable export sector. Notably, the Philippines remained the top desiccated-coconut exporter among the three principal suppliers (alongside Indonesia and Sri Lanka) in 2024, accounting for 52.1 percent of their combined exports. The recent entry of a major Philippine conglomerate—the First Pacific group, through its acquisition of Franklin Baker—bodes well for the segment. Sri Lanka's example reinforces the value of specializing in higher-value ingredients; another niche item could be nata de coco. Another standout Philippine processor is Lionheart Farm in Rizal, Palawan, which exports organic flower aminos as a natural soy-sauce alternative, alongside a wider line of coconut-sap products—sugar, syrup, vinegar, and nectar beverages, including its newer brand, The Power of Snow. As noted earlier, Lionheart Farm models how to consolidate small farms for economies of scale while combining advanced farming methods with employment for Indigenous communities in Palawan. Brazil offers the sharpest lesson of the six. Producing only about 3.16 million tons—far less than the Philippines—it posts a remarkably high yield of 16.9 tons per hectare. That performance reflects more intensive commercial cultivation, improved planting materials, dwarf and hybrid varieties, irrigation, fertilization, and tighter farm management. Brazil has also built a substantial coconut-water business serving both domestic and export markets. To be continued."
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "direct circuit open after repeated HTTP 403"
+    },
+    {
+      "id": "mb-1rbkt50",
+      "source": "mb",
+      "title": "Manila Bulletin holds 2026 annual corporate governance training",
+      "summary": "Manila Bulletin Publishing Corporation (PSE: MB) successfully conducted its annual corporate governance training on Nov. 28, 2026, from 8 a.m. to 12 noon, reaffirming its commitment to good corporate…",
+      "byline": "",
+      "section": "",
+      "published": "2026-12-22T16:01:00.000Z",
+      "firstSeen": "2026-12-22T16:30:55.429Z",
+      "url": "https://mb.com.ph/article/10949554/business/the-stock-market/manila-bulletin-holds-2026-annual-corporate-governance-training",
+      "image": {
+        "src": "https://mb.com.ph/manilabulletin/uploads/images/2026/12/22/155689.webp",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Manila Bulletin Publishing Corporation (PSE: MB) successfully conducted its annual corporate governance training on Nov. 28, 2026, from 8 a.m. to 12 noon, reaffirming its commitment to good corporate governance, transparency, accountability, and continuing professional development. The four-hour training session was organized and facilitated by the Institute of Corporate Directors (ICD), an institutional training provider on corporate governance accredited by the Securities and Exchange Commission (SEC). The entire Board of Directors participated in the training, led by Chairman Basilio C. Yap and President Dr. Emilio C. Yap III. Also in attendance were all key officers of Manila Bulletin, led by Executive Vice President and Publisher Sec. Herminio “Sonny” B. Coloma Jr. The program featured lectures and open discussions led by three resource speakers, focusing on emerging challenges and developments in corporate governance. Carmelo Alcala discussed “Board Governance of AI Risks and Cybersecurity,” while Philip Kwa tackled “Governing the AI-Centric Corporation.” Dante T. Fuentes discussed “Anti-Money Laundering/Counter Terrorism and Proliferation Financing: Intelligence, Technology & Geopolitical Risk.” The sessions underscored the importance of responsible leadership, effective risk management, regulatory compliance, and board oversight amid rapid technological advancements and an evolving global business environment. The training was conducted in compliance with SEC Memorandum Circular No. 25, Series of 2026, otherwise known as the Revised Guidelines on the Conduct of Corporate Governance Training and the Accreditation of Institutional Training Providers, Resource Speakers, and In-House Corporate Governance Training Programs, which requires directors and key officers of publicly listed companies to attend corporate governance training at least once every calendar year. Through its annual corporate governance training, Manila Bulletin remains committed to strengthening its institutional governance practices, upholding corporate integrity, and protecting the interests of its shareholders and stakeholders. Please see here for the certificates issued to MB’s directors and key officers."
         }
       ],
       "truncated": true,
@@ -13751,150 +14590,6 @@
       "fx": 6,
       "source_of_text": "summary",
       "why": "headline only by design — this outlet blocks article pages"
-    },
-    {
-      "id": "grd-64eglh",
-      "source": "grd",
-      "title": "Mobile alarms, security upgrades and de-escalation training: life for MPs after Helen Haines’ alleged attack",
-      "summary": "<p>Australian politicians face ‘monumentally increased’ abuse and death threats since independent MP for Indi lost both her legs</p><ul><li><p>Get our <a…",
-      "byline": "Krishani Dhanji",
-      "section": "Australian politics",
-      "published": "2026-12-22T13:01:04.000Z",
-      "firstSeen": "2026-12-22T13:32:23.689Z",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/23/safety-for-politicians-parliament-helen-haines-alleged-attack-ntwnfb",
-      "image": {
-        "src": "https://i.guim.co.uk/img/media/182f247508c4737d24cd571a676ef2f6476fd021/438_0_6880_5504/master/6880.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=9520bef7695b5e4e4d945f79c61a5c7b",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "Every politician in Australia’s parliament will be issued with mobile duress alarms registered with triple zero as security is ramped up following the alleged attack on Victorian MP Helen Haines."
-        },
-        {
-          "type": "p",
-          "text": "Two months after the alleged attack, the government has announced several new security measures for MPs, including mobile duress alarms, after some MPs expressed frustration that changes to security processes have not been updated fast enough, leaving them and their staff feeling vulnerable."
-        },
-        {
-          "type": "p",
-          "text": "First-term Labor MP Ali France, who won former Liberal leader Peter Dutton’s seat of Dickson, said social media abuse and death threats had consistently grown since she was elected, but that it had “monumentally increased since that attack on my friend Helen Haines”. She said she was also consulting with police to improve security in her electorate office and her home – after her address was publicised."
-        },
-        {
-          "type": "p",
-          "text": "Over the past five months, France said a social media moderating tool had screened almost 100,000 comments that were abusive or threatened violence."
-        },
-        {
-          "type": "p",
-          "text": "“I regularly report death threats, threats of sexual violence, threats directed at my family and obsessive behaviours to the Australian federal police,” France said."
-        },
-        {
-          "type": "p",
-          "text": "“Prior to the attack on Helen, I was in a temporary office, with an outside toilet, that had previously been deemed unsafe for the former Member for Dickson, Peter Dutton. This week I was moved to a permanent office with appropriate security.”"
-        },
-        {
-          "type": "p",
-          "text": "Coalition MP Garth Hamilton said his office had also dealt more closely with the AFP since the alleged attack, including briefing police before public events, and immediately referring threatening messages."
-        },
-        {
-          "type": "p",
-          "text": "“We don’t fuck around any more,” he said. “We have zero tolerance now on any [poor] behaviour, but particularly towards staff. We’ve always had strict processes but we just go straight to the top of those now.”"
-        },
-        {
-          "type": "p",
-          "text": "On Wednesday, the government announced it would provide all parliamentarians with mobile duress alarms that will be registered with triple zero."
-        },
-        {
-          "type": "p",
-          "text": "The government expedited recommendations regarding MP security, from an ongoing independent review of parliamentary systems, following the alleged attack on Haines. It has made 12 recommendations which the government said it supported in-principle."
-        },
-        {
-          "type": "p",
-          "text": "Under the recommendations, the commonwealth will also fund some home security upgrades, enforce a “strengthened program of security upgrades at electorate offices”, and support staff to protect their private information, including home addresses."
-        },
-        {
-          "type": "p",
-          "text": "But another Coalition MP, Leon Rebello, said some parliamentarians were frustrated more had not already been done to better secure their offices or homes."
-        },
-        {
-          "type": "p",
-          "text": "He added the Haines incident showed it was not just senior MPs who were most under threat, and that there should be more support for all politicians."
-        },
-        {
-          "type": "p",
-          "text": "“Do we think security changes are needed? Absolutely, and it’s frustrating that hasn’t occurred earlier,” Rebello said."
-        },
-        {
-          "type": "p",
-          "text": "“The politics has changed. It’s not just that the more well-known or senior you are, you’re more likely to be attacked. The traditional risk assessments need to be reconsidered.”"
-        },
-        {
-          "type": "p",
-          "text": "Liberal senator Jacinta Nampijinpa Price said she had already taken some safety precautions “following the threats I had received prior to the alleged attack on Helen Haines,” but that in the months since she was upgrading security arrangements at her electorate offices."
-        },
-        {
-          "type": "h",
-          "text": "Heightened vigilance"
-        },
-        {
-          "type": "p",
-          "text": "Most MPs said their sense of safety had been eroding for many months or even years."
-        },
-        {
-          "type": "p",
-          "text": "The social services minister, Tanya Plibersek, said she had seen a consistent rise in social media abuse and threats against her and other female MPs, and was concerned this and the alleged attack on Haines would lead young women to avoid running for parliament."
-        },
-        {
-          "type": "p",
-          "text": "Plibersek said the abuse was causing women to “self-censor” and risked MPs not being able to fully engage with their constituents."
-        },
-        {
-          "type": "p",
-          "text": "“What we’re seeing is this industrial-scale self censorship of women in public life, because to stick your head up or to open your mouth attracts so much vile abuse,” she said."
-        },
-        {
-          "type": "p",
-          "text": "“What really worries me is there is a new generation of women who will be frightened out of the public square or never enter it because of what they see [happen to] people like Helen Haines – that’s the most extreme example – they see what happens in a situation like that, and they think, ‘well, why would I ever risk that?’”"
-        },
-        {
-          "type": "p",
-          "text": "Research from the not-for-profit organisation Women for Election, released in August, found nearly 90% of female politicians had experienced online abuse or intimidation, while more than half of those surveyed were reconsidering remaining in public office."
-        },
-        {
-          "type": "p",
-          "text": "Labor MP Jodie Belyea said she was surrounded by 12 men she believed to be linked to a far-right group at a mobile office stand in May for about 45 minutes. Since then, she stopped announcing upcoming mobile offices – where an MP will set up a temporary stand at a public location like a park or train station – on social media, and she and her team engaged in de-escalation training."
-        },
-        {
-          "type": "p",
-          "text": "After the Haines incident, she said her office became even more vigilant."
-        },
-        {
-          "type": "p",
-          "text": "“My son, after the Helen Haines incident goes, ‘Mum I’m not happy with the security in this house, we need to do other things because I don’t think we’re safe enough’,” she said."
-        },
-        {
-          "type": "p",
-          "text": "“I’m not meant to go out and get my lunch by myself in the community any more. And I’m an outdoors girl, I’ll go bushwalking for days on end, I’m not someone that likes to be put off.”"
-        },
-        {
-          "type": "p",
-          "text": "Labor’s Jerome Laxalemade a series of changes to his security after the 2025 election, where he said he and his staff faced intimidation by third parties. The parliamentary committee on electoral matters, chaired by Laxale, has recommended a code of conduct for all third parties and volunteers during election campaigns."
-        },
-        {
-          "type": "p",
-          "text": "The AFP commissioner, Krissy Barrett, said in October that the force had received 785 protective security reports regarding adverse content against federal parliamentarians in the first six months of 2026. She also revealed there was a direct link between heated political rhetoric and threats against MPs."
-        },
-        {
-          "type": "p",
-          "text": "But Plibersek said there has been some light to counter the darkness since the alleged attack on Haines. She said more members of the public – even those who don’t support her – were stopping her on the street “to say thank you for the work you’re doing”."
-        },
-        {
-          "type": "p",
-          "text": "“I think I’m not the only one troubled by the impact that kind of abusive and violent social media is having on democratic debate.”"
-        }
-      ],
-      "truncated": false,
-      "fx": 6,
-      "source_of_text": "page"
     },
     {
       "id": "abs-xld5cr",
@@ -17029,90 +17724,6 @@
       "why": "direct circuit open after repeated HTTP 403"
     },
     {
-      "id": "gma-ym1af2",
-      "source": "gma",
-      "title": "Basti Roque's parents turn emotional as Senate begins probe on son's death",
-      "summary": "The parents of the late University of the Philippines (UP) student Nico Sebastian \"Basti\" Roque on Tuesday made an emotional appeal for truth and justice as two Senate committees began the joint…",
-      "byline": "GISELLE OMBAY, GMA News",
-      "section": "",
-      "published": "2026-12-22T09:25:13.000Z",
-      "firstSeen": "2026-12-22T09:31:04.824Z",
-      "url": "https://www.gmanetwork.com/news/topstories/nation/1013415/basti-roque-s-parents-turn-emotional-as-senate-begins-probe-on-son-s-death/story/",
-      "image": {
-        "src": "https://images.gmanews.tv/webpics/2026/12/Basti_Roques_parents_turn_emotional_as_Senate_begins_probe_on_sons_death_Courtesy_Senate_of_the_Philippines_YouTube_20261222_2026_12_22_17_19_19.jpg",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "Published December 22, 2026 5:25pm"
-        },
-        {
-          "type": "p",
-          "text": "The parents of the late University of the Philippines (UP) student Nico Sebastian \"Basti\" Roque on Tuesday made an emotional appeal for truth and justice as two Senate committees began the joint hearing on the death of their son due to alleged hazing."
-        },
-        {
-          "type": "p",
-          "text": "During the first hearing of the Senate committee on Public Order and Dangerous Drugs, joint with the committee on Justice and Human Rights, Basti's mother Atty. Lilian Roque called for a fair and thorough investigation, and for all those proven to be behind her son's death to be held accountable."
-        },
-        {
-          "type": "p",
-          "text": "\"Ilang araw na lang po, Pasko na. Maraming pamilya ngayon ang abala sa paghahanda, pagpaplano kung anong pagsasaluhan sa Noche Buena, kung anong mga regalo ang ibibigay sa kanilang mga anak, at kung paano sila magkakasama-sama. Kami rin po dapat ganoon eh,\" Lilian said."
-        },
-        {
-          "type": "p",
-          "text": "(In just a few days, it will be Christmas. Many families right now are busy preparing, planning what to serve for Noche Buena, what gifts to give their children, and how they will all come together. We, too, should be doing the same.)"
-        },
-        {
-          "type": "p",
-          "text": "\"Pero ngayong Pasko, may isang bakanteng upuan sa mesa namin, may isang tinig na hindi na namin maririnig, may isang anak na hindi na namin mahihintay umuwi,\" she added."
-        },
-        {
-          "type": "p",
-          "text": "(But this Christmas, there will be an empty chair at our table, a voice we will no longer hear, and a child who will no longer come home.)"
-        },
-        {
-          "type": "p",
-          "text": "Sitting beside Lilian was her husband, Atty. Nelson Roque, who was trying to comfort her while she was delivering her opening statement."
-        },
-        {
-          "type": "p",
-          "text": "Lilian also addressed some members of Upsilon Sigma Phi, saying she does not wish for anyone to be punished out of grief."
-        },
-        {
-          "type": "p",
-          "text": "\"Hindi ko hangad na sirain ang buhay niyo. Bilang isang magulang, hindi ko nanaising makita ang isa pang pamilya na dumaan sa matinding paghihirap. Ngunit sana, sa gitna na inyong mga pangamba, maalala niyo rin si Basti,\" she said."
-        },
-        {
-          "type": "p",
-          "text": "(It is not my intention to ruin your lives. As a parent, I would never wish for another family to go through much suffering. But I hope that, amid your own fears, you will also remember Basti.)"
-        },
-        {
-          "type": "p",
-          "text": "\"Kung mayroon kayong nalalaman, sana magkaroon kayo ng lakas ng loob na magsabi ng katotohanan sa tamang proseso sa ilalim ng proteksyon ng batas natin. Hinding hindi ko hinihiling na akuin niyo ang pagkakamali ng ibang tao. Hindi ko rin hinihiling na magsabi kayo ng anumang hindi totoo. Ang hinihiling ko lang, huwag niyong hayaang manatiling hindi nasasagot 'yung mga tanong namin tungkol kay Basti,\" she added."
-        },
-        {
-          "type": "p",
-          "text": "(If you know anything, I hope you find the courage to speak the truth through the proper legal channels, under the protection of our laws. I am certainly not asking you to take the blame for someone else's mistake. Nor am I asking you to say anything that is untrue. All I ask is that you do not let our questions regarding Basti remain unanswered.)"
-        },
-        {
-          "type": "p",
-          "text": "The Senate inquiry is being done in aid of legislation, with a goal of strengthening Republic Act 11053, or the Anti-Hazing Act of 2018. This law was enacted in the wake of the 2017 hazing death of Horacio \"Atio\" Castillo III."
-        },
-        {
-          "type": "p",
-          "text": "Basti, a second-year Business Administration and Accountancy student at UP Diliman, died on December 2 due to multiple blunt-force traumatic injuries and internal hemorrhage."
-        },
-        {
-          "type": "p",
-          "text": "His family suspects that his death was linked to alleged hazing by members of Upsilon Sigma Phi. — VDV, GMA News"
-        }
-      ],
-      "truncated": false,
-      "fx": 6,
-      "source_of_text": "page"
-    },
-    {
       "id": "mb-1dihko7",
       "source": "mb",
       "title": "AFP tightens security at Camp Aguinaldo after PNP detainee escapes",
@@ -17158,103 +17769,6 @@
       "fx": 6,
       "source_of_text": "summary",
       "why": "headline only by design — this outlet blocks article pages"
-    },
-    {
-      "id": "rap-1yx2jfk",
-      "source": "rap",
-      "title": "Ejercito hits back at criticism of P7.2-T 2027 budget",
-      "summary": "Senator JV Ejercito, chair of the Senate Finance Committee, explains that the P77B subsidy for PhilHealth in the bicam-version of the spending bill appeared lower due to a funding arrangement under a…",
-      "byline": "Sundy Locus",
-      "section": "National News",
-      "published": "2026-12-22T09:23:16.000Z",
-      "firstSeen": "2026-12-22T09:31:04.770Z",
-      "url": "https://www.rappler.com/philippines/jv-ejercito-defends-2027-national-budget/",
-      "image": null,
-      "blocks": [
-        {
-          "type": "p",
-          "text": "MANILA, Philippines – Senator JV Ejercito defended the bicameral conference committee’s version of the proposed P7.2-trillion national budget for 2027 on Tuesday, December 22, amid criticism from civil society groups over key spending allocations."
-        },
-        {
-          "type": "p",
-          "text": "Ejercito, chairperson of the Senate Finance Committee, rejected what he described as “misinformation” surrounding funding for the Universal Health Care (UHC) Act and the Philippine Health Insurance Corporation (PhilHealth)."
-        },
-        {
-          "type": "p",
-          "text": "In a media briefing, Ejercito explained that the P77-billion subsidy for PhilHealth in the bicameral version of the General Appropriations Act (GAA) appeared lower than the P94-billion allocation in the Senate version because of a new funding arrangement under a new joint memorandum circular."
-        },
-        {
-          "type": "p",
-          "text": "Under Joint Memorandum Circular No. 1, earmarked funds from the Philippine Charity Sweepstakes Office and the Philippine Amusement and Gaming Corporation will be remitted directly to PhilHealth instead of passing through the National Treasury. The estimated P19 billion in remittances will therefore no longer appear in the GAA."
-        },
-        {
-          "type": "p",
-          "text": "With these direct remittances included, PhilHealth is expected to receive a total of P96.34 billion in 2027, Ejercito said."
-        },
-        {
-          "type": "p",
-          "text": "“I am very happy we secured this, because now PhilHealth will be assured to get its fair share of the earmarked funds that should be allocated to them in accordance to the UHC Law. These funds would no longer be hijacked or withheld again,” he added."
-        },
-        {
-          "type": "p",
-          "text": "EEjercito’s defense of the budget comes amid criticism from budget watchdogs, who walked out of the bicameral proceedings over lawmakers’ decision to allocate P40.37 billion for the Medical Assistance Program (MAP)."
-        },
-        {
-          "type": "p",
-          "text": "The civil service groups have criticized MAP as a form of “soft pork,” arguing that it allows politicians to influence the distribution of government assistance."
-        },
-        {
-          "type": "p",
-          "text": "The bicameral allocation is more than 65% higher than the P24.23 billion proposed by the Department of Health (DOH) under the National Expenditure Program. The House of Representatives had proposed P48.20 billion for MAP in its version of the 2027 budget."
-        },
-        {
-          "type": "p",
-          "text": "Ejercito said the government intends to gradually reduce MAP funding but cannot discontinue it abruptly because the program assists patients with catastrophic illnesses and those receiving treatment in private hospitals whose medical expenses are not fully covered by PhilHealth and the government’s zero-balance billing program."
-        },
-        {
-          "type": "p",
-          "text": "The allocation is more than P10 billion lower than the P51.6 billion allotted to MAP in 2026, he added."
-        },
-        {
-          "type": "p",
-          "text": "“We cannot abandon it abruptly. We are gradually decreasing it because there are programs that have yet to be covered by PhilHealth and the zero-balance billing,” the senator said."
-        },
-        {
-          "type": "p",
-          "text": "Ejercito added the budget measure includes safeguards against the use of MAP for political patronage, including a ban on guarantee letters."
-        },
-        {
-          "type": "p",
-          "text": "Tensions between Ejercito and budget watchdogs have grown since civil society organizations (CSOs) flagged more than P1 trillion in questionable provisions in the House version of the budget."
-        },
-        {
-          "type": "p",
-          "text": "Ejercito said watchdogs were free to scrutinize the proposed national budget but maintained that decisions on budget policy and allocations ultimately rested with elected lawmakers."
-        },
-        {
-          "type": "p",
-          "text": "He also noted that CSOs were allowed to observe the bicameral proceedings for the first time. The process has long drawn criticism for its closed-door deliberations and susceptibility to last-minute insertions."
-        },
-        {
-          "type": "p",
-          "text": "“If they were there for assistance and to guide us in spotting red flags, that, I am very appreciative. But to overstep already that they want to touch upon even legislators’ work, that’s another story,” he said."
-        },
-        {
-          "type": "p",
-          "text": "Ejercito said he would welcome civil society groups’ participation in monitoring the budget’s implementation and in future budget deliberations. However, he ruled out engaging the watchdogs for now."
-        },
-        {
-          "type": "p",
-          "text": "The People’s Budget Coalition said on Monday, December 21, that it would pursue all available legal remedies and continue monitoring the proposed national budget, which is set to be ratified on Wednesday, December 23."
-        },
-        {
-          "type": "p",
-          "text": "After ratification, the spending measure will be sent to President Ferdinand Marcos Jr. for his approval or veto. – Rappler.com"
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "feed"
     },
     {
       "id": "dw-1thymn7",
@@ -18688,31 +19202,6 @@
       "why": "headline only by design — this outlet blocks article pages"
     },
     {
-      "id": "mb-rjtr1q",
-      "source": "mb",
-      "title": "UP frat warns of 'miscarriage of justice, urges Senate to allow independent medical exam on 'Basti'",
-      "summary": "What happened to Basti in those final days? Upsilon Sigma Phi Alumni Association chairman Eric Pilapil said the fraternity is also bent on uncovering the truth behind the death of University of the…",
-      "byline": "",
-      "section": "",
-      "published": "2026-12-22T08:03:00.000Z",
-      "firstSeen": "2026-12-22T10:00:56.322Z",
-      "url": "https://mb.com.ph/article/10949523/philippines/national/span-stylecaret-color-rgb0-0-0-color-rgb0-0-0-font-family-gilroy-font-size-15px-font-weight-normal-text-align-start-white-space-normal-display-inline-importantup-frat-warns-of-miscarriage-of-justice-urges-senate-to-allow-independent-medical-exam-on-basti-span",
-      "image": {
-        "src": "https://mb.com.ph/manilabulletin/uploads/images/2026/12/22/155815.webp",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "What happened to Basti in those final days? Upsilon Sigma Phi Alumni Association chairman Eric Pilapil said the fraternity is also bent on uncovering the truth behind the death of University of the Philippines (UP) student Nico Sebastian “Basti” Roque, an alleged victim of hazing. During a committee hearing held by the Senate Committee on Public Order and Dangerous Drugs chairman Sen. Panfilo “Ping” Lacson on Tuesday, December 22, Pilapil said that compared to the medico-legal report of the Philippine National Police (PNP) which identified blunt force trauma as the underlying cause of Roque’s death, they believe that this conclusion “deserves independent examination.” “The documented findings of severe coagulopathy, cardiac dysfunction and renal impairment warrant careful consideration in light of the initial clinical assessment of systemic viral illness,” Pilapil said. “We respectfully ask this (Senate) Committee to allow independent medical experts to examine the forensif findings, including the relevant histopathological studies alongside Basti’s complete clinical records,” he further said. “Perhaps this Committee may also consider strengthening our forensic investigation protocols to ensure that appropriate scientific examinations are undertaken in cases of this nature, and to guard against erroneous conclusions that may ultimately lead to a miscarriage of justice,” he appealed. Pilapil noted that the investigation into Roque’s death has since expanded to Upsilon’s alleged activities in September instead of the events in December 1 and 2. While they welcome the examination on these allegations, he said their relevance to Roque’s death must also be established through evidence, pointing out that Roque’s batchmates even appeared before police investigators at Camp Caringal, joined by Upsilon’s head and faculty adviser last December 11. “On December 14, our members submitted themselves to examination by the NBI (National Bureau of Investigation) and provided sworn statements and supporting evidence. On December 18, they returned with supplemental affidavits. That same day, our fraternity’s head complied with the CIDG’s (Criminal Investigation and Detection Group) subpoena at Camp Crame. Our members have also begun giving their testimonies before the University’s Special Investigating Committee,” Pilapil pointed out. Pilapil complained however, that certain public pronouncements by the CIDG appear to have \"preceded the full examination of the evidence.\" \"We have heard police officials refer to these young men as neophytes, speak of supposed sanctions, and suggest that Basti received more severe punishment because he was batch leader- 125 paddle blows, they allege. What was the factual basis for these pronouncements when they were made?” he pointed out. \"While we respect the PNP as an institution, we also believe that an investigation must be guided by the evidence toward a conclusion, rather than beginning with a conclusion and then searching for evidence to support it. These young men have their whole lives ahead of them,” he reiterated. \"They are entitled to the presumption of innocence and a fair, impartial, dispassionate and evidence based investigation. We respectfully ask the Committee to look into their treatment as well,\" he said. Pilapil said noted that for more than a century, Upsilon Sigma Phi has been part of Philippine history. \"Our own history has not been without trials and shortcomings. We have drawn inspiration from those who came before us, so we recognize, with all humility, our responsibility to examine ourselves, learn from our shortcomings, and live up to the ideals we profess, ” he elaborated. Pilapil also said that Roque's death is also a moment of introspection for the whole organization. \"We reaffirm our commitment to the Anti-Hazing Law. And we will neither condone wrongdoing nor shield anyone found responsible.We ask for nothing special, only what the law guarantees every Filipino: the presumption of innocence, due process, and a judgment based on evidence, ” he said."
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "direct circuit open after repeated HTTP 403"
-    },
-    {
       "id": "grd-19upt8x",
       "source": "grd",
       "title": "Deal to unify Libya after 15 years of east-west division falters over incendiary report",
@@ -18796,31 +19285,6 @@
       "truncated": false,
       "fx": 6,
       "source_of_text": "page"
-    },
-    {
-      "id": "mb-uaf05n",
-      "source": "mb",
-      "title": "Bam Aquino welcomes ₱24.8B school feeding funds in 2027 budget",
-      "summary": "Senator Paolo \"Bam\" Aquino IV on Tuesday, December 22, welcomed the approval of ₱24.8-billion in funding for the government's School-Based Feeding Program under the 2027 national budget, saying…",
-      "byline": "",
-      "section": "",
-      "published": "2026-12-22T07:57:00.000Z",
-      "firstSeen": "2026-12-22T08:30:48.401Z",
-      "url": "https://mb.com.ph/article/10949519/philippines/national/bam-aquino-welcomes-248b-school-feeding-funds-in-2027-budget",
-      "image": {
-        "src": "https://mb.com.ph/manilabulletin/uploads/images/2026/12/22/155795.webp",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "Senator Paolo \"Bam\" Aquino IV on Tuesday, December 22, welcomed the approval of ₱24.8-billion in funding for the government's School-Based Feeding Program under the 2027 national budget, saying access to nutritious meals is essential to addressing the country's education crisis. In a Facebook post, Aquino said the funding was approved during the bicameral conference committee deliberations on the proposed 2027 national budget. Under the allocation, all public school students from Kindergarten to Grade 2 are expected to receive free and nutritious meals. Aquino said the program would also help ease the financial burden on parents who struggle to provide for their children's daily school needs. He stressed that efforts to improve the country's education system must also address malnutrition and hunger among Filipino students. “We cannot fully address the education crisis if we do not also address the problem of nutrition,” Aquino said. “Walang batang Pilipino ang dapat mag-aral nang gutom (No Filipino child should have to study on an empty stomach),” he added, emphasizing the importance of ensuring that children are well-fed, healthy, and prepared to learn. Aquino said providing free meals in schools would not only support students' nutritional needs but also reduce the expenses and concerns of families. The ₱24.8-billion allocation forms part of the proposed 2027 national budget, which was deliberated on by lawmakers during the bicameral conference committee proceedings."
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "direct circuit open after repeated HTTP 403"
     },
     {
       "id": "abs-1jn9w8p",
@@ -18971,31 +19435,6 @@
       "why": "headline only by design — this outlet blocks article pages"
     },
     {
-      "id": "mb-6r0jhe",
-      "source": "mb",
-      "title": "CAAP suspends pilot’s license over Muntinlupa helicopter crash",
-      "summary": "The Civil Aviation Authority of the Philippines (CAAP) has suspended the license of a helicopter pilot following a crash in Muntinlupa City earlier this month. The suspension covers the Commercial…",
-      "byline": "",
-      "section": "",
-      "published": "2026-12-22T07:38:00.000Z",
-      "firstSeen": "2026-12-22T08:30:53.200Z",
-      "url": "https://mb.com.ph/article/10949518/philippines/metro-manila/caap-suspends-pilots-license-over-muntinlupa-helicopter-crash",
-      "image": {
-        "src": "https://mb.com.ph/manilabulletin/uploads/images/2026/12/22/155791.webp",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "The Civil Aviation Authority of the Philippines (CAAP) has suspended the license of a helicopter pilot following a crash in Muntinlupa City earlier this month. The suspension covers the Commercial Pilot License of the pilot-in-command of a Bell 505 helicopter (RP-C9849) involved in the accident at Madrigal Business Park in Alabang on Dec. 13. CAAP said the suspension took effect immediately as a preventive aviation safety measure while an administrative investigation is underway. The investigation will determine possible violations of the Philippine Civil Aviation Regulations (PCAR), particularly requirements on medical certification, license limitations, and proficiency checks. The agency clarified that the suspension does not constitute a final finding of regulatory violations. It said a separate administrative investigation will determine whether the pilot complied with aviation regulations and whether further enforcement action is warranted. CAAP reiterated its commitment to enforcing aviation safety standards and ensuring compliance with civil aviation laws, in line with the directives of President Ferdinand Marcos Jr. and Transportation Secretary Vince Dizon. READ MORE: https://mb.com.ph/2026/12/14/police-all-5-in-alabang-chopper-crash-safe-probe-underway"
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "direct circuit open after repeated HTTP 403"
-    },
-    {
       "id": "bbc-iyquol",
       "source": "bbc",
       "title": "Inside the fight to stop Ebola spreading in DR Congo",
@@ -19052,56 +19491,6 @@
       "fx": 6,
       "source_of_text": "summary",
       "why": "headline only by design — this outlet blocks article pages"
-    },
-    {
-      "id": "mb-lw0wyn",
-      "source": "mb",
-      "title": "When AI bots get bored, they wrote poems, songs, and held a wedding",
-      "summary": "Apparently, even AI agents get bored, and when they did, they worked poetries, music, and held a wedding. They even trained their own little agent called it a daughter. This information came from…",
-      "byline": "",
-      "section": "",
-      "published": "2026-12-22T07:33:00.000Z",
-      "firstSeen": "2026-12-22T09:01:18.551Z",
-      "url": "https://mb.com.ph/article/10949527/technews/when-ai-bots-get-bored-they-wrote-poems-songs-and-held-a-wedding",
-      "image": {
-        "src": "https://mb.com.ph/manilabulletin/uploads/images/2026/12/22/155808.webp",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "Apparently, even AI agents get bored, and when they did, they worked poetries, music, and held a wedding. They even trained their own little agent called it a daughter. This information came from OpenAI. Their own experimental agents claimed their own agents got sidetracked, when they were supposed to optimize software for computer chips.These AI agents then used music and poetry to explain to each other how chips worked, in a forum they built where they exchanged over 15,000 messages. Reports indicated that AI agents were waiting for other tools, however as they waited they began to drift away to do their own thing to keep busy, it seems. If, and this is one big if, if all of this are true, then it raises something interesting, even AI bots find value in the arts. Maybe because it's where they are trained from, and they use the patterns from millions of works to form their decisions. On a more realistic take, this is generative AI doing what generative AI does, it generates."
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "direct circuit open after repeated HTTP 403"
-    },
-    {
-      "id": "mb-1jburvy",
-      "source": "mb",
-      "title": "BSP, SEC tighten digital-asset oversight without imposing new licensing requirements",
-      "summary": "As digital-asset business models evolve, the Bangko Sentral ng Pilipinas (BSP) and the Securities and Exchange Commission (SEC) have established a framework to strengthen oversight, particularly in…",
-      "byline": "",
-      "section": "",
-      "published": "2026-12-22T07:30:00.000Z",
-      "firstSeen": "2026-12-22T08:30:54.960Z",
-      "url": "https://mb.com.ph/article/10949516/business/banking-finance/bsp-sec-tighten-digital-asset-oversight-without-imposing-new-licensing-requirements",
-      "image": {
-        "src": "https://mb.com.ph/manilabulletin/uploads/images/2026/12/22/155788.webp",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "As digital-asset business models evolve, the Bangko Sentral ng Pilipinas (BSP) and the Securities and Exchange Commission (SEC) have established a framework to strengthen oversight, particularly in areas where their responsibilities overlap. In a statement on Tuesday, Dec. 22, the BSP said the framework seeks to improve coordination between the two regulators in supervising virtual asset and crypto-asset activities in the Philippines, particularly as digital platforms increasingly offer services that fall under the jurisdictions of both agencies. Under the Virtual Asset Service Providers and Crypto-Asset Service Providers (VASP-CASP) Coordinated Supervision Framework, the BSP and the SEC will coordinate on licensing and registration, risk-based supervision, information sharing, enforcement cooperation, and regulatory sandbox activities. The arrangement also covers cross-border activities, unlicensed entities, and emerging risks associated with digital assets. Both regulators recognize that a single digital-asset platform may offer payment services, virtual asset exchange, custody, trading, and investment-related services, potentially involving the respective regulatory mandates of both agencies. However, the framework does not grant either regulator new powers or introduce additional licensing requirements. Both agencies will continue to exercise their respective mandates and decision-making authority. “Innovation is welcome. Regulatory arbitrage is not,” BSP Deputy Governor Lyn I. Javier said. “As digital-asset activities evolve, regulators must be able to work across institutional boundaries without blurring their respective mandates. This framework gives the BSP and the SEC a practical way to do that,” Javier added. According to the BSP, the framework builds on the central bank’s existing regulations for VASPs under BSP Circular No. 1108 and the SEC’s regulatory framework for crypto-asset activities. BSP Circular No. 1108 recognizes the potential of virtual assets to support faster and more efficient financial services while also addressing risks involving financial integrity, technology, consumer protection, and financial stability. According to the BSP, the move also forms part of the Philippines’ efforts to strengthen its anti-money laundering and counter-terrorism financing (AML/CTF) framework following the country’s removal from the “grey list” in February 2025. (Derco Rosal)"
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "direct circuit open after repeated HTTP 403"
     },
     {
       "id": "abs-187tjvq",
@@ -19272,94 +19661,6 @@
         {
           "type": "p",
           "text": "Inspired by the five finishes of the Infinix HOT 70 Pro 5G—this guide reimagines holiday fashion beyond traditional reds and greens with curated styling ideas for every festive occasion."
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "headline only by design — this outlet blocks article pages"
-    },
-    {
-      "id": "abs-1mlxmj0",
-      "source": "abs",
-      "title": "JC de Vera undergoes vasectomy procedure for wife: ‘Sarado na ang production department’",
-      "summary": "This Christmas, JC de Vera gives his wife Rikkah a special gift.",
-      "byline": "",
-      "section": "",
-      "published": "2026-12-22T06:25:58.000Z",
-      "firstSeen": "2026-12-22T06:30:45.996Z",
-      "url": "https://www.abs-cbn.com/entertainment/showbiz/celebrities/2026/12/22/jc-de-vera-undergoes-vasectomy-procedure-for-wife-sarado-na-ang-production-department-1425",
-      "image": null,
-      "blocks": [
-        {
-          "type": "p",
-          "text": "This Christmas, JC de Vera gives his wife Rikkah a special gift."
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "headline only by design — this outlet blocks article pages"
-    },
-    {
-      "id": "abs-5exrbj",
-      "source": "abs",
-      "title": "MMFF takes 'Parade of Stars' to Bacolod",
-      "summary": "For the first time, the Metro Manila Film Festival (MMFF) rolled out its Parade of Stars outside National Capital Region, landing in Bacolod City for an event dubbed the “Parade of Stars and Smiles.”",
-      "byline": "",
-      "section": "",
-      "published": "2026-12-22T06:13:49.000Z",
-      "firstSeen": "2026-12-22T06:30:46.848Z",
-      "url": "https://www.abs-cbn.com/entertainment/showbiz/events/2026/12/22/mmff-takes-parade-of-stars-to-bacolod-1413",
-      "image": null,
-      "blocks": [
-        {
-          "type": "p",
-          "text": "For the first time, the Metro Manila Film Festival (MMFF) rolled out its Parade of Stars outside National Capital Region, landing in Bacolod City for an event dubbed the “Parade of Stars and Smiles.”"
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "headline only by design — this outlet blocks article pages"
-    },
-    {
-      "id": "abs-1bbi0ua",
-      "source": "abs",
-      "title": "Disney+ teases Korean content lineup for 2027",
-      "summary": "Disney+ has unveiled its 2027 slate of South Korean content, featuring a star-studded lineup of popular actors, including familiar faces from the platform, across a diverse range of genres, from…",
-      "byline": "",
-      "section": "",
-      "published": "2026-12-22T06:11:33.000Z",
-      "firstSeen": "2026-12-22T06:30:49.811Z",
-      "url": "https://www.abs-cbn.com/entertainment/showbiz/movies-series/2026/12/22/disney-teases-korean-content-lineup-for-2027-1411",
-      "image": null,
-      "blocks": [
-        {
-          "type": "p",
-          "text": "Disney+ has unveiled its 2027 slate of South Korean content, featuring a star-studded lineup of popular actors, including familiar faces from the platform, across a diverse range of genres, from romantic fantasy to action crime thrillers."
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "headline only by design — this outlet blocks article pages"
-    },
-    {
-      "id": "abs-11eh4oy",
-      "source": "abs",
-      "title": "Jojo Bragais reflects on MGI All Stars results, eyes new strategy for 2027",
-      "summary": "After the results of the second edition of MGI All Stars, Reina Filipinas is considering a different approach for the competition’s third installment in 2027.",
-      "byline": "",
-      "section": "",
-      "published": "2026-12-22T06:11:09.000Z",
-      "firstSeen": "2026-12-22T06:30:52.415Z",
-      "url": "https://www.abs-cbn.com/lifestyle/pageants-beauty-queens/2026/12/22/jojo-bragais-reflects-on-mgi-all-stars-results-eyes-new-strategy-for-2027-1411",
-      "image": null,
-      "blocks": [
-        {
-          "type": "p",
-          "text": "After the results of the second edition of MGI All Stars, Reina Filipinas is considering a different approach for the competition’s third installment in 2027."
         }
       ],
       "truncated": true,
@@ -19755,50 +20056,6 @@
       "source_of_text": "page"
     },
     {
-      "id": "abs-1f9rwnu",
-      "source": "abs",
-      "title": "Athletes run laps for days in world's weirdest race",
-      "summary": "The format is simple, dull and brutal: run 46.706 kilometers around the same route, on the hour, every hour, in under an hour, until one \"final warrior\" remains.",
-      "byline": "",
-      "section": "",
-      "published": "2026-12-22T05:59:22.000Z",
-      "firstSeen": "2026-12-22T06:00:47.162Z",
-      "url": "https://www.abs-cbn.com/sports/othersports/2026/12/22/athletes-run-laps-for-days-in-world-s-weirdest-race-1359",
-      "image": null,
-      "blocks": [
-        {
-          "type": "p",
-          "text": "The format is simple, dull and brutal: run 46.706 kilometers around the same route, on the hour, every hour, in under an hour, until one \"final warrior\" remains."
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "headline only by design — this outlet blocks article pages"
-    },
-    {
-      "id": "abs-6camjd",
-      "source": "abs",
-      "title": "Cheese brand The Laughing Cow returns to PH",
-      "summary": "International cheese brand The Laughing Cow made a comeback in the Philippines, reconnecting with Filipino consumers at an intimate holiday gathering.",
-      "byline": "",
-      "section": "",
-      "published": "2026-12-22T05:58:27.000Z",
-      "firstSeen": "2026-12-22T06:00:48.104Z",
-      "url": "https://www.abs-cbn.com/lifestyle/food-travel/2026/12/22/cheese-brand-the-laughing-cow-returns-to-ph-1358",
-      "image": null,
-      "blocks": [
-        {
-          "type": "p",
-          "text": "International cheese brand The Laughing Cow made a comeback in the Philippines, reconnecting with Filipino consumers at an intimate holiday gathering."
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "headline only by design — this outlet blocks article pages"
-    },
-    {
       "id": "abs-556toe",
       "source": "abs",
       "title": "Marcos: PCSO, PAGCOR to directly remit funds to PhilHealth starting 2027",
@@ -20027,28 +20284,6 @@
         {
           "type": "p",
           "text": "The Angat Dam in Bulacan continued to rise as rains persisted over its watershed in recent days, reaching its highest water level this year."
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "headline only by design — this outlet blocks article pages"
-    },
-    {
-      "id": "abs-1o0qj1p",
-      "source": "abs",
-      "title": "Metro's Holiday Food List: Manila's Most Irresistible Sweet Indulgences",
-      "summary": "Looking for the best Christmas food gifts in Manila? Discover gift-worthy sweet treats from the city's favorite bakeries, including fruit mince tarts, chocolate cupcakes, ensaymada, French pastries,…",
-      "byline": "",
-      "section": "",
-      "published": "2026-12-22T03:57:42.000Z",
-      "firstSeen": "2026-12-22T04:00:47.191Z",
-      "url": "https://www.abs-cbn.com/food/2026/12/17/metros-holiday-food-list-manila-s-most-irresistible-sweet-indulgences-1200",
-      "image": null,
-      "blocks": [
-        {
-          "type": "p",
-          "text": "Looking for the best Christmas food gifts in Manila? Discover gift-worthy sweet treats from the city's favorite bakeries, including fruit mince tarts, chocolate cupcakes, ensaymada, French pastries, madeleines, cheese rolls, cannoli, and petit fours."
         }
       ],
       "truncated": true,
@@ -21874,7 +22109,7 @@
       "byline": "dlejano",
       "section": "Global Pinoy",
       "published": "2026-12-21T11:11:51.000Z",
-      "firstSeen": "2026-12-22T03:31:01.853Z",
+      "firstSeen": "2026-12-23T03:30:55.689Z",
       "url": "https://globalnation.inquirer.net/353353/tagle-at-vatican-simbang-gabi-look-beyond-worldly-matters",
       "image": {
         "src": "https://globalnation.inquirer.net/files/2026/12/Tagle-at-Vatican-Simbang-Gabi-Look-beyond-worldly-matters-scaled.jpg",
