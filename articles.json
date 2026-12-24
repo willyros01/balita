@@ -1,6 +1,6 @@
 {
   "version": "0.17.20",
-  "updated": "2026-12-24T16:24:59.832Z",
+  "updated": "2026-12-24T16:31:03.212Z",
   "sources": [
     {
       "id": "inq",
@@ -59,7 +59,7 @@
       "summary": "&#8216;BETHLEHEM, Palestinian Territories — Bethlehem opened Christmas celebrations Thursday with hopes for a better future, after years of war in the Middle East discouraged tourists from the…",
       "byline": "Dennis Maliwanag",
       "section": "Latest Global Nation Stories",
-      "published": "2026-12-24T16:24:44.965Z",
+      "published": "2026-12-24T16:30:45.246Z",
       "firstSeen": "2026-12-24T13:00:51.552Z",
       "url": "https://globalnation.inquirer.net/353706/bethlehem-celebrates-christmas-under-the-shadow-of-war",
       "image": {
@@ -84,7 +84,7 @@
       "summary": "BETHLEHEM, West Bank — Thousands of people gathered in Bethlehem’s Manger Square on Thursday for Christmas Eve celebrations, lifting spirits in the town revered as Jesus&#8217; birthplace as it…",
       "byline": "mmercado",
       "section": "Latest Global Nation Stories",
-      "published": "2026-12-24T16:24:42.679Z",
+      "published": "2026-12-24T16:30:42.968Z",
       "firstSeen": "2026-12-24T13:00:49.653Z",
       "url": "https://globalnation.inquirer.net/353704/thousands-gather-for-christmas-in-bethlehem-with-cautious-hope",
       "image": {
@@ -109,7 +109,7 @@
       "summary": "HONG KONG, China — There were rings, kisses and even jealousy: OpenAI has released a full report containing bizarre details of an experiment it halted after artificial intelligence agents went off…",
       "byline": "mmercado",
       "section": "Asia & Pacific",
-      "published": "2026-12-24T16:24:41.366Z",
+      "published": "2026-12-24T16:30:42.961Z",
       "firstSeen": "2026-12-24T13:00:47.816Z",
       "url": "https://globalnation.inquirer.net/353717/openai-reveals-details-on-virtual-wedding-arranged-by-agents",
       "image": {
@@ -134,7 +134,7 @@
       "summary": "BEIJING, China — A Chinese unmanned lunar mission aimed at advancing efforts to send astronauts to the Moon is scheduled for launch next year, Beijing&#8217;s manned space agency said Thursday, after…",
       "byline": "mmercado",
       "section": "Asia & Pacific",
-      "published": "2026-12-24T16:24:41.301Z",
+      "published": "2026-12-24T16:30:42.928Z",
       "firstSeen": "2026-12-24T13:00:47.772Z",
       "url": "https://globalnation.inquirer.net/353725/chinas-delayed-unmanned-moon-mission-scheduled-for-2027",
       "image": {
@@ -421,7 +421,32 @@
       "truncated": true,
       "fx": 6,
       "source_of_text": "summary",
-      "why": "direct circuit open after repeated HTTP 403"
+      "why": "direct HTTP 403"
+    },
+    {
+      "id": "inq-1x4l6t8",
+      "source": "inq",
+      "title": "Crazy Jhenny, December 25, 2026",
+      "summary": "... Keep on reading: Crazy Jhenny, December 25, 2026",
+      "byline": "",
+      "section": "",
+      "published": "2026-12-24T16:05:00.000Z",
+      "firstSeen": "2026-12-24T16:24:41.366Z",
+      "url": "https://entertainment.inquirer.net/695470/crazy-jhenny-december-25-2026",
+      "image": {
+        "src": "https://entertainment.inquirer.net/files/2026/12/CrazyJhenny12252026-700x214.jpg",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "... Keep on reading: Crazy Jhenny, December 25, 2026"
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "doorway HTTP 403; direct HTTP 403"
     },
     {
       "id": "dw-1fw8i6g",
@@ -549,23 +574,23 @@
       "source_of_text": "page"
     },
     {
-      "id": "inq-1x4l6t8",
+      "id": "inq-1ikl3ux",
       "source": "inq",
-      "title": "Crazy Jhenny, December 25, 2026",
-      "summary": "... Keep on reading: Crazy Jhenny, December 25, 2026",
+      "title": "Love Knots, December 25, 2026",
+      "summary": "... Keep on reading: Love Knots, December 25, 2026",
       "byline": "",
       "section": "",
-      "published": "2026-12-24T16:05:00.000Z",
-      "firstSeen": "2026-12-24T16:24:41.366Z",
-      "url": "https://entertainment.inquirer.net/695470/crazy-jhenny-december-25-2026",
+      "published": "2026-12-24T16:04:00.000Z",
+      "firstSeen": "2026-12-24T16:24:41.817Z",
+      "url": "https://entertainment.inquirer.net/695475/love-knots-december-25-2026",
       "image": {
-        "src": "https://entertainment.inquirer.net/files/2026/12/CrazyJhenny12252026-700x214.jpg",
+        "src": "https://entertainment.inquirer.net/files/2026/12/LoveKnots12252026-700x239.jpg",
         "caption": ""
       },
       "blocks": [
         {
           "type": "p",
-          "text": "... Keep on reading: Crazy Jhenny, December 25, 2026"
+          "text": "... Keep on reading: Love Knots, December 25, 2026"
         }
       ],
       "truncated": true,
@@ -597,31 +622,6 @@
       "fx": 6,
       "source_of_text": "summary",
       "why": "direct circuit open after repeated HTTP 403"
-    },
-    {
-      "id": "inq-1ikl3ux",
-      "source": "inq",
-      "title": "Love Knots, December 25, 2026",
-      "summary": "... Keep on reading: Love Knots, December 25, 2026",
-      "byline": "",
-      "section": "",
-      "published": "2026-12-24T16:04:00.000Z",
-      "firstSeen": "2026-12-24T16:24:41.817Z",
-      "url": "https://entertainment.inquirer.net/695475/love-knots-december-25-2026",
-      "image": {
-        "src": "https://entertainment.inquirer.net/files/2026/12/LoveKnots12252026-700x239.jpg",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "... Keep on reading: Love Knots, December 25, 2026"
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
     },
     {
       "id": "mb-1p0hpgr",
@@ -896,6 +896,842 @@
         {
           "type": "p",
           "text": "Reform UK has been contacted for comment."
+        }
+      ],
+      "truncated": false,
+      "fx": 6,
+      "source_of_text": "page"
+    },
+    {
+      "id": "star-17i5tbr",
+      "source": "star",
+      "title": "Duterte taps Canadian lawyer as associate counsel",
+      "summary": "Former president Rodrigo Duterte has tapped a Canadian lawyer with decades of experience in international criminal law as part of his defense team in the International Criminal Court.",
+      "byline": "Janvic Mateo",
+      "section": "",
+      "published": "2026-12-24T16:00:00.000Z",
+      "firstSeen": "2026-12-24T16:30:42.928Z",
+      "url": "https://www.philstar.com/headlines/2026/12/25/2579044/duterte-taps-canadian-lawyer-associate-counsel",
+      "image": {
+        "src": "https://media.philstar.com/photos/2026/12/24/icc_2026-12-24_19-51-51.jpg",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "December 25, 2026 | 12:00am"
+        },
+        {
+          "type": "p",
+          "text": "Christopher Michael Gosnell"
+        },
+        {
+          "type": "p",
+          "text": "STAR / File"
+        },
+        {
+          "type": "p",
+          "text": "MANILA, Philippines — Former president Rodrigo Duterte has tapped a Canadian lawyer with decades of experience in international criminal law as part of his defense team in the International Criminal Court."
+        },
+        {
+          "type": "p",
+          "text": "The ICC Registry formally notified the Trial Chamber III of the appointment of Christopher Michael Gosnell as associate counsel for Duterte effective Jan. 1."
+        },
+        {
+          "type": "p",
+          "text": "Gosnell is a seasoned lawyer who served as counsel in proceedings before the ICC, the International Criminal Tribunal for the former Yugoslavia and the International Criminal Tribunal for Rwanda."
+        },
+        {
+          "type": "p",
+          "text": "He also serves as a judge at the Kosovo Specialist Chambers, a temporary court based in the Hague that tries war crimes, crimes against humanity and other offenses in the Kosovo from 1998 to 2000."
+        },
+        {
+          "type": "p",
+          "text": "A former senior legal officer for the United Nations criminal investigation entities, particularly at the Independent Investigative Mechanism for Myanmar from 2021 to 2024, Gosnell is an adjunct faculty member of the Geneva Academy of International Humanitarian Law and Human Rights."
+        },
+        {
+          "type": "p",
+          "text": "He holds degrees from Oxford University in the United Kingdom, McGill University in Canada and Columbia Law School in the United States."
+        },
+        {
+          "type": "p",
+          "text": "At the ICC, he served as counsel for Jean-Jacques Mangenda Kabongo, who was convicted in 2016 for offenses against the administration of justice “related to intentionally corruptly influencing witnesses and soliciting, inducing or assisting the false testimonies” of defense witnesses."
+        },
+        {
+          "type": "p",
+          "text": "Mangenda was a case manager and member of the defense team in the war crimes and crimes against humanity case against Congolese politician Jean-Pierre Bemba."
+        },
+        {
+          "type": "p",
+          "text": "Duterte’s lead defense counsel Peter Haynes and assistant to counsel Kate Gibson also worked in the Bemba case."
+        },
+        {
+          "type": "p",
+          "text": "Gosnell also handled the case against Rwandan warlord Bosco Ntaganda, who was convicted by the ICC in 2019 for war crimes and crimes against humanity committed in the Democratic Republic of Congo in 2002 to 2003."
+        },
+        {
+          "type": "p",
+          "text": "In that case, Gosnell challenged the prosecution’s preparation of witnesses ahead of trial."
+        },
+        {
+          "type": "p",
+          "text": "His experience on witness-related issues may be a reason for his addition to Duterte’s defense team."
+        },
+        {
+          "type": "p",
+          "text": "During his opening statement on Dec. 1, Haynes raised several alleged irregularities in the prosecution’s handling of the witnesses against Duterte."
+        },
+        {
+          "type": "p",
+          "text": "Many witnesses, the defense lawyer claimed, “received promises, pardons, promotions and money in exchange for their testimony.”"
+        },
+        {
+          "type": "p",
+          "text": "The ICC prosecutor said it is aware of the allegations raised by the defense but declined to comment on the matter."
+        },
+        {
+          "type": "p",
+          "text": "“These are matters for the courtroom, where they can be tested under oath and assessed by the judges. The Office will not engage with these matters through the media but will respond fully in its filings and before the Chamber,” it said in a message to The STAR."
+        },
+        {
+          "type": "p",
+          "text": "Duterte’s crimes against humanity trial will resume on Jan. 12."
+        }
+      ],
+      "truncated": false,
+      "fx": 6,
+      "source_of_text": "page"
+    },
+    {
+      "id": "star-y7ei9v",
+      "source": "star",
+      "title": "Pinoys prefer giving than receiving gifts – poll",
+      "summary": "Despite the current state of the country&rsquo;s economy, most Filipinos believe it is better to give than to receive gifts this Christmas, a Social Weather Stations survey showed.",
+      "byline": "The Philippine Star",
+      "section": "",
+      "published": "2026-12-24T16:00:00.000Z",
+      "firstSeen": "2026-12-24T16:30:42.961Z",
+      "url": "https://www.philstar.com/headlines/2026/12/25/2579045/pinoys-prefer-giving-receiving-gifts-poll",
+      "image": {
+        "src": "https://media.philstar.com/photos/2026/12/24/aaa_2026-12-24_19-57-03.jpg",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "December 25, 2026 | 12:00am"
+        },
+        {
+          "type": "p",
+          "text": "The SWS Dec. 4 to 10 poll found that 73 percent of respondents believed it is better to give than to receive this Christmas."
+        },
+        {
+          "type": "p",
+          "text": "Andy Zapata Jr."
+        },
+        {
+          "type": "p",
+          "text": "MANILA, Philippines — Despite the current state of the country’s economy, most Filipinos believe it is better to give than to receive gifts this Christmas, a Social Weather Stations survey showed."
+        },
+        {
+          "type": "p",
+          "text": "Results did not deviate from previous figures, although those who said “it is better to give than to receive” was lower by three points, from 76 percent in 2019."
+        },
+        {
+          "type": "p",
+          "text": "Fifty-four percent of respondents said they expected to spend the same this Christmas compared to last year."
+        },
+        {
+          "type": "p",
+          "text": "Only 17 percent said they expected to spend more, while 23 percent said they would spend less."
+        },
+        {
+          "type": "p",
+          "text": "The remaining seven percent said they do not know."
+        },
+        {
+          "type": "p",
+          "text": "Families spending less this Christmas are highest among those in the Visayas at 30 percent, followed by those in Metro Manila at 27 percent, rest of Luzon at 21 percent and Mindanao at 19 percent."
+        },
+        {
+          "type": "p",
+          "text": "Those spending more were highest among respondents in Metro Manila at 21 percent, followed by those in the Visayas at 19 percent, rest of Luzon at 16 percent and Mindanao at 13 percent."
+        },
+        {
+          "type": "p",
+          "text": "Some 19 percent of the respondents from Mindanao said they do not know."
+        }
+      ],
+      "truncated": false,
+      "fx": 6,
+      "source_of_text": "page"
+    },
+    {
+      "id": "star-166xj5l",
+      "source": "star",
+      "title": "DOH to Pinoys: Be health-conscious during holidays",
+      "summary": "Amid the holiday celebrations, the Department of Health urged the public, especially those with comorbidities to remain health-conscious and seek medical consultation.",
+      "byline": "Rhodina Villanueva",
+      "section": "",
+      "published": "2026-12-24T16:00:00.000Z",
+      "firstSeen": "2026-12-24T16:30:43.018Z",
+      "url": "https://www.philstar.com/headlines/2026/12/25/2579046/doh-pinoys-be-health-conscious-during-holidays",
+      "image": {
+        "src": "https://media.philstar.com/photos/2026/12/24/sae_2026-12-24_20-00-16.jpg",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "December 25, 2026 | 12:00am"
+        },
+        {
+          "type": "p",
+          "text": "People visit the Christmas Village in front of the National Shrine and Parish of San Antonio de Padua in Pila, Laguna on Tuesday night."
+        },
+        {
+          "type": "p",
+          "text": "Ryan Valdemor"
+        },
+        {
+          "type": "p",
+          "text": "MANILA, Philippines — Amid the holiday celebrations, the Department of Health (DOH) urged the public, especially those with comorbidities to remain health-conscious and seek medical consultation."
+        },
+        {
+          "type": "p",
+          "text": "“At least get your baselines if you want to or if there’s indication for the baselines so you can make a comparison. I just had myself tested for baseline in anticipation of the holidays,” Health Secretary Edwin Mercado said in an interview."
+        },
+        {
+          "type": "p",
+          "text": "In health care, baseline refers to your starting measurement or the initial health data, laboratory results or functional status captured before treatment or change so clinicians can track whether you’re improving, worsening or staying steady."
+        },
+        {
+          "type": "p",
+          "text": "He cited the case of patients with diabetes and urged them to monitor their food intake."
+        },
+        {
+          "type": "p",
+          "text": "For those with hypertension, the DOH reminded them to limit their consumption of fatty food and monitor their blood pressure."
+        },
+        {
+          "type": "p",
+          "text": "According to DOH, if in need of a medical checkup, patients can visit select YAKAP clinics where medicines for hypertension, diabetes and cholesterol are available."
+        },
+        {
+          "type": "p",
+          "text": "However, the patient is advised to verify first their assigned clinic’s operating hours before visiting. A number of private YAKAP-accredited clinics and mall-based medical centers only operate on particular hours of particular days during the holiday period."
+        },
+        {
+          "type": "p",
+          "text": "In case of medical emergencies, Mercado said emergency rooms of all DOH hospitals remain open."
+        },
+        {
+          "type": "p",
+          "text": "Meanwhile, the Philippine Health Insurance Corp. is reminding members and their dependents to visit their chosen PhilHealth YAKAP clinic for primary care checkups, select laboratory tests and diagnostics and claim their prescribed medications free of charge at any accredited PhilHealth GAMOT (Guaranteed and Accessible Medications for Outpatient Treatment) facility near them."
+        },
+        {
+          "type": "p",
+          "text": "Members can maximize their P20,000 annual benefit limit for medicines covered under PhilHealth GAMOT, which pays for their prescribed essential medicines without having to spend out of pocket, subject to the program’s coverage and guidelines."
+        },
+        {
+          "type": "p",
+          "text": "PhilHealth assured members that this annual benefit limit will reset on Jan. 1, 2027, giving eligible members another P20,000 in medicine benefits for the new year."
+        }
+      ],
+      "truncated": false,
+      "fx": 6,
+      "source_of_text": "page"
+    },
+    {
+      "id": "star-1d6f3su",
+      "source": "star",
+      "title": "5 Bulacan firecracker stores served notices of violations",
+      "summary": "The Department of Trade and Industry office in Malolos, Bulacan has issued notices of violations to five establishments selling pyrotechnic devices and firecracker products in the province.",
+      "byline": "Ramon Efren Lazaro",
+      "section": "",
+      "published": "2026-12-24T16:00:00.000Z",
+      "firstSeen": "2026-12-24T16:30:46.561Z",
+      "url": "https://www.philstar.com/headlines/2026/12/25/2579047/5-bulacan-firecracker-stores-served-notices-violations",
+      "image": {
+        "src": "https://media.philstar.com/photos/2026/12/24/firr_2026-12-24_20-04-30.jpg",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "December 25, 2026 | 12:00am"
+        },
+        {
+          "type": "p",
+          "text": "MANILA, Philippines — The Department of Trade and Industry (DTI) office in Malolos, Bulacan has issued notices of violations to five establishments selling pyrotechnic devices and firecracker products in the province."
+        },
+        {
+          "type": "p",
+          "text": "John Christ Dizon, consumer protection division chief of DTI-Bulacan, said the notices were served following inspections and monitoring of the establishments."
+        },
+        {
+          "type": "p",
+          "text": "The report said two of the establishments are located in the town of Bocaue, two in San Rafael and one in Santa Maria."
+        },
+        {
+          "type": "p",
+          "text": "The most common violations involve the absence of the required Philippine Standard markings and failure to comply with mandatory product labeling requirements."
+        },
+        {
+          "type": "p",
+          "text": "Dizon said the inspections were guided by the applicable Philippine National Standards 1220 series of 2019, which set the requirements for the classification, specifications and testing of fireworks."
+        },
+        {
+          "type": "p",
+          "text": "These standards, together with DAO No. 22-08, Series of 2022, ensure that fireworks being sold in the market meet the required safety and product certification standards."
+        },
+        {
+          "type": "p",
+          "text": "The concerned establishments face corresponding penalties depending on the findings and final decision of the adjudication proceedings, in accordance with existing rules and regulations, Dizon added."
+        },
+        {
+          "type": "h",
+          "text": "Cops warned on probes of indiscriminate gunfire"
+        },
+        {
+          "type": "p",
+          "text": "Police commanders could face administrative relief for failure to immediately solve cases or deaths from indiscriminate discharge of firearms."
+        },
+        {
+          "type": "p",
+          "text": "As part of their measures to deter trigger-happy gun owners during the Yuletide season, Philippine National Police (PNP) chief Gen. Jose Melencio Nartatez Jr. has imposed a one-strike policy on police officers who fail to resolve incidents within 36 hours."
+        },
+        {
+          "type": "p",
+          "text": "Nartatez’s directive is applicable to all commanders at all levels."
+        },
+        {
+          "type": "p",
+          "text": "“This is to encourage our commanders on the ground to be more proactive in safeguarding their areas,” PNP spokesman Brig. Gen. Allen Rae Co said in a news briefing on Wednesday."
+        },
+        {
+          "type": "p",
+          "text": "Among the common cases during Christmas and New Year festivities are victims of stray bullets."
+        },
+        {
+          "type": "p",
+          "text": "“The true joy of the season is seeing Filipino families celebrate together in good health,” he said."
+        },
+        {
+          "type": "h",
+          "text": "6 hurt in fireworks blaze"
+        },
+        {
+          "type": "p",
+          "text": "Hours before Christmas Eve, six people were injured during a fire at a fireworks store in San Jose del Monte yesterday."
+        },
+        {
+          "type": "p",
+          "text": "The incident took place in Sitio Marylane, Barangay Dulong Bayan before 10 a.m. and was declared under control an hour later."
+        },
+        {
+          "type": "p",
+          "text": "The report said the injured were rushed to the Ospital ng Lungsod ng San Jose del Monte for medical treatment."
+        },
+        {
+          "type": "p",
+          "text": "Arson probers are still conducting investigations on the cause of the fire and assessing the damage to property."
+        },
+        {
+          "type": "h",
+          "text": "Fireworks injuries rise"
+        },
+        {
+          "type": "p",
+          "text": "The Department of Health has reported an increase in the number of fireworks-related injuries (FWRI) as recorded by its sentinel hospitals."
+        },
+        {
+          "type": "p",
+          "text": "From the three cases logged on Monday, the DOH said FWRI cases went up to 14 – an increase of 11 cases or 367 percent, a day before Christmas."
+        },
+        {
+          "type": "p",
+          "text": "“On the early morning of Dec. 21 up to 2:59 a.m. of Dec. 24, the DOH recorded 14 fireworks-related injury cases from the 58 DOH sentinel sites,” the DOH said in its latest report."
+        },
+        {
+          "type": "p",
+          "text": "Compared to last year, the number of FWRI cases was the same as those recorded during the same period in 2025."
+        },
+        {
+          "type": "p",
+          "text": "The agency noted that most firework injuries recorded were caused by the use of boga, 5-star, kwitis and triangle."
+        },
+        {
+          "type": "p",
+          "text": "Health Secretary Edwin Mercado said instead of lighting fireworks, it is better to watch community fireworks displays or use alternative noisemakers, such as trumpets and horns. – Rhodina Villanueva, Emmanuel Tupas"
+        }
+      ],
+      "truncated": false,
+      "fx": 6,
+      "source_of_text": "page"
+    },
+    {
+      "id": "star-1qggyxp",
+      "source": "star",
+      "title": "Philippines reaffirms legal rights over Sabah",
+      "summary": "The Philippines reaffirmed its historical and legal rights over Sabah as an integral part of the country after a Malaysian court sentenced seven Filipinos to imprisonment for alleged firearms,…",
+      "byline": "Pia Lee-Brago",
+      "section": "",
+      "published": "2026-12-24T16:00:00.000Z",
+      "firstSeen": "2026-12-24T16:30:48.733Z",
+      "url": "https://www.philstar.com/headlines/2026/12/25/2579048/philippines-reaffirms-legal-rights-over-sabah",
+      "image": {
+        "src": "https://media.philstar.com/photos/2026/12/24/dfa_2026-12-24_20-07-13.jpg",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "December 25, 2026 | 12:00am"
+        },
+        {
+          "type": "p",
+          "text": "DFA Aseana."
+        },
+        {
+          "type": "p",
+          "text": "Philstar.com / Irish Lising"
+        },
+        {
+          "type": "p",
+          "text": "MANILA, Philippines — The Philippines reaffirmed its historical and legal rights over Sabah as an integral part of the country after a Malaysian court sentenced seven Filipinos to imprisonment for alleged firearms, weapons and immigration offenses."
+        },
+        {
+          "type": "p",
+          "text": "In a statement on Wednesday night, the Department of Foreign Affairs (DFA) said the Philippines never relinquished its claim over such areas of North Borneo (Sabah)."
+        },
+        {
+          "type": "p",
+          "text": "“The Philippines reaffirms its firm and consistent position that, as the successor-in-sovereignty of the Sultanate of Sulu, it has historical and legal rights over certain parts of North Borneo (Sabah) and stresses that it has never relinquished its claim over such areas of North Borneo (Sabah) as an integral part of the Philippines,” the DFA said."
+        },
+        {
+          "type": "p",
+          "text": "“The Philippines will continue to assert and pursue its longstanding and valid claim through peaceful means in accordance with international law,” it added."
+        },
+        {
+          "type": "p",
+          "text": "The DFA said the Philippine government is coordinating with the relevant local authorities and will continue to extend the appropriate consular, legal and humanitarian assistance to the Filipino nationals who were apprehended on Dec. 8 off the coast of Sabah."
+        }
+      ],
+      "truncated": false,
+      "fx": 6,
+      "source_of_text": "page"
+    },
+    {
+      "id": "star-gtr8l4",
+      "source": "star",
+      "title": "DTI: No price hikes without clearance",
+      "summary": "Manufacturers of basic goods will need Manufacturers of basic goods will need to secure clearance from the Department of Trade and Industry they can implement any price increase in 2027.",
+      "byline": "Louella Desiderio",
+      "section": "",
+      "published": "2026-12-24T16:00:00.000Z",
+      "firstSeen": "2026-12-24T16:30:50.531Z",
+      "url": "https://www.philstar.com/headlines/2026/12/25/2579049/dti-no-price-hikes-without-clearance",
+      "image": {
+        "src": "https://media.philstar.com/photos/2026/12/24/saas_2026-12-24_20-11-14.jpg",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "December 25, 2026 | 12:00am"
+        },
+        {
+          "type": "p",
+          "text": "Shoppers flock to the Marikina Public Market yesterday."
+        },
+        {
+          "type": "p",
+          "text": "Walter Bollozos"
+        },
+        {
+          "type": "p",
+          "text": "MANILA, Philippines — Manufacturers of basic goods will need to secure clearance from the Department of Trade and Industry (DTI) before they can implement any price increase in 2027."
+        },
+        {
+          "type": "p",
+          "text": "“They need to get a clearance from us first. We need to clear them first and we need to agree first,” Trade Secretary Cristina Roque said in an interview with dzBB yesterday when asked if manufacturers of basic necessities and prime commodities (BNPCs) could already implement price hikes by Jan. 1, 2027."
+        },
+        {
+          "type": "p",
+          "text": "The DTI has earlier secured the commitment of BNPC manufacturers to not raise prices until the end of the year."
+        },
+        {
+          "type": "p",
+          "text": "This commitment applies to BNPCs under the DTI’s jurisdiction such as canned sardines, milk, coffee, bread, instant noodles, salt, detergent or laundry soap, bottled water, candles, luncheon meat, meat loaf, corned beef, beef loaf, vinegar, fish sauce, soy sauce, toilet soap and batteries."
+        },
+        {
+          "type": "p",
+          "text": "Roque reiterated that BNPC prices would be steady until Dec. 31."
+        },
+        {
+          "type": "p",
+          "text": "Asked if there are manufacturers that have filed petitions to raise prices, Roque stopped short of confirming if there are requests, but said that the DTI has ongoing talks with manufacturers."
+        },
+        {
+          "type": "p",
+          "text": "“We’re still talking with manufacturers of BNPCs. Once we have info, we will release it,” she said."
+        },
+        {
+          "type": "p",
+          "text": "She said that the result will be announced after Christmas."
+        },
+        {
+          "type": "p",
+          "text": "Citing ample supply of BNPCs, she said there is no need for consumers to hoard or panic."
+        },
+        {
+          "type": "p",
+          "text": "She encouraged consumers to check the price guide for BNPCs available on the DTI’s website."
+        },
+        {
+          "type": "p",
+          "text": "To ensure that items being purchased are DTI-certified and meet product standards, she also reminded consumers to look for the Philippine Standard mark."
+        },
+        {
+          "type": "p",
+          "text": "“If there is no PS mark, it didn’t go through DTI,” she said."
+        },
+        {
+          "type": "p",
+          "text": "Consumers can report any concerns on BNPCs to the DTI hotline (1-384) or email [email protected]."
+        }
+      ],
+      "truncated": false,
+      "fx": 6,
+      "source_of_text": "page"
+    },
+    {
+      "id": "star-1a7gamf",
+      "source": "star",
+      "title": "Marcos: Extend kindness, generosity, hope to others",
+      "summary": "President Marcos called on Filipinos to extend generosity and kindness and to bring hope to others, in a Christmas message that also highlighted the humility demonstrated by Jesus&rsquo; birth and…",
+      "byline": "Alexis Romero",
+      "section": "",
+      "published": "2026-12-24T16:00:00.000Z",
+      "firstSeen": "2026-12-24T16:30:52.449Z",
+      "url": "https://www.philstar.com/headlines/2026/12/25/2579050/marcos-extend-kindness-generosity-hope-others",
+      "image": {
+        "src": "https://media.philstar.com/photos/2026/12/24/marcos_2026-12-24_20-14-56.jpg",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "December 25, 2026 | 12:00am"
+        },
+        {
+          "type": "p",
+          "text": "MANILA, Philippines — President Marcos called on Filipinos to extend generosity and kindness and to bring hope to others, in a Christmas message that also highlighted the humility demonstrated by Jesus’ birth and resiliency in times of hardship."
+        },
+        {
+          "type": "p",
+          "text": "Marcos reminded Filipinos that the joy of the season finds its truest fulfillment in the goodness they carry into the days that follow."
+        },
+        {
+          "type": "p",
+          "text": "“May we find the grace to remain generous when giving demands sacrifice, to extend kindness when our own hearts are burdened, and to bring hope to others even in moments when we ourselves have little cause to rejoice,” the President said."
+        },
+        {
+          "type": "p",
+          "text": "“May the blessings of the Christ Child fill every Filipino home with abiding joy, renewed faith, and the warmth of His everlasting love,” he added."
+        },
+        {
+          "type": "p",
+          "text": "Marcos cited what he described as the “familiar enchantments” that accompany Christmas, including lanterns that illuminate streets, traditional carols that “awaken memories of childhood and home” and masses that fill churches with people at dawn."
+        },
+        {
+          "type": "p",
+          "text": "He also mentioned family reunions that bring together those separated by oceans and borders, saying even the simplest Noche Buena becomes a feast when shared with loved ones."
+        },
+        {
+          "type": "p",
+          "text": "“Such is the peculiar beauty of the Filipino Christmas: however modest our means or distant our journeys, we always find reason to celebrate, room for another at our table, and something of ourselves to give,” Marcos said. “Yet at the heart of all this merriment lies a scene of extraordinary simplicity.”"
+        },
+        {
+          "type": "p",
+          "text": "The President went on to describe the circumstances surrounding the Nativity, noting that Mary and Joseph welcomed the infant Jesus into a humble manger beneath a sky brightened by a wondrous star."
+        },
+        {
+          "type": "p",
+          "text": "“The King of Kings had entered the world without a palace or a throne, finding His first shelter among the lowly and His first welcome in the tenderness of a mother’s arms,” he said."
+        },
+        {
+          "type": "h",
+          "text": "VP: Love, joy, hope"
+        },
+        {
+          "type": "p",
+          "text": "In his last Christmas message as former Senate president pro tempore, now Vice President Vicente Sotto III said may the Christmas season “fill our hearts and homes with love, joy, and hope.”"
+        },
+        {
+          "type": "p",
+          "text": "Sotto’s Christmas message was posted on the Senate social media pages hours before he took his oath of office as vice president before Supreme Court Senior Associate Justice Marvic Leonen at the Supreme Court yesterday."
+        },
+        {
+          "type": "p",
+          "text": "Vice President Sotto also offered his advance New Year message, saying: “Let us continue to find strength in one another and look forward to brighter days ahead.”"
+        },
+        {
+          "type": "h",
+          "text": "Advincula: Set aside differences"
+        },
+        {
+          "type": "p",
+          "text": "With the coming of the savior Jesus Christ, Manila Archbishop Jose Cardinal Advincula yesterday asked the people to set aside their differences and embrace each other in love."
+        },
+        {
+          "type": "p",
+          "text": "“Whatever our age, economic status, or achievements in life, Christmas invites us to recover the simplicity, innocence, and wonder of a child while we behold the Child who is Christ the Lord. So let us set aside our differences and embrace each other in love,” Cardinal Advincula said in his Christmas message."
+        },
+        {
+          "type": "p",
+          "text": "“Let us lay down our pride and self-importance to bend our knees and bow our hearts before the Lord in humble adoration,” he added."
+        },
+        {
+          "type": "p",
+          "text": "“Year after year, Christmas tirelessly reminds us of what truly matters in life: the love we share with family and friends, the generosity with which we reach out to those in need, and our faith in a God who has loved us so much that he gave us His only Son to become one of us,” he said."
+        },
+        {
+          "type": "p",
+          "text": "“As we continue to celebrate this holy season, let us heed the invitation of the angel to the shepherds and set out in search of the ‘baby wrapped in swaddling clothes and lying in a manger,’” Advincula said."
+        },
+        {
+          "type": "p",
+          "text": "“There, in that cold and dark stable, warmed and illuminated by the love of the Holy Family, let us rediscover what truly fills our hearts with joy. And there, too, in the faces of the homeless and the hungry, let us recognize our Savior and Lord, to whom we can offer in gratitude the gifts we have so generously received,” he said."
+        },
+        {
+          "type": "p",
+          "text": "Lastly, he said: “This Christmas, let us make room for Jesus in our homes, at our tables, and, above all, in our hearts. And, like the shepherds and the Magi, let us fall on our knees and adore him.” – Marc Jayson Cayabyab, Evelyn Macairan"
+        }
+      ],
+      "truncated": false,
+      "fx": 6,
+      "source_of_text": "page"
+    },
+    {
+      "id": "star-1hc02gz",
+      "source": "star",
+      "title": "Letters to Santa alive in digital age",
+      "summary": "Have you been naughty or nice this year?",
+      "byline": "Ghio Ong",
+      "section": "",
+      "published": "2026-12-24T16:00:00.000Z",
+      "firstSeen": "2026-12-24T16:30:53.732Z",
+      "url": "https://www.philstar.com/headlines/2026/12/25/2579051/letters-santa-alive-digital-age",
+      "image": {
+        "src": "https://media.philstar.com/photos/2026/12/24/da_2026-12-24_20-20-41.jpg",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "December 25, 2026 | 12:00am"
+        },
+        {
+          "type": "p",
+          "text": "Three-year-old Matthew works on a coloring page to be sent to Santa Claus_ PH. Over a month after sending his letter, he received a postcard featuring a Christmas artwork made by visual artist Jeddah Legaspi-Leuterio."
+        },
+        {
+          "type": "p",
+          "text": "CONTIBUTED PHOTOS"
+        },
+        {
+          "type": "p",
+          "text": "MANILA, Philippines — Have you been naughty or nice this year?"
+        },
+        {
+          "type": "p",
+          "text": "This was how a volunteer group responded to letters sent to Santa Claus as it continued its annual campaign of writing to the famous Christmas character through registered mail."
+        },
+        {
+          "type": "p",
+          "text": "One of the senders was three-year-old Matthew from Cauayan City in Isabela, who sent a coloring page that he himself colored and sent to the Santa Claus_PH’s registered mail address at Santa Box 12-25, Tiwi Post Office 4513 in Albay province."
+        },
+        {
+          "type": "p",
+          "text": "More than a month after sending his mail on Nov. 4, Matthew received Santa Claus_PH’s postcard on Dec. 17. and “was in awe and jumpy,” according to his mother Analyn."
+        },
+        {
+          "type": "p",
+          "text": "In a message to The STAR, Analyn said she believed “every child must believe in Santa as Santa rewards the good and the bad ones directly fall on the naughty list.”"
+        },
+        {
+          "type": "p",
+          "text": "This year, Santa Claus_PH received around 2,500 letters, more than double than the estimated one thousand letters it took in 2025, according one of the group’s “elves” named John."
+        },
+        {
+          "type": "p",
+          "text": "Aside from various areas in the country, letters also came from as far as the United States, Canada, United Arab Emirates, Japan, Taiwan, Singapore, India and Italy."
+        },
+        {
+          "type": "p",
+          "text": "Most of the letter senders were schoolchildren who showed their sketches and narrated how their life went, as well as high school and college students who shared their struggles while in school, John told The STAR."
+        },
+        {
+          "type": "p",
+          "text": "Others even asked for material things like a pack of rice or the latest cellphone brand."
+        },
+        {
+          "type": "p",
+          "text": "“Our response to that is you should be grateful… If the letter sender is really stubborn, we ask, are you naughty or nice? When the time comes you may receive what you ask for,” John said."
+        },
+        {
+          "type": "p",
+          "text": "The elderly letter senders also wrote that they already missed writing letters with gadgets and social media already more common at present, he added."
+        },
+        {
+          "type": "p",
+          "text": "Santa Claus_PH volunteers – around 30 of them who are a mix of professionals and students both young and old – also offered advice to some letter senders such as doing better in school, setting aside feelings for his or her crush and prioritize finishing school, cheering up, and congratulating them."
+        },
+        {
+          "type": "p",
+          "text": "The postcards used to reply to the letters featured artwork by visual artist Jeddah Legaspi-Leuterio, which showed the Mayon volcano as a prominent backdrop behind Santa’s mailbox and a family decorating an outdoor Christmas tree."
+        },
+        {
+          "type": "p",
+          "text": "Her artwork was inspired by her own experience of regularly writing to her father, an overseas Filipino worker who worked in the same city in Saudi Arabia after which she was named, she told The STAR."
+        },
+        {
+          "type": "p",
+          "text": "“Perhaps, in creating this postcard, I am reconnecting with the little girl in me who once found happiness in writing and receiving letters. Being part of Santa Claus_PH’s letter drive lets me share that same feeling with another kid,” she added."
+        },
+        {
+          "type": "p",
+          "text": "Santa Claus_PH has been sustained through the generosity of its volunteers through replying to letters and cash donations, mostly used to buy stamps for either P16 or P21 each depending on distance."
+        }
+      ],
+      "truncated": false,
+      "fx": 6,
+      "source_of_text": "page"
+    },
+    {
+      "id": "star-wqkp7b",
+      "source": "star",
+      "title": "Sotto sworn in, wants to unite Marcos, Duterte",
+      "summary": "Having taken his oath as the country’s 16th vice president, Vicente Sotto III has vowed to serve as a “unifier, a troubleshooter and a negotiator” between feuding parties including President Marcos…",
+      "byline": "Ghio Ong",
+      "section": "",
+      "published": "2026-12-24T16:00:00.000Z",
+      "firstSeen": "2026-12-24T16:30:54.038Z",
+      "url": "https://www.philstar.com/headlines/2026/12/25/2579052/sotto-sworn-in-wants-unite-marcos-duterte",
+      "image": {
+        "src": "https://media.philstar.com/photos/2026/12/24/ott_2026-12-24_20-24-38.jpg",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "December 25, 2026 | 12:00am"
+        },
+        {
+          "type": "p",
+          "text": "Senior Associate Justice Marvic Leonen administers the oath of office to Vicente Sotto III as the 16th vice president of the Philippines at the Supreme Court yesterday. With Sotto are his wife Helen Gamboa and their children QC Vice Mayor Gian Sotto, MTRCB Chair Lala Sotto, Apples and Ciara Sotto."
+        },
+        {
+          "type": "p",
+          "text": "Edd Gumban"
+        },
+        {
+          "type": "p",
+          "text": "MANILA, Philippines — Having taken his oath as the country’s 16th vice president, Vicente Sotto III has vowed to serve as a “unifier, a troubleshooter and a negotiator” between feuding parties including President Marcos and his ousted second-in-command Sara Duterte."
+        },
+        {
+          "type": "p",
+          "text": "Sotto made the commitment after the oath-taking rites, in response to Marcos’ asking him which government office he would like to lead as vice president."
+        },
+        {
+          "type": "p",
+          "text": "“My battle cry at the moment is this: let’s stop politicking and let’s just get to work,” Sotto told reporters shortly after being sworn in by Senior Associate Justice Marvic Leonen at the Supreme Court session hall at 10:33 a.m. yesterday."
+        },
+        {
+          "type": "p",
+          "text": "“If there are any issues on any camp, I’ll try to reach out to them and get them to talk to each other,” Sotto said."
+        },
+        {
+          "type": "p",
+          "text": "With Sotto at his oath-taking were his wife veteran actress Helen Gamboa, their children Movie and Television Review and Classification Board chairperson Lala Sotto, Quezon City Vice Mayor Gian Sotto, Ciara and Apples Sotto, as well as his brothers Val, Maru and actor-comedian Vic Sotto. SC Associate Justice Ricardo Rosario, whose brother Sotto has known for long, also attended the oath-taking."
+        },
+        {
+          "type": "p",
+          "text": "As proof of his being a good negotiator, Sotto said he and the Dutertes – Marcos’ chief nemesis – never had ill-feelings toward each other. “We’re friends, walang masamang tinapay,” Sotto said, describing his relationship with former president Rodrigo Duterte who is on trial before the International Criminal Court in The Hague for crimes against humanity. He said he has asked his staff to reach out to the former vice president so they could talk. He did not say what he intended to tell his predecessor."
+        },
+        {
+          "type": "p",
+          "text": "“As far as President Marcos is concerned, we’ve known each other since we’re young. We’re friends, we’ve never had masamang tinapay,” he maintained. He and the President had also been Senate colleagues."
+        },
+        {
+          "type": "p",
+          "text": "The Vice President also said he would also be drawing lessons from the experiences and track record of his predecessors, just like what he did when he became Senate president."
+        },
+        {
+          "type": "p",
+          "text": "He added he was “very interested in how vice president Leni Robredo ran” the OVP with “honesty and integrity” despite her meager budget."
+        },
+        {
+          "type": "p",
+          "text": "Regarding Duterte’s Libreng Sakay or free bus rides program that ended after her expulsion through impeachment last week, Sotto said he has brought the matter up before Transportation Secretary Vince Dizon who is open to reviving or even expanding it."
+        },
+        {
+          "type": "p",
+          "text": "As Vice President, Sotto said he is planning to hold office at the Philippine International Convention Center (PICC) beginning “by the end of January” 2027. He pointed the PICC is located along a street named after his grandfather, Vicente Sotto, who was also a senator. - Alexis Romero"
+        }
+      ],
+      "truncated": false,
+      "fx": 6,
+      "source_of_text": "page"
+    },
+    {
+      "id": "star-a6l1le",
+      "source": "star",
+      "title": "Marcos Jr. suspends excise tax on LPG, kerosene",
+      "summary": "For the third time, President Marcos has suspended the excise taxes on liquefied petroleum gas (LPG) and kerosene to mitigate the global impact of rising oil prices.",
+      "byline": "Alexis Romero",
+      "section": "",
+      "published": "2026-12-24T16:00:00.000Z",
+      "firstSeen": "2026-12-24T16:30:54.207Z",
+      "url": "https://www.philstar.com/headlines/2026/12/25/2579053/marcos-jr-suspends-excise-tax-lpg-kerosene",
+      "image": {
+        "src": "https://media.philstar.com/photos/2026/12/24/gas_2026-12-24_20-27-25.jpg",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "December 25, 2026 | 12:00am"
+        },
+        {
+          "type": "p",
+          "text": "The suspension was contained in Executive Order 132, which cited the energy department’s certification last Dec. 9 that the average Dubai crude oil price based on Mean of Platts Singapore (MOPS) covering the last 30 calendar days had reached $87.44 per barrel."
+        },
+        {
+          "type": "p",
+          "text": "The Philippine STAR / Noel Pabalate"
+        },
+        {
+          "type": "p",
+          "text": "MANILA, Philippines — For the third time, President Marcos has suspended the excise taxes on liquefied petroleum gas (LPG) and kerosene to mitigate the global impact of rising oil prices."
+        },
+        {
+          "type": "p",
+          "text": "The suspension was in line with the Development Budget Coordination Committee (DBCC)’s recommendation to fully suspend excise taxes on LPG, except when used as raw material for production of petrochemical products or used for motive power, and kerosene, except when used as aviation fuel."
+        },
+        {
+          "type": "p",
+          "text": "Under Republic Act 12316 enacted in March, the President, upon the recommendation of the DBCC and in coordination with the Department of Energy (DOE), is allowed to temporarily suspend or slash the excise tax on petroleum products when the average Dubai crude oil price based on the MOPS reaches or exceeds $80 per barrel for the one-month period immediately preceding the issuance of an order."
+        },
+        {
+          "type": "p",
+          "text": "The prevailing excise tax rates will be reinstated automatically three months after the EO takes effect or a week after the one-month average price of Dubai crude oil drops below $80 per barrel, as certified by the DOE, whichever comes first."
+        },
+        {
+          "type": "p",
+          "text": "The order marked the third time Marcos suspended the excise taxes on LPG and kerosene to provide relief to sectors affected by high global crude oil prices. He also suspended the excise taxes on the two petroleum products in April and in September."
         }
       ],
       "truncated": false,
@@ -7525,82 +8361,6 @@
       "source_of_text": "page"
     },
     {
-      "id": "star-1jbtjkj",
-      "source": "star",
-      "title": "Marcos calls on Filipinos to stay generous in Christmas message",
-      "summary": "President Ferdinand Marcos Jr., on Christmas eve, urged Filipinos to keep the spirit of generosity alive through hard times.",
-      "byline": "Cristina Chi",
-      "section": "",
-      "published": "2026-12-24T09:47:00.000Z",
-      "firstSeen": "2026-12-24T10:30:43.808Z",
-      "url": "https://www.philstar.com/headlines/2026/12/24/2578919/marcos-calls-filipinos-stay-generous-christmas-message",
-      "image": {
-        "src": "https://media.philstar.com/photos/2026/12/02/psn-budget-marcos-vlog-leadphoto_2026-12-02_11-43-36.jpg",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "December 24, 2026 | 5:47pm"
-        },
-        {
-          "type": "p",
-          "text": "Sinabi ni Pangulong Bongbong Marcos na nakikipagtulungan siya sa Kongreso para sa agarang pagpasa ng P7.2-trilyong pambansang budget para sa 2027."
-        },
-        {
-          "type": "p",
-          "text": "Bongbong Marcos / YouTube"
-        },
-        {
-          "type": "p",
-          "text": "MANILA, Philippines — President Ferdinand Marcos Jr., on Christmas eve, urged Filipinos to keep the spirit of generosity alive through hard times."
-        },
-        {
-          "type": "p",
-          "text": "\"May we find the grace to remain generous when giving demands sacrifice, to extend kindness when our own hearts are burdened, and to bring hope to others even in moments when we ourselves have little cause to rejoice,\" Marcos said in his annual Christmas Day message on Thursday, December 24."
-        },
-        {
-          "type": "p",
-          "text": "He said generations of Filipinos had worked for a \"Bagong Pilipinas,\" his administration's slogan for a new Philippines, \"where every family finds comfort in the present and promise in the future.\""
-        },
-        {
-          "type": "p",
-          "text": "\"We have weathered difficult times together, and through them all, our strength has remained larger than our hardships,\" he said."
-        },
-        {
-          "type": "p",
-          "text": "The president on November 28 had asked legislators at the Palace tree lighting to finalize the proposed spending plan for 2027 with Christmas, and ordinary Filipinos, in mind, so they could feel its tangible benefits."
-        },
-        {
-          "type": "p",
-          "text": "Marcos' own holiday will be a working one at the Palace as he goes over the proposed budget transmitted by Congress, according to Palace Press Officer Claire Castro."
-        },
-        {
-          "type": "p",
-          "text": "The Palace is due to receive the enrolled bill, the final copy of the measure, on Thursday."
-        },
-        {
-          "type": "p",
-          "text": "Signing could come as late as January 3 or 4, according to estimates earlier shared by Executive Secretary Ralph Recto."
-        },
-        {
-          "type": "p",
-          "text": "If so, the government would have to spend under the reenacted 2026 budget for three to four days, a gap that Recto said would not disrupt government work."
-        },
-        {
-          "type": "p",
-          "text": "The same thing happened in January this year after the current budget did not get Marcos' signature until January 5."
-        },
-        {
-          "type": "p",
-          "text": "Next year's spending plan is about 6% larger than the P6.793 trillion for 2026."
-        }
-      ],
-      "truncated": false,
-      "fx": 6,
-      "source_of_text": "page"
-    },
-    {
       "id": "gma-1717att",
       "source": "gma",
       "title": "Tito Sotto interested in how Leni Robredo ran OVP",
@@ -10916,66 +11676,6 @@
       "source_of_text": "page"
     },
     {
-      "id": "star-1gc2fo1",
-      "source": "star",
-      "title": "Marcos suspends LPG, kerosene excise taxes for 3rd time in 2026",
-      "summary": "Executive Order 132, which took effect on Wednesday, December 23, is the third suspension this year for liquefied petroleum gas (LPG) and kerosene. Gasoline and diesel are still taxed.",
-      "byline": "Cristina Chi",
-      "section": "",
-      "published": "2026-12-24T07:26:00.000Z",
-      "firstSeen": "2026-12-24T07:30:43.797Z",
-      "url": "https://www.philstar.com/business/2026/12/24/2578916/marcos-suspends-lpg-kerosene-excise-taxes-3rd-time-2026",
-      "image": {
-        "src": "https://media.philstar.com/photos/2026/03/16/2_2026-03-16_22-25-07.jpg",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "December 24, 2026 | 3:26pm"
-        },
-        {
-          "type": "p",
-          "text": "Motorists queue at some gasoline stations in Manila on March 16, 2026"
-        },
-        {
-          "type": "p",
-          "text": "STAR / Ryan Baldemor"
-        },
-        {
-          "type": "p",
-          "text": "MANILA, Philippines — President Ferdinand Marcos Jr. has suspended the excise taxes on cooking gas and kerosene for up to three more months, two days before the current tax break was due to end."
-        },
-        {
-          "type": "p",
-          "text": "Executive Order 132, which took effect on Wednesday, December 23, is the third suspension this year for liquefied petroleum gas (LPG) and kerosene. Gasoline and diesel are still taxed."
-        },
-        {
-          "type": "p",
-          "text": "Marcos issued the order on the recommendation of the Development Budget Coordination Committee, the interagency body that sets the government's budget assumptions. The DOE had certified on December 9 that Dubai crude, a benchmark for oil sold in Asia, averaged $87.44 a barrel over the previous 30 days."
-        },
-        {
-          "type": "p",
-          "text": "Under Republic Act 12316, the president may reduce or suspend fuel excise taxes when that average reaches US $80. Marcos signed the law in March with a limit of three months for each suspension."
-        },
-        {
-          "type": "p",
-          "text": "He first used the power in April after oil prices began to spike because of the conflict in the Middle East."
-        },
-        {
-          "type": "p",
-          "text": "Collection of the taxes resumed on July 8, once the average had dropped below $80, but Marcos suspended the taxes again in September when Dubai crude averaged $99.41."
-        },
-        {
-          "type": "p",
-          "text": "\"The prevailing excise tax rates will automatically be reinstated one week after the one-month average price of Dubai crude oil falls below USD80 per barrel, as certified by the DOE, or three months after the order takes effect, whichever comes first,\" a statement by the Presidential Communications Office read."
-        }
-      ],
-      "truncated": false,
-      "fx": 6,
-      "source_of_text": "page"
-    },
-    {
       "id": "mb-1atikzs",
       "source": "mb",
       "title": "Motorcycle theft suspect wanted in murder case nabbed in Tondo",
@@ -11638,149 +12338,6 @@
       "fx": 6,
       "source_of_text": "summary",
       "why": "direct circuit open after repeated HTTP 403"
-    },
-    {
-      "id": "star-1o15yvd",
-      "source": "star",
-      "title": "Fact check: Old Baste Duterte oath-taking video recirculates as 'breaking news'",
-      "summary": "Davao City Mayor Sebastian &ldquo;Baste&rdquo; Duterte took his oath as president of Partido Demokratikong Pilipino-Laban ng Bayan (PDP-Laban) in April, not December, contrary to claims in a Facebook…",
-      "byline": "Geraldine Santos",
-      "section": "",
-      "published": "2026-12-24T06:54:00.000Z",
-      "firstSeen": "2026-12-24T07:30:44.630Z",
-      "url": "https://www.philstar.com/headlines/2026/12/24/2578914/fact-check-old-baste-duterte-oath-taking-video-recirculates-breaking-news",
-      "image": {
-        "src": "https://media.philstar.com/photos/2026/12/24/fc-1-baste-duterte-pdp-laban-leadphoto_2026-12-24_13-12-40.jpg",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "December 24, 2026 | 2:54pm"
-        },
-        {
-          "type": "p",
-          "text": "Davao City Mayor Sebastian Duterte along with Senators Bong Go and Robin Padilla on April 11, 2026."
-        },
-        {
-          "type": "p",
-          "text": "Sen. Robin Padilla via FB"
-        },
-        {
-          "type": "p",
-          "text": "MANILA, Philippines — Davao City Mayor Sebastian “Baste” Duterte took his oath as president of Partido Demokratikong Pilipino-Laban ng Bayan (PDP-Laban) in April, not December, contrary to claims in a Facebook post labeled “breaking news.”"
-        },
-        {
-          "type": "image",
-          "src": "https://media.philstar.com/photos/2026/12/24/fc-2-baste-duterte-pdp-laban-post_2026-12-24_13-07-15_gallery.jpg",
-          "caption": ""
-        },
-        {
-          "type": "p",
-          "text": "A Facebook post on December 18 shared photos of Baste Duterte’s April oath-taking as PDP-Laban president, presenting the event as breaking news."
-        },
-        {
-          "type": "p",
-          "text": "Screenshot taken Dec. 24, 2026, 1:00 p.m."
-        },
-        {
-          "type": "p",
-          "text": "In a December 18 post, Facebook page Bangsa Meranao Tv shared a photo of the Davao mayor taking his oath as PDP-Laban “chairman,” claiming that this marked the beginning of the Dutertes’ return to Malacañang."
-        },
-        {
-          "type": "p",
-          "text": "The pro-Duterte page added that the “real fight” in the 2028 elections would involve Duterte and Sen. Robin Padilla."
-        },
-        {
-          "type": "p",
-          "text": "The post also featured a photo of Padilla pinning a PDP-Laban badge on Duterte."
-        },
-        {
-          "type": "quote",
-          "text": "Breaking News Baste Duterte nanumpa bilang Chairman ng PDP LABAN Sabi kona hindi pa tapos ang laban ang Impeachment na iyan alam ng lahat ng kaalyado na mga Duterte na ma Impeach si Sara ang totoong laban sa 2028 nakay Baste Duterte at Robin Padilla Allahu Akbar ito na ang simula ng mga Duterte ang pagbabalik sa Malacanang Inshaallah at Vice President Robinhood Padilla Allahu Akbar"
-        },
-        {
-          "type": "h",
-          "text": "Rating: This is misleading."
-        },
-        {
-          "type": "h",
-          "text": "Facts"
-        },
-        {
-          "type": "p",
-          "text": "Duterte took his oath as PDP-Laban president on April 11, 2026, not on Dec. 18, 2026."
-        },
-        {
-          "type": "p",
-          "text": "Duterte replaced Padilla as party president, having previously served as its vice president."
-        },
-        {
-          "type": "image",
-          "src": "https://media.philstar.com/photos/2026/12/24/fc-3-baste-duterte-pdp-laban-positionsjpeg_2026-12-24_13-07-58_gallery.jpg",
-          "caption": ""
-        },
-        {
-          "type": "p",
-          "text": "A PDP-Laban roster posted on August 17, 2026 shows Baste Duterte as the party’s president and former president Rodrigo Duterte as its chairman."
-        },
-        {
-          "type": "p",
-          "text": "PDP Laban / Facebook"
-        },
-        {
-          "type": "p",
-          "text": "His father, former president Rodrigo Duterte, remains the party's chairman."
-        },
-        {
-          "type": "p",
-          "text": "Padilla shared a photo of Baste taking his oath as the new PDP-Laban president on Facebook on April 12."
-        },
-        {
-          "type": "image",
-          "src": "https://media.philstar.com/photos/2026/12/24/fc-4-baste-duterte-pdp-laban-robinjpeg_2026-12-24_13-09-02_gallery.jpg",
-          "caption": ""
-        },
-        {
-          "type": "p",
-          "text": "Sen. Robin Padilla shared a photo of Baste Duterte taking his oath as PDP-Laban president on April 12, 2026."
-        },
-        {
-          "type": "p",
-          "text": "\"Isang mahalagang hakbang ito sa patuloy na pagpapalakas at paghubog ng bagong liderato ng partido—nakatuon sa pagkakaisa, disiplina, at malinaw na direksyon para sa sambayanang Pilipino,\" the senator captioned his post."
-        },
-        {
-          "type": "p",
-          "text": "Meanwhile, Padilla posted a photo of him pinning a PDP-Laban badge on Baste on April 11."
-        },
-        {
-          "type": "h",
-          "text": "Why we fact-checked this"
-        },
-        {
-          "type": "p",
-          "text": "The photos of Baste taking his oath, presented as “breaking news,” were posted on December 18, a day after Sara Duterte was ousted as vice president and permanently disqualified from public office after the Senate impeachment court's vote to convict her over unexplained wealth."
-        },
-        {
-          "type": "p",
-          "text": "Following Sara’s removal, speculation circulated about Baste potentially replacing his sister as the Duterte family's standard-bearer in the 2028 presidential elections."
-        },
-        {
-          "type": "p",
-          "text": "However, Sara said the family had yet to discuss its plans for 2028."
-        },
-        {
-          "type": "p",
-          "text": "“We haven’t decided on the year of 2028 yet. We have bigger problems in 2027 because we can still see the budget manipulation and the hidden pork barrels of our politicians in the budget. So we are not thinking about 2028 because the problem of 2027 is very big. It’s another 2023, 2024, 2025 budget. And the people are already suffering,” she said on December 18."
-        },
-        {
-          "type": "p",
-          "text": "As of December 24, the Facebook post had garnered more than 730,000 reactions, 25,000 comments and 32,000 shares."
-        }
-      ],
-      "truncated": false,
-      "fx": 6,
-      "source_of_text": "page"
     },
     {
       "id": "mb-18jyo8q",
@@ -13140,138 +13697,6 @@
       "source_of_text": "page"
     },
     {
-      "id": "star-1ei65lo",
-      "source": "star",
-      "title": "Lacson: Senate voted on bicam report on P7.2-trillion budget without seeing line items",
-      "summary": "Lacson also said he received information that the head of the House appropriations committee tried at the last minute to add changes to the final 2027 budget report that bicam representatives from…",
-      "byline": "Cristina Chi",
-      "section": "",
-      "published": "2026-12-24T05:48:00.000Z",
-      "firstSeen": "2026-12-24T06:30:48.299Z",
-      "url": "https://www.philstar.com/headlines/2026/12/24/2578907/lacson-senate-voted-bicam-report-p72-trillion-budget-without-seeing-line-items",
-      "image": {
-        "src": "https://media.philstar.com/photos/2026/12/24/bicam-report-signing-lacson-vote_2026-12-24_11-31-05.jpg",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "December 24, 2026 | 1:48pm"
-        },
-        {
-          "type": "p",
-          "text": "MANILA, Philippines — Sen. Ping Lacson said senators were asked to ratify the bicameral conference committee's proposed P7.2-trillion budget for 2027 on Wednesday, December 23, without the list of specific items that it would fund, one of his reasons for casting the chamber's only no vote."
-        },
-        {
-          "type": "p",
-          "text": "Lacson also said he received information that the head of the House appropriations committee tried at the last minute to add changes to the final 2027 budget report that bicam representatives from both chambers had not agreed upon during the deliberations."
-        },
-        {
-          "type": "p",
-          "text": "\"Without reading what we ratified, there is no assurance that what was agreed in the bicam is what we actually ratified earlier today,\" Lacson wrote on X (formerly Twitter) late Wednesday, December 23."
-        },
-        {
-          "type": "p",
-          "text": "The bicam panel of senators and House members comes up with the final version of the budget, which each chamber can only accept or reject as a whole."
-        },
-        {
-          "type": "p",
-          "text": "Budget watchdogs have long questioned how the bicam, for years a closed-door meeting, settles the final budget. This year's talks were livestreamed, with civil society groups allowed to watch proceedings in person, but they eventually walked out in protest over increases in aid programs that the bicam approved."
-        },
-        {
-          "type": "p",
-          "text": "Next year's budget, about 6% larger than this year's P6.79 trillion, is now up for President Ferdinand Marcos Jr.'s signature."
-        },
-        {
-          "type": "h",
-          "text": "Line items missing when we voted, says Lacson"
-        },
-        {
-          "type": "p",
-          "text": "Lacson said senators first saw the bicam report at 11 a.m. on Wednesday, when only a general summary at the program level was available."
-        },
-        {
-          "type": "p",
-          "text": "\"The annexes of the line items were still missing when it was called to a vote on the floor,\" he said."
-        },
-        {
-          "type": "p",
-          "text": "Before the vote, Senate finance panel chair JV Ejercito had promised lawmakers a chance to examine the final report."
-        },
-        {
-          "type": "p",
-          "text": "Nine senators attended the session in the 24-seat chamber, where Senators Kiko Pangilinan and Risa Hontiveros joined the yes votes but put their reservations on record."
-        },
-        {
-          "type": "p",
-          "text": "On Wednesday evening, Lacson said in his statement that he was still going through the complete report and had so far found at least one infrastructure project in Taguig City, which he did not name, that was funded twice under identical grid coordinates."
-        },
-        {
-          "type": "h",
-          "text": "House panel chair accused of seeking late changes"
-        },
-        {
-          "type": "p",
-          "text": "Lacson said the House appropriations chair tried to persuade her Senate counterpart to accept amendments that were \"not agreed upon during the bicameral conference.\""
-        },
-        {
-          "type": "p",
-          "text": "He cited \"highly reliable information\" but did not say who gave it to him or what the amendments were."
-        },
-        {
-          "type": "p",
-          "text": "Rep. Mikaela Suansing (Nueva Ecija, 1st District) heads the committee, though Lacson did not name her in his post."
-        },
-        {
-          "type": "p",
-          "text": "Lacson said he believed the attempt was \"not only irregular but illegal and criminal.\""
-        },
-        {
-          "type": "p",
-          "text": "He said Ejercito and Senate President Sherwin Gatchalian \"stood their ground and rejected such malevolent appeal.\""
-        },
-        {
-          "type": "p",
-          "text": "On Tuesday, Ejercito said the talks were over and no item could still be changed."
-        },
-        {
-          "type": "h",
-          "text": "Foreign-assisted projects cut, aid raised"
-        },
-        {
-          "type": "p",
-          "text": "Lacson said he had asked for a \"tiis\" budget, in which Congress would make sacrifices in favor of spending for growth, but lawmakers instead cut funds for foreign-assisted projects by about half."
-        },
-        {
-          "type": "p",
-          "text": "Those projects would get P222 billion in regular funding, down from P416.6 billion in the president's proposal, according to figures from his office."
-        },
-        {
-          "type": "p",
-          "text": "Lacson said money for the projects was moved to unprogrammed appropriations, or standby funds that depend on extra revenue or non-tax funds."
-        },
-        {
-          "type": "p",
-          "text": "The senator also lamented the outsized presence of aid programs in the 2027 budget."
-        },
-        {
-          "type": "p",
-          "text": "\"We are still an 'ayuda' nation,\" said Lacson, who described the aid programs as dominated by \"politicized dole-outs.\""
-        },
-        {
-          "type": "p",
-          "text": "In the proposed 2027 budget, lawmakers set aside some P64 billion for AICS, the aid program for people in crisis, which is double the Senate's P32 billion."
-        },
-        {
-          "type": "p",
-          "text": "Medical aid for poor patients nearly doubled to P40.4 billion from the Senate's version."
-        }
-      ],
-      "truncated": false,
-      "fx": 6,
-      "source_of_text": "page"
-    },
-    {
       "id": "mb-zaw4jl",
       "source": "mb",
       "title": "Japan's Antarctic research vessel berths off Showa Station",
@@ -14448,74 +14873,6 @@
       "source_of_text": "page"
     },
     {
-      "id": "star-1tx8gjw",
-      "source": "star",
-      "title": "Tito Sotto takes oath as new vice president",
-      "summary": "Vice President Vicente \"Tito\" Sotto III has been formally sworn in as the 16th vice president of the Philippines.",
-      "byline": "Cristina Chi",
-      "section": "",
-      "published": "2026-12-24T03:14:00.000Z",
-      "firstSeen": "2026-12-24T03:30:44.529Z",
-      "url": "https://www.philstar.com/headlines/2026/12/24/2578904/tito-sotto-takes-oath-new-vice-president",
-      "image": {
-        "src": "https://media.philstar.com/photos/2026/12/24/98098690819830406995345485201795272992340431njpeg_2026-12-24_11-06-36.jpg",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "December 24, 2026 | 11:14am"
-        },
-        {
-          "type": "p",
-          "text": "MANILA, Philippines — Vice President Vicente \"Tito\" Sotto III has been formally sworn in as the 16th vice president of the Philippines."
-        },
-        {
-          "type": "p",
-          "text": "Sotto took his oath before Supreme Court (SC) Senior Associate Justice Marvic Leonen on Thursday, December 24."
-        },
-        {
-          "type": "p",
-          "text": "Congress confirmed Sotto's nomination on Wednesday, December 23, in separate majority votes cast by the Senate and House of Representatives."
-        },
-        {
-          "type": "p",
-          "text": "Sotto serves the remainder of the term of ousted Vice President Sara Duterte, which ends June 30, 2028."
-        },
-        {
-          "type": "p",
-          "text": "Marcos nominated Sotto four days after Duterte was convicted and removed from office by the Senate impeachment court on December 17."
-        },
-        {
-          "type": "p",
-          "text": "Sotto has said in media interviews that he envisions himself as an \"all-around troubleshooter\" vice president who could help resolve issues across departments, instead of holding a specific Cabinet portfolio."
-        },
-        {
-          "type": "p",
-          "text": "The choice of Leonen to swear in Sotto is significant given Duterte allies have turned once again to the SC in a last-ditch bid to reverse the impeachment verdict."
-        },
-        {
-          "type": "p",
-          "text": "On December 22, Senators Robin Padilla and Bong Go filed an urgent petition seeking a temporary restraining order or status quo ante order to halt Sotto’s confirmation, pointing to pending motions for reconsideration tied to the Court’s December 9 ruling on the impeachment voting threshold."
-        },
-        {
-          "type": "p",
-          "text": "In a December 23 statement, the SC said it was Sotto who requested Leonen to administer the oath and stressed that no injunctive relief had been issued. The Court added that the oath-taking does not pre-empt or resolve pending motions."
-        },
-        {
-          "type": "p",
-          "text": "Leonen was among five justices who dissented from the high court's December 9 ruling dismissing challenges to the impeachment court's lowered conviction threshold, arguing in his dissenting opinion that two-thirds of all members requires 16 of 24 senators rather than 14."
-        },
-        {
-          "type": "p",
-          "text": "On administering the oath to Sotto — who was among the 15 senators who voted to convict Duterte — Leonen was quoted in the SC's press release as saying: \"My personal belief in the cogency of that dissent cannot displace the consequences of a majority decision.\""
-        }
-      ],
-      "truncated": false,
-      "fx": 6,
-      "source_of_text": "page"
-    },
-    {
       "id": "abs-16b4lm0",
       "source": "abs",
       "title": "2026 National Bike Day joined by 3.5-K cyclists",
@@ -14659,86 +15016,6 @@
         {
           "type": "p",
           "text": "Edited by Harry Sekulich"
-        }
-      ],
-      "truncated": false,
-      "fx": 6,
-      "source_of_text": "page"
-    },
-    {
-      "id": "star-1vsaqav",
-      "source": "star",
-      "title": "Philippines restates Sabah claim as it vows help for 7 Filipinos jailed there",
-      "summary": "The Philippines said on Wednesday, December 23, that it has never given up its claim to parts of Sabah as it promised to provide assistance to seven Filipinos whom a court in the Malaysian state…",
-      "byline": "Cristina Chi",
-      "section": "",
-      "published": "2026-12-24T02:50:00.000Z",
-      "firstSeen": "2026-12-24T03:30:44.610Z",
-      "url": "https://www.philstar.com/headlines/2026/12/24/2578900/philippines-restates-sabah-claim-it-vows-help-7-filipinos-jailed-there",
-      "image": {
-        "src": "https://media.philstar.com/photos/2026/12/21/2_2026-12-21_22-33-37.jpg",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "December 24, 2026 | 10:50am"
-        },
-        {
-          "type": "p",
-          "text": "The two Filipino policemen and their five companions, residents of different towns in Tawi-Tawi, are now in a detention facility in Lahad Datu in Sabah, Malaysia."
-        },
-        {
-          "type": "p",
-          "text": "Philstar.com / John Unson"
-        },
-        {
-          "type": "p",
-          "text": "MANILA, Philippines — The Philippines said on Wednesday, December 23, that it has never given up its claim to parts of Sabah as it promised to provide assistance to seven Filipinos whom a court in the Malaysian state sentenced to 15 years in prison."
-        },
-        {
-          "type": "p",
-          "text": "The country has \"historical and legal rights over certain parts of North Borneo (Sabah)\" as the successor to the Sultanate of Sulu, the DFA said in a statement issued six days after the sentencing."
-        },
-        {
-          "type": "p",
-          "text": "\"The Philippines will continue to assert and pursue its longstanding and valid claim through peaceful means in accordance with international law,\" the DFA said."
-        },
-        {
-          "type": "p",
-          "text": "Manila bases the claim on an 1878 agreement that it considers a lease from the sultan of Sulu to a British company. However, Malaysia has interpreted the same document as a permanent handover."
-        },
-        {
-          "type": "p",
-          "text": "The foreign ministry in Kuala Lumpur said in 2019 that it did not recognize any claim to Sabah, which has been part of Malaysia since 1963."
-        },
-        {
-          "type": "p",
-          "text": "On their case, the DFA said the government was coordinating with “the relevant local authorities” to protect the rights and welfare of the Filipino nationals, as well as their access to legal remedies."
-        },
-        {
-          "type": "p",
-          "text": "All seven Filipino men, including two police officers, pleaded guilty to firearms and immigration charges on December 17."
-        },
-        {
-          "type": "p",
-          "text": "Malaysian soldiers had arrested them on the night of December 8 after finding guns and ammunition on their boat off the Sabah coast."
-        },
-        {
-          "type": "p",
-          "text": "On top of the prison sentence, five of the men also face 24 strokes of the cane each."
-        },
-        {
-          "type": "p",
-          "text": "Tawi-Tawi Gov. Yshmael Sali has urged Sabah Chief Minister Hajiji Noor to help bring the men home and to determine whether Malaysian law still allows a review of their case or humanitarian relief."
-        },
-        {
-          "type": "p",
-          "text": "The men's entry into Sabah was \"unintended and not a deliberate attempt to violate Malaysia's territorial boundaries,\" Sali said in an open letter on December 19, in which he said mechanical trouble had left their boat drifting with the current."
-        },
-        {
-          "type": "p",
-          "text": "The two Filipino police officers detained also gave the court a similar account and explained they were traveling between islands in Tawi-Tawi and thought they were still in Philippine waters."
         }
       ],
       "truncated": false,
@@ -15505,121 +15782,6 @@
       "fx": 6,
       "source_of_text": "summary",
       "why": "headline only by design — this outlet blocks article pages"
-    },
-    {
-      "id": "star-1ltmeqc",
-      "source": "star",
-      "title": "Home prices in Philippines climb 6.9% as Filipinos' appetite for buying weakens",
-      "summary": "The median price of a house in Metro Manila stood at P9.57 million in the third quarter of 2026.",
-      "byline": "Philstar.com",
-      "section": "",
-      "published": "2026-12-24T00:00:00.000Z",
-      "firstSeen": "2026-12-24T00:30:44.490Z",
-      "url": "https://www.philstar.com/headlines/2026/12/24/2578729/home-prices-philippines-climb-69-filipinos-appetite-buying-weakens",
-      "image": {
-        "src": "https://media.philstar.com/photos/2026/12/23/manila-makat-skyline_2026-12-23_18-43-20.jpg",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "December 24, 2026 | 8:00am"
-        },
-        {
-          "type": "p",
-          "text": "The skyline of Makati City at night"
-        },
-        {
-          "type": "p",
-          "text": "fazon1 via Getty Images"
-        },
-        {
-          "type": "p",
-          "text": "MANILA, Philippines – Residential property prices in the Philippines rose 6.9% in the third quarter of 2026 from a year earlier, even as the number of housing loans granted fell by nearly a quarter."
-        },
-        {
-          "type": "p",
-          "text": "Data released by the Bangko Sentral ng Pilipinas on Wednesday, December 23, showed a sharp acceleration from the 0.4% annual price growth recorded in the second quarter, the slowest since the central bank's data series began in 2019."
-        },
-        {
-          "type": "p",
-          "text": "Residential property prices also rose 2.4% from the preceding quarter."
-        },
-        {
-          "type": "p",
-          "text": "The pickup was driven by faster price growth in Metro Manila and a recovery in property prices elsewhere in the country."
-        },
-        {
-          "type": "p",
-          "text": "The central bank's residential property price index measures changes in housing prices using data on actual residential real estate loans from banks. It is among the indicators the central bank monitors to assess real estate and credit market conditions."
-        },
-        {
-          "type": "h",
-          "text": "Condominium prices continue to climb"
-        },
-        {
-          "type": "p",
-          "text": "Residential property prices in Metro Manila increased 7.1% year-on-year, accelerating from 5.2% in the previous quarter. Outside the capital region, prices rose 6.9%, reversing a 2.7% contraction."
-        },
-        {
-          "type": "p",
-          "text": "Metro Cebu recorded the fastest annual price growth among the geographical areas monitored by the central bank:"
-        },
-        {
-          "type": "list",
-          "ordered": false,
-          "items": [
-            "Metro Cebu: 8.3%",
-            "Greater Manila Area outside the NCR: 7.3%",
-            "Metro Manila: 7.1%",
-            "Metro Mindanao: 5.7%",
-            "Other areas in the Philippines: 5.2%"
-          ]
-        },
-        {
-          "type": "p",
-          "text": "The central bank's definition of the Greater Manila Area outside the National Capital Region covers Batangas, Bulacan, Cavite, Laguna, Pampanga and Rizal."
-        },
-        {
-          "type": "p",
-          "text": "Nationwide, condominium prices increased 8%, marking their fifth consecutive quarter of annual growth. House prices rose 5.9%, reversing a 4.1% decline in the second quarter."
-        },
-        {
-          "type": "p",
-          "text": "In Metro Manila, condominium prices climbed 8.6% from a year earlier, although they slipped 0.3% from the preceding quarter."
-        },
-        {
-          "type": "p",
-          "text": "The median price of a house in Metro Manila stood at P9.57 million, nearly twice the median condominium price of P5.02 million."
-        },
-        {
-          "type": "p",
-          "text": "Nationwide, the median residential property price stood at P3.94 million, with condominiums at P4 million and houses at P3.78 million."
-        },
-        {
-          "type": "h",
-          "text": "Fewer housing loans"
-        },
-        {
-          "type": "p",
-          "text": "The increase in property prices came as banks granted just 8,428 residential real estate loans during the quarter, down 22.8% from 10,912 a year earlier."
-        },
-        {
-          "type": "p",
-          "text": "The number of loans for condominium purchases fell 26.1%, while those for houses declined 20%."
-        },
-        {
-          "type": "p",
-          "text": "\"The decline coincided with weaker home buying sentiment in the Q3 2026 Consumer Expectations Survey, in which fewer households considered the quarter favorable for buying a house and lot, than a year earlier,\" Bangko Sentral said in its accompanying report."
-        },
-        {
-          "type": "p",
-          "text": "Only 20.3% of surveyed households considered the third quarter a favorable time to purchase a house and lot, down from 26.7% in the same period last year."
-        }
-      ],
-      "truncated": false,
-      "fx": 6,
-      "source_of_text": "page"
     },
     {
       "id": "abs-2b6snm",
@@ -17834,178 +17996,6 @@
         {
           "type": "p",
           "text": "That plan must protect Israel from further attacks, he said, “and the people of Gaza need to be given the assurance that they are going to be living in peace and prosperity because these living conditions … don’t belong in the 21st century for anybody”."
-        }
-      ],
-      "truncated": false,
-      "fx": 6,
-      "source_of_text": "page"
-    },
-    {
-      "id": "star-xtzcup",
-      "source": "star",
-      "title": "PNP cracks down on illegal firecrackers",
-      "summary": "To ensure public safety as Christmas and New Year festivities draw closer, Philippine National Police chief Gen. Jose Melencio Nartatez Jr. has ordered a nationwide crackdown on illegal firecrackers…",
-      "byline": "Emmanuel Tupas",
-      "section": "",
-      "published": "2026-12-23T16:00:00.000Z",
-      "firstSeen": "2026-12-23T16:31:33.817Z",
-      "url": "https://www.philstar.com/headlines/2026/12/24/2578797/pnp-cracks-down-illegal-firecrackers",
-      "image": {
-        "src": "https://media.philstar.com/photos/2026/12/23/112026-04-2821-54-12_2026-12-23_21-49-51.jpg",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "December 24, 2026 | 12:00am"
-        },
-        {
-          "type": "p",
-          "text": "Phi­lippine National Police (PNP) Chief PLtGen. Jose Melencio Nartatez, Jr."
-        },
-        {
-          "type": "p",
-          "text": "Philippine National Police / Facebook page"
-        },
-        {
-          "type": "p",
-          "text": "MANILA, Philippines — To ensure public safety as Christmas and New Year festivities draw closer, Philippine National Police (PNP) chief Gen. Jose Melencio Nartatez Jr. has ordered a nationwide crackdown on illegal firecrackers and pyrotechnic devices."
-        },
-        {
-          "type": "p",
-          "text": "Nartatez directed police commanders to intensify law enforcement operations against manufacturers, distributors and sellers of prohibited fireworks."
-        },
-        {
-          "type": "p",
-          "text": "In response, police have been inspecting establishments selling firecrackers and conducting surveillance of online platforms where banned fireworks are being sold."
-        },
-        {
-          "type": "p",
-          "text": "Police commanders are conducting joint safety inspections with other state agencies to prevent prohibited pyrotechnic devices from reaching consumers."
-        },
-        {
-          "type": "p",
-          "text": "The Department of Health, for its part, said state hospitals will maintain round-the-clock emergency room operations from Dec. 22 to Jan. 4, with additional personnel and facilities on standby. – Christine Boton"
-        }
-      ],
-      "truncated": false,
-      "fx": 6,
-      "source_of_text": "page"
-    },
-    {
-      "id": "star-fq8sgh",
-      "source": "star",
-      "title": "Super El Niño to weaken by early 2027",
-      "summary": "The super El Ni&ntilde;o phenomenon is approaching its peak before gradually weakening, but the impact will last through 2027, according to the United Nations weather agency.",
-      "byline": "Pia Lee-Brago",
-      "section": "",
-      "published": "2026-12-23T16:00:00.000Z",
-      "firstSeen": "2026-12-23T16:31:33.874Z",
-      "url": "https://www.philstar.com/headlines/2026/12/24/2578798/super-el-nio-weaken-early-2027",
-      "image": {
-        "src": "https://media.philstar.com/photos/2026/12/23/el-nino_2026-12-23_21-52-18.jpg",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "December 24, 2026 | 12:00am"
-        },
-        {
-          "type": "p",
-          "text": "The World Meteorological Organization (WMO) said the El Niño phenomenon is expected to weaken during the first months of 2027, but populations and economies will feel the effects long after."
-        },
-        {
-          "type": "p",
-          "text": "STAR / Edd Gumban"
-        },
-        {
-          "type": "p",
-          "text": "MANILA, Philippines —The super El Niño phenomenon is approaching its peak before gradually weakening, but the impact will last through 2027, according to the United Nations weather agency."
-        },
-        {
-          "type": "p",
-          "text": "Between rising temperatures, disturbed precipitation and extreme weather events, El Niño continues to disrupt the climate in many regions of the world."
-        },
-        {
-          "type": "p",
-          "text": "While its intensity is expected to gradually decrease during the first months of 2027, its consequences will be stretched throughout the year."
-        },
-        {
-          "type": "p",
-          "text": "As a result, millions of people remain exposed to droughts, water shortages, extreme heat and floods."
-        }
-      ],
-      "truncated": false,
-      "fx": 6,
-      "source_of_text": "page"
-    },
-    {
-      "id": "star-1kd3n8x",
-      "source": "star",
-      "title": "Sandro won’t block impeach efforts vs Marcos Jr.",
-      "summary": "House Majority Leader Sandro Marcos said he will not block any impeachment complaint filed against his father, President Marcos.",
-      "byline": "Daphne Galvez",
-      "section": "",
-      "published": "2026-12-23T16:00:00.000Z",
-      "firstSeen": "2026-12-23T16:31:35.817Z",
-      "url": "https://www.philstar.com/headlines/2026/12/24/2578799/sandro-wont-block-impeach-efforts-vs-marcos-jr",
-      "image": {
-        "src": "https://media.philstar.com/photos/2026/12/23/marcos_2026-12-23_21-56-04.jpg",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "December 24, 2026 | 12:00am"
-        },
-        {
-          "type": "p",
-          "text": "House Majority Leader Sandro Marcos."
-        },
-        {
-          "type": "p",
-          "text": "STAR / File"
-        },
-        {
-          "type": "p",
-          "text": "MANILA, Philippines — House Majority Leader Sandro Marcos said he will not block any impeachment complaint filed against his father, President Marcos."
-        },
-        {
-          "type": "p",
-          "text": "“If they feel like they have to, then it’s OK. In my capacity as majority leader, I will not stop them. We have to make sure the impeachment complaint is heard,” he told reporters yesterday."
-        },
-        {
-          "type": "p",
-          "text": "He issued the remark after the House of Representatives confirmed the nomination of Sen. Vicente Sotto III as the new Vice President."
-        },
-        {
-          "type": "p",
-          "text": "Marcos dismissed as fake news speculation on social media that he would become vice president following the ouster of Sara Duterte, pointing out that he is only 32 and does not meet the constitutional age requirement of 40 for the position."
-        },
-        {
-          "type": "p",
-          "text": "He also rejected claims that he will be vying for senator or vice president in the 2028 national elections, saying he intends to seek a third term as representative of the first district of Ilocos Norte."
-        },
-        {
-          "type": "h",
-          "text": "‘Consensus builder’"
-        },
-        {
-          "type": "p",
-          "text": "Meanwhile, he hailed Sotto as a valuable asset to the administration in bridging political differences and bringing stability to the country."
-        },
-        {
-          "type": "p",
-          "text": "“He has built that brand over the decades that he’s been in public service as a friend to all, he does not choose sides in politics. And he’s really a consensus builder,” Marcos said."
-        },
-        {
-          "type": "p",
-          "text": "He also touted how Sotto is one of the most experienced public servants in the country due to his extensive experience in both local and national governments."
-        },
-        {
-          "type": "p",
-          "text": "“I think that Tito Sen, Tito Vice is the perfect person to be able to bring that stability that I believe the country needs and that the political discourse of our country needs,” Marcos said."
         }
       ],
       "truncated": false,
