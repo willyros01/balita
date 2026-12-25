@@ -1,6 +1,6 @@
 {
   "version": "0.17.20",
-  "updated": "2026-12-25T19:31:08.192Z",
+  "updated": "2026-12-25T20:01:07.681Z",
   "sources": [
     {
       "id": "inq",
@@ -53,38 +53,13 @@
   ],
   "articles": [
     {
-      "id": "inqg-149tl46",
-      "source": "inqg",
-      "title": "Iran says facilitated Chinese ships&#8217; passage through Hormuz",
-      "summary": "TEHRAN, Iran — Iran took measures to ensure the safe passage of Chinese ships through the strategic Strait of Hormuz during the war with the United States, the country&#8217;s chief negotiator said,…",
-      "byline": "mmercado",
-      "section": "Latest Global Nation Stories",
-      "published": "2026-12-25T19:30:48.432Z",
-      "firstSeen": "2026-12-25T12:00:48.986Z",
-      "url": "https://globalnation.inquirer.net/353821/iran-says-facilitated-chinese-ships-passage-through-hormuz",
-      "image": {
-        "src": "https://globalnation.inquirer.net/files/2026/10/Ship-on-fire-in-Strait-of-Hormuz-___-maritime-agency-scaled.jpg",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "TEHRAN, Iran — Iran took measures to ensure the safe passage of Chinese ships through the strategic Strait of Hormuz during the war with the United States, the country&#8217;s chief negotiator said, according to state media on Friday. The Middle East war began with US and Israeli strikes on Iran in February. The Islamic Republic"
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
-    },
-    {
       "id": "inqg-1ssoym3",
       "source": "inqg",
       "title": "Japan approves $82.8B defense budget in response to China&#8217;s activities",
       "summary": "TOKYO, Japan — The Japanese Cabinet on Friday approved a record defense budget of more than 13.4 trillion yen ($82.8 billion) for the coming year, focusing on drones and stealth strike capability as…",
       "byline": "mmercado",
       "section": "Asia & Pacific",
-      "published": "2026-12-25T19:30:48.370Z",
+      "published": "2026-12-25T20:00:46.068Z",
       "firstSeen": "2026-12-25T13:00:45.662Z",
       "url": "https://globalnation.inquirer.net/353828/japan-approves-82-8b-defense-budget-in-response-to-chinas-activities",
       "image": {
@@ -101,6 +76,31 @@
       "fx": 6,
       "source_of_text": "summary",
       "why": "doorway HTTP 403; direct HTTP 403"
+    },
+    {
+      "id": "inqg-149tl46",
+      "source": "inqg",
+      "title": "Iran says facilitated Chinese ships&#8217; passage through Hormuz",
+      "summary": "TEHRAN, Iran — Iran took measures to ensure the safe passage of Chinese ships through the strategic Strait of Hormuz during the war with the United States, the country&#8217;s chief negotiator said,…",
+      "byline": "mmercado",
+      "section": "Latest Global Nation Stories",
+      "published": "2026-12-25T19:44:49.000Z",
+      "firstSeen": "2026-12-25T12:00:48.986Z",
+      "url": "https://globalnation.inquirer.net/353821/iran-says-facilitated-chinese-ships-passage-through-hormuz",
+      "image": {
+        "src": "https://globalnation.inquirer.net/files/2026/10/Ship-on-fire-in-Strait-of-Hormuz-___-maritime-agency-scaled.jpg",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "TEHRAN, Iran — Iran took measures to ensure the safe passage of Chinese ships through the strategic Strait of Hormuz during the war with the United States, the country&#8217;s chief negotiator said, according to state media on Friday. The Middle East war began with US and Israeli strikes on Iran in February. The Islamic Republic"
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
     },
     {
       "id": "grd-mq84c0",
@@ -125,7 +125,7 @@
       "truncated": true,
       "fx": 6,
       "source_of_text": "summary",
-      "why": "direct circuit open after repeated HTTP 403"
+      "why": "direct HTTP 403"
     },
     {
       "id": "inqg-d1s66s",
