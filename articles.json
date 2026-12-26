@@ -1,6 +1,6 @@
 {
   "version": "0.17.20",
-  "updated": "2026-12-26T00:31:27.481Z",
+  "updated": "2026-12-26T01:01:42.593Z",
   "sources": [
     {
       "id": "inq",
@@ -59,7 +59,7 @@
       "summary": "KYIV &#8212; Blasts were heard in Kyiv late Friday into Saturday after an alert over incoming Russian missiles, following the end of a Christmas truce with Moscow, AFP journalists reported. At least…",
       "byline": "dlejano",
       "section": "Global Scale",
-      "published": "2026-12-26T00:31:04.067Z",
+      "published": "2026-12-26T01:01:13.828Z",
       "firstSeen": "2026-12-26T00:01:12.550Z",
       "url": "https://globalnation.inquirer.net/353839/russian-missiles-target-kyiv-after-christmas-truce-ends",
       "image": {
@@ -75,7 +75,155 @@
       "truncated": true,
       "fx": 6,
       "source_of_text": "summary",
-      "why": "doorway HTTP 403; direct HTTP 403"
+      "why": "doorway circuit open after repeated HTTP 403; direct HTTP 403"
+    },
+    {
+      "id": "inqg-1a0b9hw",
+      "source": "inqg",
+      "title": "Flooding from heavy rains kills at least 8 in Ecuador",
+      "summary": "QUITO &#8212; At least eight people have died from recent landslides and flooding in Ecuador, the country&#8217;s emergency response agency said Friday, after torrential rains linked to the El Nino…",
+      "byline": "dlejano",
+      "section": "Latest Global Nation Stories",
+      "published": "2026-12-26T01:01:13.782Z",
+      "firstSeen": "2026-12-26T01:01:13.782Z",
+      "url": "https://globalnation.inquirer.net/353842/flooding-from-heavy-rains-kills-at-least-8-in-ecuador",
+      "image": {
+        "src": "https://globalnation.inquirer.net/files/2026/12/Flooding-from-heavy-rains-kills-at-least-8-in-Ecuador-scaled.jpg",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "QUITO &#8212; At least eight people have died from recent landslides and flooding in Ecuador, the country&#8217;s emergency response agency said Friday, after torrential rains linked to the El Nino weather pattern. The most recent floods began Thursday, triggering landslides in the northwest coastal region of Esmeraldas that destroyed homes and buried people. Images shared"
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
+    },
+    {
+      "id": "inq-l8vbjf",
+      "source": "inq",
+      "title": "World Bank approves $1.6B in loans for PH jobs, disaster resilience",
+      "summary": "MANILA, Philippines — The World Bank on Wednesday approved $1.6 billion in loans to support job creation and strengthen disaster resilience in the Philippines. The financing consists of $1 billion…",
+      "byline": "",
+      "section": "",
+      "published": "2026-12-26T00:44:53.000Z",
+      "firstSeen": "2026-12-26T01:01:13.782Z",
+      "url": "https://newsinfo.inquirer.net/2363630/world-bank-approves-1-6b-in-loans-for-ph-jobs-disaster-resilience",
+      "image": {
+        "src": "https://newsinfo.inquirer.net/files/2024/02/Regions636380-300x200.jpg",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "MANILA, Philippines — The World Bank on Wednesday approved $1.6 billion in loans to support job creation and strengthen disaster resilience in the Philippines. The financing consists of $1 billion for the Second Growth and Jobs Development Policy Loan and $600 million for the Sixth Disaster Risk Management Development Policy Loan with a Catastrophe Deferred Drawdown Option (Cat DDO 6). The approval follows a $250-million vocational training loan with the Technical Education and Skills Development Authority (Tesda) approved on Dec. 18. “The Philippines has made remarkable progress over the past two decades. But in a more challenging external environment, the priority [&hellip;]... Keep on reading: World Bank approves $1.6B in loans for PH jobs, disaster resilience"
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
+    },
+    {
+      "id": "abs-19mht0x",
+      "source": "abs",
+      "title": "Russian missiles target Kyiv after Christmas truce ends",
+      "summary": "Blasts were heard in Kyiv late Friday into Saturday after an alert over incoming Russian missiles, following the end of a Christmas truce with Moscow, AFP journalists reported.",
+      "byline": "",
+      "section": "",
+      "published": "2026-12-26T00:42:46.000Z",
+      "firstSeen": "2026-12-26T01:01:13.782Z",
+      "url": "https://www.abs-cbn.com/news/world/2026/12/26/russian-missiles-target-kyiv-after-christmas-truce-ends-0842",
+      "image": null,
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Blasts were heard in Kyiv late Friday into Saturday after an alert over incoming Russian missiles, following the end of a Christmas truce with Moscow, AFP journalists reported."
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "headline only by design — this outlet blocks article pages"
+    },
+    {
+      "id": "inq-k6xygd",
+      "source": "inq",
+      "title": "Christmas Day family fight: Son hits father with rock in Barili",
+      "summary": "BARILI, Cebu — A 78-year-old widower was injured after his son allegedly struck him on the head with a rock during an argument in Sitio Tunga, Barangay Giloctog, Barili town. The incident occurred…",
+      "byline": "jbaguia",
+      "section": "",
+      "published": "2026-12-26T00:39:00.000Z",
+      "firstSeen": "2026-12-26T01:01:13.828Z",
+      "url": "https://cebudailynews.inquirer.net/797358/christmas-day-family-fight-son-hits-father-with-rock-in-barili",
+      "image": {
+        "src": "https://cebudailynews.inquirer.net/files/2026/12/963141267_1719961959870524_1273918852674271214_n-620x407.jpg",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "BARILI, Cebu — A 78-year-old widower was injured after his son allegedly struck him on the head with a rock during an argument in Sitio Tunga, Barangay Giloctog, Barili town."
+        },
+        {
+          "type": "p",
+          "text": "The incident occurred around 10:30 a.m. on Friday, December 25, Christmas Day."
+        },
+        {
+          "type": "p",
+          "text": "Police identified the victim as alias Carmilo, 78, a widower, and the suspect as his son, alias Rolando, 49, unemployed."
+        },
+        {
+          "type": "p",
+          "text": "Both are residents of the said barangay."
+        },
+        {
+          "type": "h",
+          "text": "Alert from concerned citizen"
+        },
+        {
+          "type": "p",
+          "text": "According to the Barili Municipal Police Station, they responded to the area after receiving a call from a concerned citizen."
+        },
+        {
+          "type": "p",
+          "text": "Upon arrival, responding officers found the victim being attended to by the Barili Rescue Team before he was rushed to the Barili District Hospital for medical treatment."
+        },
+        {
+          "type": "p",
+          "text": "The suspect, however, had already fled the scene."
+        },
+        {
+          "type": "p",
+          "text": "Initial police investigation, based on witness accounts, revealed that the father and son got into a heated argument after the victim reportedly scolded the suspect."
+        },
+        {
+          "type": "h",
+          "text": "Suspect an alleged drug user"
+        },
+        {
+          "type": "p",
+          "text": "In a fit of rage, the suspect allegedly grabbed a rock and hit his father on the head, causing the elderly man to collapse onto the floor and lose consciousness."
+        },
+        {
+          "type": "p",
+          "text": "Neighbors described the suspect as an alleged drug user."
+        },
+        {
+          "type": "p",
+          "text": "The victim remains under observation at the hospital as of press time."
+        },
+        {
+          "type": "p",
+          "text": "Police are conducting an ongoing investigation and have launched an intensified follow-up and hot pursuit operation to arrest the suspect."
+        }
+      ],
+      "truncated": false,
+      "fx": 6,
+      "source_of_text": "page"
     },
     {
       "id": "inqn-1s1iay3",
@@ -163,6 +311,31 @@
       "source_of_text": "page"
     },
     {
+      "id": "inq-1p63rg3",
+      "source": "inq",
+      "title": "Flooding from heavy rains kills at least 8 in Ecuador",
+      "summary": "QUITO &#8212; At least eight people have died from recent landslides and flooding in Ecuador, the country&#8217;s emergency response agency said Friday, after torrential rains linked to the El Nino…",
+      "byline": "",
+      "section": "",
+      "published": "2026-12-26T00:30:43.000Z",
+      "firstSeen": "2026-12-26T01:01:13.839Z",
+      "url": "https://globalnation.inquirer.net/353842/flooding-from-heavy-rains-kills-at-least-8-in-ecuador",
+      "image": {
+        "src": "https://globalnation.inquirer.net/files/2026/12/Flooding-from-heavy-rains-kills-at-least-8-in-Ecuador-620x413.jpg",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "QUITO &#8212; At least eight people have died from recent landslides and flooding in Ecuador, the country&#8217;s emergency response agency said Friday, after torrential rains linked to the El Nino weather pattern. The most recent floods began Thursday, triggering landslides in the northwest coastal region of Esmeraldas that destroyed homes and buried people. Images shared [&hellip;]... Keep on reading: Flooding from heavy rains kills at least 8 in Ecuador"
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
+    },
+    {
       "id": "abs-2glhcy",
       "source": "abs",
       "title": "Lalaking PWD, patay sa sunog sa Taguig nitong araw ng Pasko",
@@ -207,7 +380,7 @@
       "truncated": true,
       "fx": 6,
       "source_of_text": "summary",
-      "why": "direct circuit open after repeated HTTP 403"
+      "why": "direct HTTP 403"
     },
     {
       "id": "inq-1s4dahx",
@@ -2716,118 +2889,6 @@
       "source_of_text": "page"
     },
     {
-      "id": "inq-1nxkjl8",
-      "source": "inq",
-      "title": "PCG sees over 84,000 passengers in all ports nationwide",
-      "summary": "MANILA, Philippines — The Christmas rush continued on Friday as the Philippine Coast Guard (PCG) recorded over 84,000 passengers in all ports across the country. According to the PCG, there were…",
-      "byline": "Dianne Sampang",
-      "section": "",
-      "published": "2026-12-25T21:31:13.000Z",
-      "firstSeen": "2026-12-25T22:01:26.460Z",
-      "url": "https://newsinfo.inquirer.net/2363549/pcg-sees-over-84000-passengers-in-all-ports-nationwide",
-      "image": {
-        "src": "https://newsinfo.inquirer.net/files/2022/12/philippine-coast-guard-sea-travel-batangas-filephoto-121822-300x169.png",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "Inquirer file photo"
-        },
-        {
-          "type": "p",
-          "text": "MANILA, Philippines — The Christmas rush continued on Friday as the Philippine Coast Guard (PCG) recorded over 84,000 passengers in all ports across the country."
-        },
-        {
-          "type": "p",
-          "text": "According to the PCG, there were 44,940 outbound passengers and 39,313 inbound passengers monitored in all ports from 6 a.m. to 12 p.m."
-        },
-        {
-          "type": "p",
-          "text": "This figure is significantly lower than the 122,865 passengers (62,525 outbound passengers and 60,340 inbound passengers) logged during the same period on Thursday, Christmas Eve."
-        },
-        {
-          "type": "p",
-          "text": "The PCG also said it inspected 271 vessels and 901 motorbancas."
-        },
-        {
-          "type": "p",
-          "text": "In anticipation of the influx of passengers during the Christmas season, the agency said it placed all of its districts, stations and substations on heightened alert from Dec. 18, 2026, to Jan. 5, 2027."
-        },
-        {
-          "type": "h",
-          "text": "Overloading"
-        },
-        {
-          "type": "p",
-          "text": "It encouraged the seafaring public to contact the agency through its official Facebook page or the Coast Guard Public Affairs Service at 0927-560-7729 if they have concerns or queries."
-        },
-        {
-          "type": "p",
-          "text": "Meanwhile, the Land Transportation Franchising and Regulatory Board (LTFRB) has ordered bus operator GV Florida Transport Inc. to explain an alleged passenger overloading incident after a video showed commuters standing and sitting along the aisle of one of its buses."
-        },
-        {
-          "type": "p",
-          "text": "LTFRB Chair Greg Pua said the agency issued a show-cause order after a passenger uploaded the video, which was later flagged by its social media monitoring team."
-        },
-        {
-          "type": "p",
-          "text": "The footage will also be used as evidence in the investigation."
-        },
-        {
-          "type": "p",
-          "text": "The agency is looking into a possible violation of Department Order No. 2023-022, also known as the “Anti-Sardinas Policy,” which sets passenger capacity guidelines for public utility vehicles, including limits on standing passengers where they are allowed."
-        },
-        {
-          "type": "p",
-          "text": "LTFRB Memorandum Circular No. 2011-004 also prohibits public utility vehicle operators from carrying more passengers than the capacity approved by the Board."
-        },
-        {
-          "type": "p",
-          "text": "Pua said the Christmas rush should not be used as an excuse to disregard passenger safety."
-        },
-        {
-          "type": "p",
-          "text": "“We understand that everyone wants to reach their families as soon as possible, especially during Christmas, but this should never be a reason to compromise safety,” he said."
-        },
-        {
-          "type": "p",
-          "text": "Under the order signed by LTFRB Legal Division Chief Frederick Valero, GV Florida must submit a written explanation within three working days on why its Certificate of Public Convenience should not be suspended or canceled."
-        },
-        {
-          "type": "p",
-          "text": "The company was also directed to attend a hearing on Jan. 6, 2027, at 2 p.m. via Google Meet."
-        },
-        {
-          "type": "h",
-          "text": "Passenger safety"
-        },
-        {
-          "type": "p",
-          "text": "Pua said the company’s failure to appear and submit its answer would mean waiving its right to be heard and could warrant a P5,000 penalty."
-        },
-        {
-          "type": "p",
-          "text": "The LTFRB reiterated that passenger safety remains its top priority and that it would continue to hold public transport operators accountable for violations."
-        },
-        {
-          "type": "p",
-          "text": "Pua also urged commuters to report similar incidents through the agency’s 24-hour hotline, 1342, or its official social media accounts, assuring them that complaints would be acted upon promptly."
-        },
-        {
-          "type": "p",
-          "text": "He said the agency would continue monitoring public transport services to help ensure passengers reach their families safely and comfortably."
-        },
-        {
-          "type": "p",
-          "text": "“We will not tire of monitoring these violations because our only goal is to ensure that you get home safely and comfortably to your families,” Pua said. —With a report from Chelsy Claire Perez"
-        }
-      ],
-      "truncated": false,
-      "fx": 6,
-      "source_of_text": "page"
-    },
-    {
       "id": "inqn-b5kmbf",
       "source": "inqn",
       "title": "New hatchlings bring hope amid sea turtle crisis in Romblon",
@@ -3125,79 +3186,6 @@
         {
           "type": "p",
           "text": "Employees working for more than eight hours will be given an additional 30 percent of the hourly rate on Christmas Day. The advisory is also in accordance with Proclamation No. 1006 declaring Dec. 25 as a regular holiday. —Dianne Sampang"
-        }
-      ],
-      "truncated": false,
-      "fx": 6,
-      "source_of_text": "page"
-    },
-    {
-      "id": "inq-18juc9j",
-      "source": "inq",
-      "title": "Young talents make a case for busking",
-      "summary": "James Andrew Ramirez and Raine Valenzuela and a busker’s why... Keep on reading: Young talents make a case for busking",
-      "byline": "",
-      "section": "",
-      "published": "2026-12-25T21:30:00.000Z",
-      "firstSeen": "2026-12-25T22:01:27.960Z",
-      "url": "https://lifestyle.inquirer.net/589273/james-andrew-ramirez-raine-valenzuela-busking/",
-      "image": {
-        "src": "https://lifestyle.inquirer.net/files/2026/12/2026-0924-GOLDILUCKS-PHOTO-432-620x388.jpg",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "James Andrew Ramirez and Raine Valenzuela and a busker’s why... Keep on reading: Young talents make a case for busking"
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
-    },
-    {
-      "id": "inq-1ajrjss",
-      "source": "inq",
-      "title": "Year-end price hikes for gasoline, diesel",
-      "summary": "MANILA, Philippines — Motorists could pay more than P1 extra per liter of gasoline next week as refinery outages and production adjustments in Asia lift regional prices. Diesel is also expected to…",
-      "byline": "Philippine Daily Inquirer",
-      "section": "",
-      "published": "2026-12-25T21:29:49.000Z",
-      "firstSeen": "2026-12-25T22:01:30.129Z",
-      "url": "https://newsinfo.inquirer.net/2363568/year-end-price-hikes-for-gasoline-diesel",
-      "image": {
-        "src": "https://newsinfo.inquirer.net/files/2026/10/13oct2026-fuel-stock-620x349.jpg",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "Inquirer files"
-        },
-        {
-          "type": "p",
-          "text": "MANILA, Philippines — Motorists could pay more than P1 extra per liter of gasoline next week as refinery outages and production adjustments in Asia lift regional prices."
-        },
-        {
-          "type": "p",
-          "text": "Diesel is also expected to have a slight increase. An industry source said gasoline prices could rise by P1.10 to P1.30 per liter, while diesel prices could go up by P0.30 to P0.50 per liter."
-        },
-        {
-          "type": "p",
-          "text": "Jetti Petroleum president Leo Bellas said gasoline prices rebounded as refinery outages in Southeast Asia and production adjustments at some North Asian refineries eased oversupply in the region."
-        },
-        {
-          "type": "p",
-          "text": "“Diesel also rose, despite inventory builds and import arrivals, due to the persistence of refinery disruptions, elevated freight and higher crude feedstock costs,” Bellas said."
-        },
-        {
-          "type": "p",
-          "text": "“Oil was initially higher this week due to rising geopolitical risk as attacks on shipping in the Strait of Hormuz and energy infrastructure in the Middle East continued to escalate.”"
-        },
-        {
-          "type": "p",
-          "text": "Bellas also said oil prices later came under downward pressure after President Donald Trump said his administration had no plans for now on military action against Iran. —Emmanuel John B. Abris"
         }
       ],
       "truncated": false,
@@ -12368,31 +12356,6 @@
       "why": "headline only by design — this outlet blocks article pages"
     },
     {
-      "id": "inqg-1lex9ae",
-      "source": "inqg",
-      "title": "Canadian lawyer joins Duterte defense team in ICC trial",
-      "summary": "MANILA, Philippines — A Canadian lawyer who helped defend Ugandan rebel leader Joseph Kony and former Liberian President Charles Taylor will be part of former President Rodrigo Duterte’s legal team…",
-      "byline": "cbuban",
-      "section": "Headlines",
-      "published": "2026-12-25T05:30:11.000Z",
-      "firstSeen": "2026-12-25T21:31:18.085Z",
-      "url": "https://globalnation.inquirer.net/353735/canadian-lawyer-joins-du30-defense-team-in-icc-trial",
-      "image": {
-        "src": "https://globalnation.inquirer.net/files/2026/12/News1356548-scaled.jpg",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "MANILA, Philippines — A Canadian lawyer who helped defend Ugandan rebel leader Joseph Kony and former Liberian President Charles Taylor will be part of former President Rodrigo Duterte’s legal team when his trial for crimes against humanity resumes next month. Lawyer Christopher Michael Gosnell, who has more than two decades of experience in international criminal"
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
-    },
-    {
       "id": "mb-ugb2k2",
       "source": "mb",
       "title": "The weather outside is frightful: Christmas Eve travelers face delayed flights and flooded roads",
@@ -14952,72 +14915,6 @@
       "source_of_text": "page"
     },
     {
-      "id": "abs-1ki9j98",
-      "source": "abs",
-      "title": "Trump holds Christmas Eve video call with US troops stationed overseas",
-      "summary": "US President Donald Trump and First Lady Melania Trump held a Christmas Eve video call with American service members deployed around the world on Thursday.",
-      "byline": "",
-      "section": "",
-      "published": "2026-12-25T00:50:34.000Z",
-      "firstSeen": "2026-12-25T01:00:55.280Z",
-      "url": "https://www.abs-cbn.com/news/world/2026/12/25/trump-holds-christmas-eve-video-call-with-us-troops-stationed-overseas-0850",
-      "image": null,
-      "blocks": [
-        {
-          "type": "p",
-          "text": "US President Donald Trump and First Lady Melania Trump held a Christmas Eve video call with American service members deployed around the world on Thursday."
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "headline only by design — this outlet blocks article pages"
-    },
-    {
-      "id": "abs-gr2r0f",
-      "source": "abs",
-      "title": "Singapore 'Santa Claws' spruces up stray cats' homes for Christmas",
-      "summary": "Christmas came early for some of Singapore's stray cats, with the help of a woman who is giving the city's four-legged street dwellers a place to call home.",
-      "byline": "",
-      "section": "",
-      "published": "2026-12-25T00:46:55.000Z",
-      "firstSeen": "2026-12-25T01:00:55.342Z",
-      "url": "https://www.abs-cbn.com/lifestyle/people-culture-events/2026/12/25/singapore-santa-claws-spruces-up-stray-cats-homes-for-christmas-0846",
-      "image": null,
-      "blocks": [
-        {
-          "type": "p",
-          "text": "Christmas came early for some of Singapore's stray cats, with the help of a woman who is giving the city's four-legged street dwellers a place to call home."
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "headline only by design — this outlet blocks article pages"
-    },
-    {
-      "id": "abs-1bb24hb",
-      "source": "abs",
-      "title": "Cardinal Pizzaballa leads Christmas midnight Mass in Bethlehem",
-      "summary": "The Latin Patriarch of Jerusalem, Cardinal Pierbattista Pizzaballa led a Christmas Midnight Mass in Bethlehem just after midnight on Friday.",
-      "byline": "",
-      "section": "",
-      "published": "2026-12-25T00:46:28.000Z",
-      "firstSeen": "2026-12-25T01:00:56.459Z",
-      "url": "https://www.abs-cbn.com/news/world/2026/12/25/cardinal-pizzaballa-leads-christmas-midnight-mass-in-bethlehem-0846",
-      "image": null,
-      "blocks": [
-        {
-          "type": "p",
-          "text": "The Latin Patriarch of Jerusalem, Cardinal Pierbattista Pizzaballa led a Christmas Midnight Mass in Bethlehem just after midnight on Friday."
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "headline only by design — this outlet blocks article pages"
-    },
-    {
       "id": "gma-1yqgeiu",
       "source": "gma",
       "title": "BFP logs 46 fire incidents due to firecrackers ahead of New Year",
@@ -15096,28 +14993,6 @@
       "truncated": false,
       "fx": 6,
       "source_of_text": "page"
-    },
-    {
-      "id": "abs-oodmn9",
-      "source": "abs",
-      "title": "Aga Muhlach recalls rough times as an actor: ‘Meron akong burnout’",
-      "summary": "There was a time in Aga Muhlach's career where he felt burnt out.",
-      "byline": "",
-      "section": "",
-      "published": "2026-12-25T00:37:05.000Z",
-      "firstSeen": "2026-12-25T01:00:58.942Z",
-      "url": "https://www.abs-cbn.com/entertainment/showbiz/celebrities/2026/12/25/aga-muhlach-recalls-rough-times-as-an-actor-meron-akong-burnout-0837",
-      "image": null,
-      "blocks": [
-        {
-          "type": "p",
-          "text": "There was a time in Aga Muhlach's career where he felt burnt out."
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "headline only by design — this outlet blocks article pages"
     },
     {
       "id": "dw-xi1tyn",
@@ -15325,6 +15200,28 @@
       "truncated": false,
       "fx": 6,
       "source_of_text": "page"
+    },
+    {
+      "id": "abs-1ngjfpy",
+      "source": "abs",
+      "title": "Easterlies prevail on Christmas Day; fresh Amihan surge to affect Luzon by weekend",
+      "summary": "Christmas Day in the Philippines will be warm and humid, as the Easterlies or the winds blowing from the Pacific prevail over the country, according to PAGASA.",
+      "byline": "",
+      "section": "",
+      "published": "2026-12-25T00:23:41.000Z",
+      "firstSeen": "2026-12-26T01:01:13.828Z",
+      "url": "https://www.abs-cbn.com/news/weather-traffic/2026/12/25/easterlies-prevail-on-christmas-day-fresh-amihan-surge-to-affect-luzon-by-weekend-0823",
+      "image": null,
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Christmas Day in the Philippines will be warm and humid, as the Easterlies or the winds blowing from the Pacific prevail over the country, according to PAGASA."
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "headline only by design — this outlet blocks article pages"
     },
     {
       "id": "bbc-37tpcn",
@@ -18787,28 +18684,6 @@
       "why": "headline only by design — this outlet blocks article pages"
     },
     {
-      "id": "abs-18wkss7",
-      "source": "abs",
-      "title": "TV PATROL: Ilang kabataan nagsuntukan sa huling gabi ng Hinublag Festival sa S. Cotabato",
-      "summary": "Nagkagulo ang ilang grupo ng mga kabataan sa huling gabi ng Hinublag Festival sa Sto. Niño, South Cotabato.",
-      "byline": "",
-      "section": "",
-      "published": "2026-12-24T12:44:12.000Z",
-      "firstSeen": "2026-12-25T13:30:52.815Z",
-      "url": "https://www.abs-cbn.com/news/regions/2026/12/24/tv-patrol-ilang-kabataan-nagsuntukan-sa-huling-gabi-ng-hinublag-festival-sa-s-cotabato-2044",
-      "image": null,
-      "blocks": [
-        {
-          "type": "p",
-          "text": "Nagkagulo ang ilang grupo ng mga kabataan sa huling gabi ng Hinublag Festival sa Sto. Niño, South Cotabato."
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "headline only by design — this outlet blocks article pages"
-    },
-    {
       "id": "bbc-19whwpc",
       "source": "bbc",
       "title": "Sale of Meta smart glasses banned in Netherlands",
@@ -21450,279 +21325,6 @@
         {
           "type": "p",
           "text": "The research, which was published in Tectonics, shows that cratons sometimes have weak spots and can tear apart. Any breakup will take many millions of years to unfold, but in the meantime the movement on this ancient fault offers geologists a rare look at how new plate boundaries form."
-        }
-      ],
-      "truncated": false,
-      "fx": 6,
-      "source_of_text": "page"
-    },
-    {
-      "id": "grd-1jjlyli",
-      "source": "grd",
-      "title": "Trump says ‘no immediate plan’ for Iran action after first meeting with Eisenkot",
-      "summary": "US president welcomes new Israeli prime minister to Mar-a-Lago, with private discussions also addressing US aid US politics: live updates Donald Trump has welcomed the Israeli prime minister, Gadi…",
-      "byline": "Andrew Roth in Washington",
-      "section": "Gadi Eisenkot",
-      "published": "2026-12-23T00:57:38.000Z",
-      "firstSeen": "2026-12-25T23:30:51.282Z",
-      "url": "https://www.theguardian.com/world/2026/dec/22/donald-trump-israel-gadi-eisenkot-mar-a-lago",
-      "image": {
-        "src": "https://i.guim.co.uk/img/media/1ee4456e8cf0fb025643686a7f77cd1ca89f43b9/451_4_3780_3023/master/3780.jpg?width=140&quality=85&auto=format&fit=max&s=fd51a2d67113c341ee99b19ab4cc58fc",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "Donald Trump has welcomed the Israeli prime minister, Gadi Eisenkot, to Mar-a-Lago for the first meeting since former leader Benjamin Netanyahu was ousted in an election defeat that could signal a shift on Israeli policy on Iran, Gaza and violence in the West Bank."
-        },
-        {
-          "type": "p",
-          "text": "In remarks to the press after their meeting, Trump said there was “no immediate plan” on Iran, indicating they had not seriously discussed an escalation of combat operations against Tehran."
-        },
-        {
-          "type": "p",
-          "text": "“There is no immediate plan, we’re not looking for anything immediate,” Trump said. “Iran is doing very poorly … We have no immediate plan at all.”"
-        },
-        {
-          "type": "p",
-          "text": "Trump also said Eisenkot would have US support if he decided to escalate operations against Hamas, saying it will be “up to the prime minister”."
-        },
-        {
-          "type": "p",
-          "text": "“Hamas has done a lot of damage, but hopefully they’ll disarm, and that’s a real possibility,” Trump said."
-        },
-        {
-          "type": "p",
-          "text": "Eisenkot, who said little during the remarks to press, called Trump “the best friend of Israel”."
-        },
-        {
-          "type": "p",
-          "text": "“I would like to say thank you on behalf of all the Israelis, with standing with us during war and peacetime,” he said."
-        },
-        {
-          "type": "p",
-          "text": "Regarding his November announcement that he planned to cut military aid to Israel by the end of 2026, Trump said he discussed the plans with Eisenkot."
-        },
-        {
-          "type": "p",
-          "text": "“I discussed it with Bibi [Netanyahu] and we discussed it with the prime minister, and they don’t expect to get that money any more, and they don’t need it any more,” Trump said. “It’s a very successful country. So they won’t need money from the United States any more.”"
-        },
-        {
-          "type": "p",
-          "text": "The US president has spoken positively about Eisenkot and indicated he is not ready to back Netanyahu’s protest campaign meant to weaken the new government, while hoping to maintain pressure on Iran and reduce regional tensions."
-        },
-        {
-          "type": "p",
-          "text": "“He looks like a nice man to me,” Trump said as he shook hands with Eisenkot on Tuesday outside his Florida resort where he is spending the holiday period. “I hear he’s plenty tough, too.”"
-        },
-        {
-          "type": "p",
-          "text": "Before the meeting, Eisenkot said his priority with Trump was to discuss preventing Iran from obtaining a nuclear weapon, mirroring the US president’s rhetoric nearly 10 months after the two countries launched joint strikes against Tehran that triggered a regional war and the closure of the strait of Hormuz to global oil traffic."
-        },
-        {
-          "type": "p",
-          "text": "But Eisenkot also said he was not seeking a renewal of major combat operations against Iran and that he does not believe the goal of the US-Israeli campaign – regime change in Tehran – is feasible."
-        },
-        {
-          "type": "p",
-          "text": "Instead he has focused on more achievable goals including disrupting Iran’s nuclear programme, including by negotiating the seizure of 440kg of uranium enriched by Iran, as well as targeting its missile programme and support for proxies in the region."
-        },
-        {
-          "type": "p",
-          "text": "Eisenkot presented Trump with a stone sculpture in the shape of an olive tree from Jabalia in Gaza, where his son was killed in combat in 2023. The sculpture was a “symbol of the mission to bring the hostages home – Israel’s deep commitment to leaving no one behind”, he wrote before the meeting."
-        },
-        {
-          "type": "p",
-          "text": "“My son Gal fell during a mission to recover the bodies of hostages, and President Trump played a significant role in its completion.”"
-        },
-        {
-          "type": "p",
-          "text": "Trump has spoken positively about the new prime minister, a former military commander who broke with Netanyahu over Israel’s wars in Gaza and his approach to the conflict in Iran."
-        },
-        {
-          "type": "p",
-          "text": "But Eisenkot sits atop a shaky coalition and Netanyahu has stoked protests in the country on the grounds that the new prime minister will not keep the country safe from terrorism."
-        },
-        {
-          "type": "p",
-          "text": "Asked by Axios whether he believed Netanyhau was trying to sabotage the meeting, Trump said: “I don’t know if he’s trying to sabotage the meeting, but he’s definitely trying to sabotage the new government.”"
-        },
-        {
-          "type": "p",
-          "text": "In the meeting, Trump was expected to feel out the new government’s staying power and to push for a number of regional goals, including a reduction in tensions with Syria and warmer relations with the Gulf countries."
-        },
-        {
-          "type": "p",
-          "text": "On Iran, the two sides are expected to look for common ground to increase pressure on Tehran without resuming major combat operations."
-        },
-        {
-          "type": "p",
-          "text": "“Regime change is tough,” Trump told Axios. “You can’t even define exactly what it means. You could say that we have a different regime in Iran now, after we took out the leaders of the regime.”"
-        }
-      ],
-      "truncated": false,
-      "fx": 6,
-      "source_of_text": "page"
-    },
-    {
-      "id": "grd-sg97o4",
-      "source": "grd",
-      "title": "US homeland security orders Somali refugees to leave country or be deported",
-      "summary": "<p>Department, led by Markwayne Mullin, said Somali nationals had until 15 February to leave</p><p>The Department of Homeland Security has ordered Somali refugees to leave the country by 15 February,…",
-      "byline": "Cecilia Nowell",
-      "section": "Trump administration",
-      "published": "2026-12-23T00:55:17.000Z",
-      "firstSeen": "2026-12-23T01:30:51.624Z",
-      "url": "https://www.theguardian.com/us-news/2026/dec/22/homeland-security-somali-refugees-leave-or-be-deported",
-      "image": {
-        "src": "https://i.guim.co.uk/img/media/21262d0150b1ff49c98c4436a17c34bfbaa2b330/504_0_3724_2979/master/3724.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=ae9f8fd558f221cba0ef01d83f6a65e7",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "The Department of Homeland Security has ordered Somali refugees to leave the country by 15 February, or face deportation."
-        },
-        {
-          "type": "p",
-          "text": "Markwayne Mullin, homeland security secretary, said in a social media post on Tuesday: “Somali nationals ​with refugee status have until February 15th to self-deport, collect $3,000 and a free flight home, or face immediate deportation and ​removal.”"
-        },
-        {
-          "type": "p",
-          "text": "The move comes as the Trump administration has grown increasingly critical of Somali refugees, with Donald Trump sharing disparaging remarks about the east African country."
-        },
-        {
-          "type": "p",
-          "text": "On Friday, the secretary of state, Marco Rubio, determined that thousands of Somalis admitted to the US who have not acquired permanent residence status are a potential national security threat and may be deported. The department did not specify how many Somalis could be affected but noted that more than 150,000 had been admitted as refugees to the US since 1991 and that roughly 4,400 of them have not qualified for a green card. The state department said Rubio had decided that Somali refugees who do not hold green cards “present serious adverse foreign policy consequences for the United States”."
-        },
-        {
-          "type": "p",
-          "text": "The state department statement cited a proclamation Trump issued last year, saying “a persistent terrorist threat emanates from Somalia’s territory”. Trump has repeatedly and with vitriol criticized Somali refugees, calling them “garbage”. In January, he ramped up his anti-Somali rhetoric when he authorized a surge of federal immigration agents to Minnesota, accusing the state’s Somali residents of being welfare cheats and criminals. Ilhan Omar, a Minnesota Democratic representative who is a naturalized US citizen born in Somalia, has been a frequent target of anti-immigrant rhetoric by Trump and his Republican allies."
-        },
-        {
-          "type": "p",
-          "text": "In a statement last week, the White House said Somali nationals “cannot be screened or vetted properly” for admission to the US because of chaotic circumstances in their home country."
-        },
-        {
-          "type": "p",
-          "text": "In response to the state department’s Friday order, three advocacy groups filed suit in federal court on Tuesday to block implementation of the directive. They argue the state department directive violates Somali refugees’ rights to due process and equal protection under the law."
-        },
-        {
-          "type": "p",
-          "text": "Skye Perryman, an attorney with the legal group Democracy Forward, told Reuters that the United States government has committed to protecting refugees fleeing persecution in their home countries since the second world war."
-        },
-        {
-          "type": "p",
-          "text": "“Secretary Rubio’s directive takes a wrecking ball to that commitment, violates the law, is racist, and is an affront to the best of our nation’s values,” she said in a statement."
-        }
-      ],
-      "truncated": false,
-      "fx": 6,
-      "source_of_text": "page"
-    },
-    {
-      "id": "grd-1fl1h3h",
-      "source": "grd",
-      "title": "Chile charges Anglo American executives over copper mine river spill",
-      "summary": "<p>Anglo American has blamed the river pollution on an unusual build-up of snow in the Andes followed by a sudden thaw</p><p>Chile has filed criminal charges against two executives of Anglo…",
-      "byline": "Agence France-Presse",
-      "section": "Anglo American",
-      "published": "2026-12-23T00:44:34.000Z",
-      "firstSeen": "2026-12-23T01:00:48.079Z",
-      "url": "https://www.theguardian.com/business/2026/dec/23/chile-charges-anglo-american-executives-over-copper-mine-spill",
-      "image": {
-        "src": "https://i.guim.co.uk/img/media/a47886cdcff8afc74780f6e12c5394ea7019ffb2/689_0_4164_3333/master/4164.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=e17859165f4e28f2de4d992afd302b8f",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "Chile has filed criminal charges against two executives of Anglo American’s local subsidiary and summoned the British mining company’s CEO over a copper mine spill that has threatened the capital’s drinking water, authorities said."
-        },
-        {
-          "type": "p",
-          "text": "The State Defense Council (CDE) “launched a comprehensive legal offensive against Anglo American Sur” and its executives for alleged “environmental crimes” and “malicious submission of incomplete information,” the agency said in a statement."
-        },
-        {
-          "type": "p",
-          "text": "Named in the suit are Felipe Rau, the general manager of the Los Bronces mine, and the environmental manager, Kattherine Ferrada. Each could face up to 13 years in prison if convicted."
-        },
-        {
-          "type": "p",
-          "text": "An environmental court Saturday ordered operations suspended at the Los Bronces mine for 10 days after a new discharge of copper-rich acidic solutions into a stream that flows into Santiago’s Mapocho River."
-        },
-        {
-          "type": "p",
-          "text": "The British firm’s head Duncan Wanblad arrived Tuesday in Chile for talks with the government over the crisis."
-        },
-        {
-          "type": "p",
-          "text": "“I want to apologise profusely to the people of Chile and Santiago. I want to assure you that we are doing everything we can to get on top of the situation and get it resolved as quickly as possible,” he told media at the airport."
-        },
-        {
-          "type": "p",
-          "text": "The Chilean public prosecutor’s office has summoned Wanblad as part of its investigation."
-        },
-        {
-          "type": "p",
-          "text": "Wanblad is scheduled to testify Wednesday, a spokesperson for the prosecutor’s office said."
-        },
-        {
-          "type": "p",
-          "text": "The crisis began in November with an initial discharge of acidic water from Los Bronces, situated about 65km (40 miles) east of Santiago."
-        },
-        {
-          "type": "p",
-          "text": "The discharge polluted a tributary of the Mapocho, which serves as a source of drinking water for part of the capital."
-        },
-        {
-          "type": "p",
-          "text": "Anglo American has blamed the pollution on an exceptional build-up of snow in the Andes followed by a sudden thaw. It has warned that suspending mining operations will have “no direct effect on resolving the incident”."
-        },
-        {
-          "type": "p",
-          "text": "The snow melt overwhelmed reservoirs used to store acidic solutions, Anglo American said. It stated Monday it had managed to stop the discharges, but authorities confirmed that same day that the spills were continuing."
-        },
-        {
-          "type": "p",
-          "text": "“I’m left with the impression that the emergency is still not under control,” the mining minister, Daniel Mas, said Tuesday after completing another inspection at the mine. “It’s an unstable situation.”"
-        },
-        {
-          "type": "p",
-          "text": "The CDE accuses Anglo of making “repeated discharges of acidic solutions” and water containing “mining waste” into the river between 25 November and 19 December."
-        },
-        {
-          "type": "p",
-          "text": "Such discharges forced the suspension of drinking water intake for the eastern sector of Santiago, home to about 500,000 people."
-        },
-        {
-          "type": "image",
-          "src": "https://i.guim.co.uk/img/media/68ad49583909ef6662eec02e72ff8f67a223fcbe/0_0_5142_3428/master/5142.jpg?width=445&dpr=1&s=none&crop=none",
-          "caption": "Police intervene during a protest against the Los Bronces mine, owned by Anglo American, in Santiago, Chile. Photograph: Lucas Aguayo Araos/Anadolu/Getty Images"
-        },
-        {
-          "type": "p",
-          "text": "Chilean authorities have assured Santiago residents that the capital’s drinking water is safe, explaining that they switched to another river and to groundwater."
-        },
-        {
-          "type": "p",
-          "text": "Nevertheless, the former environment minister Marcelo Mena claimed Santiago was experiencing “the worst incident” since an environmental regulatory agency was created in 2010."
-        },
-        {
-          "type": "p",
-          "text": "The agency has filed three administrative charges against the mining company for alleged violations. Anglo’s subsidiary faces a fine of up to $13.8m, the closure of its facilities, or revocation of its environmental permit."
-        },
-        {
-          "type": "p",
-          "text": "Hundreds of angry Chileans demonstrated outside the environment ministry Monday. Police dispersed them with water cannons and tear gas."
-        },
-        {
-          "type": "p",
-          "text": "Chile is the world’s biggest producer of copper, a key ingredient in green energy and data centres that power artificial intelligence."
-        },
-        {
-          "type": "p",
-          "text": "Los Bronces holds 2% of the world’s copper reserves."
         }
       ],
       "truncated": false,
