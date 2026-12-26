@@ -1,6 +1,6 @@
 {
   "version": "0.17.20",
-  "updated": "2026-12-26T02:01:52.383Z",
+  "updated": "2026-12-26T02:31:35.828Z",
   "sources": [
     {
       "id": "inq",
@@ -59,7 +59,7 @@
       "summary": "KYIV &#8212; Blasts were heard in Kyiv late Friday into Saturday after an alert over incoming Russian missiles, following the end of a Christmas truce with Moscow, AFP journalists reported. At least…",
       "byline": "dlejano",
       "section": "Global Scale",
-      "published": "2026-12-26T02:01:29.819Z",
+      "published": "2026-12-26T02:31:12.458Z",
       "firstSeen": "2026-12-26T00:01:12.550Z",
       "url": "https://globalnation.inquirer.net/353839/russian-missiles-target-kyiv-after-christmas-truce-ends",
       "image": {
@@ -84,7 +84,7 @@
       "summary": "QUITO &#8212; At least eight people have died from recent landslides and flooding in Ecuador, the country&#8217;s emergency response agency said Friday, after torrential rains linked to the El Nino…",
       "byline": "dlejano",
       "section": "Latest Global Nation Stories",
-      "published": "2026-12-26T02:01:29.067Z",
+      "published": "2026-12-26T02:31:10.702Z",
       "firstSeen": "2026-12-26T01:01:13.782Z",
       "url": "https://globalnation.inquirer.net/353842/flooding-from-heavy-rains-kills-at-least-8-in-ecuador",
       "image": {
@@ -109,7 +109,7 @@
       "summary": "ISLAMABAD &#8212; Al Jazeera criticized Pakistan&#8217;s decision to stop its operations as a &#8220;serious escalation&#8221; on Friday, as Islamabad hit out at the broadcaster over its coverage of…",
       "byline": "dlejano",
       "section": "Asia",
-      "published": "2026-12-26T02:01:29.057Z",
+      "published": "2026-12-26T02:31:09.171Z",
       "firstSeen": "2026-12-26T01:31:10.047Z",
       "url": "https://globalnation.inquirer.net/353845/al-jazeera-slams-pakistan-ban-as-serious-escalation",
       "image": null,
@@ -131,7 +131,7 @@
       "summary": "RIO DE JANEIRO &#8212; Brazil&#8217;s major cities celebrated Christmas on Friday amid a heat wave that has prompted authorities to issue public health warnings. In Rio de Janeiro, temperatures…",
       "byline": "dlejano",
       "section": "Latest Global Nation Stories",
-      "published": "2026-12-26T02:01:28.972Z",
+      "published": "2026-12-26T02:31:08.859Z",
       "firstSeen": "2026-12-26T01:44:54.369Z",
       "url": "https://globalnation.inquirer.net/353849/brazil-swelters-under-intense-christmas-day-heat-wave",
       "image": {
@@ -147,7 +147,264 @@
       "truncated": true,
       "fx": 6,
       "source_of_text": "summary",
-      "why": "doorway HTTP 403; direct HTTP 403"
+      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
+    },
+    {
+      "id": "inqg-1e7peca",
+      "source": "inqg",
+      "title": "US Marine nabbed for alleged assault in Okinawa, possible curfew breach",
+      "summary": "A U.S. Marine was arrested for allegedly pushing a man he did not know in the chest multiple times in the early hours of Friday in Okinawa, in a possible violation of the American military&#8217;s…",
+      "byline": "dlejano",
+      "section": "Asia",
+      "published": "2026-12-26T02:31:08.816Z",
+      "firstSeen": "2026-12-26T02:31:08.816Z",
+      "url": "https://globalnation.inquirer.net/353852/us-marine-nabbed-for-alleged-assault-in-okinawa-possible-curfew-breach",
+      "image": {
+        "src": "https://globalnation.inquirer.net/files/2026/11/US-Marine-dies-during-training-in-Japans-Okinawa.jpg",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "A U.S. Marine was arrested for allegedly pushing a man he did not know in the chest multiple times in the early hours of Friday in Okinawa, in a possible violation of the American military&#8217;s off-duty conduct guidelines. The case took place after the U.S. forces in Japan imposed stricter off-duty guidelines in the wake"
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
+    },
+    {
+      "id": "abs-1xm7vnn",
+      "source": "abs",
+      "title": "El Niño rains push Paraguay River to record high as storm deaths mount",
+      "summary": "The Paraguay River surged to a record high in Asuncion amid rains linked to the El Niño phenomenon, which have left at least 28 people dead across the country this month, officials said Friday.",
+      "byline": "",
+      "section": "",
+      "published": "2026-12-26T02:16:43.000Z",
+      "firstSeen": "2026-12-26T02:31:08.816Z",
+      "url": "https://www.abs-cbn.com/news/world/2026/12/26/el-ni-o-rains-push-paraguay-river-to-record-high-as-storm-deaths-mount-1016",
+      "image": null,
+      "blocks": [
+        {
+          "type": "p",
+          "text": "The Paraguay River surged to a record high in Asuncion amid rains linked to the El Niño phenomenon, which have left at least 28 people dead across the country this month, officials said Friday."
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "headline only by design — this outlet blocks article pages"
+    },
+    {
+      "id": "inq-1of59zx",
+      "source": "inq",
+      "title": "US Marine nabbed for alleged assault in Okinawa, possible curfew breach",
+      "summary": "A U.S. Marine was arrested for allegedly pushing a man he did not know in the chest multiple times in the early hours of Friday in Okinawa, in a possible violation of the American military&#8217;s…",
+      "byline": "",
+      "section": "",
+      "published": "2026-12-26T02:15:26.000Z",
+      "firstSeen": "2026-12-26T02:31:08.816Z",
+      "url": "https://globalnation.inquirer.net/353852/us-marine-nabbed-for-alleged-assault-in-okinawa-possible-curfew-breach",
+      "image": {
+        "src": "https://globalnation.inquirer.net/files/2026/11/US-Marine-dies-during-training-in-Japans-Okinawa-620x413.jpg",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "A U.S. Marine was arrested for allegedly pushing a man he did not know in the chest multiple times in the early hours of Friday in Okinawa, in a possible violation of the American military&#8217;s off-duty conduct guidelines. The case took place after the U.S. forces in Japan imposed stricter off-duty guidelines in the wake [&hellip;]... Keep on reading: US Marine nabbed for alleged assault in Okinawa, possible curfew breach"
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
+    },
+    {
+      "id": "grd-1adzlqa",
+      "source": "grd",
+      "title": "Iran designates Australian Navy as terrorist organisation in political retaliation",
+      "summary": "Move is in response to Australia’s classification of the Iranian Revolutionary Guards Corps as a state sponsor of terrorism The Iranian government has declared the Royal Australian Navy a terrorist…",
+      "byline": "Cait Kelly",
+      "section": "Australian military",
+      "published": "2026-12-26T02:14:08.000Z",
+      "firstSeen": "2026-12-26T02:31:08.859Z",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/26/iran-designates-australian-navy-as-terrorist-organisation-in-political-retaliation-ntwnfb",
+      "image": {
+        "src": "https://i.guim.co.uk/img/media/049ead7a0d7e01c956d29a0cdff9aee6282467d6/301_0_7212_5773/master/7212.jpg?width=140&quality=85&auto=format&fit=max&s=b81bb85f153c2d4ce585000d5c432a02",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "The Iranian government has declared the Royal Australian Navy a terrorist organisation in response to Australia’s classification of the Iranian Revolutionary Guards Corps as a state sponsor of terrorism."
+        },
+        {
+          "type": "p",
+          "text": "In a statement on Friday, Iran’s foreign minister said the move from Australia violated “the fundamental principles of international law and constitutes a continuation of its anti-Iranian approach”."
+        },
+        {
+          "type": "p",
+          "text": "“It is self-evident that the Australian government shall bear all consequences arising from this decision,” Iran’s statement said."
+        },
+        {
+          "type": "p",
+          "text": "In response, a spokesperson for the Department of Foreign Affairs and Trade said the Middle Eastern country “remains a destabilising force, including through its nuclear program, support for regional proxies and a campaign of transnational repression”."
+        },
+        {
+          "type": "p",
+          "text": "The Australian government first listed the IRGC as a state sponsor of terrorism in November 2025, after the prime minister, Anthony Albanese, said Iran had directed at least two arson attacks in Australia in 2024, on the Adass Israel synagogue in Melbourne and Lewis’ Continental Kitchen in Bondi in Sydney."
+        },
+        {
+          "type": "p",
+          "text": "The government has “taken strong action to hold Iran to account for its domestic and international abuses” the spokesperson said, including the listing of the IRGC and sanctioning more than 230 Iran-linked persons and entities."
+        },
+        {
+          "type": "p",
+          "text": "“The Australian Government will not allow Iran to undermine the safety of Australians or sow division in our community,” the spokesperson said."
+        },
+        {
+          "type": "p",
+          "text": "In November, the foreign affairs minister, Penny Wong, alleged that Australian citizen Zohair Hassib, who is now living in Iran, and former resident Kazem Hamad, were behind the “horrific antisemitic arson attacks targeting Australia’s Jewish community” on behalf of the IRGC."
+        },
+        {
+          "type": "p",
+          "text": "In a statement, Wong claimed the men “used a complex chain of proxies” in 2024 to target Lewis’ Continental Kitchen in Sydney and the Adass Israel synagogue in Melbourne."
+        },
+        {
+          "type": "p",
+          "text": "“The activities of these individuals were referred to in Asio’s annual threat assessment, delivered in June,” the foreign affairs minister said. “Today, they are named publicly for the first time.”"
+        },
+        {
+          "type": "p",
+          "text": "In response to the 2024 attacks, Australia expelled the Iranian ambassador and three other diplomats, suspending the operations of its embassy in Tehran."
+        },
+        {
+          "type": "p",
+          "text": "At the time, Iran’s foreign minister, Seyed Abbas Araghchi, said that for Iran to attack Australia’s Jewish community “makes zero sense”."
+        },
+        {
+          "type": "p",
+          "text": "“I am not in the habit of joining causes with wanted war criminals, but Netanyahu is right about one thing: Australia’s PM is indeed a ‘weak politician’,” Araghchi said online."
+        },
+        {
+          "type": "p",
+          "text": "“Iran is paying the price for the Australian people’s support for Palestine. Canberra should know better than to attempt to appease a regime led by war criminals. Doing so will only embolden Netanyahu and his ilk.”"
+        },
+        {
+          "type": "p",
+          "text": "The Australian Iranian Community Alliance welcomed the Australian government’s move against Iran, saying the regime had built “adversarial networks” across Australia “to undermine social cohesion, instil fear, and conduct attacks”."
+        },
+        {
+          "type": "p",
+          "text": "“Let us be clear: this is not a diplomatic disagreement with a sovereign nation. This is a countermeasure against a transnational criminal enterprise that has hijacked a country, plundered its resources, destabilised a region, and targeted innocent lives globally – including here in Australia.”"
+        },
+        {
+          "type": "p",
+          "text": "The IRGC has been proscribed as a terrorist organisation by the US, Canada, Sweden, Bahrain and Saudi Arabia, among others."
+        }
+      ],
+      "truncated": false,
+      "fx": 6,
+      "source_of_text": "page"
+    },
+    {
+      "id": "mb-16y7kjp",
+      "source": "mb",
+      "title": "Pass the eggnog: Celtics taste the NBA's second biggest Christmas Day blowout",
+      "summary": "BOSTON (AP) — Facing the team chasing them in the Eastern Conference, the Boston Celtics made their own Christmas Day memory. Jayson Tatum scored a game-high 30 points with nine assists, and the…",
+      "byline": "",
+      "section": "",
+      "published": "2026-12-26T02:05:00.000Z",
+      "firstSeen": "2026-12-26T02:31:08.816Z",
+      "url": "https://mb.com.ph/article/10949871/sports/basketball/pass-the-eggnog-celtics-taste-the-nbas-second-biggest-christmas-day-blowout",
+      "image": {
+        "src": "https://mb.com.ph/manilabulletin/uploads/images/2026/12/26/156455.webp",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "BOSTON (AP) — Facing the team chasing them in the Eastern Conference, the Boston Celtics made their own Christmas Day memory. Jayson Tatum scored a game-high 30 points with nine assists, and the East-leading Celtics cruised to a 131-85 victory over the Miami Heat on Friday, Dec. 25, for their 11th straight regular-season victory. It was the second-largest margin of victory in an NBA game on Christmas, and the biggest since 1960. The Syracuse Nationals have the biggest, beating the New York Knicks by 62 points 66 years ago — 162-100. “It’s an honor and joy to play on Christmas,” said Tatum. “As a kid, it was something that I always dreamed about.” A year ago, Tatum was recovering from a torn Achilles and the Celtics didn’t play on Christmas, so this game had a bit more meaning from that standpoint for him. “This time last year I was still inactive, and we didn’t get to play on Christmas,” he said. “It was a tough time last year. Full circle moment to come back, be back on the schedule and be fortunate enough to play in my ninth Christmas game. It’s something I very much look forward to. It’s a special day in the NBA.” With the effort, he became Boston’s leading scorer on Christmas. “Oh, I am?” he said, surprised. “That’s pretty cool.” Boston’s Derrick White, who had 20 points, always watched the game and enjoyed being part of what will now be a memorable day for Celtics’ fans. “It’s great,” he said. “It kind of brings you back to your childhood. I remember opening presents and then the game’s on, watching basketball all day. To be a part of that will always be special.” For the Heat, it’s a memory they’ll likely want to forget quickly. “We don’t play them again until March,” said Miami coach Erik Spoelstra. “Hopefully by then we’ll be better.” It was Spoelstra’s first loss on Christmas after winning his first nine games on the holiday. Miami’s Giannis Antetokounmpo has now played in the second and third most lopsided games on Christmas. He was with the Bucks when they beat Golden State by 39 points in 2020. “We didn’t play well,’' he said. “We did not set the tone. We weren’t locked in at all.”"
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "direct circuit open after repeated HTTP 403"
+    },
+    {
+      "id": "star-10xmq4a",
+      "source": "star",
+      "title": "Former justice chief Hernando Perez passes away at 87",
+      "summary": "Former justice secretary Hernando Perez has passed away, his family announced. He was 87.",
+      "byline": "Kristine Daguno-Bersamina",
+      "section": "",
+      "published": "2026-12-26T02:03:00.000Z",
+      "firstSeen": "2026-12-26T02:31:08.816Z",
+      "url": "https://www.philstar.com/headlines/2026/12/26/2579225/former-justice-chief-hernando-perez-passes-away-87",
+      "image": {
+        "src": "https://media.philstar.com/photos/2026/12/26/hernando-perez-2jpeg_2026-12-26_10-00-02.jpg",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "December 26, 2026 | 10:03am"
+        },
+        {
+          "type": "p",
+          "text": "Former justice secretary Hernando Perez"
+        },
+        {
+          "type": "p",
+          "text": "University of Batangas via Facebook"
+        },
+        {
+          "type": "p",
+          "text": "MANILA, Philippines — Former justice secretary Hernando Perez has passed away, his family announced. He was 87."
+        },
+        {
+          "type": "p",
+          "text": "\"It is with a heavy heart that we share with you the sad news of the passing of our uncle Atty. Hernando B. Perez,\" the family said on a Facebook post on Friday, December 25."
+        },
+        {
+          "type": "p",
+          "text": "The family said the wake would initially be held in Manila before moving to Batangas City. Details of the wake and other services will be announced once arrangements are confirmed."
+        },
+        {
+          "type": "p",
+          "text": "In a separate statement, the University of Batangas said its Board of Regents, administration, faculty, staff, students and alumni deeply mourned Perez's passing. He was the university's president emeritus and former university president."
+        },
+        {
+          "type": "p",
+          "text": "\"As a leader of the university and a dedicated servant of the law and public life, Dr. Perez helped guide our institution and mentor generations of UBians. His commitment to excellence and service remains part of the university's enduring legacy,\" the university said."
+        },
+        {
+          "type": "p",
+          "text": "The university also extended its condolences and prayers to Perez's family and loved ones."
+        },
+        {
+          "type": "p",
+          "text": "Memorial arrangements, necrological services and campus tribute schedules will be announced once finalized in coordination with the family, it added."
+        },
+        {
+          "type": "p",
+          "text": "Perez served as justice secretary from 2001 to 2003 under the administration of former president Gloria Macapagal-Arroyo."
+        },
+        {
+          "type": "p",
+          "text": "He also served as minister of transportation and communications from 1986 to 1987 under former president Corazon Aquino."
+        },
+        {
+          "type": "p",
+          "text": "Perez represented Batangas' second district in the House of Representatives from 1987 to 1998."
+        }
+      ],
+      "truncated": false,
+      "fx": 6,
+      "source_of_text": "page"
     },
     {
       "id": "abs-8224ui",
@@ -172,6 +429,31 @@
       "why": "headline only by design — this outlet blocks article pages"
     },
     {
+      "id": "mb-tmbqch",
+      "source": "mb",
+      "title": "Dior celebrates 80 years of fashion, beauty, and timeless elegance",
+      "summary": "There are only a handful of names that truly carry weight in the world of fashion, and Dior is undoubtedly one of them. The maison’s name has long been synonymous with different expressions of…",
+      "byline": "",
+      "section": "",
+      "published": "2026-12-26T01:56:00.000Z",
+      "firstSeen": "2026-12-26T02:31:08.860Z",
+      "url": "https://mb.com.ph/article/10949872/lifestyle/fashion-and-beauty/dior-celebrates-80-years-of-fashion-beauty-and-timeless-elegance",
+      "image": {
+        "src": "https://mb.com.ph/manilabulletin/uploads/images/2026/12/26/156452.webp",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "There are only a handful of names that truly carry weight in the world of fashion, and Dior is undoubtedly one of them. The maison’s name has long been synonymous with different expressions of beauty, whether in the clothes people wear, the fragrances they choose, or the accessories they carry. Through the years, Dior has shaped the way the world understands and experiences luxury, introducing designs and creations that transcend fleeting trends. Heritage has always played a key role in the maison’s identity, serving as a foundation for each new creative vision while allowing the house to evolve with the times. That, perhaps, is what makes the maison an enduring figure in the global fashion scene: its ability to reinvent itself and look toward the future without losing sight of its legacy. As it marks 80 years since its founding, we look back at the man who started it all, the creations that defined an era, and the creative leaders who continue to shape Dior’s story. The man behind the moniker Before Christian Dior became recognized for its couture, handbags, and perfumes, the name first belonged to a man whose imagination was fueled by art, gardens, and the pursuit of beauty. Born on Jan. 21, 1905, in Granville, Normandy, Christian Dior was the second of five children in a family whose fortunes were built on a fertilizer and chemicals manufacturing business. The family moved to Paris in 1910, when he was five years old. But before his career in fashion began, Monsieur Dior studied political science and was called up for military service in 1939. He was demobilized the following year. Monsieur Dior was a true creative spirit, and this was reflected not only in his work but also in the people who surrounded him. Together with his friend Jacques Bonjean, he opened an art gallery at 34 rue La Boétie in Paris in 1928. This was followed by another gallery in 1932, this time in partnership with Pierre Colle. Soon enough, his own art took the spotlight as he began selling his illustrations to milliners and couture houses, including Jean Patou, Schiaparelli, Maggy Rouff, Worth, Balenciaga, Molyneux, and Paquin. Eventually, his drawings found new canvases, appearing in Le Figaro newspaper and Jardin des Modes magazine. It was in 1941 that his career in fashion truly began, when French couturier Lucien Lelong hired him as a designer. Backed by textile manufacturer Marcel Boussac, Monsieur Dior opened his own fashion house at 30 Avenue Montaigne on Dec. 16, 1946. The creation of Dior Just months after opening his fashion house, Monsieur Dior unveiled his first collection on Feb. 12, 1947. His spring–summer collection comprised two lines, Corolle and En 8, and introduced a silhouette that would change the direction of postwar fashion. One of the collection’s most memorable looks was the Bar suit: a cream jacket with a sculpted waist, paired with a dark, pleated skirt. Its proportions captured the spirit of the collection and became one of the house's enduring signatures. Carmel Snow, then editor-in-chief of Harper’s Bazaar, famously declared: “My dear Christian, your dresses have such a New Look!” His succeeding collections further cemented the house's position on the fashion map. His spring 1953 collection, aptly titled “Tulip,” reflected his love for gardening and flowers through floral motifs, prints, and embellishments. His spring 1955 “A-line” collection introduced a looser, more fluid silhouette that moved away from the tightly defined waist of the New Look. But Dior's legacy goes beyond couture. In March 1947, the house established Parfums Christian Dior, with Dior's childhood friend Serge Heftler-Louiche appointed as its director. Its first fragrance, Miss Dior, was launched in December of that year and named after Monsieur Dior’s younger sister, Catherine. This expansion reflected Dior's belief that fashion was part of a larger world of beauty and lifestyle. The maison went on to develop ready-to-wear, accessories, jewelry, watches, cosmetics, and skincare, bringing its aesthetic to different aspects of everyday life. The leaders who followed Monsieur Dior’s sudden death in 1957 opened the doors for a new generation of creatives to carry his vision forward. His first successor was his young assistant, Yves Saint Laurent, who was only 21 at the time. His first collection as creative director, the Spring–Summer 1958 “Trapeze” line, introduced a freer silhouette that moved away from the tightly defined waist of the New Look. Its success reassured the fashion world that the maison could continue to evolve beyond its founder. In 1960, Marc Bohan took over as creative director of the Paris couture house, beginning what would become the longest tenure in Dior's history. For nearly three decades, he cultivated an understated and wearable elegance, balancing the maison's couture heritage with the changing tastes of the time. His approach introduced a more restrained interpretation of Dior's signature femininity, with collections that emphasized clean lines, refined tailoring, and practicality. Among his notable contributions was the Slim Look, which reflected the changing preferences of women during the 1960s. He also helped expand the house's reach through Baby Dior, its children's fashion line. In 1989, Italian designer Gianfranco Ferré took over as creative director of womenswear. Trained in architecture, he brought a sculptural sensibility to the house, creating collections known for their structure, volume, and precision. One of Dior's most iconic eras was led by John Galliano. Appointed in 1996, he brought a theatrical approach that made the runway a stage for elaborate storytelling. Drawing inspiration from history, art, and costume, he reinterpreted the house's romantic codes through dramatic silhouettes and imaginative presentations. After his departure in 2011, assistant designer Bill Gaytten took over and designed the house’s next four collections. Raf Simons assumed the role of creative director of womenswear in 2012. His collections offered a more streamlined interpretation of the house's heritage, bringing modern proportions and a minimalist sensibility to its couture foundations. In 2016, Maria Grazia Chiuri became the first woman to lead Dior's womenswear as artistic director. Her work brought conversations about women, identity, and empowerment into the fashion house while revisiting its archives through a contemporary lens. Today, the maison enters another chapter under Jonathan Anderson, who was appointed in 2025 to oversee its women's, men's, and haute couture collections. His appointment signals a new phase for Dior, one in which the house’s established codes meet a designer whose work is shaped by craft, culture, and a willingness to challenge convention. Dior’s 80-year story is not simply one of changing silhouettes or famous designers. It is also a story of how a single couturier's vision became a global luxury house, continually reshaped by the people who inherited it."
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "direct circuit open after repeated HTTP 403"
+    },
+    {
       "id": "inq-bsu9ml",
       "source": "inq",
       "title": "NBA: DiVincenzo rejoins Wolves for Christmas, 8 months after injury",
@@ -194,7 +476,7 @@
       "truncated": true,
       "fx": 6,
       "source_of_text": "summary",
-      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
+      "why": "doorway HTTP 403; direct HTTP 403"
     },
     {
       "id": "rap-usbkec",
@@ -618,7 +900,7 @@
       "truncated": true,
       "fx": 6,
       "source_of_text": "summary",
-      "why": "direct HTTP 403"
+      "why": "direct circuit open after repeated HTTP 403"
     },
     {
       "id": "inq-pr1at9",
@@ -1712,50 +1994,6 @@
         {
           "type": "p",
           "text": "He graduated from the University of Batangas with a Bachelor of Arts degree. He completed his Bachelor of Laws from Ateneo de Manila University in 1961, where he later earned his Masters in Business Administration in 1982. — VDV, GMA News"
-        }
-      ],
-      "truncated": false,
-      "fx": 6,
-      "source_of_text": "page"
-    },
-    {
-      "id": "inq-fiseyg",
-      "source": "inq",
-      "title": "Shuvee Etrata celebrates first Christmas in new home",
-      "summary": "Sparkle actress Shuvee Etrata marked her family&#8217;s first Christmas in their new home, expressing gratitude for the blessings that enabled them to own a house and put up a much taller Christmas…",
-      "byline": "dbongcac",
-      "section": "",
-      "published": "2026-12-25T23:01:00.000Z",
-      "firstSeen": "2026-12-25T23:30:51.198Z",
-      "url": "https://cebudailynews.inquirer.net/797330/shuvee-etrata-celebrates-first-christmas-in-new-home",
-      "image": {
-        "src": "https://cebudailynews.inquirer.net/files/2026/12/12-26-Shuvee-Etrata--620x382.jpeg",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "Sparkle actress Shuvee Etrata marked her family’s first Christmas in their new home, expressing gratitude for the blessings that enabled them to own a house and put up a much taller Christmas tree."
-        },
-        {
-          "type": "p",
-          "text": "In a series of photos shared on Instagram on Christmas Day, Etrata highlighted the family’s journey through a before-and-after comparison. One photo showed their previous tiny Christmas tree, which stood on a table and barely reached her knees, while another featured their new, much taller tree inside their new home."
-        },
-        {
-          "type": "p",
-          "text": "“From hanggang tuhod na Christmas tree to di na maabot nga Christmas Treee!!!” the Kapuso actress wrote."
-        },
-        {
-          "type": "p",
-          "text": "“First Christmas in our new house! Happy Birthday Papa Jesus. Thank you so much for your gift to us. Merriest Christmas to all. This Christmas our dreams came true,” she said in Cebuano."
-        },
-        {
-          "type": "p",
-          "text": "The celebration comes less than two weeks after she revealed that her family lost millions of pesos in an alleged house construction scam."
-        },
-        {
-          "type": "p",
-          "text": "“Almost millions were lost. And to think that our house is so small, we still ended up getting scammed. Of all people, it had to be us,” Etrata said at the time. After running into roadblocks over adding a second floor, she brought in an engineer and an architect to redraw plans, adding to their costs before choosing to move past the ordeal."
         }
       ],
       "truncated": false,
@@ -5484,106 +5722,6 @@
         {
           "type": "p",
           "text": "“Why would they think that I was hired as a defender? First of all, the position of vice president cannot be vacant... I can really be a unifier if I can find a way to eliminate the fights, that’s possible,” he noted."
-        }
-      ],
-      "truncated": false,
-      "fx": 6,
-      "source_of_text": "page"
-    },
-    {
-      "id": "star-l1j330",
-      "source": "star",
-      "title": "DBM decluttering GAB to make room for infrastructure",
-      "summary": "The Department of Budget and Management (DBM) is reviewing non-essential expenditures that may be trimmed without disrupting public services to free up more space for infrastructure spending.",
-      "byline": "Aubrey Rose Inosante",
-      "section": "",
-      "published": "2026-12-25T16:00:00.000Z",
-      "firstSeen": "2026-12-25T16:31:03.317Z",
-      "url": "https://www.philstar.com/headlines/2026/12/26/2579134/dbm-decluttering-gab-make-room-infrastructure",
-      "image": {
-        "src": "https://media.philstar.com/photos/2026/12/25/2_2026-12-25_21-51-05.jpg",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "December 26, 2026 | 12:00am"
-        },
-        {
-          "type": "p",
-          "text": "Google Street View image shows the exterior of the Department of Budget and Management central office in Manila."
-        },
-        {
-          "type": "p",
-          "text": "Google Map"
-        },
-        {
-          "type": "p",
-          "text": "MANILA, Philippines — The Department of Budget and Management (DBM) is reviewing non-essential expenditures that may be trimmed without disrupting public services to free up more space for infrastructure spending."
-        },
-        {
-          "type": "p",
-          "text": "“I always say here at the DBM, we’re like (Japanese tidying consultant) Marie Kondo, but with the budget. If it doesn’t spark joy or add value, then it can be thrown out,” Budget Secretary Kim Robert de Leon told reporters."
-        },
-        {
-          "type": "p",
-          "text": "“First, we are checking the composition. Are there expenditures that could be let go to make space for more infrastructure spending?” De Leon said."
-        },
-        {
-          "type": "p",
-          "text": "It is a matter of prioritizing those that are needed the most, he added."
-        },
-        {
-          "type": "p",
-          "text": "This comes as mandatory expenses such as interest payments, the National Tax Allotment for local government units and salary increases for public sector workers continue to eat into the national budget pie."
-        },
-        {
-          "type": "p",
-          "text": "Latest data from the Bureau of the Treasury showed government expenditures rose by 9.5 percent to P5.93 trillion as of end-November, representing 91.7 percent of the P6.47 trillion revised full-year program."
-        },
-        {
-          "type": "p",
-          "text": "Earlier, the DBM has reminded government agencies to keep Christmas celebrations and year-end parties merry, but modest as the country faces an energy emergency and looming El Niño."
-        },
-        {
-          "type": "p",
-          "text": "The agency urged government offices to ensure the “judicious and prudent use of public funds” in conducting mentioned activities funded by taxpayers."
-        },
-        {
-          "type": "p",
-          "text": "Earlier this year, public finance specialist Zy-Za Nadine Suzara said only P2.8 trillion of the proposed P7.2-trillion National Expenditures Program is available for government programs and projects after mandatory allocations."
-        },
-        {
-          "type": "h",
-          "text": "Complaint desk for small businesses"
-        },
-        {
-          "type": "p",
-          "text": "Meanwhile, the Department of Trade and Industry (DTI) is slated to receive P25 million under the 2027 national budget to pilot a complaint desk for small businesses alleging harassment, including by government agencies, Sen. Bam Aquino said."
-        },
-        {
-          "type": "p",
-          "text": "This came after the Senate approved on Dec. 23 the amendments in the 2027 budget to include a pilot office at the DTI to help small businesses fight extortion and unfair treatment."
-        },
-        {
-          "type": "p",
-          "text": "Aquino, who introduced the amendments and is chair of the Senate committee on trade, commerce and entrepreneurship, said the proposed Micro, Small, and Medium Enterprises (MSME) Protection Desk is meant to fill a gap in the DTI’s existing system, which handles consumer complaints over defective products rather than business grievances."
-        },
-        {
-          "type": "p",
-          "text": "“The MSME protection desk will help business owners when they are being harassed, and usually those that harass them is from the government,” he said, noting it will not immediately operate as a full unit."
-        },
-        {
-          "type": "p",
-          "text": "“Hopefully by next year, it can be established. It’s like a pilot at the moment. It’s not a full-blown bureau, but just a desk at this point,” he added."
-        },
-        {
-          "type": "p",
-          "text": "Aquino earlier flagged corruption, bribery and extortion in government agencies and named the Bureau of Fire Protection, Bureau of Internal Revenue and Food and Drug Administration as among those most frequently cited in MSME complaints."
-        },
-        {
-          "type": "p",
-          "text": "He urged the three agencies to simplify costly and repetitive requirements while keeping safety, health, tax and consumer protection standards intact. — Neil Jayson Servallos"
         }
       ],
       "truncated": false,
@@ -10174,31 +10312,6 @@
       "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
     },
     {
-      "id": "inqg-33xyff",
-      "source": "inqg",
-      "title": "Venezuela twin quakes may have killed almost 35,000 – expert study",
-      "summary": "CARACAS &#8212; The twin earthquakes that struck Venezuela in June may have killed nearly 35,000 people, five times more than the official toll, consulting firm Anova, which examined 1,000 stricken…",
-      "byline": "dlejano",
-      "section": "Latest Global Nation Stories",
-      "published": "2026-12-25T09:13:38.000Z",
-      "firstSeen": "2026-12-26T01:45:06.033Z",
-      "url": "https://globalnation.inquirer.net/353750/venezuela-twin-quakes-may-have-killed-almost-35000-expert-study",
-      "image": {
-        "src": "https://globalnation.inquirer.net/files/2026/12/Venezuela-twin-quakes-may-have-killed-almost-35000-___-expert-study-scaled.jpg",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "CARACAS &#8212; The twin earthquakes that struck Venezuela in June may have killed nearly 35,000 people, five times more than the official toll, consulting firm Anova, which examined 1,000 stricken buildings, told AFP on Thursday. The back-to-back quakes, registering magnitudes of 7.2 and 7.5, caused devastation in the coastal state of La Guaira on June"
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
-    },
-    {
       "id": "abs-1028gkt",
       "source": "abs",
       "title": "Christmas Eve storm brings flooding to US East Coast",
@@ -12715,31 +12828,6 @@
       "why": "headline only by design — this outlet blocks article pages"
     },
     {
-      "id": "mb-3vsv8w",
-      "source": "mb",
-      "title": "Philippines ties India for Asia-Pacific’s toughest foreign investment rules affecting digital trade—UNESCAP report",
-      "summary": "The Philippines tied India for having the most complex foreign investment regulations affecting cross-border digital trade among 48 Asia-Pacific economies, despite having a relatively more open…",
-      "byline": "",
-      "section": "",
-      "published": "2026-12-25T05:14:00.000Z",
-      "firstSeen": "2026-12-25T05:31:00.609Z",
-      "url": "https://mb.com.ph/article/10949820/business/trade-industry/philippines-ties-india-for-asia-pacifics-toughest-foreign-investment-rules-affecting-digital-tradeunescap-report",
-      "image": {
-        "src": "https://mb.com.ph/manilabulletin/uploads/images/2026/12/25/156380.webp",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "The Philippines tied India for having the most complex foreign investment regulations affecting cross-border digital trade among 48 Asia-Pacific economies, despite having a relatively more open digital trade regulatory environment overall, according to Bangkok-based United Nations Economic and Social Commission for Asia and the Pacific (UNESCAP). Published scores in UNESCAP’s “Regional Digital Trade Integration Index (RDTII) 2.1: Asia-Pacific Economy Profiles 2026” report published last Tuesday, Dec. 22, showed that the Philippines and India shared the highest foreign direct investment (FDI) regulatory complexity score of 0.92. The index, based on data as of January 2026, measures regulatory complexity affecting cross-border digital trade across 12 policy areas, with scores ranging from zero, indicating low complexity, to one, indicating high complexity. The Philippines’ FDI regulatory complexity was 84 percent higher than the Asia-Pacific average and 43 percent higher than the Association of Southeast Asian Nations (ASEAN) average. Within Southeast Asia, the Philippines posted a higher score than Indonesia, Malaysia, and Vietnam, at 0.83 each; Thailand, at 0.79; and Singapore, at 0.49. Despite earlier liberalization measures covering retail trade and telecommunications, UNESCAP researchers noted that the Philippines continues to impose foreign ownership restrictions in industries relevant to digital trade, including public utilities, private radio communication networks, advertising, and mass media. Joint venture (JV) requirements in certain restricted sectors, nationality requirements for corporate officers, as well as capital requirements for foreign retailers were also identified as regulatory constraints. Besides FDI, internet intermediary liability and public procurement emerged as the Philippines’ two other most complex regulatory areas, with scores of 0.75 and 0.68, respectively. The researchers identified fragmented legal protections for online intermediaries, alongside compliance obligations imposed on e-commerce platforms for violations committed by sellers, as among the challenges facing digital businesses. Meanwhile, foreign suppliers seeking to participate in Philippine government procurement face additional eligibility requirements and conditions favoring domestic bidders. Despite these restrictions, the Philippines registered an overall digital trade regulatory complexity score of 0.36, which was two percent lower than the Asia-Pacific average and also below ASEAN’s average. Among the country’s strengths were relatively less restrictive regulations governing tariffs and trade defense, cross-border data flows, and online content access. According to UNESCAP’s report, the Philippines maintained an effective tariff rate of only 0.18 percent on information and communications technology (ICT) goods imported from within Asia-Pacific, against the regional average of four percent. About 86.8 percent of such imports were covered by zero tariffs, compared with the Asia-Pacific average of 50.1 percent. The researchers also noted the absence of blanket prohibitions on cross-border data transfers and general data localization requirements in the Philippines, although safeguards governing data protection remain in place. Manila Bulletin reported earlier that researchers from state-run policy think tank Philippine Institute for Development Studies (PIDS) warned that persistent regulatory and institutional gaps could constrain the country’s ability to maximize its gains from ASEAN’s Digital Economy Framework Agreement (DEFA). PIDS’ study, which also drew on UNESCAP’s digital trade integration index, identified foreign investment restrictions, fragmented digital governance, inadequate connectivity, as well as gaps in market competition and institutional coordination as challenges facing the Philippines. PIDS researchers recommended strengthening the country’s digital infrastructure, regulatory and institutional frameworks, as well as competition policies to maximize the benefits of deeper regional digital economic integration under ASEAN’s DEFA, which ASEAN estimates could double the value of Southeast Asia’s digital economy to $2 trillion by 2030."
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "direct circuit open after repeated HTTP 403"
-    },
-    {
       "id": "gma-7up123",
       "source": "gma",
       "title": "Tito Sotto on 2028 elections: 'I'm not thinking about that'",
@@ -13115,31 +13203,6 @@
       "truncated": true,
       "fx": 6,
       "source_of_text": "feed"
-    },
-    {
-      "id": "mb-kprtu8",
-      "source": "mb",
-      "title": "Japan starts talks with US on Futenma base site return date",
-      "summary": "TOKYO (Jiji Press) -- Japanese Prime Minister Sanae Takaichi on Thursday informed Okinawa Governor Genta Koja that the government has started talks with the U.S. side on clarifying the return date…",
-      "byline": "",
-      "section": "",
-      "published": "2026-12-25T04:48:00.000Z",
-      "firstSeen": "2026-12-25T05:00:45.219Z",
-      "url": "https://mb.com.ph/article/10949818/world/japan-starts-talks-with-us-on-futenma-base-site-return-date",
-      "image": {
-        "src": "https://mb.com.ph/manilabulletin/uploads/images/2026/12/25/156375.webp",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "TOKYO (Jiji Press) -- Japanese Prime Minister Sanae Takaichi on Thursday informed Okinawa Governor Genta Koja that the government has started talks with the U.S. side on clarifying the return date for the site hosting the U.S. Marine Corps' Futenma air base in the southernmost prefecture to Japan. Takaichi also told Koja that Okinawa promotion funds under the central government's fiscal 2027 budget bill would be increased above the amount initially requested, securing 317.8 billion yen. The development came after the governor had requested the government to clarify the timeline for the return of the Futenma base site and restore Okinawa promotion funds to more than 300 billion yen. Takaichi is apparently seeking to support Koja, whose election in September marked the return of conservative rule in Okinawa for the first time in 12 years, and help his administration get on track. At the prime minister's office in Tokyo on Thursday, the government held a meeting of the council for promoting the alleviation of burdens from the Futenma base for the first time in seven years and eight months. The council brings together the central and local governments. At the day's meeting, Takaichi reported the launch of Japan-U.S. talks on clarifying the return date for the Futenma base site. \"It is very important to present the local community with the timing and outlook for the return,\" the prime minister said, adding that Japan would \"work closely with the U.S. side.\" Relocation work for the Futenma base is under way in the Henoko coastal area in Nago, another Okinawa city, and its return is currently scheduled for the mid-2030s or later. As determining the return date is also related to U.S. military operations, the talks are expected to face difficulties. Takaichi also said at the meeting that the council would be reorganized into a forum for discussing measures to reduce the burden of U.S. military bases in general, rather than focusing solely on the Futenma base. According to Koja, a cabinet minister said in the meeting that part of the Kishaba residential area at the U.S. military's Camp Zukeran in Okinawa would be returned to Japan by the end of March next year. Koja said that the central government also explained that it would cooperate with the prefectural government as much as possible in conducting on-site investigations of U.S. military bases whose surrounding areas have been found to contain per- and polyfluoroalkyl substances, or PFAS. At a meeting of the council to discuss Okinawa policy measures, Takaichi said that Okinawa promotion funds in fiscal 2027 would rise by 53.1 billion yen from the initial fiscal 2026 budget and by 28.1 billion yen from the amount initially requested, bringing the total to more than 300 billion yen for the first time in six years. During the tenure of former Okinawa Governor Denny Tamaki, the funds had remained below the 300-billion-yen threshold despite repeated requests."
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "direct circuit open after repeated HTTP 403"
     },
     {
       "id": "gma-1r7xzey",
@@ -14000,6 +14063,28 @@
       "source_of_text": "page"
     },
     {
+      "id": "abs-13ac1lj",
+      "source": "abs",
+      "title": "Celebrities congratulate Sarah Geronimo, Matteo Guidicelli after baby reveal",
+      "summary": "Celebrities showered Sarah Geronimo and Matteo Guidicelli with congratulatory messages after the couple announced late Thursday that they had welcomed their first child.",
+      "byline": "",
+      "section": "",
+      "published": "2026-12-25T02:53:44.000Z",
+      "firstSeen": "2026-12-26T02:31:08.859Z",
+      "url": "https://www.abs-cbn.com/entertainment/showbiz/celebrities/2026/12/25/celebrities-congratulate-sarah-geronimo-matteo-guidicelli-baby-0952",
+      "image": null,
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Celebrities showered Sarah Geronimo and Matteo Guidicelli with congratulatory messages after the couple announced late Thursday that they had welcomed their first child."
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "headline only by design — this outlet blocks article pages"
+    },
+    {
       "id": "abs-1w9om4q",
       "source": "abs",
       "title": "Vice Ganda shares experience working with Vic Sotto in 'The Greatest Showdown'",
@@ -14180,28 +14265,6 @@
         {
           "type": "p",
           "text": "As Jeo Ong's family entered the 'Pinoy Big Brother' house to celebrate his birthday, the popular YouTuber family also took the opportunity to hear what the housemates had to say about their son."
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "headline only by design — this outlet blocks article pages"
-    },
-    {
-      "id": "abs-rtf2ef",
-      "source": "abs",
-      "title": "OIL PRICE WATCH: Gasoline, diesel hike looms in last week of December",
-      "summary": "Pump prices are likely to go up in the last week of December.",
-      "byline": "",
-      "section": "",
-      "published": "2026-12-25T02:12:39.000Z",
-      "firstSeen": "2026-12-25T02:30:45.568Z",
-      "url": "https://www.abs-cbn.com/news/business/2026/12/25/oil-price-watch-gasoline-diesel-hike-looms-in-last-week-of-december-1012",
-      "image": null,
-      "blocks": [
-        {
-          "type": "p",
-          "text": "Pump prices are likely to go up in the last week of December."
         }
       ],
       "truncated": true,
@@ -14413,95 +14476,6 @@
       "fx": 6,
       "source_of_text": "summary",
       "why": "headline only by design — this outlet blocks article pages"
-    },
-    {
-      "id": "grd-emz13",
-      "source": "grd",
-      "title": "Two men found dead after bodies of three children located in search for missing boat off Tasmania",
-      "summary": "The men, aged 62 and 57, were among a group of five which set out from Bicheno to check cray pots on 23 December Get our breaking news email , free app or daily news podcast Authorities have found…",
-      "byline": "Ben Smee",
-      "section": "Tasmania",
-      "published": "2026-12-25T01:41:05.000Z",
-      "firstSeen": "2026-12-25T01:45:07.665Z",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/25/brothers-dead-bodies-of-three-children-located-search-missing-boat-bicheno-tasmania-ntwnfb",
-      "image": {
-        "src": "https://i.guim.co.uk/img/media/8d1f1c52b767c3ffaa8b8408e5411320fc9f2f2e/0_511_1536_1229/master/1536.jpg?width=140&quality=85&auto=format&fit=max&s=4a3d96a10e62cc6b240dbda80aee5589",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "Authorities have found the bodies of two men who had been missing after a boating disaster off Tasmania’s east coast, following an extensive search."
-        },
-        {
-          "type": "p",
-          "text": "Five people in total, including three children whose bodies were found by emergency services workers on Christmas Eve, are now confirmed dead after their boat failed to return to the town of Bicheno, about two-and-a-half hours north of Hobart."
-        },
-        {
-          "type": "p",
-          "text": "An air and sea search operation was launched after a relative raised the alarm when the group failed to return to Bicheno on 23 December. They had been on the water checking cray pots."
-        },
-        {
-          "type": "p",
-          "text": "Police had been searching for two men, brothers aged 62 and 57, and resumed just after first light on Christmas Day."
-        },
-        {
-          "type": "p",
-          "text": "Commander Jason Elmer from Tasmania police said the body of one of the men was found about 6.15am at Four Mile Creek, north of Bicheno."
-        },
-        {
-          "type": "p",
-          "text": "Then, at 9am, rescuers located the other man to the south of the creek."
-        },
-        {
-          "type": "p",
-          "text": "Elmer said that while the bodies had not been identified, police were confident they were the missing men."
-        },
-        {
-          "type": "p",
-          "text": "“This is an incredibly tragic event that has resulted in five fatalities, including the loss of three children,” he said."
-        },
-        {
-          "type": "image",
-          "src": "https://i.guim.co.uk/img/media/cfa5c4f98bba6c972573dbbf4077ce24e6e362b8/0_0_3432_2465/master/3432.jpg?width=445&dpr=1&s=none&crop=none",
-          "caption": "Tasmania police commander Jason Elmer. Photograph: Tasmania police"
-        },
-        {
-          "type": "p",
-          "text": "The children, aged 11, 12 and 14, had been in the care of one of the men and his wife. The 12-year-old and 14-year-old were brothers. All were from the Launceston area."
-        },
-        {
-          "type": "p",
-          "text": "Elmer said police had not yet formed a view as to how the boat capsized, but that a coronial investigation would now take place."
-        },
-        {
-          "type": "p",
-          "text": "after newsletter promotion"
-        },
-        {
-          "type": "p",
-          "text": "“We really don’t know what has occurred for the boat to be upturned and all five to enter into the water,” Elmer said."
-        },
-        {
-          "type": "p",
-          "text": "“This is the worst recreational boating accident in Tasmania since 1999."
-        },
-        {
-          "type": "p",
-          "text": "“As well as offering my sincere condolences to everyone, I’d like to sincerely thank all of the personnel involved in this search effort. They had a real desire to bring some closure to the families."
-        },
-        {
-          "type": "p",
-          "text": "“I hope in some small way that does bring some closure to the families.”"
-        },
-        {
-          "type": "p",
-          "text": "Elmer said the initial search on Wednesday afternoon had been hampered by adverse weather conditions. On Christmas Day rescuers had resumed using a police boat and rescue aircraft, including a jet and helicopter."
-        }
-      ],
-      "truncated": false,
-      "fx": 6,
-      "source_of_text": "page"
     },
     {
       "id": "abs-557esw",
@@ -17920,28 +17894,6 @@
       "truncated": false,
       "fx": 6,
       "source_of_text": "page"
-    },
-    {
-      "id": "abs-1l4v79e",
-      "source": "abs",
-      "title": "TV PATROL: Babae sinaksak ng live-in partner dahil umano sa matinding selos",
-      "summary": "Isang babae ang sinaksak ng kanyang live-in partner sa Barangay Pinagbuhatan, Pasig City dahil umano sa selos.",
-      "byline": "",
-      "section": "",
-      "published": "2026-12-24T12:53:43.000Z",
-      "firstSeen": "2026-12-25T13:30:52.794Z",
-      "url": "https://www.abs-cbn.com/news/nation/2026/12/24/tv-patrol-babae-sinaksak-ng-live-in-partner-dahil-sa-matinding-selos-2053",
-      "image": null,
-      "blocks": [
-        {
-          "type": "p",
-          "text": "Isang babae ang sinaksak ng kanyang live-in partner sa Barangay Pinagbuhatan, Pasig City dahil umano sa selos."
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "headline only by design — this outlet blocks article pages"
     },
     {
       "id": "dw-9r1yrh",
