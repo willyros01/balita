@@ -1,6 +1,6 @@
 {
   "version": "0.17.20",
-  "updated": "2026-12-26T22:31:29.246Z",
+  "updated": "2026-12-26T23:01:50.788Z",
   "sources": [
     {
       "id": "inq",
@@ -52,6 +52,97 @@
     }
   ],
   "articles": [
+    {
+      "id": "abs-uqctbw",
+      "source": "abs",
+      "title": "Word of the Day for December 27, 2026: showdown",
+      "summary": "A decisive confrontation, competition, or contest between two or more opposing individuals",
+      "byline": "",
+      "section": "",
+      "published": "2026-12-26T23:00:06.000Z",
+      "firstSeen": "2026-12-26T23:01:31.004Z",
+      "url": "https://www.abs-cbn.com/lifestyle/2026/12/27/word-of-the-day-for-december-27-2026-showdown-0700",
+      "image": null,
+      "blocks": [
+        {
+          "type": "p",
+          "text": "A decisive confrontation, competition, or contest between two or more opposing individuals"
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "headline only by design — this outlet blocks article pages"
+    },
+    {
+      "id": "grd-1bp7jti",
+      "source": "grd",
+      "title": "Three people die in ICE custody in December, marking grim record",
+      "summary": "Total of 33 deaths from 1 January to 26 December makes 2026 deadliest year on record in US immigration detention Three people died in US immigration custody in the space of four days in December,…",
+      "byline": "Edward Helmore",
+      "section": "ICE (US Immigration and Customs Enforcem",
+      "published": "2026-12-26T22:44:23.000Z",
+      "firstSeen": "2026-12-26T23:01:31.064Z",
+      "url": "https://www.theguardian.com/us-news/2026/dec/26/ice-custody-three-people-die-four-days",
+      "image": {
+        "src": "https://i.guim.co.uk/img/media/9a40f2b12fd9ccc1094c625df01ad07e56914ae1/316_0_3288_2632/master/3288.jpg?width=140&quality=85&auto=format&fit=max&s=b3a568c6c7341cd81bc34dff52dd9692",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Total of 33 deaths from 1 January to 26 December makes 2026 deadliest year on record in US immigration detention Three people died in US immigration custody in the space of four days in December, making 2026 the deadliest year in US immigration detention on record. Two men, Wilmer Omar Rivera Yáñez and Ricardo Rojas Morales, died on 18 December, while a third man, Silvestre León Mateo, died on 21 December, Immigration and Customs Enforcement ( ICE ) reported. Continue reading..."
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "direct circuit open after repeated HTTP 403"
+    },
+    {
+      "id": "inq-1lvr6jl",
+      "source": "inq",
+      "title": "'Avengers: Doomsday' earns more than P1 billion in PH",
+      "summary": "Marvel Studios&#8217; &#8220;Avengers: Doomsday&#8221; has surpassed P1 billion in Philippine box-office earnings, reaching the milestone just eight days after its Dec. 16 premiere. The production…",
+      "byline": "dbongcac",
+      "section": "",
+      "published": "2026-12-26T22:32:00.000Z",
+      "firstSeen": "2026-12-26T23:01:31.003Z",
+      "url": "https://cebudailynews.inquirer.net/797585/avengers-doomsday-earns-more-than-p1-billion-in-ph",
+      "image": {
+        "src": "https://cebudailynews.inquirer.net/files/2026/12/12-27-Avengers-Doomsday-620x413.jpeg",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Marvel Studios’ “Avengers: Doomsday” has surpassed P1 billion in Philippine box-office earnings, reaching the milestone just eight days after its Dec. 16 premiere."
+        },
+        {
+          "type": "p",
+          "text": "The production company announced the film’s box-office achievement on its social media accounts on Thursday, Dec. 24."
+        },
+        {
+          "type": "p",
+          "text": "With this feat, “Avengers: Doomsday” has become the second-fastest film to reach the P1-billion mark in the country, trailing “Avengers: Endgame.”"
+        },
+        {
+          "type": "p",
+          "text": "At the global box office, “Avengers: Doomsday” has grossed $1.08 billion, reaching the milestone in just six days."
+        },
+        {
+          "type": "p",
+          "text": "The film, which stars Robert Downey Jr. as Doctor Doom, is tied with “Spider-Man: Brand New Day” as the second-fastest movie to earn $1 billion, next to “Avengers: Endgame.”"
+        },
+        {
+          "type": "p",
+          "text": "Directed by Anthony Russo and Joe Russo, the movie also features Chris Evans, Chris Hemsworth, Pedro Pascal, Paul Rudd, Anthony Mackie, Florence Pugh, Vanessa Kirby, Ebon Moss-Bachrach, Ian McKellen, and the late Patrick Stewart, among others."
+        }
+      ],
+      "truncated": false,
+      "fx": 6,
+      "source_of_text": "page"
+    },
     {
       "id": "inq-10cnlpx",
       "source": "inq",
@@ -175,7 +266,7 @@
       "truncated": true,
       "fx": 6,
       "source_of_text": "summary",
-      "why": "direct circuit open after repeated HTTP 403"
+      "why": "direct HTTP 403"
     },
     {
       "id": "bbc-2uyrlu",
@@ -886,31 +977,6 @@
         {
           "type": "p",
           "text": "TOKYO, Japan— Heavy snow in Japan forced airlines to cancel more than 200 flights on Saturday, as officials issued a severe blizzard alert in the north. The landscape was blanketed in white in the northern Hokkaido region, local television images showed, with traffic signs barely visible and people shovelling snow to dig their cars out"
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "doorway HTTP 403; direct HTTP 403"
-    },
-    {
-      "id": "inq-5vjmh8",
-      "source": "inq",
-      "title": "Widi Pangestu and the decolonization of paper",
-      "summary": "How a millennial Indonesian artist became a bridge between ancestral modes of production and contemporary ways of seeing... Keep on reading: Widi Pangestu and the decolonization of paper",
-      "byline": "",
-      "section": "",
-      "published": "2026-12-26T21:00:00.000Z",
-      "firstSeen": "2026-12-26T21:31:16.373Z",
-      "url": "https://lifestyle.inquirer.net/589351/widi-pangestu-and-the-decolonization-of-paper/",
-      "image": {
-        "src": "https://lifestyle.inquirer.net/files/2026/12/Widi-Pangestu-and-the-decolonization-of-paper-620x466.jpg",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "How a millennial Indonesian artist became a bridge between ancestral modes of production and contemporary ways of seeing... Keep on reading: Widi Pangestu and the decolonization of paper"
         }
       ],
       "truncated": true,
@@ -2349,15 +2415,15 @@
       "source_of_text": "page"
     },
     {
-      "id": "dw-mzu20f",
+      "id": "dw-1dstaq9",
       "source": "dw",
-      "title": "Two women killed in Riyadh as Yemen fighting escalates",
+      "title": "2 women killed in Riyadh as Yemen fighting escalates",
       "summary": "In Saudi Arabia, two women were killed by falling shrapnel from an intercepted Houthi missile in Riyadh. Fighting between Houthis and government forces in Yemen has also intensified, killing seven…",
       "byline": "Akanksha Saxena",
       "section": "",
       "published": "2026-12-26T17:20:00.000Z",
-      "firstSeen": "2026-12-26T17:31:07.930Z",
-      "url": "https://www.dw.com/en/two-women-killed-in-riyadh-as-yemen-fighting-escalates/a-80298718?maca=en-rss-en-all-1573-rdf",
+      "firstSeen": "2026-12-26T23:01:31.050Z",
+      "url": "https://www.dw.com/en/2-women-killed-in-riyadh-as-yemen-fighting-escalates/a-80298718?maca=en-rss-en-all-1573-rdf",
       "image": {
         "src": "https://static.dw.com/image/80298807_6.jpg",
         "caption": "The deaths mark the first fatalities in Riyadh since October, as Houthi cross-border missile and drone attacks on Saudi Arabia intensify [FILE: September 19, 2026]Image: REUTERS"
@@ -6798,111 +6864,6 @@
       "source_of_text": "page"
     },
     {
-      "id": "grd-1cmpo07",
-      "source": "grd",
-      "title": "Effects of ‘Godzilla’ El Niño could revive US interest in climate crisis, experts say",
-      "summary": "Series of extraordinary storms and temperature changes could sharpen minds in country where political will has been lacking One of the strongest El Niño events ever recorded has already brought…",
-      "byline": "Oliver Milman",
-      "section": "Climate crisis",
-      "published": "2026-12-26T11:00:21.000Z",
-      "firstSeen": "2026-12-26T11:31:13.427Z",
-      "url": "https://www.theguardian.com/environment/2026/dec/26/el-nino-climate-crisis",
-      "image": {
-        "src": "https://i.guim.co.uk/img/media/bac062193ee849371b05aa92c2e2cf6d0dc7ff69/504_0_5040_4032/master/5040.jpg?width=140&quality=85&auto=format&fit=max&s=220ef2023f3f034741dcbd1cb22015c5",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "One of the strongest El Niño events ever recorded has already brought extraordinary flooding and pounding waves to California. Its effects will spread across the rest of the US in 2027, which could help reignite the country’s dormant political interest in the mounting climate crisis, experts say."
-        },
-        {
-          "type": "p",
-          "text": "California has already borne the brunt of the peaking El Niño, a periodic climatic event in which the eastern reaches of the Pacific heat up causing weather extremities around the globe. The current “Godzilla” El Niño is set to be the strongest ever recorded and may surpass any such event of the past 1,000 years."
-        },
-        {
-          "type": "p",
-          "text": "A confluence of El Niño, king tides and kelvin waves have helped spur monstrous, 30ft waves to crash into cliffs, beachside homes and roads in California, tearing asunder piers and other infrastructure. The unusually hot waters have lured tropical fish hundreds of miles further north, bringing the startling sight of whale sharks to Californians."
-        },
-        {
-          "type": "p",
-          "text": "For those on land there has been bouts of dangerous flooding, with Los Angeles receiving a fifth of its annual rainfall in just a single day. The downpours have been so heavy that an ancient lake has reappeared in Death Valley."
-        },
-        {
-          "type": "image",
-          "src": "https://i.guim.co.uk/img/media/02ec050d25a65b5002dd3e7431d7b0a96520ce32/0_0_7859_5150/master/7859.jpg?width=445&dpr=1&s=none&crop=none",
-          "caption": "Pacific Ocean waves wash into a seawall and damage a home in Long Beach in October. Photograph: Mario Tama/Getty Images"
-        },
-        {
-          "type": "p",
-          "text": "“Because this event is so unprecedented, it’s really in people’s conversation, I hear about it a lot,” said Tamma Carleton, an environmental economist at the University of California, Berkeley. “It’s the talk of the town. It does feel different this time, that this is something people are really aware of.”"
-        },
-        {
-          "type": "p",
-          "text": "While El Niño is set to peak in December and January, its impacts are set to reverberate for months to come, in places beyond the US west coast. The southern half of the US is set to be unusually wet, setting the stage for “costly inland flooding” according to Carleton, such as the recent inundation that has hit Florida."
-        },
-        {
-          "type": "p",
-          "text": "Meanwhile, those in the midwest and north-east are expected to have warmer than normal temperatures and a relative lack of snow. Already, people in New York and elsewhere on the east coast have remarked on the strange, almost spring-like weather."
-        },
-        {
-          "type": "p",
-          "text": "Some of the temporary changes could be beneficial – cold-related winter deaths could drop amid the milder temperatures, while those struggling to afford soaring fuel costs will be relieved by a reduced need to heat their homes."
-        },
-        {
-          "type": "p",
-          "text": "Much of the impacts of El Niño are still uncertain and will be capriciously influenced by local factors, however. “The difficulty is that El Niño is weird, and it has been weird for thousands of years,” said Tom DiLiberto, a meteorologist and spokesperson for Climate Central."
-        },
-        {
-          "type": "p",
-          "text": "Scientists are more certain that the surging global heat that comes in the wake of El Niño will make 2027 the hottest year on record, globally, topping a temperature record that may be set this year. While El Niño is a temporary natural phenomenon, research indicates it is not only amplifying the climate crisis but is itself being steadily strengthened by global heating."
-        },
-        {
-          "type": "p",
-          "text": "This means the warping weather of 2027 may well focus American minds on the climate crisis, following a period where media and political discourse has largely ignored growing scientific and public alarm about record heatwaves, floods and other disasters that are accelerating."
-        },
-        {
-          "type": "p",
-          "text": "November was the first month, globally, that was 2C hotter than the pre-industrial average, an omen that suggests previously-agreed international temperature thresholds will tumble sooner than expected. This El Niño will act as a preview of the world we are shaping."
-        },
-        {
-          "type": "p",
-          "text": "“The present super El Niño is inconsistent with most climate models; it is not simply an El Niño on top of global warming,” wrote James Hansen, the storied former Nasa scientist who was among the first to predict 2026 will be the hottest on record and maintains that the world is more sensitive than thought to the planet-heating gases we are emitting."
-        },
-        {
-          "type": "p",
-          "text": "“It’s a postcard from the future,” said Carleton. “We are getting 20 years of warming all at once in an eight to nine month period and it will show us a temperature that will be a new normal in 20 years from now. We really have to prepare for that harm.”"
-        },
-        {
-          "type": "p",
-          "text": "Greenhouse gas emissions have not been cut sufficiently in the US or around the world to avoid “20 years of events that look a lot like this El Niño,” Carleton said. In the US, Donald Trump has set about cutting incentives for cleaner cars, throttling clean energy projects and using public money to prop up fossil fuel infrastructure, while calling the climate crisis a “hoax” and “bullshit”."
-        },
-        {
-          "type": "p",
-          "text": "Yet in 2027 this El Niño could help temper the ‘climate hushing’ that has pushed the climate crisis down the political agenda even as its consequences have become more starkly visible. “It’s now in the air, people are talking about this and my hope is that it will at least galvanize more action around how we adapt to this,” Carleton said."
-        },
-        {
-          "type": "p",
-          "text": "“There’s been a lot of uncertainty around the topic of climate change at the federal level but seeing these actual effects in person is one way to change minds,” said Chad Thackeray, a climate scientist at UCLA. “An event like this sees the discussion escape science circles. That can be a good thing in terms of communicating the risks we will see in the future.”"
-        },
-        {
-          "type": "p",
-          "text": "While it will be a strange, costly year in the US, the most severe harm from this El Niño will likely to fall upon much poorer countries. Millions of people, largely in Africa, are facing hunger as crops fail due to drought, with hundreds of thousands of extra deaths expected around the world as people succumb to the severe heat."
-        },
-        {
-          "type": "p",
-          "text": "Forest fires and choking smoke have already ravaged Indonesia, already stressed corals are set to experience an onslaught of bleaching and $1tn could be wiped from the global economy next year. 2027 could see the climate crisis roar back into prominence, largely at the wrenching cost of the world’s most vulnerable."
-        },
-        {
-          "type": "p",
-          "text": "“We need to adapt to these new realities, but we can’t let them become the new normal,” said Helen Clarkson, chief executive of the Climate Group. “El Niño will fade in 2027, but the warming won’t – unless we stop burning fossil fuels.”"
-        }
-      ],
-      "truncated": false,
-      "fx": 6,
-      "source_of_text": "page"
-    },
-    {
       "id": "cbc-re9hvt",
       "source": "cbc",
       "title": "How Dawson City, Yukon, is trying to keep its night skies dark",
@@ -10760,6 +10721,28 @@
       "source_of_text": "page"
     },
     {
+      "id": "abs-e9f1cz",
+      "source": "abs",
+      "title": "NBA: Wemby's 41 points fuel Spurs in Christmas win over Knicks",
+      "summary": "Victor Wembanyama scored 18 of his 41 points in the fourth quarter Friday as the San Antonio Spurs held off the reigning champion New York Knicks 93-91 in an NBA Finals Christmas rematch.",
+      "byline": "",
+      "section": "",
+      "published": "2026-12-26T06:37:01.000Z",
+      "firstSeen": "2026-12-26T23:01:31.050Z",
+      "url": "https://www.abs-cbn.com/sports/basketball/2026/12/26/nba-wemby-s-41-points-fuel-spurs-in-christmas-win-over-knicks-0612",
+      "image": null,
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Victor Wembanyama scored 18 of his 41 points in the fourth quarter Friday as the San Antonio Spurs held off the reigning champion New York Knicks 93-91 in an NBA Finals Christmas rematch."
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "headline only by design — this outlet blocks article pages"
+    },
+    {
       "id": "mb-1cw78xx",
       "source": "mb",
       "title": "Construction firm robbed of P4-M Christmas bonus for workers",
@@ -13344,6 +13327,28 @@
       "source_of_text": "page"
     },
     {
+      "id": "abs-1gjr7nd",
+      "source": "abs",
+      "title": "Did you know? VP Tito Sotto was once teammates with bowling icon Paeng Nepomuceno",
+      "summary": "Tito Sotto, now Vice President of the Philippines, was once a bowling partner of world champion Paeng Nepomuceno.",
+      "byline": "",
+      "section": "",
+      "published": "2026-12-26T01:42:26.000Z",
+      "firstSeen": "2026-12-26T23:01:31.112Z",
+      "url": "https://www.abs-cbn.com/sports/othersports/2026/12/26/vp-tito-sotto-was-once-teammates-with-bowling-icon-paeng-nepomuceno-0622",
+      "image": null,
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Tito Sotto, now Vice President of the Philippines, was once a bowling partner of world champion Paeng Nepomuceno."
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "headline only by design — this outlet blocks article pages"
+    },
+    {
       "id": "abs-1v656xl",
       "source": "abs",
       "title": "'12 years in the making': Kris Aquino shares details of Bimby, James Yap's reunion",
@@ -14022,28 +14027,6 @@
       "source_of_text": "page"
     },
     {
-      "id": "abs-1knl356",
-      "source": "abs",
-      "title": "Word of the Day for December 26, 2026: aginaldo",
-      "summary": "A Tagalog term for Christmas gift, usually money",
-      "byline": "",
-      "section": "",
-      "published": "2026-12-25T23:00:05.000Z",
-      "firstSeen": "2026-12-25T23:01:14.086Z",
-      "url": "https://www.abs-cbn.com/lifestyle/2026/12/26/word-of-the-day-for-december-26-2026-aginaldo-0700",
-      "image": null,
-      "blocks": [
-        {
-          "type": "p",
-          "text": "A Tagalog term for Christmas gift, usually money"
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "headline only by design — this outlet blocks article pages"
-    },
-    {
       "id": "grd-kob8pv",
       "source": "grd",
       "title": "Nato to bolster defences after suspected Russian missile shot down over Finland",
@@ -14165,42 +14148,20 @@
       "source_of_text": "page"
     },
     {
-      "id": "abs-1vcqvxa",
+      "id": "abs-134ao5p",
       "source": "abs",
-      "title": "Wind turbine catches fire in Guimaras",
-      "summary": "A portion of Wind Turbine No. 5 caught fire in Sitio Bangkiling, Barangay Suclaran, San Lorenzo, Guimaras, on Christmas Eve.",
+      "title": "Healing her inner child: Fur mom sa Rizal, ibinigay sa alagang aso ang pinapangarap na birthday party",
+      "summary": "Kinaaliwan ng netizens, lalo na ng mga fur parents, ang princess-themed party na inihanda ng fur mom na si Angelica Santos, 32, mula sa San Mateo, Rizal para sa ikalawang kaarawan ng kanyang babaeng…",
       "byline": "",
       "section": "",
-      "published": "2026-12-25T22:36:29.000Z",
-      "firstSeen": "2026-12-25T23:01:14.140Z",
-      "url": "https://www.abs-cbn.com/news/regions/2026/12/26/wind-turbine-catches-fire-in-guimaras-0636",
+      "published": "2026-12-25T22:22:45.000Z",
+      "firstSeen": "2026-12-26T23:01:32.881Z",
+      "url": "https://www.abs-cbn.com/lifestyle/people-culture-events/2026/12/26/fur-mom-sa-rizal-ibinigay-sa-alagang-aso-ang-pinapangarap-na-birthday-party-0622",
       "image": null,
       "blocks": [
         {
           "type": "p",
-          "text": "A portion of Wind Turbine No. 5 caught fire in Sitio Bangkiling, Barangay Suclaran, San Lorenzo, Guimaras, on Christmas Eve."
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "headline only by design — this outlet blocks article pages"
-    },
-    {
-      "id": "abs-1ei99qc",
-      "source": "abs",
-      "title": "PBA: Kevin Alas calls for collective effort from NLEX to keep title hopes alive",
-      "summary": "Kevin Alas stressed the need for a collective effort from the NLEX Road Warriors after suffering a 83-78 loss to the TNT Tropang 5G on Christmas Day — a result that put them on the brink of losing…",
-      "byline": "",
-      "section": "",
-      "published": "2026-12-25T22:32:10.000Z",
-      "firstSeen": "2026-12-25T23:01:14.150Z",
-      "url": "https://www.abs-cbn.com/sports/basketball/2026/12/26/pba-kevin-alas-calls-for-collective-effort-from-nlex-to-keep-title-hopes-alive-0632",
-      "image": null,
-      "blocks": [
-        {
-          "type": "p",
-          "text": "Kevin Alas stressed the need for a collective effort from the NLEX Road Warriors after suffering a 83-78 loss to the TNT Tropang 5G on Christmas Day — a result that put them on the brink of losing the PBA Governors' Cup Finals."
+          "text": "Kinaaliwan ng netizens, lalo na ng mga fur parents, ang princess-themed party na inihanda ng fur mom na si Angelica Santos, 32, mula sa San Mateo, Rizal para sa ikalawang kaarawan ng kanyang babaeng Maltipoo na si Toffee."
         }
       ],
       "truncated": true,
@@ -19161,28 +19122,6 @@
       "why": "headline only by design — this outlet blocks article pages"
     },
     {
-      "id": "abs-1bq3153",
-      "source": "abs",
-      "title": "NORAD tracks Santa's Christmas Eve sleigh ride for 71st year",
-      "summary": "Santa Claus launched his reindeer-powered sleigh skyward on Thursday to deliver toys to children the world over, as North American air-defense radar tracked his progress in a Yuletide surveillance…",
-      "byline": "",
-      "section": "",
-      "published": "2026-12-25T06:32:57.000Z",
-      "firstSeen": "2026-12-26T07:31:15.805Z",
-      "url": "https://www.abs-cbn.com/news/world/2026/12/25/norad-tracks-santa-s-christmas-eve-sleigh-ride-for-71st-year-1432",
-      "image": null,
-      "blocks": [
-        {
-          "type": "p",
-          "text": "Santa Claus launched his reindeer-powered sleigh skyward on Thursday to deliver toys to children the world over, as North American air-defense radar tracked his progress in a Yuletide surveillance tradition dating back over seven decades."
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "headline only by design — this outlet blocks article pages"
-    },
-    {
       "id": "grd-cywh8u",
       "source": "grd",
       "title": "Alarm at US building new Jerusalem embassy on Palestinian land",
@@ -21140,317 +21079,6 @@
         {
           "type": "p",
           "text": "\"It is strong because so many people carry it. Diversity is not a burden. It is our strength. What grows there forms the foundation for everything else, namely empathy, responsibility and a willingness to help.\""
-        }
-      ],
-      "truncated": false,
-      "fx": 6,
-      "source_of_text": "page"
-    },
-    {
-      "id": "bbc-2ybllq",
-      "source": "bbc",
-      "title": "The doctor taking on India's healthcare giants to save children",
-      "summary": "An Indian paediatrician has become a public figure by taking on powerful pharmaceutical companies.",
-      "byline": "BBC News",
-      "section": "",
-      "published": "2026-12-23T22:54:43.000Z",
-      "firstSeen": "2026-12-23T23:30:52.651Z",
-      "url": "https://www.bbc.co.uk/news/articles/crq8lngkyzndo?at_medium=RSS&at_campaign=rss",
-      "image": {
-        "src": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7432/live/350b4a70-fd41-11f1-ad09-436e17b59a2d.jpg",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "h",
-          "text": "The doctor taking on India's healthcare giants to save children"
-        },
-        {
-          "type": "image",
-          "src": "https://ichef.bbci.co.uk/ace/standard/1536/cpsprodpb/1c16/live/94be5810-fd1c-11f1-adc9-23e6e114da34.png",
-          "caption": "Image caption, Sivaranjani Santosh has become a public figure with her campaign against misleading marketing of oral rehydration products"
-        },
-        {
-          "type": "p",
-          "text": "Image source, Sivaranjani Santosh"
-        },
-        {
-          "type": "p",
-          "text": "Sivaranjani Santosh has become a public figure with her campaign against misleading marketing of oral rehydration products"
-        },
-        {
-          "type": "p",
-          "text": "Outside a hotel lift in Delhi recently, Dr Sivaranjani Santosh gets a surprise."
-        },
-        {
-          "type": "p",
-          "text": "A man, accompanied by his son and a friend, recognises her and stops her. He is a doctor himself, he tells her. There are greetings, excited chatter and requests for selfies."
-        },
-        {
-          "type": "p",
-          "text": "\"We are your fans,\" they tell her."
-        },
-        {
-          "type": "p",
-          "text": "It is not quite the reception one expects for a modest paediatrician. But Dr Santosh is no longer just a doctor treating children."
-        },
-        {
-          "type": "p",
-          "text": "The 49-year-old has become a public figure, with a million followers on Instagram and an eight-year campaign against the misleading marketing of oral rehydration products that has brought her into confrontation with some of India's biggest consumer healthcare companies."
-        },
-        {
-          "type": "p",
-          "text": "Dr Santosh grew up in a family of doctors in the southern city of Hyderabad, where both her grandfather and father practised medicine. Following in their footsteps seemed almost inevitable, though she briefly considered other paths."
-        },
-        {
-          "type": "image",
-          "src": "https://ichef.bbci.co.uk/ace/standard/1504/cpsprodpb/5960/live/2189d9f0-fd1c-11f1-adc9-23e6e114da34.png",
-          "caption": "Image caption, Dr Santosh has more than a million followers on Instagram"
-        },
-        {
-          "type": "p",
-          "text": "Dr Santosh has more than a million followers on Instagram"
-        },
-        {
-          "type": "p",
-          "text": "\"When I used to see films where an inspector had done a really good job or a lawyer had fought for some good cause and won, I used to get inspired to become a police officer or a lawyer,\" she told me. \"I am always this idealistic type of person.\""
-        },
-        {
-          "type": "p",
-          "text": "Eventually, she settled on medicine. \"I decided, okay, I'll become a doctor and do good to the people.\""
-        },
-        {
-          "type": "p",
-          "text": "Her campaign began around 10 years ago, when a mother asked whether a popular packaged fruit drink was the same as oral rehydration salts, or ORS, which are used to treat dehydration."
-        },
-        {
-          "type": "p",
-          "text": "\"I said, 'It must be the same.' I never gave it another thought,\" she recalls."
-        },
-        {
-          "type": "p",
-          "text": "But Dr Santosh began noticing that some children with diarrhoea were not improving despite their parents giving them what they believed was ORS. Some were getting worse and needed hospitalisation."
-        },
-        {
-          "type": "image",
-          "src": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/7ad1/live/e682a7c0-fcf7-11f1-83aa-1be806eb3ef7.jpg",
-          "caption": "Image caption, An estimated 35,000 children under five died from diarrhoeal diseases in India in 2023"
-        },
-        {
-          "type": "p",
-          "text": "Image source, AFP via Getty Images"
-        },
-        {
-          "type": "p",
-          "text": "An estimated 35,000 children under five died from diarrhoeal diseases in India in 2023"
-        },
-        {
-          "type": "p",
-          "text": "She asked parents to bring in the packets they were using. What startled her was that ORSL, a branded fruit-based electrolyte drink, contained almost 10 times as much sugar as WHO-recommended ORS, she says, yet was marketed in a way that could \"cause confusion\"."
-        },
-        {
-          "type": "p",
-          "text": "\"That was when I realised what was going on.\""
-        },
-        {
-          "type": "p",
-          "text": "Excess sugar, she explains, can draw water into the gut rather than help the body absorb it, potentially worsening diarrhoea and dehydration."
-        },
-        {
-          "type": "p",
-          "text": "Dr Santosh began questioning medical representatives who visited her clinic: why were they selling the drink as ORS? Soon, she says, a small disclaimer appeared on the packaging: \"Do not give during diarrhoea.\""
-        },
-        {
-          "type": "p",
-          "text": "She estimates that, at one point, almost 90% of parents who consulted her about rehydration were using these sugary drinks."
-        },
-        {
-          "type": "p",
-          "text": "Genuine ORS sachets were often unavailable at pharmacies. The commercial incentive, she says, was clear: \"The profit margin is very less for these sachets.\""
-        },
-        {
-          "type": "p",
-          "text": "Dr Santosh realised she needed to take the fight beyond her clinic but had little idea how. In 2018, she turned to her brother and cousin for advice."
-        },
-        {
-          "type": "p",
-          "text": "\"They said the only way you can do it is through social media,\" she says. Her relatives helped set up her accounts. \"Till then I didn't know what Twitter was, I didn't know what Instagram was.\""
-        },
-        {
-          "type": "image",
-          "src": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/fb9d/live/0a80ee60-fa9c-11f1-adf2-2fe89d6085c8.jpg",
-          "caption": "Image caption, ORS sachets contain glucose and essential salts to replace fluids and electrolytes lost through diarrhoea and dehydration"
-        },
-        {
-          "type": "p",
-          "text": "Image source, Hindustan Times via Getty Images"
-        },
-        {
-          "type": "p",
-          "text": "ORS sachets contain glucose and essential salts to replace fluids and electrolytes lost through diarrhoea and dehydration"
-        },
-        {
-          "type": "p",
-          "text": "The campaign pitted her against powerful companies and exposed her to online abuse. One message warned: \"You will be killed. Don't you know good people get killed?\""
-        },
-        {
-          "type": "p",
-          "text": "Her family feared for her safety, but Dr Santosh was more troubled by the slow pace of the regulatory process."
-        },
-        {
-          "type": "p",
-          "text": "\"How many children should die? How many children will be hospitalised? Why is this case taking so long?\" she says."
-        },
-        {
-          "type": "p",
-          "text": "One evening in October 2025, as she drove home from her clinic, an Instagram message arrived: \"Ma'am, you have won.\""
-        },
-        {
-          "type": "p",
-          "text": "But a news report suggested companies could still use ORS in their branding with a disclaimer. Furious, she recorded a video criticising the food safety regulator."
-        },
-        {
-          "type": "p",
-          "text": "Then someone told her she had misread the order."
-        },
-        {
-          "type": "image",
-          "src": "https://ichef.bbci.co.uk/ace/standard/1600/cpsprodpb/0404/live/870eb110-fd3f-11f1-bbf3-2f61110603a9.jpg",
-          "caption": "Image caption, Dr Santosh has trained 27,000 people in first aid since 2010"
-        },
-        {
-          "type": "p",
-          "text": "Image source, Shivaranjani Santosh"
-        },
-        {
-          "type": "p",
-          "text": "Dr Santosh has trained 27,000 people in first aid since 2010"
-        },
-        {
-          "type": "p",
-          "text": "She checked the regulator's website and realised she had won a landmark victory."
-        },
-        {
-          "type": "p",
-          "text": "The 14 October order withdrew earlier permissions, external allowing brands to use \"ORS\" in their names. A clarification, external the following day barred its use in trademarks and product names, including as a prefix or suffix, for products - including fruit-based drinks - that did not meet WHO standards."
-        },
-        {
-          "type": "p",
-          "text": "Dr Santosh burst into tears."
-        },
-        {
-          "type": "p",
-          "text": "Her husband suggested she stop crying before recording another video."
-        },
-        {
-          "type": "p",
-          "text": "\"No,\" she told him. \"This emotion that I am feeling, so many mothers in India who had supported me, they would be feeling the same way. So I want to share it with them.\""
-        },
-        {
-          "type": "p",
-          "text": "She posted the video anyway."
-        },
-        {
-          "type": "p",
-          "text": "Kenvue, the maker of ORSL, said in a statement, external that it complies with all regulatory and safety standards and \"strictly\" recommends only WHO-approved ORS formulations for diarrhoea."
-        },
-        {
-          "type": "p",
-          "text": "The campaign also strained Dr Santosh's relationship with the medical establishment. She resigned from the Indian Academy of Paediatrics, saying its leadership had failed to support her."
-        },
-        {
-          "type": "p",
-          "text": "\"The fact that they were very indifferent to the cause - an association which should be protecting the children - was very painful,\" she says."
-        },
-        {
-          "type": "image",
-          "src": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/7230/live/3bbdba20-fd40-11f1-ad09-436e17b59a2d.jpg",
-          "caption": "Image caption, First-aid awareness remains limited in India, despite its importance in saving lives during medical emergencies"
-        },
-        {
-          "type": "p",
-          "text": "Image source, Getty Images"
-        },
-        {
-          "type": "p",
-          "text": "First-aid awareness remains limited in India, despite its importance in saving lives during medical emergencies"
-        },
-        {
-          "type": "p",
-          "text": "The ORS battle was one front in a wider campaign against medical misinformation and gaps in children's healthcare. Dr Santosh had also been working to bring basic first-aid training to communities across India."
-        },
-        {
-          "type": "p",
-          "text": "Her commitment to first aid has a personal root. During her medical residency, she nearly died after choking on a gooseberry."
-        },
-        {
-          "type": "p",
-          "text": "She was working in an intensive care unit when a seed lodged in her throat. Unable to speak, she gestured desperately to a senior doctor, who thought she was waving hello, waved back and walked out."
-        },
-        {
-          "type": "p",
-          "text": "Fortunately, a nearby house surgeon used the Heimlich manoeuvre to dislodge the seed."
-        },
-        {
-          "type": "p",
-          "text": "\"I was in a daze for almost one hour,\" she says. \"It was like, okay, I almost gone.\""
-        },
-        {
-          "type": "p",
-          "text": "Since 2010, she has held first-aid sessions in schools, colleges, villages, workplaces and residential communities. By the end of this year, she expects to have trained 27,000 people."
-        },
-        {
-          "type": "p",
-          "text": "Her activism has also taken her into the costly world of rare-disease treatments."
-        },
-        {
-          "type": "p",
-          "text": "The family of a child she treated for Allan-Herndon-Dudley syndrome, a rare genetic condition, imported the drug tiratricol from Germany - unavailable in India, it cost them 1.3m rupees for the first month alone."
-        },
-        {
-          "type": "image",
-          "src": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/ea2f/live/0f3db580-fd41-11f1-ad09-436e17b59a2d.jpg",
-          "caption": "Image caption, Dr Santosh comes from a family of doctors in the southern city of Hyderabad"
-        },
-        {
-          "type": "p",
-          "text": "Image source, Chitral Khambati"
-        },
-        {
-          "type": "p",
-          "text": "Dr Santosh comes from a family of doctors in the southern city of Hyderabad"
-        },
-        {
-          "type": "p",
-          "text": "\"That was not a fair price at all,\" she says. \"This child needs this medicine lifelong, and there were already five other children waiting.\""
-        },
-        {
-          "type": "p",
-          "text": "Working with the Pharmaceutical Accountability Foundation in the Netherlands, she discovered the drug could be compounded there for about 250,000 rupees per child a year."
-        },
-        {
-          "type": "p",
-          "text": "The foundation helped secure supplies for seven children through Dr Santosh's fundraising efforts, international support and funding from the India-based Working Group on Access to Medicines and Treatments, a public health advocacy coalition."
-        },
-        {
-          "type": "p",
-          "text": "She now has a list of 28 children who may need the treatment and wants the government to ensure the drug is compounded in India and made available through its rare diseases programme. She also hopes to improve access to gene therapies for conditions such as spinal muscular atrophy and Duchenne muscular dystrophy, external."
-        },
-        {
-          "type": "p",
-          "text": "\"Humanity has progressed so much, some treatment is available, it has to be given at the earliest for it to make a difference, but our children are not able to get it.\""
-        },
-        {
-          "type": "p",
-          "text": "With medical advice just a click away, Dr Santosh urges people to check the credentials of those dispensing it on social media - including her own."
-        },
-        {
-          "type": "p",
-          "text": "She says she never intended to take on an industry or her professional association, or become an online personality."
-        },
-        {
-          "type": "p",
-          "text": "\"But when I saw that something was going wrong, I had to do something to correct it. It ended up that way. It's not that I planned to do that.\""
         }
       ],
       "truncated": false,
