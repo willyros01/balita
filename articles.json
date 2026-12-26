@@ -1,6 +1,6 @@
 {
   "version": "0.17.20",
-  "updated": "2026-12-26T04:01:39.548Z",
+  "updated": "2026-12-26T04:31:37.782Z",
   "sources": [
     {
       "id": "inq",
@@ -59,7 +59,7 @@
       "summary": "KYIV &#8212; Blasts were heard in Kyiv late Friday into Saturday after an alert over incoming Russian missiles, following the end of a Christmas truce with Moscow, AFP journalists reported. At least…",
       "byline": "dlejano",
       "section": "Global Scale",
-      "published": "2026-12-26T04:01:27.774Z",
+      "published": "2026-12-26T04:31:24.420Z",
       "firstSeen": "2026-12-26T00:01:12.550Z",
       "url": "https://globalnation.inquirer.net/353839/russian-missiles-target-kyiv-after-christmas-truce-ends",
       "image": {
@@ -84,7 +84,7 @@
       "summary": "QUITO &#8212; At least eight people have died from recent landslides and flooding in Ecuador, the country&#8217;s emergency response agency said Friday, after torrential rains linked to the El Nino…",
       "byline": "dlejano",
       "section": "Latest Global Nation Stories",
-      "published": "2026-12-26T04:01:26.974Z",
+      "published": "2026-12-26T04:31:21.629Z",
       "firstSeen": "2026-12-26T01:01:13.782Z",
       "url": "https://globalnation.inquirer.net/353842/flooding-from-heavy-rains-kills-at-least-8-in-ecuador",
       "image": {
@@ -109,10 +109,13 @@
       "summary": "ISLAMABAD &#8212; Al Jazeera criticized Pakistan&#8217;s decision to stop its operations as a &#8220;serious escalation&#8221; on Friday, as Islamabad hit out at the broadcaster over its coverage of…",
       "byline": "dlejano",
       "section": "Asia",
-      "published": "2026-12-26T04:01:23.653Z",
+      "published": "2026-12-26T04:31:19.879Z",
       "firstSeen": "2026-12-26T01:31:10.047Z",
       "url": "https://globalnation.inquirer.net/353845/al-jazeera-slams-pakistan-ban-as-serious-escalation",
-      "image": null,
+      "image": {
+        "src": "https://globalnation.inquirer.net/files/2026/12/Al-Jazeera-slams-Pakistan-ban-as-serious-escalation-scaled.jpg",
+        "caption": ""
+      },
       "blocks": [
         {
           "type": "p",
@@ -131,7 +134,7 @@
       "summary": "RIO DE JANEIRO &#8212; Brazil&#8217;s major cities celebrated Christmas on Friday amid a heat wave that has prompted authorities to issue public health warnings. In Rio de Janeiro, temperatures…",
       "byline": "dlejano",
       "section": "Latest Global Nation Stories",
-      "published": "2026-12-26T04:01:21.616Z",
+      "published": "2026-12-26T04:31:18.811Z",
       "firstSeen": "2026-12-26T01:44:54.369Z",
       "url": "https://globalnation.inquirer.net/353849/brazil-swelters-under-intense-christmas-day-heat-wave",
       "image": {
@@ -156,7 +159,7 @@
       "summary": "A U.S. Marine was arrested for allegedly pushing a man he did not know in the chest multiple times in the early hours of Friday in Okinawa, in a possible violation of the American military&#8217;s…",
       "byline": "dlejano",
       "section": "Asia",
-      "published": "2026-12-26T04:01:21.603Z",
+      "published": "2026-12-26T04:31:18.029Z",
       "firstSeen": "2026-12-26T02:31:08.816Z",
       "url": "https://globalnation.inquirer.net/353852/us-marine-nabbed-for-alleged-assault-in-okinawa-possible-curfew-breach",
       "image": {
@@ -181,7 +184,7 @@
       "summary": "Bangladesh&#8217;s ousted former prime minister Sheikh Hasina is expected to return to the country by Monday, her party said. The prospect of her return has galvanized thousands of her supporters,…",
       "byline": "clopez",
       "section": "Asia & Pacific",
-      "published": "2026-12-26T04:01:21.541Z",
+      "published": "2026-12-26T04:31:17.962Z",
       "firstSeen": "2026-12-26T03:31:08.713Z",
       "url": "https://globalnation.inquirer.net/353854/bangladesh-braces-for-possible-return-of-ex-pm-sheikh-hasina",
       "image": {
@@ -198,6 +201,454 @@
       "fx": 6,
       "source_of_text": "summary",
       "why": "doorway HTTP 403; direct HTTP 403"
+    },
+    {
+      "id": "abs-mun0ai",
+      "source": "abs",
+      "title": "MIMAROPA crime incidents drop 54.55% during Christmas, police say",
+      "summary": "Crime incidents in the MIMAROPA region fell by more than half during the Christmas celebration, with police reporting fewer cases compared with the same period last year.",
+      "byline": "",
+      "section": "",
+      "published": "2026-12-26T04:27:41.000Z",
+      "firstSeen": "2026-12-26T04:31:17.962Z",
+      "url": "https://www.abs-cbn.com/news/regions/2026/12/26/mimaropa-crime-incidents-drop-54-55-during-christmas-police-say-1227",
+      "image": null,
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Crime incidents in the MIMAROPA region fell by more than half during the Christmas celebration, with police reporting fewer cases compared with the same period last year."
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "headline only by design — this outlet blocks article pages"
+    },
+    {
+      "id": "inq-ficmm",
+      "source": "inq",
+      "title": "Pagasa: Hot, humid weather, passing rains expected across Visayas",
+      "summary": "CEBU CITY, Philippines — Generally fair, hot, and humid weather is expected across the Visayas, with a chance of light to moderate passing rains and localized thunderstorms, Pagasa weather specialist…",
+      "byline": "jleyson",
+      "section": "",
+      "published": "2026-12-26T04:23:00.000Z",
+      "firstSeen": "2026-12-26T04:31:17.962Z",
+      "url": "https://cebudailynews.inquirer.net/797387/pagasa-hot-humid-weather-passing-rains-expected-across-visayas",
+      "image": {
+        "src": "https://cebudailynews.inquirer.net/files/2024/05/IMG_0852-300x225.jpg",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "CEBU CITY, Philippines — Generally fair, hot, and humid weather is expected across the Visayas, with a chance of light to moderate passing rains and localized thunderstorms, Pagasa weather specialist Manny John Agbay reported."
+        },
+        {
+          "type": "p",
+          "text": "According to the state weather bureau’s daily forecast, all of Visayas will have partly cloudy to cloudy skies with isolated rains and thunderstorms due to the easterlies, while Palawan, including the Kalayaan Islands, and Occidental Mindoro will experience partly cloudy to cloudy skies with isolated rain showers due to the Northeast Monsoon."
+        },
+        {
+          "type": "p",
+          "text": "The Visayas region will experience slight to moderate winds from east to northeast with slight to moderate seas, while Palawan, including the Kalayaan Islands, and Occidental Mindoro will experience moderate to strong winds from the northeast with moderate to rough seas."
+        },
+        {
+          "type": "p",
+          "text": "As of Saturday morning, Pagasa had not issued any gale warning for the country’s seaboards."
+        },
+        {
+          "type": "p",
+          "text": "Temperature readings for the Visayas alongside Occidental Mindoro and Palawan including the Kalayaan islands can range between 23-35°C for certain areas."
+        },
+        {
+          "type": "p",
+          "text": "Cebu’s temperature readings for the day are expected to be between 26-31°C, while the heat index for Cebu could get as high as 36°C."
+        },
+        {
+          "type": "p",
+          "text": "Meanwhile, the maximum heat index across all of the Visayas, Palawan including the Kalayaan Islands, and Occidental Mindoro can reach 35 to 41°C in certain areas."
+        },
+        {
+          "type": "p",
+          "text": "Under Pagasa’s classifications, these readings fall under the “extreme caution” category."
+        },
+        {
+          "type": "p",
+          "text": "Heat index refers to how hot the air actually feels to the human body accounting for relative humidity and actual air temperature."
+        },
+        {
+          "type": "p",
+          "text": "Agbay warned that prolonged exposure to high heat may lead to heat cramps, heat exhaustion, and potentially even heat stroke."
+        },
+        {
+          "type": "p",
+          "text": "He advised the public to stay hydrated, avoid vigorous physical activity during the hottest hours of the day, wear light and breathable clothing, remain indoors as much as possible, and bring sun protection when going outside."
+        },
+        {
+          "type": "p",
+          "text": "He also said that the public can expect no low-pressure areas or storms to be formed inside and outside the Philippine Area of Responsibility (PAR) this week until next week, Jan. 5, 2027."
+        }
+      ],
+      "truncated": false,
+      "fx": 6,
+      "source_of_text": "page"
+    },
+    {
+      "id": "rap-k7hj18",
+      "source": "rap",
+      "title": "Filipinos pick US, Japan as top allies in defending PH waters – Pulse survey",
+      "summary": "China ranks a low 9th in the Pulse Asia survey, with the highest support coming from respondents in Mindanao at 28% compared to only 8% in Balance Luzon",
+      "byline": "Iya Gozum",
+      "section": "National News",
+      "published": "2026-12-26T04:21:28.000Z",
+      "firstSeen": "2026-12-26T04:31:17.962Z",
+      "url": "https://www.rappler.com/philippines/united-states-japan-top-allies-defending-waters-pulse-asia-december-2026-survey/",
+      "image": {
+        "src": "https://www.rappler.com/tachyon/2026/12/Screenshot-2026-12-26-at-11.55.27-AM.png",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "ATTACK. The China Coast Guard fire water cannons against the Philippine Coast Guard's BRP Teresa Magbanua on December 5, 2026."
+        },
+        {
+          "type": "p",
+          "text": "Philippine Coast Guard Facebbok page"
+        },
+        {
+          "type": "p",
+          "text": "China ranks a low 9th in the Pulse Asia survey, with the highest support coming from respondents in Mindanao at 28% compared to only 8% in Balance Luzon"
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "A Pulse Asia survey reveals that 76% of Filipinos prefer the United States as the top ally in defending Philippine seas, followed by Japan and Australia.",
+            "The survey indicates a strong preference for cooperation with nations that respect international law and support the Philippines' sovereign rights, amidst evolving maritime challenges.",
+            "China ranks 9th in support, with regional differences noted, as tensions rise due to aggressive actions in the West Philippine Sea, prompting condemnation from the United States and other countries."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "This is AI-generated. Read the article for full context. Report any errors."
+        },
+        {
+          "type": "p",
+          "text": "MANILA, Philippines – Majority of the Filipinos prefer the country works with the United States, Japan, and Australia, in defending Philippine seas, according to a Pulse Asia survey conducted December 1 to 8."
+        },
+        {
+          "type": "p",
+          "text": "Three out of every four or 76% of 2,400 respondents nationwide picked the United States as the country’s top ally in defending Philippine waters, followed by Japan and Australia."
+        },
+        {
+          "type": "p",
+          "text": "“Defending our seas requires sustained cooperation with trusted partners, particularly as maritime challenges continue to evolve,” Stratbase Institute president Victor Andres Manhit said."
+        },
+        {
+          "type": "p",
+          "text": "Manhit said the survey, commissioned by Stratbase Institute, showed Filipinos’ preference to work with nations “that respect international law and support the Philippines’ sovereign rights.”"
+        },
+        {
+          "type": "p",
+          "text": "US, Japan, and Australia were the countries the Philippines engaged with in the first multilateral maritime cooperative activity in the West Philippine Sea back in April 2024. The activity, said the Armed Forces of the Philippines, showed countries’ commitment towards a “free and open Indo-Pacific.”"
+        },
+        {
+          "type": "image",
+          "src": "https://www.rappler.com/tachyon/2026/12/Screenshot-2026-12-26-at-11.55.27-AM.png?fit=1024%2C1024",
+          "caption": "Pulse Asia survey, defending Philippine seas, december 1 to 7, 2026"
+        },
+        {
+          "type": "p",
+          "text": "Meanwhile, Canada (53%), the United Kingdom (37%), South Korea (33%), the European Union (29%), and Taiwan (19%) followed on the list. The survey had a nationwide margin of error of plus or minus 2-percentage points."
+        },
+        {
+          "type": "p",
+          "text": "China ranked 9th in the survey, with the highest support coming from Mindanao at 28% compared to only 8% in Balance Luzon (Luzon island minus Metro Manila). These findings, according to Stratbase, also suggest “regional differences” among Filipinos."
+        },
+        {
+          "type": "p",
+          "text": "China has been expanding its maritime presence within and beyond the West Philippine Sea (WPS). Bilateral relations have soured over China’s aggressive actions in the disputed waters. On December 5, for instance, a China Coast Guard vessel fired water cannon at the Philippine Coast Guard’s BRP Teresa Magbanua off Ilocos Norte. (READ: China research ships off the coast of Ilocos Norte, Batanes: What we know)"
+        },
+        {
+          "type": "p",
+          "text": "The United States condemned the attack and expressed support for the Philippines “in the face of repeated aggressive actions by the China Coast Guard that undermine regional stability and security.” – Rappler.com"
+        }
+      ],
+      "truncated": false,
+      "fx": 6,
+      "source_of_text": "page"
+    },
+    {
+      "id": "grd-149lhbw",
+      "source": "grd",
+      "title": "More wild weather on way for Australia’s south-east as Queensland braces for cyclone",
+      "summary": "Forecast comes as Sydney breaks record for coldest Christmas Day in more than 60 years and NSW SES attends 1,700 emergency callouts Get our breaking news email , free app or daily news podcast…",
+      "byline": "Achol Arok",
+      "section": "Australia weather",
+      "published": "2026-12-26T04:12:09.000Z",
+      "firstSeen": "2026-12-26T04:31:18.029Z",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/26/more-wild-weather-on-way-for-australias-south-east-as-queensland-braces-for-cyclone",
+      "image": {
+        "src": "https://i.guim.co.uk/img/media/5b77542ee61951d14115073721c719e4a894d9b2/251_0_3781_3024/master/3781.jpg?width=140&quality=85&auto=format&fit=max&s=29232319983391840a3075055914cefa",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Millions of Australians are bracing for more severe weather this weekend, with meteorologists warning a tropical low in far north Queensland is likely to become the first cyclone of the summer season."
+        },
+        {
+          "type": "p",
+          "text": "A cyclone watch is in place from Cape Melville to Port Douglas, including Cooktown and Wujal Wujal, the Bureau of Meteorology says. The developing tropical low is expected to make landfall on Sunday or Monday."
+        },
+        {
+          "type": "p",
+          "text": "The system is moving east-north-east at about 18km/h after crossing the northern tip of Cape York overnight, and is expected to move into the Coral Sea on Saturday. It is forecast to intensify into a tropical cyclone on Sunday."
+        },
+        {
+          "type": "image",
+          "src": "https://i.guim.co.uk/img/media/d4da6327bd2bfae37b1d6319f2417d3bc0cb6e4a/0_0_1916_1381/master/1916.jpg?width=445&dpr=1&s=none&crop=none",
+          "caption": "Map issued by the Bureau of Meteorology shows likely trajectory and strength of potential cyclone. Photograph: Bureau of Meteorology"
+        },
+        {
+          "type": "p",
+          "text": "Destructive wind gusts of up to 130km/h, heavy rainfall and flash flooding are possible along the Queensland coast."
+        },
+        {
+          "type": "p",
+          "text": "Farther south, the Bureau or Meteorology has warned of heavy rain, damaging winds and large waves that could bring flash flooding to parts of NSW and Victoria on Saturday."
+        },
+        {
+          "type": "p",
+          "text": "The severe weather follows record-breaking temperatures for some cities, including Sydney, which recorded a maximum of 18.7C, the coldest Christmas Day since 1962."
+        },
+        {
+          "type": "image",
+          "src": "https://i.guim.co.uk/img/media/6a1f3c7360add680fe33b1a8be43d37c603edb71/0_0_4958_3305/master/4958.jpg?width=445&dpr=1&s=none&crop=none",
+          "caption": "A kite surfer is seen during windy conditions at Bondi beach on Christmas Day. Photograph: Mark Evans/Getty Images"
+        },
+        {
+          "type": "p",
+          "text": "More than 970 NSW SES volunteers responded to more than 1,700 incidents across the state, including storm damage, flash flooding, river rises and more than 50 flood rescues."
+        },
+        {
+          "type": "p",
+          "text": "Most of the rescues were in Newcastle and Lake Macquarie, where homes were inundated and people were trapped in vehicles during flash flooding."
+        },
+        {
+          "type": "p",
+          "text": "Conditions have now eased for Sydney, the Hunter and Illawarra, but hazardous coastal conditions will continue through Boxing Day, particularly at high tide. A number of flood warnings remain current for the state."
+        },
+        {
+          "type": "p",
+          "text": "Large parts of Victoria will see similar wet weather, as heavy rainfall and thunderstorms continue through East Gippsland this afternoon. Flood watch warnings remain in place for parts of Gippsland, the south coast and Illawarra."
+        },
+        {
+          "type": "image",
+          "src": "https://i.guim.co.uk/img/media/1b8637ec7778f5766751508acb32c50ff1674e59/0_0_1600_1200/master/1600.jpg?width=445&dpr=1&s=none&crop=none",
+          "caption": "Woy Woy in NSW flooded after a king tide and storms on Christmas Day. Photograph: supplied/jshit"
+        },
+        {
+          "type": "p",
+          "text": "Showers are expected to extend to Melbourne, spreading from the Otway Ranges near the state’s south coast and eastern parts of Tasmania. Damaging winds are also set to sweep through Victoria’s alpine region throughout the day."
+        },
+        {
+          "type": "p",
+          "text": "The rain briefly stopped play of the Boxing Day test between New Zealand and Australia at the Melbourne Cricket Ground, with the bureau forecasting a high chance of further showers."
+        }
+      ],
+      "truncated": false,
+      "fx": 6,
+      "source_of_text": "page"
+    },
+    {
+      "id": "inq-1utxc3s",
+      "source": "inq",
+      "title": "Army clashes with 7 suspected rebels in Northern Samar",
+      "summary": "TACLOBAN CITY – Government troops encountered around seven suspected members of the New People’s Army (NPA) in Las Navas, Northern Samar, on Christmas morning, resulting in the recovery of a firearm,…",
+      "byline": "",
+      "section": "",
+      "published": "2026-12-26T04:10:50.000Z",
+      "firstSeen": "2026-12-26T04:31:18.029Z",
+      "url": "https://newsinfo.inquirer.net/2363688/army-clashes-with-7-suspected-rebels-in-northern-samar",
+      "image": {
+        "src": "https://newsinfo.inquirer.net/files/2026/12/recovered-items-620x465.jpg",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "TACLOBAN CITY – Government troops encountered around seven suspected members of the New People’s Army (NPA) in Las Navas, Northern Samar, on Christmas morning, resulting in the recovery of a firearm, ammunition, and other war materials. The 19th Infantry Battalion (19IB) of the Philippine Army&#8217;s 8th Infantry Division (8ID) said the brief encounter occurred at 6:10 a.m. on Friday near Barangay Paco while its troops were conducting security operations. According to the military, the armed encounter lasted about five minutes before the suspected rebels withdrew from the area, the 8ID, which is based in Catbalogan City, Samar, said. READ: CCP declares [&hellip;]... Keep on reading: Army clashes with 7 suspected rebels in Northern Samar"
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
+    },
+    {
+      "id": "abs-1fss8xl",
+      "source": "abs",
+      "title": "PBA: Jimmy Alapag takes comfort in NLEX's fight despite missed opportunities vs. TNT",
+      "summary": "NLEX head coach Jimmy Alapag was understandably frustrated by the errors and missed opportunities that cost the Road Warriors in the pivotal Game 5 of the 2026 PBA Governors' Cup Finals against TNT…",
+      "byline": "",
+      "section": "",
+      "published": "2026-12-26T04:10:36.000Z",
+      "firstSeen": "2026-12-26T04:31:18.031Z",
+      "url": "https://www.abs-cbn.com/sports/basketball/2026/12/26/pba-alapag-takes-comfort-in-nlex-s-fight-despite-missed-opportunities-vs-tnt-1210",
+      "image": null,
+      "blocks": [
+        {
+          "type": "p",
+          "text": "NLEX head coach Jimmy Alapag was understandably frustrated by the errors and missed opportunities that cost the Road Warriors in the pivotal Game 5 of the 2026 PBA Governors' Cup Finals against TNT on Christmas Day."
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "headline only by design — this outlet blocks article pages"
+    },
+    {
+      "id": "star-sa3v7r",
+      "source": "star",
+      "title": "Philippines now outside of world’s top 5 remittance recipients",
+      "summary": "The Philippines fell out of the world's top five recipients of personal remittances from overseas migrants, a global consulting firm's fresh report revealed.",
+      "byline": "Jeremaiah Opiniano",
+      "section": "",
+      "published": "2026-12-26T04:02:00.000Z",
+      "firstSeen": "2026-12-26T04:31:17.962Z",
+      "url": "https://www.philstar.com/business/2026/12/26/2579230/philippines-now-outside-worlds-top-5-remittance-recipients-",
+      "image": {
+        "src": "https://media.philstar.com/photos/2026/10/28/ph_2026-10-28_20-30-27.jpg",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "December 26, 2026 | 12:02pm"
+        },
+        {
+          "type": "p",
+          "text": "US dollar and Philippine peso bills are seen in this file photo."
+        },
+        {
+          "type": "p",
+          "text": "Philstar.com / File photo"
+        },
+        {
+          "type": "p",
+          "text": "MANILA, Philippines — The Philippines fell out of the world's top five recipients of personal remittances from overseas migrants, according to a fresh report by a global consulting firm."
+        },
+        {
+          "type": "p",
+          "text": "India (with US$175 billion), Mexico (US$66.7 billion), Egypt (US$50.8 billion), France (US$45.6 billion) and Pakistan (US$44.6 billion) form the top five remittance-receiving countries, according to end-2026 estimates by Ratha Global, as shown in a report launched recently."
+        },
+        {
+          "type": "p",
+          "text": "Dilip Ratha, a former top migration economist at the World Bank, also reported that China and the Philippines received an estimated US$42.7 billion and US$42.6 billion in personal remittances in 2026, respectively."
+        },
+        {
+          "type": "p",
+          "text": "These country-level remittance data come as Ratha Global estimated that the world breached the trillion-dollar mark in personal remittances — by volume — in 2025."
+        },
+        {
+          "type": "p",
+          "text": "About US$910 billion of the total US$1.16 trillion in migrants' personal remittances flowed to low- and middle-income countries (LMICs) in 2026, Ratha said at a December 16 webinar launching his firm's report."
+        },
+        {
+          "type": "p",
+          "text": "Ratha's estimates are based on countries' balance of payments data from the International Monetary Fund (IMF). Balance of payments summarizes a country's transactions with the rest of the world."
+        },
+        {
+          "type": "p",
+          "text": "These estimates make up what the BoP data refer to as \"personal remittances.\" The IMF’s seventh edition of the Balance of Payments Manual (BPM 7) writes that personal remittances comprise “remuneration of employees receivable,\" \"taxes and social contributions payable,\" \"transport and travel expenditures payable by residents employed by non-residents,\" and \"capital transfers receivable from households.\""
+        },
+        {
+          "type": "p",
+          "text": "The Ratha Global report defined personal remittances almost similarly to the IMF’s BPM 7, referring to these monies as the sum of “personal transfers plus compensation of employees (credit)”."
+        },
+        {
+          "type": "p",
+          "text": "The IMF data on the Philippines find resonance with data from the Bangko Sentral ng Pilipinas. Running 2026 figures up to October show US$33.28 billion in personal remittances and US$29.893 billion in cash remittances, the latter being a monitored indicator of foreign currency inflows to the country."
+        },
+        {
+          "type": "p",
+          "text": "But month-on-month growth in cash remittances has remained at around two percent since March this year."
+        },
+        {
+          "type": "p",
+          "text": "Ratha Global’s estimates showed that the US$1.16 trillion in personal remittances is some 2.12 times higher than foreign direct investment (US$547 billion) and 7.94 times more than official development aid (US$146 billion)."
+        },
+        {
+          "type": "p",
+          "text": "The firm estimates that personal remittances to LMICs will increase by 4.3 percent next year, reaching an estimated US$949 billion."
+        },
+        {
+          "type": "p",
+          "text": "The downside risks to personal remittances to LMICs, though, include a sharper drop in oil prices, a weaker labor market and tighter immigration enforcement in the United States, other US-related developments such as the end of the “temporary protected status” for 13 countries and taxes on remittance cash transfers, and the reversal of 2026 transfers from Russia."
+        },
+        {
+          "type": "p",
+          "text": "The United States remains the top sender of remittances (US$106.5 billion in 2025), followed by the United Arab Emirates (US$62.1 billion), Saudi Arabia (US$58.7 billion), Switzerland (US$43.5 billion), Germany (US$26.7 billion) and France (US$22.7 billion)."
+        },
+        {
+          "type": "p",
+          "text": "Those top three remittance-origin countries host over five million Filipino migrants, be they temporary workers, permanent residents or irregular migrants."
+        }
+      ],
+      "truncated": false,
+      "fx": 6,
+      "source_of_text": "page"
+    },
+    {
+      "id": "inq-1fopfoo",
+      "source": "inq",
+      "title": "Christmas crime incidents drop in Mimaropa",
+      "summary": "CALAPAN CITY, Oriental Mindoro — Residents across the Mimaropa (Mindoro Occidental and Oriental, Marinduque, Romblon, Palawan) region enjoyed a safer Christmas celebration this year after the Police…",
+      "byline": "",
+      "section": "",
+      "published": "2026-12-26T04:01:45.000Z",
+      "firstSeen": "2026-12-26T04:31:18.332Z",
+      "url": "https://newsinfo.inquirer.net/2363678/christmas-crime-incidents-drop-in-mimaropa",
+      "image": {
+        "src": "https://newsinfo.inquirer.net/files/2022/09/MIMAROPA-MAP-09082022-300x171.jpeg",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "CALAPAN CITY, Oriental Mindoro — Residents across the Mimaropa (Mindoro Occidental and Oriental, Marinduque, Romblon, Palawan) region enjoyed a safer Christmas celebration this year after the Police Regional Office recorded a substantial 54.55‑percent drop in crime incidents on Dec. 24 and 25, compared to the same holiday period in 2025. In a statement, Regional Director Brig. Gen. Christopher R. Dela Cruz said on Saturday that the regional police reported total incidents fell from 55 to 25, marking 30 fewer cases during the two‑day Christmas observance. Breaking down the data, peace and order‑related incidents decreased by 58.62 percent from 29 to 12, [&hellip;]... Keep on reading: Christmas crime incidents drop in Mimaropa"
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
+    },
+    {
+      "id": "mb-1x5tg8k",
+      "source": "mb",
+      "title": "From Rizal to Voltes V: Celebrating seven decades of PH-JP friendship",
+      "summary": "Of all the cultural references that could have accompanied the conclusion of the 70th anniversary of Philippine-Japanese friendship, a giant robot from a 1970s Japanese anime series might seem an…",
+      "byline": "",
+      "section": "",
+      "published": "2026-12-26T03:59:00.000Z",
+      "firstSeen": "2026-12-26T04:31:18.019Z",
+      "url": "https://mb.com.ph/article/10949891/embassies-foreign-affairs/from-rizal-to-voltes-v-celebrating-seven-decades-of-ph-jp-friendship",
+      "image": {
+        "src": "https://mb.com.ph/manilabulletin/uploads/images/2026/12/26/156532.webp",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Of all the cultural references that could have accompanied the conclusion of the 70th anniversary of Philippine-Japanese friendship, a giant robot from a 1970s Japanese anime series might seem an amusing choice. Yet “Voltes V” found its way into the culminating celebrations in both Tokyo and Manila last December, offering a rather charming illustration of how deeply Japanese popular culture has permeated Filipino life. The Philippine and Japanese embassies marked the conclusion of the anniversary year through two distinct artistic presentations: a Christmas concert in Tokyo and a Noh theater performance in Makati. Together, they celebrated a relationship that, since the normalization of diplomatic relations in 1956, has developed into a multifaceted partnership encompassing economic cooperation, security, education, and cultural exchange. A Filipino Christmas in Tokyo On Dec. 1, the Philippine Embassy in Japan, led by Ambassador Mylene J. Garcia-Albano, brought the warmth of Paskong Pinoy to the Akasaka Civic Center in Tokyo’s Minato City with the Philippine Christmas Concert 2026. Now in its fourth consecutive year, the concert was organized in cooperation with Minato City and with the support of the Overseas Workers Welfare Administration (OWWA). The occasion brought together Filipino, Japanese, and international audiences, including members of the diplomatic corps, officials from Japan’s Ministry of Foreign Affairs, and Akiko Endo, wife of Senior Deputy Foreign Minister and former Japanese Ambassador to the Philippines Kazuya Endo. In her welcoming remarks, Ambassador Garcia-Albano introduced guests to the Filipino Christmas tradition, which famously begins as early as September, while reflecting on the significance of the anniversary. “This year’s concert holds special significance as we commemorate the 70th Anniversary of the Normalization of Diplomatic Relations between the Philippines and Japan. Over the past seven decades, our partnership has grown and deepened across trade, security, cultural, and people-to-people exchanges. Yet, it is through occasions like tonight – when we come together through shared music, culture, and fellowship – that the warmth of our friendship is most deeply felt,” said Ambassador Garcia-Albano. Among the evening’s highlights was the return of Filipino vocal group The CompanY to Tokyo, where they last performed in 1993. With more than four decades of contributions to Original Pilipino Music (OPM), the group entertained audiences with its signature harmonies, familiar hits, and holiday classics. The New Japan Philharmonic String Quartet presented a selection of Japanese and international compositions, including music from Studio Ghibli films and the theme from “Voltes V,” a particularly nostalgic choice for generations of Filipinos who grew up watching Japanese animation. Pioneering Filipina jazz vocalist Marlene Dela Peña rounded out the program, performing alongside Japanese jazz guitarist Jiro Yoshida, pianist Kyoko Onoda, and Japan-based Filipino artist Jay. The concert brought together several generations of musical influences, from Filipino popular music and jazz to Japanese animation and classical instrumentation. Japanese classical theater meets Filipino imagination Eight days later, the Embassy of Japan in the Philippines held its anniversary closing reception at RCBC Plaza in Makati, followed by a presentation of Noh, one of Japan’s oldest surviving theatrical traditions. Japanese Ambassador Katsuro Kitagawa led the reception, with Department of Foreign Affairs Undersecretary for Policy Leo Herrera-Lim and Senator Juan Miguel Zubiri among the participating officials. The performances also commemorated two milestones in cultural exchange: the 30th anniversary of the Japan Foundation, Manila, and the 20th anniversary of the University of the Philippines Center for International Studies (UPCIS) Noh Ensemble. Interestingly, the same theater had hosted a Noh performance during the 50th anniversary of diplomatic relations in 2006. This time, the collaboration between the UPCIS Noh Ensemble and Japan’s Umewaka Minoru Bunko Foundation explored the possibilities of interpreting both Japanese and Filipino cultural references through classical theater. The repertoire included “Shakkyo” (The Stone Bridge), a traditional Japanese play; a Noh dance inspired by José Rizal’s “Mi Último Adiós”; and “Ransho: Soaring Through the Storm,” a theatrical reimagining of “Voltes V.” The juxtaposition was particularly intriguing. Rizal’s farewell poem and a Japanese animated series, works separated by decades and vastly different artistic sensibilities, found expression through the same centuries-old performance tradition. For Filipino artists, the collaboration offered an opportunity to engage with an established Japanese art form while introducing references drawn from their own history and cultural experiences. The next chapter of cultural diplomacy The appearance of “Voltes V” in both anniversary celebrations is perhaps more significant than it initially seems. Japan’s cultural influence in the Philippines has long been evident in the popularity of its animation, cuisine, fashion, and entertainment. What makes these recent artistic collaborations interesting is the extent to which Filipinos have embraced Japanese cultural exports and made them part of their own collective memory. The exchange works in both directions. Filipino musicians performing in Japan and Filipino theater practitioners interpreting Noh demonstrate how cultural diplomacy can evolve from introducing national traditions to creating something collaboratively. As the Philippines and Japan enter a new chapter in their bilateral relationship in 2027, much of the attention will understandably turn to strategic cooperation, regional security, trade, and investment. Yet the cultural dimension of the relationship deserves continued attention. The familiarity Filipinos and Japanese have developed with each other’s societies provides a valuable foundation for deeper cooperation. Seven decades after the normalization of diplomatic relations, it is rather remarkable that a Japanese animated series, a poem by the Philippine national hero, and the harmonies of Filipino musicians could all find their place in the celebration of a diplomatic milestone. It is a testament to how far the relationship has come, and an encouraging indication of the creative possibilities that lie ahead."
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "direct circuit open after repeated HTTP 403"
     },
     {
       "id": "rap-17xf51",
@@ -348,8 +799,8 @@
     {
       "id": "inq-mm1jur",
       "source": "inq",
-      "title": "Over 20,000 fires since January 1 or 28% higher than last year",
-      "summary": "MANILA, Philippines — The Bureau of Fire Protection (BFP) recorded over 20,000 fires since January 1 this year, which are higher than last year’s data. According to BFP Spokesperson Supt. Anthony…",
+      "title": "Fire incidents in PH rise 28% to 20,475 in 2026 — BFP",
+      "summary": "MANILA, Philippines — The Bureau of Fire Protection (BFP) recorded 20,475 fire incidents nationwide from Jan. 1 to Dec. 26 this year, up 28 percent from the 15,995 incidents logged during the same…",
       "byline": "",
       "section": "",
       "published": "2026-12-26T03:49:27.000Z",
@@ -362,7 +813,7 @@
       "blocks": [
         {
           "type": "p",
-          "text": "MANILA, Philippines — The Bureau of Fire Protection (BFP) recorded over 20,000 fires since January 1 this year, which are higher than last year’s data. According to BFP Spokesperson Supt. Anthony Arroyo on Saturday, there were a total of 20,475 blazes from January 1 to December 26. He noted that this is 28 percent higher than the 15,995 incidents logged during the same period last year. READ: Fireworks makers’ appeal: Regulate, don’t ban “May factor din dito yung non-structural fire. Ito yung kasama yung vehicular fire, grassfire, forest fire dahil may mga probinsya na tayo na nakakaranas ng matinding tagtuyot. Isa [&hellip;]... Keep on reading: Over 20,000 fires since January 1 or 28% higher than last year"
+          "text": "MANILA, Philippines — The Bureau of Fire Protection (BFP) recorded 20,475 fire incidents nationwide from Jan. 1 to Dec. 26 this year, up 28 percent from the 15,995 incidents logged during the same period in 2025. BFP spokesperson Superintendent Anthony Arroyo said on Saturday that nonstructural fires contributed to the increase, particularly in provinces experiencing severe drought. “Nonstructural fires are also a factor. These include vehicle fires, grass fires and forest fires because some provinces are experiencing severe drought. These are among the fire incidents that our firefighters respond to,” Arroyo said in Filipino in an interview with DZMM Teleradyo. READ: [&hellip;]... Keep on reading: Fire incidents in PH rise 28% to 20,475 in 2026 — BFP"
         }
       ],
       "truncated": true,
@@ -635,7 +1086,7 @@
       "truncated": true,
       "fx": 6,
       "source_of_text": "summary",
-      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
+      "why": "doorway HTTP 403; direct HTTP 403"
     },
     {
       "id": "mb-zexh5p",
@@ -2279,56 +2730,6 @@
       "source_of_text": "page"
     },
     {
-      "id": "inq-3wfmlm",
-      "source": "inq",
-      "title": "Bucks terminate Gary Trent Jr.'s contract after NBA probe",
-      "summary": "MILWAUKEE — Gary Trent Jr. is no longer a member of the Milwaukee Bucks, a week after the NBA penalized both him and the team following an investigation into salary cap circumvention. The Bucks…",
-      "byline": "",
-      "section": "",
-      "published": "2026-12-26T01:45:40.000Z",
-      "firstSeen": "2026-12-26T02:01:29.064Z",
-      "url": "https://sports.inquirer.net/712825/bucks-terminate-gary-trent-jr-s-contract-after-nba-probe",
-      "image": {
-        "src": "https://sports.inquirer.net/files/2026/12/AP26355084889625-620x413.jpg",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "MILWAUKEE — Gary Trent Jr. is no longer a member of the Milwaukee Bucks, a week after the NBA penalized both him and the team following an investigation into salary cap circumvention. The Bucks announced Friday they have terminated Trent’s contract. ESPN reported that Trent intends to sign with the Portland Trail Blazers after working with the Bucks on his release. READ: NBA: Gary Trent Jr. declines comment on Bucks’ NBA penalties The NBA had announced Saturday that it planned to void Trent’s four-year, $64 million contract at the end of this season, which would have made him a free agent [&hellip;]... Keep on reading: Bucks terminate Gary Trent Jr.'s contract after NBA probe"
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
-    },
-    {
-      "id": "inq-o9cxp1",
-      "source": "inq",
-      "title": "LOOK: Sarah Geronimo’s baby spends first Christmas with Guidicellis",
-      "summary": "Sarah Geronimo and Matteo Guidicelli had an intimate and meaningful Christmas celebration, spending the holiday with their newborn and the Guidicelli family. Family portraits from the celebration…",
-      "byline": "",
-      "section": "",
-      "published": "2026-12-26T01:42:02.000Z",
-      "firstSeen": "2026-12-26T01:44:54.369Z",
-      "url": "https://entertainment.inquirer.net/695605/look-sarah-geronimos-baby-spends-first-christmas-with-guidicellis",
-      "image": {
-        "src": "https://entertainment.inquirer.net/files/2026/12/sarah-matteo-christmas-26dec2026-700x466.jpeg",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "Sarah Geronimo and Matteo Guidicelli had an intimate and meaningful Christmas celebration, spending the holiday with their newborn and the Guidicelli family. Family portraits from the celebration were shared by the actor&#8217;s brother, Paolo Guidicelli, through his Instagram page on Friday, Dec. 25. In one of the photos, the celebrity mom is seen seated in the middle of the family on a sofa beside the pool, beaming as she cradles her baby. &#8220;Wishing everyone a Merry Christmas!&#8221; Paolo said in the caption. View this post on Instagram A post shared by Paolo Guidicelli (@pguidicelli) Geronimo and Matteo, who got married in [&hellip;]... Keep on reading: LOOK: Sarah Geronimo’s baby spends first Christmas with Guidicellis"
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
-    },
-    {
       "id": "abs-1v656xl",
       "source": "abs",
       "title": "'12 years in the making': Kris Aquino shares details of Bimby, James Yap's reunion",
@@ -2349,31 +2750,6 @@
       "fx": 6,
       "source_of_text": "summary",
       "why": "headline only by design — this outlet blocks article pages"
-    },
-    {
-      "id": "inq-1fkx5jn",
-      "source": "inq",
-      "title": "Bohol sacristans bring Sto. Niño image to homes for 'Pahalik'",
-      "summary": "TAGBILARAN CITY, Bohol—Fifteen-year-old Jerz Cedrick Olorvida and his fellow sacristans went house-to-house in Barangay Booy on Friday, Christmas Day, carrying an image of the Santo Niño and inviting…",
-      "byline": "",
-      "section": "",
-      "published": "2026-12-26T01:39:11.000Z",
-      "firstSeen": "2026-12-26T01:44:54.431Z",
-      "url": "https://newsinfo.inquirer.net/2363643/bohol-sacristans-bring-sto-nino-image-to-homes-for-pahalik",
-      "image": {
-        "src": "https://newsinfo.inquirer.net/files/2026/12/Beso-Nino-26dec2026-620x349.jpeg",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "TAGBILARAN CITY, Bohol—Fifteen-year-old Jerz Cedrick Olorvida and his fellow sacristans went house-to-house in Barangay Booy on Friday, Christmas Day, carrying an image of the Santo Niño and inviting residents to kiss or touch the Child Jesus. Olorvida, who has served as a sacristan at Our Lady of Guadalupe Parish for almost two years, carefully held the image while a companion rang a bell to announce their arrival. The image was sprayed with perfume, while another sacristan wiped it with alcohol after each person kissed or touched it as a health and sanitation precaution. READ: Thousands flock to Quirino Grandstand on first [&hellip;]... Keep on reading: Bohol sacristans bring Sto. Niño image to homes for 'Pahalik'"
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
     },
     {
       "id": "mb-1dzhrdq",
@@ -6610,86 +6986,6 @@
       "source_of_text": "page"
     },
     {
-      "id": "star-lwo2u2",
-      "source": "star",
-      "title": "Sotto tackling OVP personnel issues on first day",
-      "summary": "Vice President Vicente Sotto III will get down to business today after spending Christmas with his family, with the resolution of personnel issues of his office topping the agenda.",
-      "byline": "Bella Cariaso",
-      "section": "",
-      "published": "2026-12-25T16:00:00.000Z",
-      "firstSeen": "2026-12-25T16:31:03.304Z",
-      "url": "https://www.philstar.com/headlines/2026/12/26/2579133/sotto-tackling-ovp-personnel-issues-first-day",
-      "image": {
-        "src": "https://media.philstar.com/photos/2026/12/25/132df3g2f1d3gfd_2026-12-25_21-49-00.jpg",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "December 26, 2026 | 12:00am"
-        },
-        {
-          "type": "p",
-          "text": "Senators congratulated Vicente “Tito” Sotto III on December 23, 2026 ,following the confirmation of his nomination as the new Vice President of the Philippines."
-        },
-        {
-          "type": "p",
-          "text": "Facebook / Senate"
-        },
-        {
-          "type": "p",
-          "text": "MANILA, Philippines — Vice President Vicente Sotto III will get down to business today after spending Christmas with his family, with the resolution of personnel issues of his office topping the agenda."
-        },
-        {
-          "type": "p",
-          "text": "Sotto said he will meet with officials of the Office of the Vice President (OVP) amid reports that more than 300 personnel were affected by the ouster of his predecessor Sara Duterte."
-        },
-        {
-          "type": "p",
-          "text": "“They were reportedly co-terminus. The problem is that we need to do BI (background investigation),” he told radio dzBB yesterday."
-        },
-        {
-          "type": "p",
-          "text": "In a recent interview in Davao City, Duterte said there are at least 120 co-terminus OVP employees, 157 contract of service personnel, 42 contractuals and six casuals."
-        },
-        {
-          "type": "p",
-          "text": "“The initial report I received is there are 300. Well, last night, I was told it was only 100 (affected employees),” Sotto said."
-        },
-        {
-          "type": "p",
-          "text": "Meanwhile, Sotto said he would leave the investigation of Duterte to the Office of the Ombudsman and other concerned agencies amid allegations of corruption and other crimes."
-        },
-        {
-          "type": "p",
-          "text": "“There is an agency in charge there (of the investigation). Whatever I see there (OVP), I will just correct everything, and the alleged report of too much spending, I will not allow it,” Sotto said."
-        },
-        {
-          "type": "p",
-          "text": "In January, Sotto is scheduled to meet with former vice president and now Naga City Mayor Leni Robredo."
-        },
-        {
-          "type": "p",
-          "text": "“Early next year, it is almost set up for Jan. 3 or 4. What will the conversation be, I’ll find out. I also want to know, someone told me that I should know something about the OVP, and it is better to listen,” Sotto said."
-        },
-        {
-          "type": "p",
-          "text": "He is also planning to meet with former vice presidents Gloria Macapagal-Arroyo, Noli de Castro and Duterte herself."
-        },
-        {
-          "type": "p",
-          "text": "At the same time, Sotto dismissed allegations that he will act as defender of Marcos."
-        },
-        {
-          "type": "p",
-          "text": "“Why would they think that I was hired as a defender? First of all, the position of vice president cannot be vacant... I can really be a unifier if I can find a way to eliminate the fights, that’s possible,” he noted."
-        }
-      ],
-      "truncated": false,
-      "fx": 6,
-      "source_of_text": "page"
-    },
-    {
       "id": "mb-1t00hd2",
       "source": "mb",
       "title": "More money moved on InstaPay, PESONet than projected Philippine economy’s size",
@@ -9898,7 +10194,7 @@
       "byline": "dlejano",
       "section": "Asia",
       "published": "2026-12-25T12:21:04.000Z",
-      "firstSeen": "2026-12-25T04:30:48.553Z",
+      "firstSeen": "2026-12-26T04:31:30.564Z",
       "url": "https://globalnation.inquirer.net/353766/india-and-pakistan-close-2026-with-old-rows-new-accusations",
       "image": {
         "src": "https://globalnation.inquirer.net/files/2026/12/India-victory-day.jpg",
@@ -12719,31 +13015,6 @@
       "why": "direct circuit open after repeated HTTP 403"
     },
     {
-      "id": "mb-15ad2h9",
-      "source": "mb",
-      "title": "Jose Manalo grateful for 'second life'",
-      "summary": "TV host and comedian Jose Manalo is immensely grateful for what he considers his \"second life\" as granted by the Lord. In an Instagram post Thursday, December 24, he shared a photo of himself and his…",
-      "byline": "",
-      "section": "",
-      "published": "2026-12-25T06:38:00.000Z",
-      "firstSeen": "2026-12-25T09:31:03.961Z",
-      "url": "https://mb.com.ph/article/10949842/entertainment/celebrities/jose-manalo-grateful-for-second-life",
-      "image": {
-        "src": "https://mb.com.ph/manilabulletin/uploads/images/2026/12/25/156403.webp",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "TV host and comedian Jose Manalo is immensely grateful for what he considers his \"second life\" as granted by the Lord. In an Instagram post Thursday, December 24, he shared a photo of himself and his family alongside a priest. “Thank you lord, thank you for the second life, thank you for the miracle,” he wrote. In the comments section, he added, “Salamat sa mga prayers niyo.” Jose did not share further details about his condition. However, in his most recent vlog, entertainment columnist Morly Alinio citing a source close to Manalo, said that the TV host had a bout with pneumonia. His diagnosis supposedly came following an incident where Manalo reportedly collapsed while drinking with friends. He was later hospitalized. Morly added that Jose was discharged from the hospital earlier this month and was advised by his doctor to take a temporary break from work."
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "direct circuit open after repeated HTTP 403"
-    },
-    {
       "id": "abs-1bq3153",
       "source": "abs",
       "title": "NORAD tracks Santa's Christmas Eve sleigh ride for 71st year",
@@ -13999,261 +14270,26 @@
       "why": "headline only by design — this outlet blocks article pages"
     },
     {
-      "id": "rap-oysgji",
-      "source": "rap",
-      "title": "Fides Cuyugan-Asensio: A new twinkling star in the heavens",
-      "summary": "Mentees and loved ones of Asensio look back on the late National Artist for Music's steady presence in their lives",
-      "byline": "Susan Claire Agbayani",
-      "section": "Artists",
-      "published": "2026-12-25T03:44:45.000Z",
-      "firstSeen": "2026-12-25T04:00:45.706Z",
-      "url": "https://www.rappler.com/people/obituary/fides-cuyugan-asensio-tribute/",
-      "image": {
-        "src": "https://www.rappler.com/tachyon/2026/12/image3.jpeg",
-        "caption": ""
-      },
+      "id": "abs-idtbl7",
+      "source": "abs",
+      "title": "'Jake Paul is my baby, my son': Cedric Doumbe calls out rival after Christmas fight win in Dubai",
+      "summary": "YouTuber-turned-boxer Jake Paul suffered a stunning knockout loss to Cedric Doumbe in their cruiserweight contest at the Coca-Cola Arena in Dubai in the early hours of Friday.",
+      "byline": "",
+      "section": "",
+      "published": "2026-12-25T03:40:56.000Z",
+      "firstSeen": "2026-12-26T04:31:19.027Z",
+      "url": "https://www.abs-cbn.com/sports/othersports/2026/12/25/-jake-paul-is-my-baby-my-son-cedric-doumbe-calls-out-rival-after-christmas-fight-win-in-dubai-1140",
+      "image": null,
       "blocks": [
         {
           "type": "p",
-          "text": "“On November 24 when me and mom (vocalist Iwi Laurel) visited, she spoke between shallow breaths about ‘Ay Kalisud’... then began singing with all her might, full push from the diaphragm. She sang with force and volume fit for a theater stage even while supine. But we all panicked because she lost her breath and began choking!” vocalist Nicole Laurel Asensio said of their visit to her paternal grandmother, National Artist for Music Fides Cuyugan Asensio, at Fides’ wake."
-        },
-        {
-          "type": "p",
-          "text": "Nicole is the daughter of Fides’ late son Noli, who was in the quarrying business. She is the only apo (grandchild) based in the Philippines."
-        },
-        {
-          "type": "p",
-          "text": "“Believe me, I have tried over and over again, there are simply not enough words to encapsulate a life like hers. How could I? When each one of her stories, librettos, characters, even her laughter, [have] a life of [their] own?” she asked."
-        },
-        {
-          "type": "p",
-          "text": "“When I was a little girl of about 5 in the corner of her music room — watching her teach her students — I would sit there silently taking it all in because no words could describe the joy I felt surrounded by limitless music. I still feel the polished wood under my feet when I would run around her bedroom wearing her Sisa wig,” she added."
-        },
-        {
-          "type": "image",
-          "src": "https://www.rappler.com/tachyon/2026/12/image3.jpeg?fit=1024%2C1024",
-          "caption": "Nicole Asensio expresses her gratitude to those who condoled with them. Susan Claire Agbayani/Rappler"
-        },
-        {
-          "type": "p",
-          "text": "Interestingly, Nicole was able to portray the role of Sisa 65 years after her “Aba” did. As a vocalist, Nicole can quickly switch from rock, to jazz, to classical music. She has also done theater and the movies. She’s won Aliw Awards in the Best R&B or Jazz Artist category thrice, and has been nominated both as a vocalist and as an actress by various award-giving bodies."
-        },
-        {
-          "type": "p",
-          "text": "As for her own training under her Aba, she quipped, “I can still feel her hands on my jaw.”"
-        },
-        {
-          "type": "p",
-          "text": "The biography of Fides, Nicole’s undergraduate thesis “Opera, My Master, My Slave,” which consists of chapters upon chapters of anecdotes is “still nowhere near enough to portray her and her larger-than-life presence,” she said."
-        },
-        {
-          "type": "p",
-          "text": "“Auntie Fides used to keep a pet mynah bird in her sala/dining room. That was around late ’90s to 2000s,” said journalist Aries Belza Espinosa — the son of Fides’ first cousin Artemia Belza Espinosa — who lived in the Asensio household in Montevista, Marikina from his birth year 1971 until 2005. He attended the state funeral for Fides at the Libingan ng mga Bayani three days before Christmas."
-        },
-        {
-          "type": "p",
-          "text": "“That mynah learned how to sing opera, because it heard Auntie constantly singing around the house. It also learned to call the name [of] Rosing, her kasambahay (household helper) of more than 40 years. So, there were actually two opera singers in the house: Auntie and that mynah bird,” Aries said."
-        },
-        {
-          "type": "p",
-          "text": "Aries added, “Auntie was a cat lover. She used to own one or two cats at any given time when I was still living in her house. She [named] them after opera singers or characters like Kiri, Mimi, Tosca and Igor."
-        },
-        {
-          "type": "p",
-          "text": "He and his [partner] Tessa eventually adopted the female tabby Kiri in the mid-1990s, “a cat exposed to classical music; then in her adult life, grew up around rock music.”"
-        },
-        {
-          "type": "p",
-          "text": "Aries said that his mom Artemia “was Fides’ closest confidante and personal assistant, and the one who tailored almost all her costumes for her theatrical performances, right up to the early 2000s.” She passed on in 2010."
-        },
-        {
-          "type": "p",
-          "text": "The task was eventually taken over by Joy Rago, whom Fides used to introduce as “my right and left arm.” They worked together for 30 years, by Joy’s recollection."
-        },
-        {
-          "type": "p",
-          "text": "As Fides was nearing retirement, she asked Joy “What will I do after I retire?”"
-        },
-        {
-          "type": "p",
-          "text": "Joy replied “Let’s give life to your libretto.” She asked Fides to do everything she could, “and I will do the dirty work,” including costumes, lights and sounds, a promise she fulfilled until Fides’ passing."
-        },
-        {
-          "type": "p",
-          "text": "Among the productions they worked on together were:"
-        },
-        {
-          "type": "list",
-          "ordered": false,
-          "items": [
-            "Charles Gunoud’s opera Romeo and Juliet mounted by the UP College of Music",
-            "Lapu-Lapu, a neo-classic opera staged at the Cultural Center of the Philippines (CCP) by Toto Gentica and Henry Tejero of Dimitri Productions",
-            "Mayo…Bisperas ng Liwanag, an opera by Rey Paguio and Fides, mounted by the Music Theater Foundation of the Philippines, premiered at UP Abelardo Hall and CCP Main Theater, and staged as well at AFP Theater",
-            "Song of Joseph; Spoliarium, where Fides worked with National Artist Ryan Cayabyab in 2003",
-            "Why Flowers Bloom in May with National Artist Lucrecia Kasilag at CCP",
-            "The Legend of M: Marya Makiling at ang mga Nuno sa Punso; and,",
-            "another production at the Far Eastern University with Martin Lopez and director Michael Williams."
-          ]
-        },
-        {
-          "type": "p",
-          "text": "Joy intimated that apart from On Wings of Song, Fides had mounted several productions in the US even before they met. Initially, featuring herself, but eventually bringing her students as well: “Jonathan Badon, Karla Gutierrez, Margarita Gomez Yulo, Lionel Guico, Cynthia Culig Guico, Jay Valencia Glorioso, Melanie Dujunco, Deeda Barretto, and pianist Filmer Flores,” among many others, connecting with Filipinos in “Florida, San Francisco, New York, Michigan, Philadelphia, Texas, San Antonio, Miami, etc.”"
-        },
-        {
-          "type": "p",
-          "text": "After Fides’ husband Manuel Asensio passed on two decades ago, “Fides would always call me for breakfast, lunch, to go shopping.” She said that it was like a mother-daughter relationship. Fides had no daughters."
-        },
-        {
-          "type": "p",
-          "text": "One of those who paid her respects to Fides at La Funeraria Paz was UP College of Music faculty member and former mentee, Alegria O. Ferrer."
-        },
-        {
-          "type": "p",
-          "text": "She said, “National Artist Fides Santos-Cuyugan Asensio is a renaissance person. Her knowledge of the arts combined all disciplines: from music to literature, to drama, and visual arts. She transformed all her vision to reality which made her a pillar in our history and culture. She paved the way for her contemporaries and [for] those who followed. From operas and zarzuelas to TV, movies and radio to writing music theater librettos, Fides is an artist perfected. Her name will echo in the future generation through her students and works.”"
-        },
-        {
-          "type": "p",
-          "text": "Alegria recalled with fondness that the professor emerita “went beyond her duties and responsibilities as a teacher.”"
-        },
-        {
-          "type": "p",
-          "text": "“She was a generous teacher and gave extra lessons to anyone who wanted them. She went out of her way to get to know our families. She gave us a lot of her time, attention and love,” she added."
-        },
-        {
-          "type": "p",
-          "text": "“I am still grieving,” said tenor Jonathan Badon, right after giving a very moving performance with soprano Ana Feleo of an excerpt from Mayo…Bisperas ng Liwanag, an opera created by Rey Paguio, and whose libretto was done by Fides."
-        },
-        {
-          "type": "p",
-          "text": "And he uttered the lines from the libretto which said, “Dadalhin ko hanggang sa libingan, itong pag-Ibig na walang hanggan” (I will bring to the grave this never-ending love)."
-        },
-        {
-          "type": "image",
-          "src": "https://www.rappler.com/tachyon/2026/12/image41.jpeg?fit=1024%2C1024",
-          "caption": "National Artist for Music Fides Cuyugan Asensio with mentee tenor Jonathan Badon. Courtesy of Jonathan Badon"
-        },
-        {
-          "type": "p",
-          "text": "Jonathan told Rappler, “Fides Cuyugan-Asensio (National Artist for Music) will always be remembered by many. I thank her for every beautiful and inspiring moments we shared. Tita Fides has been so much more than a teacher to me – A MENTOR, A STEADY VOICE WHEN LESSONS GOT TOUGH, and someone who made me feel seen, noticed and capable of doing things not only in the music world but in life as well. I will always remember the funny moments during our voice lessons, her patience and [pieces] of advice, because it taught me something I’ll carry well beyond school. Her legacy will live forever.”"
-        },
-        {
-          "type": "p",
-          "text": "He remembers having given up on a production, thinking that he wouldn’t make it, “But she actually believed I could deliver. Mas naniwala pa siya sa kakayanan ko, kaysa maniwala ako sa sarili ko (She believed in me more than I believed in myself).”"
-        },
-        {
-          "type": "p",
-          "text": "As a former scholar of the CCP Music Promotion Foundation, he lost his scholarship when he left the Philippines for six months. But the late national artist always came to the rescue. “There were many instances [when] she paid for my tuition,” he recalled."
-        },
-        {
-          "type": "p",
-          "text": "Among the highlights of his projects and productions with Fides were the following:"
-        },
-        {
-          "type": "list",
-          "ordered": false,
-          "items": [
-            "Having played the male lead role Timo in the US tour of the Severino Reyes zarzuela Ana Maria",
-            "Romeo in the Charles Gounod opera Romeo and Juliet",
-            "the only tenor On Wings of Song",
-            "Hoffman in the Jacques Offenbach opera Tales of Hoffman",
-            "Pigafetta in neo-classic opera Lapu-Lapu",
-            "the male lead role of Badong in Mayo, Bisperas ng Liwanag."
-          ]
-        },
-        {
-          "type": "p",
-          "text": "“Tita Fides is a symbol of excellence and perfection in the musical arts. She exacts high quality which challenges you to give your very best and go beyond your capabilities. She is a mother who sees potential in you, and gives [you] the chance to be connected with her music projects and be part of her brand of excellence!!!” said Professor Harold Galang, former dean of the Philippine Women’s University (PWU) School of Music, and currently with the Music Department of the Pamantasan ng Lungsod ng Maynila (PLM)."
-        },
-        {
-          "type": "p",
-          "text": "Fides taught for a long time at the UP College of Music, but what most people don’t know is that she is a product of Philippine Women’s University, having graduated with a degree in Bachelor of Arts in Communication, Major in Theater in 1950; and Bachelor of Music, Major in Voice in 1951."
-        },
-        {
-          "type": "p",
-          "text": "Professor Harold collaborated with Fides on two operas during the 60th Founding Anniversary of the PWU School of Music in 2008, while he was its dean."
-        },
-        {
-          "type": "p",
-          "text": "He was the Music Director of Mayo…Bisperas ng Liwanag, which was inspired by National Artist for Literature Nick Joaquin’s May Day Eve."
-        },
-        {
-          "type": "p",
-          "text": "“We collaborated on the same year with National Artist for Music Dr. Lucrecia R. Kasilag on her last opus on her opera Why Flowers Bloom in May with libretto by Maestra Fides Cuyugan-Asensio at CCP,” he said."
-        },
-        {
-          "type": "p",
-          "text": "Professor Harold explained that at that time, Fides was teaching at the UP College of Music. But “she agreed to share her expertise in opera for her alma mater – PWU.”"
-        },
-        {
-          "type": "p",
-          "text": "Professor Harold has since joined PLM College of Music, and restaged Mayo….Bisperas ng Liwanag on November 2022 in commemoration of the founding of the college under university president Noel Leyco “and to honor Maestra Fides Cuyugan-Asensio in her [then] recent award as National Artist for Music. She was our music faculty then.” The restaging was made possible by a P200,000 grant from the National Commission for the Culture and the Arts (NCCA)."
-        },
-        {
-          "type": "p",
-          "text": "The two have also collaborated on many projects, “assisting artists [in] numerous concerts of her students; as well as outreach programs and recitals in Ilocos, Antipolo, and Davao, etc.”"
-        },
-        {
-          "type": "p",
-          "text": "“Fides is known as the Grand Dame of the Philippine Stage. She was a magnificent coloratura soprano, a gifted actress, a librettist, an educator, and, above all, a passionate champion of Filipino opera and music theater,” said CCP Chair Jaime Laya at the last night of tributes for Fides. “But beyond these distinctions, she was a woman who believed deeply in the capacity of music and theater to express who we are as a people, to tell our stories, and to preserve our cultural identity,” he added."
-        },
-        {
-          "type": "p",
-          "text": "“Among her many extraordinary achievements, her portrayal of Sisa in the 1957 premiere of Felipe Padilla de Leon’s opera Noli Me Tangere stands out as one of the defining moments in the history of Philippine opera,” he said."
-        },
-        {
-          "type": "image",
-          "src": "https://www.rappler.com/tachyon/2026/12/image-26.png?fit=1024%2C1024",
-          "caption": ""
-        },
-        {
-          "type": "p",
-          "text": "Her influence, Laya stated, “continues in the voices, talents, and artistic convictions of those she taught and inspired.” He said that the CCP is proud of having been part of Fides’ artistic journey."
-        },
-        {
-          "type": "p",
-          "text": "“We presented her work La Loba Negra and recognized her distinguished contributions with the Gawad CCP Para sa Sining in 2015. Her subsequent conferment as National Artist for Music in 2022 was a most fitting national recognition of a lifetime devoted to the advancement of music and theater.”"
-        },
-        {
-          "type": "p",
-          "text": "Laya said that the passing of a National Artist is a loss to the entire artistic community and to the nation. And even if Fides has taken her final vow, “Her voice will continue to be heard. Her interpretations will remain part of our operatic heritage. Her devotion to Filipino music theater will continue to inspire those who follow in her footsteps.”"
-        },
-        {
-          "type": "p",
-          "text": "Fides had not been with her US-based grandchildren by her son Dennis, a doctor, in two decades."
-        },
-        {
-          "type": "p",
-          "text": "But then, as she was on her death bed, on December 17, Nicole said, “Me and my cousins Michael, Kirsten and Marielle [stood] at her bedside and she used all her strength to motion ‘come here to hug me’ with her hands. We hugged her for a long time.” She also motioned the priest Father James to hug her."
-        },
-        {
-          "type": "p",
-          "text": "“If you know her well, you would know that she was very sparing with hugs. It was a first and a last for us. Maybe we were the lucky ones because we got the last hugs” Nicole noted."
-        },
-        {
-          "type": "image",
-          "src": "https://www.rappler.com/tachyon/2026/12/image9.jpeg?fit=1024%2C1024",
-          "caption": "National Artist for Music Fides Cuyugan-Asensio is honored with a state funeral on December 22, 2026. Susan Claire Agbayani/Rappler"
-        },
-        {
-          "type": "p",
-          "text": "Moments later, “her heart rate slowly declined; and her breaths grew further apart.”"
-        },
-        {
-          "type": "p",
-          "text": "The cousins sang to her and read her psalms “as she took her last breath at 8:26 pm,” Nicole said."
-        },
-        {
-          "type": "p",
-          "text": "When Fides knew that the time of her passing was near, Nicole assured her, “Don’t worry, Aba. I will take care of everything and make sure you look like a queen.” Among Nicole’s pabaon (farewell gifts) were makeup and jewelry which she gave to Fides on her last birthday in August. “Because Aba would never be without lipstick or a tiny sparkle to catch the eye,” she said."
-        },
-        {
-          "type": "p",
-          "text": "Alegria bids goodbye: “There is a new star in the heavens. It is a twinkling star and Fides is her name. I love you, Tita Fides. Until we meet again.” – Rappler.com"
+          "text": "YouTuber-turned-boxer Jake Paul suffered a stunning knockout loss to Cedric Doumbe in their cruiserweight contest at the Coca-Cola Arena in Dubai in the early hours of Friday."
         }
       ],
-      "truncated": false,
+      "truncated": true,
       "fx": 6,
-      "source_of_text": "page"
+      "source_of_text": "summary",
+      "why": "headline only by design — this outlet blocks article pages"
     },
     {
       "id": "abs-fhp48u",
@@ -15084,111 +15120,6 @@
         {
           "type": "p",
           "text": "Libyan airlines, however, remain barred from the European Union ​under restrictions imposed in 2014 over aviation safety concerns."
-        }
-      ],
-      "truncated": false,
-      "fx": 6,
-      "source_of_text": "page"
-    },
-    {
-      "id": "grd-nnhrsz",
-      "source": "grd",
-      "title": "‘People should stay well away’: strong winds, dangerous surf and high tides usher in a wet Christmas for south-east Australia",
-      "summary": "Unseasonal conditions dampen festivities in Australia’s south-east but WA is hot and dry with potential for extreme fire danger Get our breaking news email , free app or daily news podcast…",
-      "byline": "Ben Smee",
-      "section": "Australia weather",
-      "published": "2026-12-25T00:36:33.000Z",
-      "firstSeen": "2026-12-25T00:00:49.819Z",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/25/christmas-day-warnings-issued-to-avoid-dangerous-surf-on-nsw-beaches-amid-windy-wet-weather",
-      "image": {
-        "src": "https://i.guim.co.uk/img/media/fd8d59534c47c5a5d247c09609fdd2f14bbe61dd/748_0_3725_2981/master/3725.jpg?width=140&quality=85&auto=format&fit=max&s=3bfbc3ef510669898a4d2b8304cd59bd",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "Australians have woken to heavy rain, damaging winds and unseasonably chilly conditions on Christmas Day, amid warnings to stay away from some New South Wales beaches due to dangerous conditions."
-        },
-        {
-          "type": "p",
-          "text": "While many on the east coast have shivered through a wet – if not white – Christmas morning, in Western Australia the day is likely to bring very hot and dry conditions, leading to extreme fire danger in parts of the state."
-        },
-        {
-          "type": "p",
-          "text": "The Hunter, mid-north coast and Central Coast regions of NSW have copped the most severe wet and windy conditions, and warnings for heavy rainfall, damaging southerly winds and dangerous surf are in place."
-        },
-        {
-          "type": "p",
-          "text": "The Bureau of Meteorology said heavy rainfall was expected in the Hunter and on the mid-north coast on Christmas morning, and that the threat will extend further south to the Central Coast, Sydney and Illawarra regions later in the day. Heavy falls could reach the south coast overnight."
-        },
-        {
-          "type": "p",
-          "text": "Up to 90mm of rain could fall in a six hour period, with isolated falls predicted to reach up to 110mm. The rain should ease on Saturday."
-        },
-        {
-          "type": "p",
-          "text": "Some families may have to cancel their annual Christmas Day trip to the beach, due to damaging winds, dangerous surf conditions and abnormally high tides."
-        },
-        {
-          "type": "image",
-          "src": "https://i.guim.co.uk/img/media/e8a85ad252bd33922849598b2721a32239803638/0_0_3000_2000/master/3000.jpg?width=445&dpr=1&s=none&crop=none",
-          "caption": "Showers continued across Sydney on Christmas Day. Photograph: Christian Gillies/AAP"
-        },
-        {
-          "type": "p",
-          "text": "The worst winds are likely in the coastal strip between Gosford and Batemans Bay, including potential gusts up to 90kmh, but are also possible elsewhere on the coast."
-        },
-        {
-          "type": "p",
-          "text": "Warnings about surf conditions are in place from Broulee, near Batemans Bay, to Forster north of Newcastle."
-        },
-        {
-          "type": "p",
-          "text": "“Surf conditions are expected to be more damaging at south-facing locations, particularly between Kiama and Terrigal around the time of this morning’s high tide,” the bureau said."
-        },
-        {
-          "type": "p",
-          "text": "“Beach conditions in these areas could be dangerous and people should stay well away from the surf and surf-exposed areas."
-        },
-        {
-          "type": "p",
-          "text": "“Tides are likely to rise above the normal high tide mark this morning and again late Saturday morning."
-        },
-        {
-          "type": "p",
-          "text": "“Surf and swell conditions are expected to be hazardous for coastal activities such as rock fishing, boating, and swimming in the following areas.”"
-        },
-        {
-          "type": "p",
-          "text": "The NSW police marine area command is advising people to consider staying out of the water, and to avoid walking near surf-exposed areas."
-        },
-        {
-          "type": "p",
-          "text": "after newsletter promotion"
-        },
-        {
-          "type": "p",
-          "text": "“Rock fishers should avoid coastal rock platforms exposed to the ocean and seek a safe location that is sheltered from the surf,” police said."
-        },
-        {
-          "type": "p",
-          "text": "“Boaters planning to cross shallow water and ocean bars should consider changing or delaying their voyage.”"
-        },
-        {
-          "type": "p",
-          "text": "The bureau said the wild weather is being driven by a coastal low that has developed off southern NSW, which will slowly move off the coast on Friday."
-        },
-        {
-          "type": "p",
-          "text": "“Large tidal ranges and elevated sea-levels are expected Friday and Saturday morning, with compound effects on the coast due to the large swell and strong winds,” it said."
-        },
-        {
-          "type": "p",
-          "text": "On the west coast, gusty northerly to north-west winds are expected on Friday afternoon amid hot and dry conditions."
-        },
-        {
-          "type": "p",
-          "text": "Extreme fire danger is forecast in the mid west, Watheroo, Mortlock, Avon, Swan inland north, Brockman, Blackwood, Arthur, lakes, Stirling north, Stirling west, Stirling coast and Fitzgerald districts."
         }
       ],
       "truncated": false,
@@ -17813,50 +17744,6 @@
         {
           "type": "p",
           "text": "Mainit na Pasko ang mararanasan sa malaking bahagi ng bansa bagamat may mga pag-ulan din sa silangang parte."
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "headline only by design — this outlet blocks article pages"
-    },
-    {
-      "id": "abs-w4qp6r",
-      "source": "abs",
-      "title": "TV PATROL: Huling Supermoon sumalubong sa bisperas ng Pasko",
-      "summary": "Makikisabay sa pagsalubong sa Pasko ang huli at pinakamaliwanag na full moon ngayong taon dahil isa itong supermoon.",
-      "byline": "",
-      "section": "",
-      "published": "2026-12-24T12:58:58.000Z",
-      "firstSeen": "2026-12-25T13:30:46.469Z",
-      "url": "https://www.abs-cbn.com/news/nation/2026/12/24/tv-patrol-huling-supermoon-sumalubong-sa-bisperas-ng-pasko-2058",
-      "image": null,
-      "blocks": [
-        {
-          "type": "p",
-          "text": "Makikisabay sa pagsalubong sa Pasko ang huli at pinakamaliwanag na full moon ngayong taon dahil isa itong supermoon."
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "headline only by design — this outlet blocks article pages"
-    },
-    {
-      "id": "abs-1ujz3l6",
-      "source": "abs",
-      "title": "TV PATROL: DOH: Mga naoospital, road crash injuries dumarami sa panahon ng kapaskuhan",
-      "summary": "Muling nagpaalala ang Department of Health na maging wais sa mga pipiliing kainin sa mga Pamaskong handaan lalo’t dumarami ang mga naoopistal dahil sa sakit sa puso.",
-      "byline": "",
-      "section": "",
-      "published": "2026-12-24T12:56:55.000Z",
-      "firstSeen": "2026-12-25T13:30:52.789Z",
-      "url": "https://www.abs-cbn.com/news/health-science/2026/12/24/tv-patrol-doh-mga-naoospital-road-crash-injuries-dumarami-sa-panahon-ng-kapaskuhan-2056",
-      "image": null,
-      "blocks": [
-        {
-          "type": "p",
-          "text": "Muling nagpaalala ang Department of Health na maging wais sa mga pipiliing kainin sa mga Pamaskong handaan lalo’t dumarami ang mga naoopistal dahil sa sakit sa puso."
         }
       ],
       "truncated": true,
