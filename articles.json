@@ -1,6 +1,6 @@
 {
   "version": "0.17.20",
-  "updated": "2026-12-27T23:01:42.154Z",
+  "updated": "2026-12-27T23:31:33.713Z",
   "sources": [
     {
       "id": "inq",
@@ -53,38 +53,13 @@
   ],
   "articles": [
     {
-      "id": "inqg-9oovbg",
-      "source": "inqg",
-      "title": "Thousands flee as fighting rages near Sudan-Ethiopia border",
-      "summary": "GEDAREF, Sudan — Thousands of civilians have fled their homes in eastern Sudan as fighting rages near the border with Ethiopia, the United Nations said on Sunday, raising fears that a new front could…",
-      "byline": "Alexander Magno",
-      "section": "Africa",
-      "published": "2026-12-27T23:01:13.427Z",
-      "firstSeen": "2026-12-27T15:31:06.305Z",
-      "url": "https://globalnation.inquirer.net/354031/thousands-flee-as-fighting-rages-near-sudan-ethiopia-border",
-      "image": {
-        "src": "https://globalnation.inquirer.net/files/2026/12/SudanConflictEvacuation-27Dec2026.jpg",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "GEDAREF, Sudan — Thousands of civilians have fled their homes in eastern Sudan as fighting rages near the border with Ethiopia, the United Nations said on Sunday, raising fears that a new front could open in the country&#8217;s nearly four-year war. Villagers have been arriving in the eastern city of Gedaref by cart and on"
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
-    },
-    {
       "id": "inqg-141r15y",
       "source": "inqg",
       "title": "Houthis say 18 killed in Taiz strike, Yemen gov&#8217;t denies blame",
       "summary": "Dubai, United Arab Emirates — Yemen&#8217;s Houthis said Saudi strikes killed 18 people at a market in Taiz province on Sunday, while government forces instead said a missile fired by the Iran-backed…",
       "byline": "Dona Policar",
       "section": "Middle East",
-      "published": "2026-12-27T23:01:13.411Z",
+      "published": "2026-12-27T23:31:04.938Z",
       "firstSeen": "2026-12-27T22:31:08.315Z",
       "url": "https://globalnation.inquirer.net/354037/houthis-say-18-killed-in-taiz-strike-yemen-gopvt-denies-blame",
       "image": {
@@ -109,7 +84,7 @@
       "summary": "ABUJA, Nigeria — A third stampede in Nigeria during the Christmas holidays has killed at least 12 people, authorities said Sunday. Dozens were killed in two other crushes elsewhere in the country as…",
       "byline": "Dona Policar",
       "section": "Africa",
-      "published": "2026-12-27T23:01:13.340Z",
+      "published": "2026-12-27T23:31:04.904Z",
       "firstSeen": "2026-12-27T23:01:13.340Z",
       "url": "https://globalnation.inquirer.net/354040/third-nigeria-stampede-in-2-days-kills-12-death-toll-hits-51",
       "image": null,
@@ -122,7 +97,151 @@
       "truncated": true,
       "fx": 6,
       "source_of_text": "summary",
+      "why": "doorway HTTP 403; direct HTTP 403"
+    },
+    {
+      "id": "abs-n9e8si",
+      "source": "abs",
+      "title": "Minor Strombolian activity observed at Mayon",
+      "summary": "A minor Strombolian activity was observed at the Mayon Volcano before dawn on Monday, the Philippine Institute of Volcanology and Seismology (PHIVOLCS) said.",
+      "byline": "",
+      "section": "",
+      "published": "2026-12-27T23:25:29.000Z",
+      "firstSeen": "2026-12-27T23:31:04.904Z",
+      "url": "https://www.abs-cbn.com/news/regions/2026/12/28/minor-strombolian-activity-observed-at-mayon-0725",
+      "image": null,
+      "blocks": [
+        {
+          "type": "p",
+          "text": "A minor Strombolian activity was observed at the Mayon Volcano before dawn on Monday, the Philippine Institute of Volcanology and Seismology (PHIVOLCS) said."
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "headline only by design — this outlet blocks article pages"
+    },
+    {
+      "id": "inq-iz1x78",
+      "source": "inq",
+      "title": "Docs warn: Firecracker smoke also harms lungs",
+      "summary": "Not just burns: Firecracker smoke harms lungs – doctor, group ... Keep on reading: Docs warn: Firecracker smoke also harms lungs",
+      "byline": "",
+      "section": "",
+      "published": "2026-12-27T23:22:24.000Z",
+      "firstSeen": "2026-12-27T23:31:04.903Z",
+      "url": "https://newsinfo.inquirer.net/2357512/docs-warn-firecracker-smoke-also-harms-lungs",
+      "image": {
+        "src": "https://newsinfo.inquirer.net/files/2019/12/000_Par7429610-300x200.jpg",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Not just burns: Firecracker smoke harms lungs – doctor, group ... Keep on reading: Docs warn: Firecracker smoke also harms lungs"
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
       "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
+    },
+    {
+      "id": "inqg-9oovbg",
+      "source": "inqg",
+      "title": "Thousands flee as fighting rages near Sudan-Ethiopia border",
+      "summary": "GEDAREF, Sudan — Thousands of civilians have fled their homes in eastern Sudan as fighting rages near the border with Ethiopia, the United Nations said on Sunday, raising fears that a new front could…",
+      "byline": "Alexander Magno",
+      "section": "Africa",
+      "published": "2026-12-27T23:04:17.000Z",
+      "firstSeen": "2026-12-27T15:31:06.305Z",
+      "url": "https://globalnation.inquirer.net/354031/thousands-flee-as-fighting-rages-near-sudan-ethiopia-border",
+      "image": {
+        "src": "https://globalnation.inquirer.net/files/2026/12/SudanConflictEvacuation-27Dec2026.jpg",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "GEDAREF, Sudan — Thousands of civilians have fled their homes in eastern Sudan as fighting rages near the border with Ethiopia, the United Nations said on Sunday, raising fears that a new front could open in the country&#8217;s nearly four-year war. Villagers have been arriving in the eastern city of Gedaref by cart and on"
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
+    },
+    {
+      "id": "inq-1molian",
+      "source": "inq",
+      "title": "DOH warns: Third time’s no charm for ‘pangat’",
+      "summary": "MANILA, Philippines — Eating food reheated at least for the third time is not safe, as this could lead to food poisoning. The Department of Health (DOH) gave this warning to the public with the…",
+      "byline": "dsingson",
+      "section": "",
+      "published": "2026-12-27T23:03:39.000Z",
+      "firstSeen": "2026-12-27T23:31:04.938Z",
+      "url": "https://cebudailynews.inquirer.net/797843/doh-warns-third-times-no-charm-for-pangat",
+      "image": {
+        "src": "https://cebudailynews.inquirer.net/files/2026/12/1296450-2048x1152-1-620x349.jpeg",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "MANILA, Philippines — Eating food reheated at least for the third time is not safe, as this could lead to food poisoning."
+        },
+        {
+          "type": "p",
+          "text": "The Department of Health (DOH) gave this warning to the public with the holiday season having one more week at most."
+        },
+        {
+          "type": "p",
+          "text": "Dr. Clarito Cairo Jr., DOH medical officer IV, said this after she was asked if it was safe to eat “pangat,” short for “pangatlong init” or food reheated at least three times."
+        },
+        {
+          "type": "p",
+          "text": "“Eating food that has been reheated many times is not automatically deemed safe because the germs inside it may increase and this may lead to food poisoning,” Cairo said in a video message in Filipino."
+        },
+        {
+          "type": "p",
+          "text": "He said food must be kept inside a refrigerator at or below 4 degrees Celsius for it to last longer."
+        },
+        {
+          "type": "p",
+          "text": "“There are germs whose toxins do not die down even when reheated,” he said, as he warned against “heat-resistant toxins” which can be “dangerous.”"
+        },
+        {
+          "type": "p",
+          "text": "He said food kept inside a refrigerator must still be covered, adding it could last for three to four days if properly sealed—unlike food left at room temperature, which can only last for two hours."
+        },
+        {
+          "type": "p",
+          "text": "Health experts have warned against leaving food exposed, with raw meat or fish slices as sold in any market vulnerable to bacteria and parasites, and uncovered food in public gatherings exposed to sweat and respiratory droplets."
+        },
+        {
+          "type": "p",
+          "text": "Raw vegetables should also be rinsed well with clean water as they may have been exposed to bacteria and chemicals."
+        },
+        {
+          "type": "p",
+          "text": "With the holiday season having one more week at most, the Department of Health (DOH) has warned the public that eating food reheated at least for the third time is not safe, as this could lead to food poisoning."
+        },
+        {
+          "type": "p",
+          "text": "DOH Medical Officer IV Dr. Clarito Cairo Jr. gave this advice when asked if it is safe to eat “pangat,” short for “pangatlong init” or food reheated at least three times."
+        },
+        {
+          "type": "p",
+          "text": "He said food must be kept inside a refrigerator under 4°C for it to last longer."
+        },
+        {
+          "type": "p",
+          "text": "Raw vegetables should also be rinsed well with clean water as they may have been exposed to bacteria and chemicals. /cb"
+        }
+      ],
+      "truncated": false,
+      "fx": 6,
+      "source_of_text": "page"
     },
     {
       "id": "abs-yo134w",
@@ -189,6 +308,78 @@
       "fx": 6,
       "source_of_text": "summary",
       "why": "headline only by design — this outlet blocks article pages"
+    },
+    {
+      "id": "grd-12bisxf",
+      "source": "grd",
+      "title": "US family killed in crash while driving wrongfully accused son home from jail",
+      "summary": "Two parents and two brothers in Lopez family died in New York on Wednesday after a box truck struck their car A community in Brooklyn, New York , is mourning the loss of four family members who were…",
+      "byline": "Edward Helmore",
+      "section": "New York",
+      "published": "2026-12-27T22:50:23.000Z",
+      "firstSeen": "2026-12-27T23:31:04.938Z",
+      "url": "https://www.theguardian.com/us-news/2026/dec/27/new-york-family-killed-car-crash-son-released-jail",
+      "image": {
+        "src": "https://i.guim.co.uk/img/media/a1225d03b7216b578338afc7e58024247d885c2f/244_0_1830_1465/master/1830.jpg?width=140&quality=85&auto=format&fit=max&s=d5233ee37b206e6ebd64f91647dae54f",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "A community in Brooklyn, New York, is mourning the loss of four family members who were killed in car crash after picking up a son who had been wrongfully accused of rape and arrested, before being cleared and released from an upstate New York detention center."
+        },
+        {
+          "type": "p",
+          "text": "Jordy Lopez, 26, had been arrested by US marshals at his Brooklyn home last week on allegations he had raped an underage girl in Lewis county, New York, which is about 300 miles (480km) north of his home."
+        },
+        {
+          "type": "p",
+          "text": "But his accuser failed to pick him out of a lineup and the district attorney determined the actual suspect had been impersonating Lopez “through social media and in person”, and dropped the charges against Lopez."
+        },
+        {
+          "type": "p",
+          "text": "It was later confirmed that Lopez was in the Dominican Republic at the time of the rape. Jeffrey Tompkins, the Lewis county district attorney, confirmed that Lopez had an alibi in a statement to New York’s Daily News."
+        },
+        {
+          "type": "p",
+          "text": "On Wednesday, the Lopez family was returning from upstate with the released man when their Honda Accord was struck from behind by a truck on Interstate 87 near the town of Saugerties, about 45 miles south of Albany."
+        },
+        {
+          "type": "p",
+          "text": "According to a statement from the New York state police, a Freightliner box truck struck the rear of the family’s car, which had reportedly sustained a flat tire and slowed while preparing to pull on to the shoulder."
+        },
+        {
+          "type": "p",
+          "text": "Four members of the family – parents Roberto Lopez, 56, and Lucia Reyes, 55; and brothers Roberto Lopez, 31, and Jordy Lopez, 26 – were killed. A fifth occupant of the vehicle, Joel Lopez, 28, and the box truck driver, Miguel Huezo Machado, 25, survived without serious injuries. No charges or traffic tickets were issued, the New York state police said."
+        },
+        {
+          "type": "p",
+          "text": "A memorial has been set up outside the family’s Cypress Hills home, according to the Daily News."
+        },
+        {
+          "type": "p",
+          "text": "“It hit me instantly: everybody was gone,” Jason Bastidas, a neighbor and family friend, told the News. “I was like, ‘It can’t be true.’ And then it was true … I cried, I cried, I cried. I didn’t believe it.”"
+        },
+        {
+          "type": "p",
+          "text": "after newsletter promotion"
+        },
+        {
+          "type": "p",
+          "text": "Bastidas said he had spoken with Joel Lopez, the family member who survived the collision, who said that when he pulled Jordy from wreckage, he was still alive but had later died at the scene."
+        },
+        {
+          "type": "p",
+          "text": "“It’s just unfair,” Bastidas told the outlet. “When I saw that mugshot, [Jordy] looked scared. I for not one minute thought he did that.”"
+        },
+        {
+          "type": "p",
+          "text": "Jose Hernandez, a cousin, told local news station WWNY in upstate New York that Lopez had never visited Lewis county. “Four of our family members, the closest ones to our family, the ones we grew up with. I was the oldest one; I saw them as babies. I saw them as kids; they were my neighbors.”"
+        }
+      ],
+      "truncated": false,
+      "fx": 6,
+      "source_of_text": "page"
     },
     {
       "id": "abs-rczpfk",
@@ -748,7 +939,7 @@
       "truncated": true,
       "fx": 6,
       "source_of_text": "summary",
-      "why": "doorway HTTP 403; direct HTTP 403"
+      "why": "doorway circuit open after repeated HTTP 403; direct HTTP 403"
     },
     {
       "id": "inq-18b9mga",
@@ -1076,56 +1267,6 @@
       "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
     },
     {
-      "id": "inq-13hv0dx",
-      "source": "inq",
-      "title": "Flagg, now 20, spearheads Mavs’ victory over Suns; Pistons triumph",
-      "summary": "Cooper Flagg scored 41 points and matched his career high with 15 assists to fuel the Dallas Mavericks’ 117-109 come-from-behind NBA victory over the Phoenix Suns on Saturday. Flagg, who turned 20 on…",
-      "byline": "",
-      "section": "",
-      "published": "2026-12-27T21:17:00.000Z",
-      "firstSeen": "2026-12-27T21:31:16.150Z",
-      "url": "https://sports.inquirer.net/713008/flagg-now-20-spearheads-mavs-victory-over-suns-pistons-triumph",
-      "image": {
-        "src": "https://sports.inquirer.net/files/2026/12/Sports1357776-620x413.jpg",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "Cooper Flagg scored 41 points and matched his career high with 15 assists to fuel the Dallas Mavericks’ 117-109 come-from-behind NBA victory over the Phoenix Suns on Saturday. Flagg, who turned 20 on Monday, heard “MVP” chants ring out at Dallas’ American Airlines Center as the Mavs erased a 14-point third-quarter deficit to post their [&hellip;]... Keep on reading: Flagg, now 20, spearheads Mavs’ victory over Suns; Pistons triumph"
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
-    },
-    {
-      "id": "inq-foefpg",
-      "source": "inq",
-      "title": "Quezon boosts ‘pawikan’ conservation amid Romblon mass deaths",
-      "summary": "LUCENA CITY, QUEZON, Philippines — The number of sea turtle hatchlings, locally known as “pawikan,” released into Tayabas Bay off Sariaya, Quezon, is expected to surpass the totals recorded in 2024…",
-      "byline": "",
-      "section": "",
-      "published": "2026-12-27T21:15:45.000Z",
-      "firstSeen": "2026-12-27T21:25:17.651Z",
-      "url": "https://newsinfo.inquirer.net/2364345/quezon-boosts-pawikan-conservation-amid-romblon-mass-deaths",
-      "image": {
-        "src": "https://newsinfo.inquirer.net/files/2026/12/Regions1357694-620x284.jpg",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "LUCENA CITY, QUEZON, Philippines — The number of sea turtle hatchlings, locally known as “pawikan,” released into Tayabas Bay off Sariaya, Quezon, is expected to surpass the totals recorded in 2024 and 2025 if favorable weather conditions continue throughout the current nesting season. “Without any destructive typhoons, we’re sure that more baby turtles will be [&hellip;]... Keep on reading: Quezon boosts ‘pawikan’ conservation amid Romblon mass deaths"
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
-    },
-    {
       "id": "grd-1ixx6wb",
       "source": "grd",
       "title": "Serbia’s Saičić set to win presidential election, exit polls suggest",
@@ -1359,238 +1500,6 @@
         {
           "type": "p",
           "text": "“It’s a poison pill,” Trump Jr said. “It lets any Democrat attorney general just sue everyone [and] keep the Department of Justice not focused on the things that are out there. Not saying that the other issue doesn’t matter – I’m just saying that’s not what this does at all.”"
-        }
-      ],
-      "truncated": false,
-      "fx": 6,
-      "source_of_text": "page"
-    },
-    {
-      "id": "cbc-onyvxp",
-      "source": "cbc",
-      "title": "What was the most important news story of 2026?",
-      "summary": "",
-      "byline": "",
-      "section": "News/Canada",
-      "published": "2026-12-27T20:33:21.000Z",
-      "firstSeen": "2026-12-27T21:01:12.050Z",
-      "url": "https://www.cbc.ca/player/play/9.4228962?cmp=rss",
-      "image": {
-        "src": "https://i.cbc.ca/ais/fd8635cd-e687-4752-9d90-121b4755a7b5,1798129729581/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C62%2C1200%2C675%29%3B",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "Skip to Main ContentAccessibility Help"
-        },
-        {
-          "type": "p",
-          "text": "MenuCBC GemCBC Listen"
-        },
-        {
-          "type": "p",
-          "text": "Search"
-        },
-        {
-          "type": "list",
-          "ordered": false,
-          "items": [
-            "News",
-            "Sports",
-            "Radio",
-            "Music",
-            "Listen Live",
-            "TV"
-          ]
-        },
-        {
-          "type": "list",
-          "ordered": false,
-          "items": [
-            "news",
-            "Top Stories",
-            "Local",
-            "Climate",
-            "World",
-            "Canada",
-            "Politics",
-            "Indigenous",
-            "Business",
-            "The National",
-            "Health",
-            "Entertainment",
-            "Science",
-            "CBC News Investigates",
-            "Disability Life",
-            "Go Public",
-            "About CBC News",
-            "Being Black in Canada"
-          ]
-        },
-        {
-          "type": "p",
-          "text": "Video"
-        },
-        {
-          "type": "p",
-          "text": "Cross Country Checkup: What was the most important news story of 2026? | CBC.ca Loaded"
-        },
-        {
-          "type": "p",
-          "text": "Cross Country Checkup: What was the most important news story of 2026?"
-        },
-        {
-          "type": "p",
-          "text": "COMING UP"
-        },
-        {
-          "type": "p",
-          "text": "In 7 minutes"
-        },
-        {
-          "type": "list",
-          "ordered": false,
-          "items": [
-            "In 7 minutes",
-            "News",
-            "COMING UP"
-          ]
-        },
-        {
-          "type": "p",
-          "text": "Which news story was overlooked?"
-        },
-        {
-          "type": "list",
-          "ordered": false,
-          "items": [
-            "What was the most important story of 2026?",
-            "Riffed from the Headlines 12/19/2026",
-            "Riffed from the Headlines 12/12/2026",
-            "Riffed from the Headlines 12/05/2026",
-            "2026 Year-End Reporter Roundtable - Transcript"
-          ]
-        },
-        {
-          "type": "p",
-          "text": "Duration"
-        },
-        {
-          "type": "p",
-          "text": "1:42"
-        },
-        {
-          "type": "h",
-          "text": "Looming storm could bring fresh round of power outages to New Brunswick"
-        },
-        {
-          "type": "p",
-          "text": "CBC News New Brunswick 11 minutes ago"
-        },
-        {
-          "type": "p",
-          "text": "1:44"
-        },
-        {
-          "type": "h",
-          "text": "Freezing for a cause: Skaters shed their layers at The Bentway's Polar Bear Skate"
-        },
-        {
-          "type": "p",
-          "text": "CBC News Toronto 24 minutes ago"
-        },
-        {
-          "type": "p",
-          "text": "2:02"
-        },
-        {
-          "type": "h",
-          "text": "Got an awful present? Toronto pop-up puts 'bad' gifts on display"
-        },
-        {
-          "type": "p",
-          "text": "CBC News Toronto 2 hours ago"
-        },
-        {
-          "type": "p",
-          "text": "6:44"
-        },
-        {
-          "type": "h",
-          "text": "Can AI replace human touch in health care? A bioethicist weighs in"
-        },
-        {
-          "type": "p",
-          "text": "CBC News 3 hours ago"
-        },
-        {
-          "type": "p",
-          "text": "1:25"
-        },
-        {
-          "type": "h",
-          "text": "World’s largest wildlife crossing inspired by Banff"
-        },
-        {
-          "type": "p",
-          "text": "3 hours ago"
-        },
-        {
-          "type": "p",
-          "text": "10:20"
-        },
-        {
-          "type": "h",
-          "text": "King Charles’s 2026 Christmas message"
-        },
-        {
-          "type": "p",
-          "text": "CBC News December 25"
-        },
-        {
-          "type": "p",
-          "text": "1:12"
-        },
-        {
-          "type": "h",
-          "text": "Watch the Prime Minister’s 2026 Christmas message"
-        },
-        {
-          "type": "p",
-          "text": "1:34"
-        },
-        {
-          "type": "h",
-          "text": "Epstein survivor reacts as Senate overrides WH veto of transparency act"
-        },
-        {
-          "type": "p",
-          "text": "CBC News December 18"
-        },
-        {
-          "type": "p",
-          "text": "2:48"
-        },
-        {
-          "type": "h",
-          "text": "Fact check: Will banks refund money lost in a cyberattack?"
-        },
-        {
-          "type": "p",
-          "text": "CBC News December 22"
-        },
-        {
-          "type": "p",
-          "text": "44:57"
-        },
-        {
-          "type": "h",
-          "text": "The National | Suspected Russian missile shot down in Finland"
-        },
-        {
-          "type": "p",
-          "text": "The National - Full Show December 26"
         }
       ],
       "truncated": false,
@@ -2837,74 +2746,6 @@
         {
           "type": "p",
           "text": "Two more pauses in fighting are planned over the holidays: from Dec. 31 to Jan. 2, and from Jan. 6 to Jan. 8, for Orthodox Christmas. The ceasefire agreements represent a tentative sign of progress in the latest White House-led negotiations between the two sides."
-        }
-      ],
-      "truncated": false,
-      "fx": 6,
-      "source_of_text": "page"
-    },
-    {
-      "id": "grd-s4ym3l",
-      "source": "grd",
-      "title": "Gunshots at one of the biggest US malls prompts large police response",
-      "summary": "No injuries were reported after shots were fired at the American Dream Mall in New Jersey on Saturday Visitors to one of the US ’s largest and most unusual malls got a scare when shots fired over the…",
-      "byline": "Associated Press",
-      "section": "New Jersey",
-      "published": "2026-12-27T17:14:56.000Z",
-      "firstSeen": "2026-12-27T17:31:11.444Z",
-      "url": "https://www.theguardian.com/us-news/2026/dec/27/gunshots-american-dream-mall-police",
-      "image": {
-        "src": "https://i.guim.co.uk/img/media/e3c9751f1f929e07aac7379f67bd188b273ca7c4/1000_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=2ed5c297d873d42d9da64ed60047ab5e",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "Visitors to one of the US’s largest and most unusual malls got a scare when shots fired over the weekend prompted a large police response that by Sunday morning had not resulted in arrests."
-        },
-        {
-          "type": "p",
-          "text": "The sound of gunshots late on Saturday sent customers scurrying and seeking cover at the American Dream Mall in East Rutherford, New Jersey, which boasts on its website of having “North America’s largest indoor water park” and is one of several malls nationwide to have become tourist attractions."
-        },
-        {
-          "type": "p",
-          "text": "New Jersey state police reported getting multiple 911 calls about shots fired at about 7.35pm on Saturday from customers inside the Bergen county mall, located in one of the most densely populated regions of the US less than 10 miles (16km) from New York City."
-        },
-        {
-          "type": "p",
-          "text": "Those inside the 3m-sq-ft mega-mall – the nation’s second-largest mall surpassed only by the Mall of America in Bloomington, Minnesota, when it opened in 2019 – were directed to shelter in place while multiple police agencies descended on the complex that also includes an indoor ski slope, theme park and observation wheel along with hundreds of stores."
-        },
-        {
-          "type": "p",
-          "text": "The mayhem was apparently caused when one of three men together near a sports retail store fired a gun at least once, state police reported, though the men fled and the agency had no one in custody as of Sunday morning."
-        },
-        {
-          "type": "p",
-          "text": "Besides announcements over the mall’s public address system, employees received email and text alerts while New Jersey state troopers and numerous local and county law enforcement partners swarmed the complex and secured the scene, state police said in a release."
-        },
-        {
-          "type": "p",
-          "text": "Police said the mall that attracts tens of millions of visitors annually was cleared during a search for the suspect that came up empty."
-        },
-        {
-          "type": "p",
-          "text": "The mall is part of a resurgence in mega-malls as destination points following the dearth of visitors during the pandemic that began shortly after it opened."
-        },
-        {
-          "type": "p",
-          "text": "No injuries were reported at the mall. Once it was determined that the suspect was no longer there, the facility was cleared to reopen at 12.37am, police said."
-        },
-        {
-          "type": "p",
-          "text": "The investigation remains active, police said."
-        },
-        {
-          "type": "p",
-          "text": "In a statement, the mall described the shooting as “an isolated incident involving an individual that resulted in an evacuation of the property”."
-        },
-        {
-          "type": "p",
-          "text": "It said no guests or employees were injured."
         }
       ],
       "truncated": false,
@@ -15630,6 +15471,28 @@
       "source_of_text": "page"
     },
     {
+      "id": "abs-uqctbw",
+      "source": "abs",
+      "title": "Word of the Day for December 27, 2026: showdown",
+      "summary": "A decisive confrontation, competition, or contest between two or more opposing individuals",
+      "byline": "",
+      "section": "",
+      "published": "2026-12-26T23:00:06.000Z",
+      "firstSeen": "2026-12-27T23:31:04.938Z",
+      "url": "https://www.abs-cbn.com/lifestyle/2026/12/27/word-of-the-day-for-december-27-2026-showdown-0700",
+      "image": null,
+      "blocks": [
+        {
+          "type": "p",
+          "text": "A decisive confrontation, competition, or contest between two or more opposing individuals"
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "headline only by design — this outlet blocks article pages"
+    },
+    {
       "id": "grd-1xtko8p",
       "source": "grd",
       "title": "Israel hits ‘military target’ near Beirut in worst breach of June ceasefire",
@@ -18573,6 +18436,250 @@
       "why": "headline only by design — this outlet blocks article pages"
     },
     {
+      "id": "cbc-12ip3tw",
+      "source": "cbc",
+      "title": "Ex Trump aide's speech drew cheers — and praise from a white supremacist. Could he be a dark horse in 2028?",
+      "summary": "The 36-year-old conservative social media influencer, who drew cheers for his speech at a recent Turning Point USA event, has captured media attention that's raising speculation about a possible 2028…",
+      "byline": "Mark Gollom",
+      "section": "News/World",
+      "published": "2026-12-26T09:00:00.000Z",
+      "firstSeen": "2026-12-27T23:31:04.938Z",
+      "url": "https://www.cbc.ca/news/world/john-mcentee-possible-presidential-candidate-9.7472122?cmp=rss",
+      "image": {
+        "src": "https://i.cbc.ca/ais/565054e7-baf5-4936-a00c-397529086412,1798063557660/full/max/0/default.jpg?im=Crop%2Crect%3D%28429%2C0%2C3025%2C1701%29%3BResize%3D620",
+        "caption": "John McEntee, a former aide to U.S. President Donald Trump, was cheered by many of the young attendees at the recent annual conference for the right-wing organization Turning Point USA. (Jae C. Hong/The Associated Press)"
+      },
+      "blocks": [
+        {
+          "type": "h",
+          "text": "McEntee has gained millions of social media followers — and praise from white nationalist leader Nick Fuentes"
+        },
+        {
+          "type": "p",
+          "text": "While Vice-President JD Vance was being drowned out by a chorus of boos at the recent annual conference for the right-wing organization Turning Point USA, the name of another relatively unknown political figure was being cheered on by many of the young attendees."
+        },
+        {
+          "type": "p",
+          "text": "That name was John McEntee."
+        },
+        {
+          "type": "p",
+          "text": "And since taking the stage at Turning Point's AmericaFest conference in Phoenix, Ariz., last Friday, the 36-year-old former aide to U.S. President Donald Trump turned conservative social media influencer has captured media attention that's raising speculation about whether he'll launch a 2028 presidential bid."
+        },
+        {
+          "type": "p",
+          "text": "The push seems to be coming from many of his young, conservative fans, along with members of the political far-right, including an endorsement from white nationalist leader Nick Fuentes. But that link to the far-right and Fuentes is, in part, what has some Republicans questioning whether McEntee will ever be a serious candidate."
+        },
+        {
+          "type": "p",
+          "text": "\"Let's not spend too much time on him,\" Karl Rove, former senior adviser to George W. Bush, said on Fox News' The Brian Kilmeade Show, where he went on to refer to McEntee as just a \"tool\" for Fuentes."
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "The U.S. presidential race will soon heat up. Here are the early contenders for each party",
+            "Republicans took big hits in the U.S. midterms. Does that mean Trump's political era is over?"
+          ]
+        },
+        {
+          "type": "p",
+          "text": "\"This is a stunt. This is the performance politics that we have fallen into,\" Rove said."
+        },
+        {
+          "type": "p",
+          "text": "\"Somebody inside Turning Point needs to figure out who was the genius who said, 'Let's have McEntee speak.'\""
+        },
+        {
+          "type": "p",
+          "text": "Still McEntee's speech, which in part lambasted the Iran war as a \"big, fat mistake,\" drew loud cheers of \"dark horse\" and \"McEntee\" from many in the crowd."
+        },
+        {
+          "type": "p",
+          "text": "Last Saturday, Vice-President JD Vance's speech at Turning Point USA's AmericaFest 2026 in Phoenix, Ariz., was met with a chorus of boos. (Mark Schiefelbein/The Associated Press)"
+        },
+        {
+          "type": "h",
+          "text": "Trouble for Vance?"
+        },
+        {
+          "type": "p",
+          "text": "According to The Associated Press, after his speech, McEntee was swarmed by scores of young men, \"most sporting the same clean-shaven look and haircuts, as they chanted his name.\" Security held back the throng that tried to follow McEntee out of the building, forming a blockade and closing doors behind him, AP reported."
+        },
+        {
+          "type": "p",
+          "text": "Many in the crowd, made up of almost entirely young, white men, also chanted: \"Rubio sucks!\" and \"Down with Vance,\" the New York Times reported."
+        },
+        {
+          "type": "p",
+          "text": "The results of a straw poll taken at the conference on Saturday asking attendees who they would choose as the 2028 Republican presidential candidate were shared with the New York Post. The outlet noted that despite the heckling, Vance was still the lead choice with 44 per cent, followed by Secretary of State Marco Rubio (30 per cent) and Florida Gov. Ron DeSantis (nine per cent.) McEntee came fourth with seven per cent of the vote."
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "Why the U.S. midterms might have ended JD Vance's presidential hopes",
+            "JD Vance blames Iran war for midterm thumping. Is he really blaming Trump?"
+          ]
+        },
+        {
+          "type": "p",
+          "text": "But since his speech, McEntee has become the focal point of several articles with headlines like: A Trump Loyalist Disrupts Vance's Political Homecoming from the New York Times; Ex-Trump body man John McEntee stirs 2028 trouble for Vance, Rubio from The Hill; and Former Trump aide tests if online popularity can support a presidential bid from the Washington Post."
+        },
+        {
+          "type": "p",
+          "text": "\"The ensuing pandemonium signified — what, exactly? A palpable yearning for a fresh voice in Republican politics?\" wrote New York Times reporters Robert Draper and Emily Davies. \"A devious op engineered by the white nationalist personality Nicholas J. Fuentes, who for years has been banned from Turning Point events? A harbinger? Or a blip?\""
+        },
+        {
+          "type": "p",
+          "text": "Axios suggested that the event, which was supposed to be a \"homecoming coronation\" for Vance, instead turned into \"an unlikely launching pad for McEntee.\" The outlet also reported that the enthusiastic reception for McEntee prompted a \"friendly call\" with Trump on Sunday."
+        },
+        {
+          "type": "h",
+          "text": "So who is McEntee?"
+        },
+        {
+          "type": "p",
+          "text": "While he may not be a household name, McEntee has become a popular conservative social media influencer, with more than four million followers on TikTok and Instagram combined."
+        },
+        {
+          "type": "p",
+          "text": "He was a college quarterback at the University of Connecticut and became a production assistant for Fox News, according to Time. Then, in 2015, McEntee volunteered for Trump's first presidential campaign and was later hired as a full-time staffer."
+        },
+        {
+          "type": "p",
+          "text": "He eventually became Trump's personal aide and was often at the president's side, tasked with carrying his bags."
+        },
+        {
+          "type": "p",
+          "text": "U.S. President Donald Trump walks with McEntee, then the director of the Presidential Personnel Office, in Washington, D.C., on Sept. 11, 2020. (Andrew Harnik/The Associated Press)"
+        },
+        {
+          "type": "p",
+          "text": "The Washington Post reported that McEntee was removed from the White House in 2018 when he was 27 after a background investigation raised security concerns about his gambling. Two years later, he was back to run the White House personnel office."
+        },
+        {
+          "type": "p",
+          "text": "When Trump lost to Joe Biden in 2020, McEntee joined the Heritage Foundation, a conservative think-tank, as a senior adviser on Project 2025."
+        },
+        {
+          "type": "p",
+          "text": "He is also a registered lobbyist and told the Wall Street Journal that he does work for Chinese tech companies."
+        },
+        {
+          "type": "p",
+          "text": "In 2022, McEntee launched a conservative dating app known as The Right Stuff, funded by tech billionaire Peter Thiel, that has since been discontinued. Around the same time, he also began to develop a social media presence by posting short videos where he dished out political takes while eating."
+        },
+        {
+          "type": "p",
+          "text": "Three weeks ago, McEntee began livestreaming for hours at a time on the online streaming platform Kick."
+        },
+        {
+          "type": "p",
+          "text": "LISTEN | How white nationalist Nick Fuentes is moving to the mainstream:"
+        },
+        {
+          "type": "p",
+          "text": "Front Burner26:45Nick Fuentes and the mainstreaming of neo-Nazism"
+        },
+        {
+          "type": "h",
+          "text": "Praise from Fuentes"
+        },
+        {
+          "type": "p",
+          "text": "The Wall Street Journal describes his posts as consisting of \"own the libs\" humour, but McEntee courted controversy in 2024 after he posted a TikTok video where he talked about giving homeless people counterfeit money so they would use it, get arrested and be off the street. (McEntee insisted the comment was a joke.)"
+        },
+        {
+          "type": "p",
+          "text": "However, his online commentary seems to have tapped into a more isolationist streak among many young conservatives. His calls to restrict immigration and end foreign wars, along with his criticism of U.S. ties to Israel, seem to have drawn in those who are disillusioned with Trump's second term and oppose the administration's foreign policy, in particular the Iran war."
+        },
+        {
+          "type": "p",
+          "text": "McEntee has also drawn praise from Fuentes, along with James Fishback, the unsuccessful Florida gubernatorial candidate. Fishback recently told Politico that he and Fuentes are recruiting McEntee to launch a 2028 presidential bid."
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "Charlie Kirk's death has revealed simmering divisions in MAGA world",
+            "Nick Fuentes and the mainstreaming of neo-Nazism"
+          ]
+        },
+        {
+          "type": "p",
+          "text": "A New York Times reporter covering McEntee's appearance at the convention said that Fuentes happened to be watching the livestream of McEntee's speech and texted them to say, \"Isn't he magnificent?\" adding a dark horse emoji."
+        },
+        {
+          "type": "p",
+          "text": "It was also Fuentes, according to media reports, who instructed his supporters, known as \"groypers,\" to boo Vance at the conference."
+        },
+        {
+          "type": "p",
+          "text": "In response to a question about Fuentes potentially endorsing him, McEntee told The Associated Press: \"There's no campaign yet, but we welcome everyone.\""
+        },
+        {
+          "type": "p",
+          "text": "White nationalist leader Nick Fuentes shown greeting supporters before speaking at a pro-Trump march on Nov. 14, 2020. (Jacquelyn Martin/The Associated Press)"
+        },
+        {
+          "type": "h",
+          "text": "Fringe appeal?"
+        },
+        {
+          "type": "p",
+          "text": "In an interview with CBC News, D.C.-based Republican strategist Jason Cabel Roe dismissed Fuentes and his supporters as \"not serious people,\" adding that talk of McEntee as a presidential candidate is \"ridiculous.\""
+        },
+        {
+          "type": "p",
+          "text": "\"I don't know that it gets very far beyond the fringes,\" said Roe, who was the deputy campaign manager for Mitt Romney in 2007 and the national media spokesperson for Rubio's 2016 campaign."
+        },
+        {
+          "type": "p",
+          "text": "\"I don't know that they are electorally of any significance or will be,\" he said."
+        },
+        {
+          "type": "p",
+          "text": "LISTEN | Does the Republican Party want distance from Trump for Christmas?:"
+        },
+        {
+          "type": "p",
+          "text": "Two Blocks from the White House31:40What does the Republican Party want for Christmas?"
+        },
+        {
+          "type": "p",
+          "text": "But Republican strategist Chet Love, co-founder of the Virginia-based public policy firm Cornerstone Generative Intelligence, said he believes the draw of McEntee isn't so much a \"white nationalist issue\" but rather that he represents the frustration many young conservatives have with youth unemployment."
+        },
+        {
+          "type": "p",
+          "text": "\"A lot of these young people are saying: 'We're spending billions of dollars in Ukraine and then Iran, but I'm now being crowded out, and I can't go get a minimum-wage job at the mall or somewhere else. And I don't really have a viable path for career advancement.'\""
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "What the Republican midterm defeat means for Trump, the U.S. and Canada",
+            "JD Vance blames Iran war for midterm thumping. Is he really blaming Trump?"
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Love said that's why McEntee's talk about \"no more foreign wars,\" along with his criticism of the U.S.-Israel relationship, resonates with this particular demographic."
+        },
+        {
+          "type": "p",
+          "text": "\"You have a lot of young people who are engaging politically in a system that is not working for them, and they're simply trying to find solutions to give them the opportunity and access to the American dream, as every other young person in this country is trying to do.\""
+        },
+        {
+          "type": "p",
+          "text": "But Love said that in terms of a real viable candidate who has a legitimate chance in 2028, \"we're too far away to really make that determination.\""
+        }
+      ],
+      "truncated": false,
+      "fx": 6,
+      "source_of_text": "page"
+    },
+    {
       "id": "bbc-bh8ats",
       "source": "bbc",
       "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
@@ -19303,6 +19410,28 @@
       "source_of_text": "page"
     },
     {
+      "id": "abs-e9f1cz",
+      "source": "abs",
+      "title": "NBA: Wemby's 41 points fuel Spurs in Christmas win over Knicks",
+      "summary": "Victor Wembanyama scored 18 of his 41 points in the fourth quarter Friday as the San Antonio Spurs held off the reigning champion New York Knicks 93-91 in an NBA Finals Christmas rematch.",
+      "byline": "",
+      "section": "",
+      "published": "2026-12-26T06:37:01.000Z",
+      "firstSeen": "2026-12-27T23:31:04.992Z",
+      "url": "https://www.abs-cbn.com/sports/basketball/2026/12/26/nba-wemby-s-41-points-fuel-spurs-in-christmas-win-over-knicks-0612",
+      "image": null,
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Victor Wembanyama scored 18 of his 41 points in the fourth quarter Friday as the San Antonio Spurs held off the reigning champion New York Knicks 93-91 in an NBA Finals Christmas rematch."
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "headline only by design — this outlet blocks article pages"
+    },
+    {
       "id": "abs-10mbev2",
       "source": "abs",
       "title": "North Korea's Kim opens ski resort as daughter hits slopes",
@@ -19391,28 +19520,6 @@
         {
           "type": "p",
           "text": "The couple sets an example for a well-thought-out event that speaks volumes about artistry and personality."
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "headline only by design — this outlet blocks article pages"
-    },
-    {
-      "id": "abs-11j57fa",
-      "source": "abs",
-      "title": "Tito Sotto mum on ex-VP Duterte’s ‘delicadeza’ remark",
-      "summary": "Vice President Vicente Sotto III has yet to comment on his predecessor Sara Duterte’s remark that she would have declined the country’s second-highest public office if she were in his position.",
-      "byline": "",
-      "section": "",
-      "published": "2026-12-26T05:01:05.000Z",
-      "firstSeen": "2026-12-27T06:01:11.503Z",
-      "url": "https://www.abs-cbn.com/news/nation/2026/12/26/tito-sotto-mum-on-ex-vp-duterte-s-delicadeza-remark-1301",
-      "image": null,
-      "blocks": [
-        {
-          "type": "p",
-          "text": "Vice President Vicente Sotto III has yet to comment on his predecessor Sara Duterte’s remark that she would have declined the country’s second-highest public office if she were in his position."
         }
       ],
       "truncated": true,
