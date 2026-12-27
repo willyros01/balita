@@ -1,6 +1,6 @@
 {
   "version": "0.17.20",
-  "updated": "2026-12-27T19:01:32.306Z",
+  "updated": "2026-12-27T19:31:29.339Z",
   "sources": [
     {
       "id": "inq",
@@ -53,38 +53,13 @@
   ],
   "articles": [
     {
-      "id": "inqg-plz8zg",
-      "source": "inqg",
-      "title": "Poll: Filipinos favor US, Japan, Australia, Canada as maritime partners",
-      "summary": "MANILA, Philippines — A recent survey showed that Filipinos want the government to work with the United States, Japan, Australia and Canada in defending Philippine waters. A Pulse Asia survey of…",
-      "byline": "mmercado",
-      "section": "Latest Global Nation Stories",
-      "published": "2026-12-27T19:01:17.847Z",
-      "firstSeen": "2026-12-27T11:31:09.189Z",
-      "url": "https://globalnation.inquirer.net/354012/poll-filipinos-favor-us-japan-australia-canada-as-maritime-partners",
-      "image": {
-        "src": "https://globalnation.inquirer.net/files/2024/04/FLAGS-OF-PH-JAPAN-US.png",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "MANILA, Philippines — A recent survey showed that Filipinos want the government to work with the United States, Japan, Australia and Canada in defending Philippine waters. A Pulse Asia survey of 2,400 respondents nationwide found that 76 percent chose the United States as the country the Philippines should work with in defending its seas, followed"
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
-    },
-    {
       "id": "inqg-1mei3j4",
       "source": "inqg",
       "title": "Lebanon slams Israeli strike as ‘dangerous escalation’",
       "summary": "BEIRUT, Lebanon — Lebanon’s president condemned fresh Israeli strikes as a “dangerous escalation” after three people, including a Hezbollah commander, were killed near Beirut a day earlier, and…",
       "byline": "Alexander Magno",
       "section": "Latest Global Nation Stories",
-      "published": "2026-12-27T19:01:15.918Z",
+      "published": "2026-12-27T19:31:13.079Z",
       "firstSeen": "2026-12-27T12:01:09.739Z",
       "url": "https://globalnation.inquirer.net/354019/lebanon-slams-israeli-strike-as-dangerous-escalation",
       "image": {
@@ -109,7 +84,7 @@
       "summary": "KYIV, Ukraine — Russian attacks across Ukraine killed 10 people, officials said Sunday, as neighboring countries reported drone incursions and crashes. Four people were killed in Ukraine’s front-line…",
       "byline": "Alexander Magno",
       "section": "Europe",
-      "published": "2026-12-27T19:01:12.975Z",
+      "published": "2026-12-27T19:31:11.299Z",
       "firstSeen": "2026-12-27T12:31:05.148Z",
       "url": "https://globalnation.inquirer.net/354022/russian-attacks-kill-10-in-ukraine-as-other-nations-report-drone-crashes",
       "image": {
@@ -134,7 +109,7 @@
       "summary": "SRINAGAR, India — The fiercest snowfall in a decade has brought life to a standstill in Indian-controlled Kashmir, cutting off villages, plunging parts of the Himalayan region into darkness and…",
       "byline": "Alexander Magno",
       "section": "Asia & Pacific",
-      "published": "2026-12-27T19:01:12.329Z",
+      "published": "2026-12-27T19:31:10.161Z",
       "firstSeen": "2026-12-27T14:31:11.314Z",
       "url": "https://globalnation.inquirer.net/354025/snowfall-brings-life-to-a-halt-in-indian-controlled-kashmir",
       "image": {
@@ -159,7 +134,7 @@
       "summary": "YAOUNDÉ, Cameroon — At least nine women were crushed to death as crowds entered a stadium in Cameroon&#8217;s capital where a French rapper was set to perform on Saturday, according to the…",
       "byline": "Alexander Magno",
       "section": "Africa",
-      "published": "2026-12-27T19:01:12.317Z",
+      "published": "2026-12-27T19:31:09.478Z",
       "firstSeen": "2026-12-27T14:31:11.271Z",
       "url": "https://globalnation.inquirer.net/354028/9-women-killed-in-stamped-before-french-rappers-cameroon-show",
       "image": {
@@ -184,7 +159,7 @@
       "summary": "GEDAREF, Sudan — Thousands of civilians have fled their homes in eastern Sudan as fighting rages near the border with Ethiopia, the United Nations said on Sunday, raising fears that a new front could…",
       "byline": "Alexander Magno",
       "section": "Africa",
-      "published": "2026-12-27T19:01:12.259Z",
+      "published": "2026-12-27T19:31:09.408Z",
       "firstSeen": "2026-12-27T15:31:06.305Z",
       "url": "https://globalnation.inquirer.net/354031/thousands-flee-as-fighting-rages-near-sudan-ethiopia-border",
       "image": {
@@ -201,6 +176,333 @@
       "fx": 6,
       "source_of_text": "summary",
       "why": "doorway HTTP 403; direct HTTP 403"
+    },
+    {
+      "id": "dw-wmws7m",
+      "source": "dw",
+      "title": "Are plastic-free coffee pods better for the planet or just marketing?",
+      "summary": "Coffee companies are swapping out plastic pods for biodegradable ones. But research shows that packaging accounts for only about 10% of coffee's climate footprint. The bigger impact comes long before…",
+      "byline": "Josh Axelrod",
+      "section": "",
+      "published": "2026-12-27T19:25:00.000Z",
+      "firstSeen": "2026-12-27T19:31:09.478Z",
+      "url": "https://www.dw.com/en/are-plastic-free-coffee-pods-better-for-the-planet-or-just-marketing/a-79983624?maca=en-rss-en-all-1573-rdf",
+      "image": {
+        "src": "https://static.dw.com/image/79148502_6.jpg",
+        "caption": "How you brew matters less for the climate than whether you finish your cupImage: Werner Lerooy/IMAGO"
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Imagine an espresso capsule — that tiny thimble of precisely measured coffee, coated in wasteful plastic and aluminum — minus all the packaging."
+        },
+        {
+          "type": "p",
+          "text": "That's the pitch from companies like Lavazza and Keurig, which have newly released biodegradable, plastic-free pods for climate-conscious consumers. But is the pivot away from plastic all that helpful to the environment?"
+        },
+        {
+          "type": "p",
+          "text": "The answer is far more complicated than which method you use to brew your coffee. Understanding it requires going back to the beginning of the production process, long before ground beans ever make it inside a pod or a filter."
+        },
+        {
+          "type": "h",
+          "text": "Where coffee's emissions come from"
+        },
+        {
+          "type": "p",
+          "text": "Most of coffee's environmental impact comes from growing it. When habitats get cleared to make room for coffee plantations, felled trees release carbon dioxide, which mixes into the atmosphere, traps heat and warms the planet."
+        },
+        {
+          "type": "p",
+          "text": "In Brazil, the world's largest coffee producer, more than 300,000 hectares (about 741,000 acres) of forest — an area about the size of the Spanish island of Mallorca — have been cleared over two decades directly to cultivate coffee, according to advocacy group Coffee Watch."
+        },
+        {
+          "type": "p",
+          "text": "Greenhouse gas emissions also come from producing and spreading the fertilizer needed to farm coffee and processing the harvested cherries into beans that can be roasted."
+        },
+        {
+          "type": "h",
+          "text": "Sailing coffee to Germany: A sustainable trade model?"
+        },
+        {
+          "type": "p",
+          "text": "Once the beans reach the consumer, brewing also requires energy, mostly to heat up water or keep coffee warm. Packaging, by comparison, accounts for about 10% of the overall impact, according to life-cycle studies."
+        },
+        {
+          "type": "p",
+          "text": "\"If you want to do something good for the environment, be sure that you really want to drink the coffee,\" Henning Wilts, a professor at the Wuppertal Institute for Climate, Environment and Energy studying the impact of waste, told DW."
+        },
+        {
+          "type": "h",
+          "text": "Which brew is best?"
+        },
+        {
+          "type": "p",
+          "text": "So, is there an ideal way to brew coffee if you want to reduce your environmental impact? If your concern is about reducing CO2 in the atmosphere, then the method matters less than how much you drink, Wilts said."
+        },
+        {
+          "type": "p",
+          "text": "\"You can have whatever system you want,\" he said. \"If you brew the coffee and then don't drink it, that is the massive waste.\""
+        },
+        {
+          "type": "p",
+          "text": "Each method has trade-offs. While a French press requires no filter or pods, drinkers often use more coffee and hot water than needed, which require more energy to heat up. Pods, despite their sometimes wasteful packaging, deliver a precise amount of coffee with each brew."
+        },
+        {
+          "type": "image",
+          "src": "https://static.dw.com/image/71462069_$%7BformatId%7D.jpg",
+          "caption": "Growing coffee, not packaging it, accounts for most of the drink's climate footprintImage:  Igor Do Vale/ ZUMAPRESS.com/ picture alliance /"
+        },
+        {
+          "type": "p",
+          "text": "The foamy milk we add to our morning mug also carries a major climate impact. One analysis found that the footprint of a latte made with steamed milk was more than three times that of a simple Americano. That's partly because dairy cows release methane, another greenhouse gas. Plant-based milks are better for the climate."
+        },
+        {
+          "type": "p",
+          "text": "But it also depends on what you're optimizing for, Wilts said."
+        },
+        {
+          "type": "p",
+          "text": "\"If you live in a country without proper waste collection and your main concern, for example, is biodiversity and you're concerned that plastic waste ends up in marine ecosystems, then it totally makes sense to think about using as little plastic as possible.\""
+        },
+        {
+          "type": "h",
+          "text": "Fixing the packaging problem"
+        },
+        {
+          "type": "p",
+          "text": "Packaging may be a small slice of coffee's footprint, but there are still ways to improve it. The European Union is attempting to tackle waste with a new regulation that took effect last year."
+        },
+        {
+          "type": "p",
+          "text": "Under the rule, all packaging, including coffee pods and capsules, must be recyclable by 2030. That would go a step beyond the industry push for plastic-free pods, since recyclable capsules \"could create an incentive for the producers to actually develop a take-back system,\" Wilts said."
+        },
+        {
+          "type": "h",
+          "text": "Climate change: What it means for your morning cup of coffee"
+        },
+        {
+          "type": "p",
+          "text": "Even better, he said, would be packaging that can be reused for its original purpose."
+        },
+        {
+          "type": "p",
+          "text": "\"For most of our other packaging that we use, it's a single-use system — you open it, you throw it away,\" Wilts said."
+        },
+        {
+          "type": "p",
+          "text": "\"And I think if we look at solutions that actually make sense from an environmental point of view, that should be the new standard — that we have high-quality packaging that can be used not only once, but hundreds of times.\""
+        }
+      ],
+      "truncated": false,
+      "fx": 6,
+      "source_of_text": "page"
+    },
+    {
+      "id": "inqg-plz8zg",
+      "source": "inqg",
+      "title": "Poll: Filipinos favor US, Japan, Australia, Canada as maritime partners",
+      "summary": "MANILA, Philippines — A recent survey showed that Filipinos want the government to work with the United States, Japan, Australia and Canada in defending Philippine waters. A Pulse Asia survey of…",
+      "byline": "mmercado",
+      "section": "Latest Global Nation Stories",
+      "published": "2026-12-27T19:22:43.000Z",
+      "firstSeen": "2026-12-27T11:31:09.189Z",
+      "url": "https://globalnation.inquirer.net/354012/poll-filipinos-favor-us-japan-australia-canada-as-maritime-partners",
+      "image": {
+        "src": "https://globalnation.inquirer.net/files/2024/04/FLAGS-OF-PH-JAPAN-US.png",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "MANILA, Philippines — A recent survey showed that Filipinos want the government to work with the United States, Japan, Australia and Canada in defending Philippine waters. A Pulse Asia survey of 2,400 respondents nationwide found that 76 percent chose the United States as the country the Philippines should work with in defending its seas, followed"
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
+    },
+    {
+      "id": "dw-13izco0",
+      "source": "dw",
+      "title": "Serbia: Voting wraps up as country awaits new president",
+      "summary": "Polls have closed in Serbia's presidential vote, with chemistry professor Radomir Saicic being the favorite to claim the post in a three-way race between him, ex-PM Ivica Dacic and businessman…",
+      "byline": "Nik Martin",
+      "section": "",
+      "published": "2026-12-27T19:13:00.000Z",
+      "firstSeen": "2026-12-27T19:31:09.492Z",
+      "url": "https://www.dw.com/en/serbia-voting-wraps-up-as-country-awaits-new-president/a-80299723?maca=en-rss-en-all-1573-rdf",
+      "image": {
+        "src": "https://static.dw.com/image/80299940_6.jpg",
+        "caption": "Serbia's student movement eyes presidency after toppling Vucic's partyImage: Marko Djurica/REUTERS"
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Polls have closed at 8 p. m on Sunday in Serbia's presidential election, following a quiet day of voting and a presidential campaign overshadowed by deadly blasts at a munitions factory that US intelligence has reportedly linked to Russia."
+        },
+        {
+          "type": "p",
+          "text": "The Balkan nation has been rocked by a mass student movement that toppled former President Aleksandar Vucic's party in October's parliamentary election and is now seeking to secure the head of state position."
+        },
+        {
+          "type": "h",
+          "text": "Serbia's EU neighbors help clean up, investigate Baric explosions"
+        },
+        {
+          "type": "h",
+          "text": "Who is in the running to be Serbia's president?"
+        },
+        {
+          "type": "p",
+          "text": "Three candidates, the smallest field in nearly 25 years, are vying for the largely ceremonial role, which holds a five-year term."
+        },
+        {
+          "type": "p",
+          "text": "Radomir Saicic, a key figure in the student protest movement, is widely seen as the frontrunner. The 65-year-old political newcomer faces political veteran Ivica Dacic, the outgoing interior minister and Socialist Party leader, and businessman Bogoljub Karic."
+        },
+        {
+          "type": "p",
+          "text": "Addressing the public after the polls closed on Sunday evening, Saicic said the voters participation was \"solid\" considering the circumstances which included a break in the presidential campaign due to the deadly explosions in Baric."
+        },
+        {
+          "type": "p",
+          "text": "\"This is the first election in a long while that was conducted in a normal, fair atmosphere, and that is exactly because we have had the parliamentary elections earlier that saw the students', the people's movement fought off the evil that was clutching us in its claws,\" Saicic said, in an apparent reference to the Vucic regime."
+        },
+        {
+          "type": "p",
+          "text": "Saicic is riding on the momentum of the student movement's huge parliamentary victory in October. What began as protests over a deadly railway station collapse in Novi Sad in 2024 has grown into a nationwide anti-corruption movement."
+        },
+        {
+          "type": "p",
+          "text": "Casting his ballot on earlier on Sunday morning in Belgrade, Saicic said he hoped that \"tonight we will take another step towards building a better, happier Serbia.\""
+        },
+        {
+          "type": "h",
+          "text": "Why is Vucic not running again?"
+        },
+        {
+          "type": "p",
+          "text": "Turnout was at just under 25% by 4 p.m., according to electoral officials. This is less than half of the turnout recorded at the landmark parliamentary election in late October, when the electoral commission reported that 56.4% of voters had cast their ballots by 4 p.m."
+        },
+        {
+          "type": "p",
+          "text": "The turnout is also notably lower than the 41.5% during the presidential vote in 2022, when Aleksandar Vucic secured his second term."
+        },
+        {
+          "type": "p",
+          "text": "But Vucic faced growing discontent over his autocratic rule, which grew into a full-blown protest movement after the deadly Novi Sad train station collapse."
+        },
+        {
+          "type": "p",
+          "text": "This public anger prompted Vucic to cut short his second term as president, seeking to return to the prime minister role and help his Serbian Progressive Party's (SNS) chances in the election."
+        },
+        {
+          "type": "p",
+          "text": "Vucic is banned by the constitution from running for president again. After being ousted from power in October, his SNS party is not fielding a candidate for the presidential election, which most observers say avoids another heavy loss."
+        },
+        {
+          "type": "p",
+          "text": "Vucic and the ‌SNS have repeatedly denied corruption accusations."
+        },
+        {
+          "type": "image",
+          "src": "https://static.dw.com/image/80299924_$%7BformatId%7D.jpg",
+          "caption": "Campaigning for the presidential election was suspended after the factory blasts Image: Oliver Bunic/AFP"
+        },
+        {
+          "type": "h",
+          "text": "Suspected Russia link to munitions factory blasts could sway voters"
+        },
+        {
+          "type": "p",
+          "text": "Serbia is also reeling from the deadly December 12 blasts at a munitions plant outside Belgrade that killed at least 20 people, injured nearly 1,800 and destroyed a large part of the town of Baric."
+        },
+        {
+          "type": "p",
+          "text": "The US intelligence community has preliminarily assessed that Russian military intelligence was behind the blasts, according to a New York ‌Times report."
+        },
+        {
+          "type": "p",
+          "text": "The plant reportedly supplied explosives to Serbian makers of ammunition destined for Ukraine."
+        },
+        {
+          "type": "p",
+          "text": "Russian intelligence last year accused Serbian arms firms of supplying Kyiv, calling it an attempt to \"stab Russia in the back.\""
+        },
+        {
+          "type": "p",
+          "text": "Moscow has, meanwhile, denied the latest allegations, while Serbian authorities have yet to establish the cause of the explosions."
+        },
+        {
+          "type": "p",
+          "text": "Commenting on the US media report, Saicic told the Reuters news agency it was \"irresponsible and superficial\" to speculate about the cause of the blasts."
+        },
+        {
+          "type": "h",
+          "text": "Unpacking Russia's potential involvement in Baric explosions in Serbia"
+        },
+        {
+          "type": "h",
+          "text": "Student List must have cabinet in place by mid-Feb"
+        },
+        {
+          "type": "p",
+          "text": "Despite winning the October polls, the Student List — the political grouping that grew out of the student protests — has yet to form a government."
+        },
+        {
+          "type": "p",
+          "text": "On Wednesday, it named former central bank governor Dejan Soskic as its choice for prime minister and has until 15 February to put a cabinet in place."
+        },
+        {
+          "type": "p",
+          "text": "More than 6.4 million people are eligible to vote at some 8,300 polling stations, which will close at 8 p.m. local time (1900 UTC/GMT). The first results are expected after 9 p.m."
+        },
+        {
+          "type": "p",
+          "text": "If no candidate secures more than 50% of the votes cast, the two leading contenders will face each other in a run-off."
+        }
+      ],
+      "truncated": false,
+      "fx": 6,
+      "source_of_text": "page"
+    },
+    {
+      "id": "bbc-1ebq9wb",
+      "source": "bbc",
+      "title": "Astronauts complete six-hour spacewalk to fix faulty pump on ISS",
+      "summary": "Anil Menon and Joshua Kutryk spent several hours trying to fix a faulty pump on the International Space Station.",
+      "byline": "",
+      "section": "",
+      "published": "2026-12-27T19:07:14.000Z",
+      "firstSeen": "2026-12-27T19:31:09.478Z",
+      "url": "https://www.bbc.co.uk/news/videos/cm700qxlwqylo?at_medium=RSS&at_campaign=rss",
+      "image": {
+        "src": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7872/live/00063900-0225-11f2-857b-116d6e26972c.jpg",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Two astronauts have completed a six-hour spacewalk mission to repair a faulty pump that shut down \"unexpectedly\" on the International Space Station (ISS) earlier this week."
+        },
+        {
+          "type": "p",
+          "text": "Anil Menon and Joshua Kutryk spent several hours trying to fix the fault. They previously tried to resolve the issue during a Christmas Eve spacewalk but ran into \"repeated problems\"."
+        },
+        {
+          "type": "p",
+          "text": "In this spacewalk, the astronauts safely removed and stored the faulty pump, and secured the electrical wires to the new pump unit."
+        },
+        {
+          "type": "p",
+          "text": "Two crew members are expected to head back out for a third spacewalk so they can resolve the cooling issue on the ISS. Nasa earlier said this would not take place before 29 December."
+        }
+      ],
+      "truncated": false,
+      "fx": 6,
+      "source_of_text": "page"
     },
     {
       "id": "inqg-yyymrw",
@@ -3645,6 +3947,110 @@
       "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
     },
     {
+      "id": "cbc-sjcyhs",
+      "source": "cbc",
+      "title": "Disturbances by more than 200 youths at Toronto-area mall prompted Boxing Day closure: police",
+      "summary": "Square One Shopping Centre closed early on Boxing Day after over 200 youths started fights and caused disturbances over 'several hours,' Peel police say. The Mississauga mall reopened as usual on…",
+      "byline": "Arrthy Thayaparan",
+      "section": "News/Canada/Toronto",
+      "published": "2026-12-27T14:49:28.000Z",
+      "firstSeen": "2026-12-27T19:31:09.478Z",
+      "url": "https://www.cbc.ca/news/canada/toronto/square-one-reopen-boxing-day-incident-peel-police-mississauga-9.7475291?cmp=rss",
+      "image": {
+        "src": "https://i.cbc.ca/ais/df96943e-9114-4732-bae0-d315c8fedfe7,1798388334268/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C115%2C480%2C270%29%3BResize%3D620",
+        "caption": "A spokesperson for Square One Shopping Centre apologized for the early closure on Saturday evening, one that Peel police say was due to disturbances caused by more than 200 youths. (Square One Shopping Centre)"
+      },
+      "blocks": [
+        {
+          "type": "h",
+          "text": "Police say multiple people were arrested at Mississauga mall"
+        },
+        {
+          "type": "p",
+          "text": "Square One Shopping Centre closed early on Boxing Day after more than 200 youths took part in fights and other disturbances over \"several hours,\" Peel police say."
+        },
+        {
+          "type": "p",
+          "text": "Officers responded around 6 p.m. Saturday after receiving multiple reports of fights and disturbances at the Mississauga mall, said Const. Amanda Steenson in an emailed statement."
+        },
+        {
+          "type": "p",
+          "text": "The growing public safety concern prompted mall management, with help from police, to close the mall 30 minutes early, she said."
+        },
+        {
+          "type": "p",
+          "text": "Videos on social media showed a confrontation between a group, police and security, as well as several people being told to evacuate the Mississauga mall on Saturday evening."
+        },
+        {
+          "type": "p",
+          "text": "\"The large crowds also created traffic disruptions, preventing paramedics from accessing the scene,\" Steenson said, adding minor injuries were reported in connection to the disturbances."
+        },
+        {
+          "type": "p",
+          "text": "Steenson said \"multiple\" people were arrested, including an 18-year-old who was charged with assault."
+        },
+        {
+          "type": "p",
+          "text": "Police urge anyone with more information on the incidents to reach out to investigators."
+        },
+        {
+          "type": "p",
+          "text": "Peel paramedics told CBC News that they received reports of a seizure around 8:40 p.m. from police and that units were on standby near the scene. However, no one was transported to hospital in relation to that call, they said."
+        },
+        {
+          "type": "h",
+          "text": "Mall to boost security Sunday"
+        },
+        {
+          "type": "p",
+          "text": "The shopping centre closed early on Saturday \"to ensure the safety of our guests and employees\" based on advice from Peel police, a spokesperson for Square One told CBC News in an email."
+        },
+        {
+          "type": "p",
+          "text": "\"This behaviour has no place in our community, let alone a busy shopping centre, and we apologize to anyone at Square One who was impacted,\" they said."
+        },
+        {
+          "type": "p",
+          "text": "\"Our number one priority is always the safety of our guests and employees, and this guided our actions.\""
+        },
+        {
+          "type": "p",
+          "text": "The mall opened as usual on Sunday with additional security and police resources to ensure the safety of guests, the spokesperson said. They deferred CBC News to speak to police for further information."
+        },
+        {
+          "type": "h",
+          "text": "Youths use mall 'as their playground': councillor"
+        },
+        {
+          "type": "p",
+          "text": "Mall management was advised by Peel police to close early Saturday due to \"unsafe conditions\" caused by the actions of \"large youth groups,\" Mississauga city Coun. John Kovac told CBC News on Sunday morning."
+        },
+        {
+          "type": "p",
+          "text": "He said mall management company Oxford Properties told him that otherwise Square One was \"generally well-controlled\" on Saturday and that there was a significant security and police presence due to the large crowds expected on Boxing Day."
+        },
+        {
+          "type": "p",
+          "text": "\"Square One does have groups of youth who use it as their playground away from home. I just don't know how bad it got,\" he said."
+        },
+        {
+          "type": "p",
+          "text": "Mississauga Mayor Alvin Tedjo said in an emailed statement that it was \"disappointing to see unnecessary turmoil disrupt the holiday season.\""
+        },
+        {
+          "type": "p",
+          "text": "Residents and visitors deserve safety and respect, he added."
+        },
+        {
+          "type": "p",
+          "text": "The City of Mississauga did not provide any details on the incident and instead deferred to police."
+        }
+      ],
+      "truncated": false,
+      "fx": 6,
+      "source_of_text": "page"
+    },
+    {
       "id": "grd-1kmfhpj",
       "source": "grd",
       "title": "Scene cut from Bollywood blockbuster after protests from Hindu nationalists",
@@ -6804,123 +7210,6 @@
         {
           "type": "p",
           "text": "Frances Willick is a journalist with CBC Nova Scotia. Please contact her with feedback, story ideas or tips at frances.willick@cbc.ca"
-        }
-      ],
-      "truncated": false,
-      "fx": 6,
-      "source_of_text": "page"
-    },
-    {
-      "id": "dw-2k7xbr",
-      "source": "dw",
-      "title": "Serbia votes for president in shadow of factory blasts",
-      "summary": "Radomir Saicic, a prominent figure in the student protest movement, is widely seen as the frontrunner for the presidency.",
-      "byline": "Nik Martin",
-      "section": "",
-      "published": "2026-12-27T09:46:00.000Z",
-      "firstSeen": "2026-12-27T10:01:17.558Z",
-      "url": "https://www.dw.com/en/serbia-votes-for-president-in-shadow-of-factory-blasts/a-80299723?maca=en-rss-en-all-1573-rdf",
-      "image": {
-        "src": "https://static.dw.com/image/80299940_6.jpg",
-        "caption": "Serbia's student movement eyes presidency after toppling Vucic's partyImage: Marko Djurica/REUTERS"
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "Polls opened Sunday in Serbia's presidential election, overshadowed by deadly blasts at a munitions factory that US intelligence has reportedly linked to Russia."
-        },
-        {
-          "type": "p",
-          "text": "The Balkan nation has been rocked by a mass student movement that toppled former President Aleksandar Vucic's party in October's parliamentary election and is now seeking to secure the head of state position."
-        },
-        {
-          "type": "h",
-          "text": "Serbia's EU neighbors help clean up, investigate Baric explosions"
-        },
-        {
-          "type": "h",
-          "text": "Who is in the running to be Serbia's president?"
-        },
-        {
-          "type": "p",
-          "text": "Three candidates, the smallest field in nearly 25 years, are vying for the largely ceremonial role, which holds a five-year term."
-        },
-        {
-          "type": "p",
-          "text": "Radomir Saicic, a key figure in the student protest movement, is widely seen as the frontrunner. The 65-year-old political newcomer faces political veteran Ivica Dacic, the outgoing interior minister and Socialist Party leader, and businessman Bogoljub Karic."
-        },
-        {
-          "type": "p",
-          "text": "Saicic is riding on the momentum of the student movement's huge parliamentary victory in October. What began as protests over a deadly railway station collapse in Novi Sad in 2024 has grown into a nationwide anti-corruption movement."
-        },
-        {
-          "type": "p",
-          "text": "Public anger prompted Vucic to cut short his second term as president, seeking to return to the prime minister role and help his Serbian Progressive Party's (SNS) chances in the election."
-        },
-        {
-          "type": "p",
-          "text": "But the SNS was defeated and isn't fielding a candidate for the presidential election, which most observers say avoids another heavy loss."
-        },
-        {
-          "type": "p",
-          "text": "Vucic and the ‌SNS have repeatedly denied corruption accusations."
-        },
-        {
-          "type": "image",
-          "src": "https://static.dw.com/image/80299924_$%7BformatId%7D.jpg",
-          "caption": "Campaigning for the presidential election was suspended after the factory blasts Image: Oliver Bunic/AFP"
-        },
-        {
-          "type": "h",
-          "text": "Suspected Russia link to munitions factory blasts could sway voters"
-        },
-        {
-          "type": "p",
-          "text": "Serbia is also reeling from the deadly December 12 blasts at a munitions plant outside Belgrade that killed at least 20 people, injured nearly 1,800 and destroyed a large part of the town of Baric."
-        },
-        {
-          "type": "p",
-          "text": "The US intelligence community has preliminarily assessed that Russian military intelligence was behind the blasts, according to a New York ‌Times report."
-        },
-        {
-          "type": "p",
-          "text": "The plant reportedly supplied explosives to Serbian makers of ammunition destined for Ukraine."
-        },
-        {
-          "type": "p",
-          "text": "Russian intelligence last year accused Serbian arms firms of supplying Kyiv, calling it an attempt to \"stab Russia in the back.\""
-        },
-        {
-          "type": "p",
-          "text": "Moscow has, meanwhile, denied the latest allegations, while Serbian authorities have yet to establish the cause of the explosions."
-        },
-        {
-          "type": "p",
-          "text": "Commenting on the US media report, Saicic told the Reuters news agency it was \"irresponsible and superficial\" to speculate about the cause of the blasts."
-        },
-        {
-          "type": "h",
-          "text": "Unpacking Russia's potential involvement in Baric explosions in Serbia"
-        },
-        {
-          "type": "h",
-          "text": "Student List must have cabinet in place by mid-Feb"
-        },
-        {
-          "type": "p",
-          "text": "Despite winning the October polls, the Student List — the political grouping that grew out of the student protests — has yet to form a government."
-        },
-        {
-          "type": "p",
-          "text": "On Wednesday, it named former central bank governor Dejan Soskic as its choice for prime minister and has until 15 February to put a cabinet in place."
-        },
-        {
-          "type": "p",
-          "text": "More than 6.4 million people are eligible to vote at some 8,300 polling stations, which will close at 8 p.m. local time (1900 UTC/GMT). The first results are expected after 9 p.m."
-        },
-        {
-          "type": "p",
-          "text": "If no candidate secures more than 50% of the votes cast, the two leading contenders will face each other in a run-off."
         }
       ],
       "truncated": false,
@@ -14707,42 +14996,6 @@
       "source_of_text": "page"
     },
     {
-      "id": "bbc-1dqbexi",
-      "source": "bbc",
-      "title": "Watch: Landslide captured on CCTV in Indonesia",
-      "summary": "The landslide in the Mandeh area caused power outages and damage to roads and vehicles.",
-      "byline": "",
-      "section": "",
-      "published": "2026-12-26T20:33:37.000Z",
-      "firstSeen": "2026-12-26T21:31:07.368Z",
-      "url": "https://www.bbc.co.uk/news/videos/c32lldq57wppo?at_medium=RSS&at_campaign=rss",
-      "image": {
-        "src": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/489e/live/5fa1e2c0-016b-11f2-9787-4bd962d8d534.jpg",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "CCTV footage captured a landslide in Indonesia's West Sumatra province on Christmas Day."
-        },
-        {
-          "type": "p",
-          "text": "The video shows the event from two different angles in the Mandeh area, as people flee the scene."
-        },
-        {
-          "type": "p",
-          "text": "Power outages and damage to vehicles were reported after the landslide, as well as blocking road access in the Pandan View resort."
-        },
-        {
-          "type": "p",
-          "text": "The landslide was confirmed by the National Disaster Management Agency of Indonesia, amid wider flooding and extreme weather alerts across the broader region in the lead-up to Christmas."
-        }
-      ],
-      "truncated": false,
-      "fx": 6,
-      "source_of_text": "page"
-    },
-    {
       "id": "dw-1m5qpag",
       "source": "dw",
       "title": "Germany deports Syrian mother, child stuck at Munich Airport for weeks",
@@ -16126,245 +16379,6 @@
         {
           "type": "h",
           "text": "Fact check: How Russia tries to influence US midterm elections"
-        }
-      ],
-      "truncated": false,
-      "fx": 6,
-      "source_of_text": "page"
-    },
-    {
-      "id": "dw-1nyguqu",
-      "source": "dw",
-      "title": "Iraq vows 'iron fist' response as militia threatens US embassy",
-      "summary": "Iraq has vowed a tough response after Iran-backed Kataeb Hezbollah threatened the US embassy in Baghdad and the business interests of Prime Minister Ali al-Zaidi amid a government crackdown on the…",
-      "byline": "Akanksha Saxena",
-      "section": "",
-      "published": "2026-12-26T15:45:00.000Z",
-      "firstSeen": "2026-12-26T16:01:25.322Z",
-      "url": "https://www.dw.com/en/iraq-vows-iron-fist-response-as-militia-threatens-us-embassy/a-80298358?maca=en-rss-en-all-1573-rdf",
-      "image": {
-        "src": "https://static.dw.com/image/76390300_6.jpg",
-        "caption": "Militant group Kataeb Hezbollah urged residents to stay at least 250 metres away from the US embassy compound in Baghdad [FILE: March 17, 2026]Image: Ahmad Al-Rubaye/AFP"
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "Iraq's government has vowed a tough response to security threats after the Iran-backed armed group Kataeb Hezbollah warned residents to stay away from the US embassy in Baghdad and threatened the business interests of Prime Minister Ali al-Zaidi."
-        },
-        {
-          "type": "p",
-          "text": "The country's Counter-Terrorism Service said on Saturday it would act against anyone threatening Iraq's security and state institutions, following a warning by the powerful militia over the government's arrest of its members."
-        },
-        {
-          "type": "p",
-          "text": "In a statement, the service said it would respond \"with an iron fist\" to threats from what it described as \"certain outlaws.\""
-        },
-        {
-          "type": "p",
-          "text": "\"No party will be above the law,\" it said, adding that \"the authority of the state is not to be tested.\""
-        },
-        {
-          "type": "p",
-          "text": "The warning came shortly after Kataeb Hezbollah's security chief, Abu Mujahid al-Assaf, urged residents to stay at least 250 metres away from the US embassy in Baghdad from 6 p.m. local time (1500 GMT)."
-        },
-        {
-          "type": "p",
-          "text": "The group accused the government of crossing a \"red line\" by detaining its members."
-        },
-        {
-          "type": "p",
-          "text": "The US embassy is located in Baghdad's heavily fortified Green Zone, which also houses government institutions and the residences of senior officials."
-        },
-        {
-          "type": "p",
-          "text": "An Iraqi security source told AFP that the government had launched a campaign of arrests targeting Kataeb Hezbollah leaders on Saturday. The source said the operation would continue \"until all the leaders are arrested.\""
-        },
-        {
-          "type": "p",
-          "text": "The latest confrontation marks an escalation in tensions between the government and one of Iraq's most powerful armed factions."
-        },
-        {
-          "type": "h",
-          "text": "Militia threatens prime minister's business interests"
-        },
-        {
-          "type": "p",
-          "text": "Kataeb Hezbollah also issued threats against businesses and financial interests it linked to Prime Minister al-Zaidi."
-        },
-        {
-          "type": "p",
-          "text": "In his statement, Assaf called on depositors at Al-Janoub Bank, which the group said was affiliated with the prime minister, to withdraw their money within three days."
-        },
-        {
-          "type": "p",
-          "text": "\"After that, regret will be of no use,\" he warned."
-        },
-        {
-          "type": "image",
-          "src": "https://static.dw.com/image/80148901_$%7BformatId%7D.jpg",
-          "caption": "Kataeb Hezbollah has threatened businesses linked to Iraqi Prime Minister Ali al-Zaidi [FILE: December 4, 2026]Image: Iraqi Prime Minister Media Office/Handout/REUTERS"
-        },
-        {
-          "type": "p",
-          "text": "He also demanded that employees at companies associated with al-Zaidi stop reporting to work permanently within the same period."
-        },
-        {
-          "type": "p",
-          "text": "The prime minister has been seeking to bring powerful armed factions and their weapons under the authority of the central government."
-        },
-        {
-          "type": "h",
-          "text": "Iran calls for restraint"
-        },
-        {
-          "type": "p",
-          "text": "Meanwhile, Iran has called for calm amid the growing confrontation between the Iraqi government and the militia."
-        },
-        {
-          "type": "p",
-          "text": "Iranian Foreign Minister Abbas Araghchi expressed concern over the latest developments during a telephone conversation with his Iraqi counterpart on Saturday, according to Iranian state media."
-        },
-        {
-          "type": "p",
-          "text": "He urged all Iraqi parties to exercise restraint, avoid escalating their differences and pursue dialogue and peaceful solutions. Tehran's appeal comes as Baghdad faces mounting pressure to rein in Iran-aligned armed groups operating on Iraqi territory."
-        },
-        {
-          "type": "p",
-          "text": "Kataeb Hezbollah, also known as Kataib Hezbollah, is a powerful Shiite armed faction with close ties to Tehran. The United States has designated it a terrorist organization."
-        },
-        {
-          "type": "p",
-          "text": "The group has claimed responsibility for several attacks on US diplomatic facilities in Baghdad following the outbreak of the war in the Middle East. It was also targeted by US airstrikes during the height of the fighting."
-        },
-        {
-          "type": "h",
-          "text": "Baghdad faces pressure over armed factions"
-        },
-        {
-          "type": "p",
-          "text": "The latest developments highlight the Iraqi government's challenge in asserting control over armed groups that have considerable military and political influence."
-        },
-        {
-          "type": "p",
-          "text": "Zaidi has been trying to bring these factions under state authority while facing pressure from Washington to curb Tehran's influence in Iraq."
-        },
-        {
-          "type": "p",
-          "text": "Earlier this month, he ordered Kataeb Hezbollah fighters to withdraw from their strongholdin Jurf al-Sakhar, a town about 60 kilometres southwest of Baghdad, and demanded that the group disarm and disband."
-        },
-        {
-          "type": "h",
-          "text": "After the US Withdrawal — Iraq caught between militias and ISIS"
-        },
-        {
-          "type": "p",
-          "text": "The militia expressed defiance after the deadline passed. It remains unclear whether it has complied with the withdrawal order."
-        },
-        {
-          "type": "p",
-          "text": "Iran-backed Iraqi militias have also claimed attacks on US bases across the region in support of Tehran since the United States and Israel launched the war against Iran in late February."
-        }
-      ],
-      "truncated": false,
-      "fx": 6,
-      "source_of_text": "page"
-    },
-    {
-      "id": "cbc-115za24",
-      "source": "cbc",
-      "title": "Iraq puts nationwide security forces on highest alert after militia threat",
-      "summary": "Iraq put its security and military forces on the highest alert on Saturday after the Iran-backed militia Kataib Hezbollah told people living near the U.S. Embassy in Baghdad to move away and…",
-      "byline": "Eman Abouhassira, Ahmed Tolba",
-      "section": "News/World",
-      "published": "2026-12-26T15:38:10.000Z",
-      "firstSeen": "2026-12-26T16:01:25.273Z",
-      "url": "https://www.cbc.ca/news/world/iraq-hezbollah-threat-us-embassy-9.7475004?cmp=rss",
-      "image": {
-        "src": "https://i.cbc.ca/ais/bf29769e-ac2a-45f9-86b4-3636a5f8a85b,1798297894190/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C260%2C5000%2C2812%29%3BResize%3D620",
-        "caption": "Iraqi security forces stand guard near a banner welcoming Prime Minister Ali al-Zaidi to the town of Jurf al-Sakhar, on Dec. 18, the day a government deadline for Kataib Hezbollah to withdraw from the area expired. (Ahmed Saad/Reuters)"
-      },
-      "blocks": [
-        {
-          "type": "h",
-          "text": "Kataib Hezbollah warns people living near U.S. Embassy, threatens PM Ali al-Zaidi's business ties"
-        },
-        {
-          "type": "p",
-          "text": "Iraq put its security and military forces on the highest alert on Saturday after the Iran-backed militia Kataib Hezbollah told people living near the U.S. Embassy in Baghdad to move away and threatened business partners of Prime Minister Ali al-Zaidi."
-        },
-        {
-          "type": "p",
-          "text": "Al-Zaidi, a political novice seen as one of the most pro-U.S. Iraqi leaders to emerge since the toppling of Saddam Hussein following a U.S.-led invasion in 2003, has been trying to crack down on Kataib Hezbollah and other armed factions, pressuring them to hand over their weapons to the state."
-        },
-        {
-          "type": "p",
-          "text": "Earlier on Saturday, Interior Minister Yasser al-Maliki ordered the deployment of security forces across the capital, while the Defence Ministry vowed to implement al-Zaidi's directives as commander-in-chief of the armed forces and to co-ordinate with security agencies to protect vital facilities and interests in the country, a major oil producer."
-        },
-        {
-          "type": "p",
-          "text": "Iranian Foreign Affairs Minister Abbas Araghchi, in a phone call with his Iraqi counterpart on Saturday, appealed for calm and national cohesion in Iraq and for all parties to exercise restraint, Iranian state media reported."
-        },
-        {
-          "type": "p",
-          "text": "Kataib Hezbollah accused al-Zaidi in a statement on Saturday of arresting its members and called on depositors at a bank it said belonged to him to withdraw their funds within three days. It also demanded that employees of companies it linked to al-Zaidi, a multimillionaire, quit their jobs within the same period."
-        },
-        {
-          "type": "list",
-          "ordered": false,
-          "items": [
-            "'No immediate plan' for new military action against Iran, Trump says after meeting with Eisenkot"
-          ]
-        },
-        {
-          "type": "p",
-          "text": "The warning comes a day after Kataib Hezbollah, one of several Iranian-backed armed militias in Iraq, said it had targeted a U.S. base in Kuwait on Thursday in response to what it described as recent American aggression against Iraq."
-        },
-        {
-          "type": "p",
-          "text": "U.S. President Donald Trump has backed al-Zaidi's drive to assert greater state control, including stopping the smuggling of Iraqi oil. That push has put al-Zaidi in direct confrontation with Kataib Hezbollah and with semi-autonomous Kurdish authorities, groups that have become entrenched in Iraq during decades of sectarian strife and that have often defied governments in Baghdad."
-        },
-        {
-          "type": "h",
-          "text": "Trump backs push for more state control"
-        },
-        {
-          "type": "p",
-          "text": "Iraq, an ally of both Tehran and Washington, has long been a battleground for influence between the longtime enemies."
-        },
-        {
-          "type": "p",
-          "text": "Last week, an adviser to Iranian Supreme Leader Ayatollah Mojtaba Khamenei said a drone attack that killed Iranian nationals in Iraq, identified by regional officials as members of the Islamic Revolutionary Guard Corps, would not go unanswered."
-        },
-        {
-          "type": "p",
-          "text": "The adviser, Mohammad Mokhber, described that attack as terrorism and an assault on Iranian interests in Iraq, in comments made to Iraq's ambassador reported by Iranian state media on Tuesday. Iran has blamed the United States for the attack."
-        },
-        {
-          "type": "p",
-          "text": "News outlet Axios cited an American official as saying the U.S. carried out the strike on Iranian elements. Reuters was not immediately able to confirm the report. The Pentagon declined to comment."
-        },
-        {
-          "type": "list",
-          "ordered": false,
-          "items": [
-            "Explosives, street clashes and a security court: Lebanon's high-stakes showdown with Hezbollah"
-          ]
-        },
-        {
-          "type": "p",
-          "text": "Al-Zaidi wants to build greater stability in Iraq and to attract foreign investment in the country, where Iran has steadily gained sway over more than two decades through its militia allies and powerful Shiite politicians linked to them."
-        },
-        {
-          "type": "p",
-          "text": "Earlier this month, al-Zaidi set a deadline ordering Kataib Hezbollah fighters to withdraw from their long-held stronghold in Jurf al-Sakhar, a town about 60 kilometres southwest of Baghdad, and to disarm and disband."
-        },
-        {
-          "type": "p",
-          "text": "The group expressed defiance after the deadline passed, and it was not clear whether it had complied with al-Zaidi's order to withdraw."
-        },
-        {
-          "type": "p",
-          "text": "Iran-backed Iraqi militias have claimed attacks on several U.S. bases across the region in support of Tehran since the U.S. and Israel launched the war with Iran in late February, drawing calls from Gulf states for Baghdad to prevent attacks from Iraqi territory."
         }
       ],
       "truncated": false,
