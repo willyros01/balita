@@ -1,6 +1,6 @@
 {
   "version": "0.17.20",
-  "updated": "2026-12-27T20:01:31.393Z",
+  "updated": "2026-12-27T20:31:29.246Z",
   "sources": [
     {
       "id": "inq",
@@ -53,38 +53,13 @@
   ],
   "articles": [
     {
-      "id": "inqg-1iea5qw",
-      "source": "inqg",
-      "title": "Russian attacks kill 10 in Ukraine as other nations report drone crashes",
-      "summary": "KYIV, Ukraine — Russian attacks across Ukraine killed 10 people, officials said Sunday, as neighboring countries reported drone incursions and crashes. Four people were killed in Ukraine’s front-line…",
-      "byline": "Alexander Magno",
-      "section": "Europe",
-      "published": "2026-12-27T20:01:13.307Z",
-      "firstSeen": "2026-12-27T12:31:05.148Z",
-      "url": "https://globalnation.inquirer.net/354022/russian-attacks-kill-10-in-ukraine-as-other-nations-report-drone-crashes",
-      "image": {
-        "src": "https://globalnation.inquirer.net/files/2026/12/MemorialToFallenUkraineSoldiers-27Dec2026.jpg",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "KYIV, Ukraine — Russian attacks across Ukraine killed 10 people, officials said Sunday, as neighboring countries reported drone incursions and crashes. Four people were killed in Ukraine’s front-line Donetsk region, local head Vadym Filashkin said, with strikes partially destroying two high-rise apartment blocks and damaging 10 more. Another four people were killed in Russian attacks"
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
-    },
-    {
       "id": "inqg-bzimze",
       "source": "inqg",
       "title": "Snowfall brings life to a halt in Indian-controlled Kashmir",
       "summary": "SRINAGAR, India — The fiercest snowfall in a decade has brought life to a standstill in Indian-controlled Kashmir, cutting off villages, plunging parts of the Himalayan region into darkness and…",
       "byline": "Alexander Magno",
       "section": "Asia & Pacific",
-      "published": "2026-12-27T20:01:11.500Z",
+      "published": "2026-12-27T20:31:09.355Z",
       "firstSeen": "2026-12-27T14:31:11.314Z",
       "url": "https://globalnation.inquirer.net/354025/snowfall-brings-life-to-a-halt-in-indian-controlled-kashmir",
       "image": {
@@ -109,7 +84,7 @@
       "summary": "YAOUNDÉ, Cameroon — At least nine women were crushed to death as crowds entered a stadium in Cameroon&#8217;s capital where a French rapper was set to perform on Saturday, according to the…",
       "byline": "Alexander Magno",
       "section": "Africa",
-      "published": "2026-12-27T20:01:11.488Z",
+      "published": "2026-12-27T20:31:09.346Z",
       "firstSeen": "2026-12-27T14:31:11.271Z",
       "url": "https://globalnation.inquirer.net/354028/9-women-killed-in-stamped-before-french-rappers-cameroon-show",
       "image": {
@@ -134,7 +109,7 @@
       "summary": "GEDAREF, Sudan — Thousands of civilians have fled their homes in eastern Sudan as fighting rages near the border with Ethiopia, the United Nations said on Sunday, raising fears that a new front could…",
       "byline": "Alexander Magno",
       "section": "Africa",
-      "published": "2026-12-27T20:01:11.431Z",
+      "published": "2026-12-27T20:31:09.305Z",
       "firstSeen": "2026-12-27T15:31:06.305Z",
       "url": "https://globalnation.inquirer.net/354031/thousands-flee-as-fighting-rages-near-sudan-ethiopia-border",
       "image": {
@@ -151,6 +126,156 @@
       "fx": 6,
       "source_of_text": "summary",
       "why": "doorway HTTP 403; direct HTTP 403"
+    },
+    {
+      "id": "inqg-1iea5qw",
+      "source": "inqg",
+      "title": "Russian attacks kill 10 in Ukraine as other nations report drone crashes",
+      "summary": "KYIV, Ukraine — Russian attacks across Ukraine killed 10 people, officials said Sunday, as neighboring countries reported drone incursions and crashes. Four people were killed in Ukraine’s front-line…",
+      "byline": "Alexander Magno",
+      "section": "Europe",
+      "published": "2026-12-27T20:09:18.000Z",
+      "firstSeen": "2026-12-27T12:31:05.148Z",
+      "url": "https://globalnation.inquirer.net/354022/russian-attacks-kill-10-in-ukraine-as-other-nations-report-drone-crashes",
+      "image": {
+        "src": "https://globalnation.inquirer.net/files/2026/12/MemorialToFallenUkraineSoldiers-27Dec2026.jpg",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "KYIV, Ukraine — Russian attacks across Ukraine killed 10 people, officials said Sunday, as neighboring countries reported drone incursions and crashes. Four people were killed in Ukraine’s front-line Donetsk region, local head Vadym Filashkin said, with strikes partially destroying two high-rise apartment blocks and damaging 10 more. Another four people were killed in Russian attacks"
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
+    },
+    {
+      "id": "bbc-gxvzul",
+      "source": "bbc",
+      "title": "Polls close in Serbia's election for new president weeks after Vučić ousted",
+      "summary": "The campaign has been overshadowed by a factory explosion earlier this month, in which 20 people were killed and 1,800 were injured.",
+      "byline": "George Wright",
+      "section": "",
+      "published": "2026-12-27T20:01:39.000Z",
+      "firstSeen": "2026-12-27T20:31:09.346Z",
+      "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
+      "image": {
+        "src": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9b88/live/24789bd0-0206-11f2-a9ee-63164e9a10c6.jpg",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Polls have closed in Serbia's presidential election to replace long-time nationalist leader Aleksandar Vučić, who quit the post to stand in October's parliamentary vote in which he was ousted by a student-led movement."
+        },
+        {
+          "type": "p",
+          "text": "The frontrunner in Sunday's vote is Radomir Saičić, a 65-year-old chemistry professor with no experience of politics, who was chosen as the Student List candidate."
+        },
+        {
+          "type": "p",
+          "text": "Turnout has been considerably lower than in October's parliamentary elections, officials said."
+        },
+        {
+          "type": "p",
+          "text": "Campaigning has been overshadowed by the devastating blast earlier this month at Serbia's Prva Iskra explosives factory at Barič in which 20 people were killed and 1,800 were injured."
+        },
+        {
+          "type": "p",
+          "text": "Outgoing interior minister Ivica Dačić, who has played a high-profile role in the caretaker government's response to the blast, is among those vying with Saičić for the role."
+        },
+        {
+          "type": "p",
+          "text": "Dačić, the Socialist Party leader and a long-time coalition partner of Vučić, is standing without his backing."
+        },
+        {
+          "type": "p",
+          "text": "Vučić's SNS has not fielded a candidate in protest against what he complained was the political persecution the party has faced since losing power."
+        },
+        {
+          "type": "p",
+          "text": "Boguljub Karić, a wealthy businessman and former telecoms chief, is also standing in the presidential election."
+        },
+        {
+          "type": "p",
+          "text": "Serbia's president serves a five-year term in a largely ceremonial role but nominates prime ministers and commands the armed forces."
+        },
+        {
+          "type": "p",
+          "text": "The munitions factory at the centre of the 12 December explosion was one of the few in Europe that still produces TNT and Serbian officials have not ruled out sabotage."
+        },
+        {
+          "type": "p",
+          "text": "Russia has categorically denied involvement, contradicting a US media report that suggested US intelligence believed Russia's GRU military intelligence was behind it."
+        },
+        {
+          "type": "p",
+          "text": "Ensuring a full and transparent investigation into the Barič blast will be one of the next government's biggest challenges."
+        },
+        {
+          "type": "p",
+          "text": "Saičić, who wants to speed up Serbia's accession towards the EU, said on Friday it was wrong to speculate too soon about who may be to blame for the blast, and that he wanted to wait for the preliminary results of an investigation."
+        },
+        {
+          "type": "p",
+          "text": "If the tragedy is confirmed as anything more than a terrible accident, Serbia's new leaders will be plunged straight into a period of geopolitical uncertainty."
+        },
+        {
+          "type": "p",
+          "text": "The student movement that toppled Vučić and his party's 14 years of political dominance began as a wave of protests demanding accountability for another disaster, the Novi Sad railway station canopy collapse in November 2024 that claimed 16 lives."
+        },
+        {
+          "type": "p",
+          "text": "After two years of investigations, 13 people have been accused of criminal responsibility, but no trial date has yet been set."
+        },
+        {
+          "type": "p",
+          "text": "Dejan Šoškić, whom Student List members voted to become their prime minister-elect earlier this week following their victory in the recent parliamentary elections, was among those casting his vote on Sunday."
+        },
+        {
+          "type": "p",
+          "text": "\"I am glad to see that democracy is returning to our country,\" Šoškić told reporters afterwards."
+        },
+        {
+          "type": "p",
+          "text": "\"Today, Serbia is confirming its democratic path. We have a chance to organise our country as it deserves.\""
+        },
+        {
+          "type": "p",
+          "text": "Šoškić still needs parliamentary approval in order to take office."
+        }
+      ],
+      "truncated": false,
+      "fx": 6,
+      "source_of_text": "page"
+    },
+    {
+      "id": "grd-1b5kbam",
+      "source": "grd",
+      "title": "Caribbean countries offer to mediate talks between Cuba and the US",
+      "summary": "Caricom regional bloc says it ‘stands ready to engage’ with both governments amid tensions The Caribbean Community (Caricom) on Sunday offered to mediate talks between Cuba and the US, as speculation…",
+      "byline": "Edward Helmore",
+      "section": "Cuba",
+      "published": "2026-12-27T19:52:14.000Z",
+      "firstSeen": "2026-12-27T20:31:09.346Z",
+      "url": "https://www.theguardian.com/world/2026/dec/27/caribbean-countries-mediate-talks-cuba-us",
+      "image": {
+        "src": "https://i.guim.co.uk/img/media/f6cd11c813188df8c86aac5f98d3276ec400e2b1/0_0_3573_2858/master/3573.jpg?width=140&quality=85&auto=format&fit=max&s=a37baf0ba073fc35abdb18e775c4c7a1",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Caricom regional bloc says it ‘stands ready to engage’ with both governments amid tensions The Caribbean Community (Caricom) on Sunday offered to mediate talks between Cuba and the US, as speculation grows that the Trump administration could use military force to oust Cuba’s communist government, which has ruled the island since the first days of 1959 . The regional bloc, which brings together 23 developing states and territories in the region, but not the US or Cuba, said it “stands ready to engage” with both governments as an interlocutor to head off a confrontation between the two nations. Continue reading..."
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "direct circuit open after repeated HTTP 403"
     },
     {
       "id": "inqg-1mei3j4",
@@ -21015,90 +21140,6 @@
         {
           "type": "p",
           "text": "Employees working for more than eight hours will be given an additional 30 percent of the hourly rate on Christmas Day. The advisory is also in accordance with Proclamation No. 1006 declaring Dec. 25 as a regular holiday. —Dianne Sampang"
-        }
-      ],
-      "truncated": false,
-      "fx": 6,
-      "source_of_text": "page"
-    },
-    {
-      "id": "bbc-1m7sjfk",
-      "source": "bbc",
-      "title": "Christmas truce between Russia and Ukraine ends with no reports of major strikes",
-      "summary": "The short ceasefire was the first of three brokered by the US earlier this month covering Christmas, the New Year and the Orthodox Christmas.",
-      "byline": "Raffi Berg",
-      "section": "",
-      "published": "2026-12-25T21:14:34.000Z",
-      "firstSeen": "2026-12-25T21:30:57.169Z",
-      "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-      "image": {
-        "src": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/61da/live/15756a50-008a-11f2-bc93-6998beb19a10.jpg",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "A two-day Christmas ceasefire between Russia and Ukraine has ended, with neither side reporting major strikes - although both have accused the other of repeated violations."
-        },
-        {
-          "type": "p",
-          "text": "The temporary pause in hostilities officially ended at 21:01 GMT on Friday"
-        },
-        {
-          "type": "p",
-          "text": "The short ceasefire was the first of three brokered by the US earlier this month covering Christmas, the New Year and the Orthodox Christmas on 7 January."
-        },
-        {
-          "type": "p",
-          "text": "Kyiv and its allies had called for a \"full and continuous\" truce between the Christmases, but Moscow refused an extension."
-        },
-        {
-          "type": "p",
-          "text": "Russia launched a full-scale invasion of Ukraine in February 2022 and currently controls about 20% of Ukrainian territory."
-        },
-        {
-          "type": "p",
-          "text": "\"After nearly five years of war there have been no major long-range strikes reported by either side since the ceasefire began,\" US European Command, which oversees American military operations in Europe, wrote in a post on X earlier on Friday before the truce ended."
-        },
-        {
-          "type": "p",
-          "text": "\"Families on both sides are spending Christmas with a little more peace,\" it added."
-        },
-        {
-          "type": "p",
-          "text": "Russia said Ukraine had broken the ceasefire 3,210 times, while claiming its own troops had observed it fully. Ukraine alleged over 500 violations by Russia."
-        },
-        {
-          "type": "p",
-          "text": "On Friday morning, a senior official in Ukraine's southern Zaporizhzhia region, Ivan Fedorov, said four people had been injured in Russian attacks."
-        },
-        {
-          "type": "p",
-          "text": "He reported 516 Russian strikes on 47 regional settlements in the past 24 hours."
-        },
-        {
-          "type": "p",
-          "text": "Ukraine said at least 16 people were killed in Russian missile and drone attacks in the lead-up to the ceasefire: Nine, including a mother and her two daughters, in the city of Zaporizhzhia and six in Kyiv, where the offices of the International Committee of the Red Cross (ICRC) were set on fire."
-        },
-        {
-          "type": "p",
-          "text": "In the central city of Dnipro, a 58-year-old woman was killed."
-        },
-        {
-          "type": "p",
-          "text": "Russia also reported losses. On Thursday, the governor of the Rostov region said two people had been killed in overnight Ukrainian drone attacks, while his counterpart in the Bryansk region reported one fatality."
-        },
-        {
-          "type": "p",
-          "text": "It was unclear whether the reported attacks in the two regions bordering Ukraine occurred before or after the ceasefire came into effect on Wednesday night."
-        },
-        {
-          "type": "p",
-          "text": "In his annual Christmas Day blessing, Pope Leo XIV on Friday prayed for civilian victims of conflicts around the world, including Ukraine."
-        },
-        {
-          "type": "p",
-          "text": "\"The baby Jesus is born in the gloom of the night to illumine the darkness of our world... Yet how resistant the darkness is, how much it still surrounds us,\" the Pope said from Saint Peter's Basilica in Vatican City."
         }
       ],
       "truncated": false,
