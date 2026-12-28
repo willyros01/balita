@@ -5,10 +5,13 @@
   "summary": "ABUJA, Nigeria — A third stampede in Nigeria during the Christmas holidays has killed at least 12 people, authorities said Sunday. Dozens were killed in two other crushes elsewhere in the country as…",
   "byline": "Dona Policar",
   "section": "Africa",
-  "published": "2026-12-28T00:01:14.341Z",
+  "published": "2026-12-28T00:31:09.757Z",
   "firstSeen": "2026-12-27T23:01:13.340Z",
   "url": "https://globalnation.inquirer.net/354040/third-nigeria-stampede-in-2-days-kills-12-death-toll-hits-51",
-  "image": null,
+  "image": {
+    "src": "https://globalnation.inquirer.net/files/2026/12/AP26360545769407.jpg",
+    "caption": ""
+  },
   "blocks": [
     {
       "type": "p",
@@ -18,5 +21,5 @@
   "truncated": true,
   "fx": 6,
   "source_of_text": "summary",
-  "why": "doorway HTTP 403; direct HTTP 403"
+  "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
 }

@@ -1,6 +1,6 @@
 {
   "version": "0.17.20",
-  "updated": "2026-12-28T00:01:37.758Z",
+  "updated": "2026-12-28T00:31:31.302Z",
   "sources": [
     {
       "id": "inq",
@@ -59,7 +59,7 @@
       "summary": "Dubai, United Arab Emirates — Yemen&#8217;s Houthis said Saudi strikes killed 18 people at a market in Taiz province on Sunday, while government forces instead said a missile fired by the Iran-backed…",
       "byline": "Dona Policar",
       "section": "Middle East",
-      "published": "2026-12-28T00:01:14.412Z",
+      "published": "2026-12-28T00:31:10.396Z",
       "firstSeen": "2026-12-27T22:31:08.315Z",
       "url": "https://globalnation.inquirer.net/354037/houthis-say-18-killed-in-taiz-strike-yemen-gopvt-denies-blame",
       "image": {
@@ -84,10 +84,13 @@
       "summary": "ABUJA, Nigeria — A third stampede in Nigeria during the Christmas holidays has killed at least 12 people, authorities said Sunday. Dozens were killed in two other crushes elsewhere in the country as…",
       "byline": "Dona Policar",
       "section": "Africa",
-      "published": "2026-12-28T00:01:14.341Z",
+      "published": "2026-12-28T00:31:09.757Z",
       "firstSeen": "2026-12-27T23:01:13.340Z",
       "url": "https://globalnation.inquirer.net/354040/third-nigeria-stampede-in-2-days-kills-12-death-toll-hits-51",
-      "image": null,
+      "image": {
+        "src": "https://globalnation.inquirer.net/files/2026/12/AP26360545769407.jpg",
+        "caption": ""
+      },
       "blocks": [
         {
           "type": "p",
@@ -97,7 +100,240 @@
       "truncated": true,
       "fx": 6,
       "source_of_text": "summary",
-      "why": "doorway HTTP 403; direct HTTP 403"
+      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
+    },
+    {
+      "id": "inqg-1hfq4wu",
+      "source": "inqg",
+      "title": "Japan gov&#8217;t warns of burns, swallowing risks from squishy toys",
+      "summary": "TOKYO — Japanese authorities have warned that the misuse of soft, squeezable toys known as &#8220;squishies&#8221; can cause burns and accidental swallowing among children, with nine such cases…",
+      "byline": "Dona Policar",
+      "section": "Asia",
+      "published": "2026-12-28T00:31:09.689Z",
+      "firstSeen": "2026-12-28T00:31:09.689Z",
+      "url": "https://globalnation.inquirer.net/354044/japan-govt-warns-of-burns-swallowing-risks-from-squishy-toys",
+      "image": {
+        "src": "https://globalnation.inquirer.net/files/2026/12/squishy-toy-feat-image-06nov2026-2048x1262-1.jpg",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "TOKYO — Japanese authorities have warned that the misuse of soft, squeezable toys known as &#8220;squishies&#8221; can cause burns and accidental swallowing among children, with nine such cases recorded from April 2021 through September 2026. According to the Consumer Affairs Agency and the National Consumer Affairs Center of Japan, squeezy toys &#8212; popular among children"
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
+    },
+    {
+      "id": "abs-1ikcxg3",
+      "source": "abs",
+      "title": "How to Add a Little Tiffany & Co. Sparkle to Your Holiday Wardrobe As Per Georgina, Liza, Jess, and Vania",
+      "summary": "From sculptural gold links to diamond-accented designs, Georgina Wilson, Liz Uy, Jess Wilson, and Vania Romoff offer festive jewelry inspiration through Tiffany & Co.’s ‘ Love Is a Gift’ holiday…",
+      "byline": "",
+      "section": "",
+      "published": "2026-12-28T00:14:21.000Z",
+      "firstSeen": "2026-12-28T00:31:09.689Z",
+      "url": "https://www.abs-cbn.com/fashion/2026/12/28/tiffany-and-co-love-is-a-gift-0814",
+      "image": null,
+      "blocks": [
+        {
+          "type": "p",
+          "text": "From sculptural gold links to diamond-accented designs, Georgina Wilson, Liz Uy, Jess Wilson, and Vania Romoff offer festive jewelry inspiration through Tiffany & Co.’s ‘ Love Is a Gift’ holiday campaign"
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "headline only by design — this outlet blocks article pages"
+    },
+    {
+      "id": "inq-1mjcvq1",
+      "source": "inq",
+      "title": "Firecracker sellers, public warned by PNP as New Year revelry nears",
+      "summary": "MANILA, Philippines – The Philippine National Police (PNP) on Sunday asked firecracker dealers to observe safety regulations and the public to exercise caution ahead of New Year&#8217;s Eve…",
+      "byline": "dsingson",
+      "section": "",
+      "published": "2026-12-28T00:14:15.000Z",
+      "firstSeen": "2026-12-28T00:31:09.688Z",
+      "url": "https://cebudailynews.inquirer.net/797846/firecracker-sellers-public-warned-by-pnp-as-new-year-revelry-nears",
+      "image": {
+        "src": "https://cebudailynews.inquirer.net/files/2026/12/ipEWCadFX1VNrJWijvUcMTuz34KIp0fNzHcdWc9c-620x389.jpg",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "MANILA, Philippines – The Philippine National Police (PNP) on Sunday asked firecracker dealers to observe safety regulations and the public to exercise caution ahead of New Year’s Eve celebrations following a store explosion in Bulacan that injured six people."
+        },
+        {
+          "type": "p",
+          "text": "The explosion in Barangay Dulong Bayan, San Jose del Monte City on Christmas Eve damaged nearby properties, including a car accessories shop and a residential structure."
+        },
+        {
+          "type": "p",
+          "text": "PNP chief Gen. Jose Melencio Nartatez Jr. said police are reinforcing safety reminders, particularly for those involved in the sale, storage and handling of firecrackers."
+        },
+        {
+          "type": "p",
+          "text": "“Firecrackers require responsible handling, proper storage and constant attention. We want every seller to earn a living safely and every family to welcome the New Year without fear or injury,” he said in a news release."
+        },
+        {
+          "type": "p",
+          "text": "Nartatez reminded retailers to secure the necessary permits and clearances, store their products properly, observe fire safety measures, and prevent unauthorized handling."
+        },
+        {
+          "type": "p",
+          "text": "He also warned against lighting firecrackers near selling areas, residences, vehicles and other places where accidental ignition could cause fires or explosions."
+        },
+        {
+          "type": "p",
+          "text": "Parents and guardians must keep children away from hazardous firecracker activities, he said."
+        },
+        {
+          "type": "p",
+          "text": "Nartatez stressed the need for sustained police operations against prohibited pyrotechnic devices as the Department of Health (DOH) reported a rise in fireworks-related injuries during the Christmas week."
+        },
+        {
+          "type": "p",
+          "text": "The DOH recorded 94 fireworks-related injuries as of early Saturday, higher than the 57 cases reported during the same period in 2025. Most of the victims were children and teenagers."
+        },
+        {
+          "type": "p",
+          "text": "“Proactive law enforcement could save a life and prevent any tragedy as Filipino families celebrate and welcome the New Year. While public information campaigns can raise awareness about the dangers brought by illegal fireworks, visible and prompt police action can turn these guidelines into tangible protection for every Filipino,” Nartatez said."
+        },
+        {
+          "type": "p",
+          "text": "“Every illegal firecracker kept off the streets is a potential injury prevented and a life protected. Our police operations must be firm, sustained, and focused on stopping these dangerous products before they reach the hands of the public.” (Christopher Lloyd Caliwan/PNA)"
+        }
+      ],
+      "truncated": false,
+      "fx": 6,
+      "source_of_text": "page"
+    },
+    {
+      "id": "inq-1l86ehl",
+      "source": "inq",
+      "title": "Japan gov't warns of burns, swallowing risks from squishy toys",
+      "summary": "TOKYO — Japanese authorities have warned that the misuse of soft, squeezable toys known as &#8220;squishies&#8221; can cause burns and accidental swallowing among children, with nine such cases…",
+      "byline": "",
+      "section": "",
+      "published": "2026-12-28T00:11:11.000Z",
+      "firstSeen": "2026-12-28T00:31:09.757Z",
+      "url": "https://globalnation.inquirer.net/354044/japan-govt-warns-of-burns-swallowing-risks-from-squishy-toys",
+      "image": {
+        "src": "https://globalnation.inquirer.net/files/2026/12/squishy-toy-feat-image-06nov2026-2048x1262-1-620x382.jpg",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "TOKYO — Japanese authorities have warned that the misuse of soft, squeezable toys known as &#8220;squishies&#8221; can cause burns and accidental swallowing among children, with nine such cases recorded from April 2021 through September 2026. According to the Consumer Affairs Agency and the National Consumer Affairs Center of Japan, squeezy toys &#8212; popular among children and adults alike&#8211; are mainly made of urethane or silicone and often shaped like food, animals or plants, with some containing liquid or gel. The toys were among the nominees for an annual corporate buzzword award this year. READ: Ecowaste seeks crackdown on unsafe, unauthorized squishy toys [&hellip;]... Keep on reading: Japan gov't warns of burns, swallowing risks from squishy toys"
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
+    },
+    {
+      "id": "abs-1fcvww4",
+      "source": "abs",
+      "title": "Motor na sandaling ipinarada, tinangay sa labas ng convenience store",
+      "summary": "Tinangay ng hindi pa nakikilalang lalaki ang isang motorsiklo sa labas ng convenience store sa Barangay Buhay na Tubig, Imus City, Cavite.",
+      "byline": "",
+      "section": "",
+      "published": "2026-12-28T00:02:26.000Z",
+      "firstSeen": "2026-12-28T00:31:09.757Z",
+      "url": "https://www.abs-cbn.com/news/regions/2026/12/28/motor-na-sandaling-ipinarada-tinangay-sa-labas-ng-convenience-store-0802",
+      "image": null,
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Tinangay ng hindi pa nakikilalang lalaki ang isang motorsiklo sa labas ng convenience store sa Barangay Buhay na Tubig, Imus City, Cavite."
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "headline only by design — this outlet blocks article pages"
+    },
+    {
+      "id": "grd-17p33ti",
+      "source": "grd",
+      "title": "TUC: government cannot solve cost of living crisis ‘by giving workers real-terms pay cuts’",
+      "summary": "Andy Burnham must end wage stagnation and ensure workers benefit from economic growth in 2027, union’s general secretary warns Andy Burnham must ensure Britain’s workers benefit from economic growth…",
+      "byline": "Heather Stewart Economics editor",
+      "section": "TUC",
+      "published": "2026-12-28T00:01:05.000Z",
+      "firstSeen": "2026-12-28T00:31:09.757Z",
+      "url": "https://www.theguardian.com/politics/2026/dec/28/tuc-government-cannot-solve-cost-of-living-crisis-by-giving-workers-real-terms-pay-cuts",
+      "image": {
+        "src": "https://i.guim.co.uk/img/media/8943148b5130aa34a06ae757584d1fc4bf18de3e/1155_0_6004_4802/master/6004.jpg?width=140&quality=85&auto=format&fit=max&s=0049adec220518a8947ca0030066155f",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Andy Burnham must end wage stagnation and ensure workers benefit from economic growth in 2027, union’s general secretary warns Andy Burnham must ensure Britain’s workers benefit from economic growth in 2027, after two lost decades for living standards, the Trades Union Congress (TUC) has warned. TUC research shows that the annual pay of the average worker is just £844 higher in real terms than it was before the global financial crisis of 2008. The study showed that, had wages continued rising at the same pace as before the crash, the worker would now be taking home £18,400 more each year. Continue reading..."
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "direct circuit open after repeated HTTP 403"
+    },
+    {
+      "id": "grd-2heyvl",
+      "source": "grd",
+      "title": "Tony Blair believed Sinn Féin knew about 2004 Northern Bank robbery, Irish archives reveal",
+      "summary": "Files include note on then UK PM’s meeting with Gerry Adams and Martin McGuinness about £26.5m Belfast raid Tony Blair said Sinn Féin’s Gerry Adams and Martin McGuinness knew about the 2004 Northern…",
+      "byline": "Nadeem Badshah",
+      "section": "Northern Ireland",
+      "published": "2026-12-28T00:01:04.000Z",
+      "firstSeen": "2026-12-28T00:31:09.774Z",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/28/tony-blair-sinn-fein-northern-bank-robbery-irish-archives-reveal",
+      "image": {
+        "src": "https://i.guim.co.uk/img/media/80eb2d8fc6a2b82e65363e8fd8aed839b3cf03dc/42_0_1964_1571/master/1964.jpg?width=140&quality=85&auto=format&fit=max&s=716a78f5439181297e04bda62a4c276d",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Files include note on then UK PM’s meeting with Gerry Adams and Martin McGuinness about £26.5m Belfast raid Tony Blair said Sinn Féin’s Gerry Adams and Martin McGuinness knew about the 2004 Northern Bank robbery during a meeting weeks after the heist, files released to the National Archives of Ireland have revealed. About £26.5m was stolen after armed gangs took over the homes of two Northern Bank officials in Belfast and County Down, holding family members hostage to force the staff to load cash from the vaults into vans . Continue reading..."
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "direct circuit open after repeated HTTP 403"
+    },
+    {
+      "id": "grd-pxkcv",
+      "source": "grd",
+      "title": "Obesity crisis fuelled by food firms’ ‘addictive’ products, UK’s top children’s doctor says",
+      "summary": "Prof Steve Turner likens industry to tobacco companies and criticises successive governments’ failure to regulate junk food The food industry is fuelling the obesity epidemic by making “addictive”…",
+      "byline": "Denis Campbell Health policy editor",
+      "section": "Obesity",
+      "published": "2026-12-28T00:01:04.000Z",
+      "firstSeen": "2026-12-28T00:31:11.607Z",
+      "url": "https://www.theguardian.com/society/2026/dec/28/obesity-crisis-fuelled-addictive-products-childrens-doctor",
+      "image": {
+        "src": "https://i.guim.co.uk/img/media/11e4c5f2c95edee073492535ad0b31ee61c6e01d/231_0_2585_2069/master/2585.jpg?width=140&quality=85&auto=format&fit=max&s=9c0f75b21aece082886a1d917d0fe9bf",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Prof Steve Turner likens industry to tobacco companies and criticises successive governments’ failure to regulate junk food The food industry is fuelling the obesity epidemic by making “addictive” products that harm health, as tobacco firms did with cigarettes, the UK’s top children’s doctor has said. The damage being wreaked by unhealthy food will eventually be seen in the same light as smoking’s role in causing cancer and heart disease, Prof Steve Turner said. Continue reading..."
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "direct circuit open after repeated HTTP 403"
     },
     {
       "id": "abs-2o60ic",
@@ -142,6 +378,31 @@
       "fx": 6,
       "source_of_text": "summary",
       "why": "headline only by design — this outlet blocks article pages"
+    },
+    {
+      "id": "mb-cbdqwe",
+      "source": "mb",
+      "title": "3.25 million Filipino families experienced moderate to severe food insecurity in 2026",
+      "summary": "Among the estimated 30.21 million families in the Philippines, 10.8 percent, or about 3.25 million families, grappled with moderate to severe levels of food insecurity, according to the preliminary…",
+      "byline": "",
+      "section": "",
+      "published": "2026-12-27T23:57:00.000Z",
+      "firstSeen": "2026-12-28T00:31:09.689Z",
+      "url": "https://mb.com.ph/article/10950000/business/the-economy/325-million-filipino-families-experienced-moderate-to-severe-food-insecurity-in-2026",
+      "image": {
+        "src": "https://mb.com.ph/manilabulletin/uploads/images/2026/12/28/156717.webp",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Among the estimated 30.21 million families in the Philippines, 10.8 percent, or about 3.25 million families, grappled with moderate to severe levels of food insecurity, according to the preliminary results of the Philippine Statistics Authority’s (PSA) 2026 Annual Poverty Indicators Survey (APIS) released on Sunday, Dec. 27. Conducted from July 8 to 21, the survey covered 45,057 eligible sample households, measuring their experiences of food insecurity over the preceding 12 months. Using the eight Food Insecurity Experience Scale questions developed by the Italy-headquartered Food and Agriculture Organization (FAO), the PSA classified Filipino families into four levels of food security. Families with access to sufficient food, both in quantity and quality, are classified as food secure, while those who face uncertainty about their continued ability to obtain adequate food experience mild food insecurity. Moreover, moderate food insecurity is experienced by families forced to reduce either the quantity or quality of the food they consume, or both. Meanwhile, families experiencing severe food insecurity typically run out of food and, in the worst cases, go one or more days without eating. Based on the PSA’s APIS data, although 59.2 percent of Filipino families were classified as food secure, a combined 40.8 percent experienced food insecurity, comprising 30 percent experiencing mild food insecurity, 8.5 percent experiencing moderate food insecurity, and 2.3 percent experiencing severe food insecurity. The PSA also noted that the prevalence of moderate to severe food insecurity was highest among families with more than 10 members at 15.3 percent. This was followed by families with six to 10 members at 14.5 percent, families with three to five members at 10.3 percent, and two-member families at 9.8 percent. Meanwhile, one-member families registered the lowest rate at 9.1 percent. APIS also measured the prevalence of moderate to severe food insecurity based on the highest educational attainment of household heads. The PSA found that moderate to severe food insecurity was most prevalent among families whose heads had completed early childhood education, at 26.1 percent. Families whose heads had completed primary education registered a rate of 16.6 percent, followed by those who had completed lower secondary education, including junior high school (JHS), at 11.2 percent, and senior high school (SHS) at 10.3 percent. On the other hand, lower percentages were recorded among families whose heads had attained a bachelor’s degree or equivalent at 3.7 percent, and a master’s or doctorate degree or equivalent at only 0.4 percent. The PSA also identified the prevalence of moderate to severe food insecurity across the regions in the Philippines, with Caraga leading at 20.4 percent. Mindoro, Marinduque, Romblon, and Palawan (Mimaropa) region followed closely at 20.3 percent, and Bicol region at 20 percent. Furthermore, Cordillera Administrative Region (CAR) registered the lowest rate at 2.3 percent, followed by Bangsamoro Autonomous Region in Muslim Mindanao (BARMM) at 3.5 percent, and Cagayan Valley at 3.7 percent. Western Visayas and Soccsksargen likewise registered relatively high rates of moderate to severe food insecurity, both at 19.4 percent. Meanwhile, Soccsksargen in south-central Mindanao registered the country’s highest estimated prevalence of severe food insecurity at 5.7 percent, more than twice the national rate of 2.3 percent, according to the PSA’s APIS data. (John Exekiel De Guzman)"
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "direct circuit open after repeated HTTP 403"
     },
     {
       "id": "abs-1v38gst",
@@ -210,7 +471,7 @@
       "truncated": true,
       "fx": 6,
       "source_of_text": "summary",
-      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
+      "why": "doorway HTTP 403; direct HTTP 403"
     },
     {
       "id": "inq-1sr3be9",
@@ -616,7 +877,7 @@
       "firstSeen": "2026-12-27T23:01:13.340Z",
       "url": "https://globalnation.inquirer.net/354040/third-nigeria-stampede-in-2-days-kills-12-death-toll-hits-51",
       "image": {
-        "src": "https://www.inquirer.net/wp-content/uploads/2016/08/inquirer_def_img.jpg",
+        "src": "https://globalnation.inquirer.net/files/2026/12/AP26360545769407-620x286.jpg",
         "caption": ""
       },
       "blocks": [
@@ -803,6 +1064,31 @@
       "source_of_text": "page"
     },
     {
+      "id": "inq-sqz8ay",
+      "source": "inq",
+      "title": "Festive finds and fresh retail openings: Two Chic Manila, FitFlop, and Aesop",
+      "summary": "From Two Chic Manila’s first-ever pop-up to FitFlop’s newly opened SM Nuvali store and Aesop’s festive gift sets, these are the latest retail happenings worth shopping for.... Keep on reading:…",
+      "byline": "",
+      "section": "",
+      "published": "2026-12-27T22:30:00.000Z",
+      "firstSeen": "2026-12-28T00:31:18.698Z",
+      "url": "https://lifestyle.inquirer.net/589427/december-retail-openings/",
+      "image": {
+        "src": "https://lifestyle.inquirer.net/files/2026/12/Screenshot-2026-12-28-at-7.57.46-AM-620x624.png",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "From Two Chic Manila’s first-ever pop-up to FitFlop’s newly opened SM Nuvali store and Aesop’s festive gift sets, these are the latest retail happenings worth shopping for.... Keep on reading: Festive finds and fresh retail openings: Two Chic Manila, FitFlop, and Aesop"
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
+    },
+    {
       "id": "abs-vhwoqw",
       "source": "abs",
       "title": "Hezbollah warns commander's slaying will have 'dangerous consequences'",
@@ -867,6 +1153,31 @@
         {
           "type": "p",
           "text": "YAOUNDÉ, Cameroon — At least nine women were crushed to death as crowds entered a stadium in Cameroon&#8217;s capital where a French rapper was set to perform on Saturday, according to the country&#8217;s state broadcaster. The 27-year-old artist Tiakola, who is on a regional tour to promote his new album, had not performed after the"
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
+    },
+    {
+      "id": "inq-ft5jpr",
+      "source": "inq",
+      "title": "A mixed bag of books to read over the holidays",
+      "summary": "Grab a few books from your growing to-be-read pile and set yourself up for a nice indoor date this holiday season.... Keep on reading: A mixed bag of books to read over the holidays",
+      "byline": "",
+      "section": "",
+      "published": "2026-12-27T22:20:00.000Z",
+      "firstSeen": "2026-12-28T00:31:18.770Z",
+      "url": "https://lifestyle.inquirer.net/589439/a-mixed-bag-of-books-to-read-over-the-holidays/",
+      "image": {
+        "src": "https://lifestyle.inquirer.net/files/2026/12/MV5BMDUwMDI0OTQtNjM0MS00YjM2LWI3NDYtOTVhNTFmZDM3NDViXkEyXkFqcGc_._V1_FMjpg_UX2160_-620x258.jpg",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Grab a few books from your growing to-be-read pile and set yourself up for a nice indoor date this holiday season.... Keep on reading: A mixed bag of books to read over the holidays"
         }
       ],
       "truncated": true,
@@ -1317,106 +1628,6 @@
       "fx": 6,
       "source_of_text": "summary",
       "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
-    },
-    {
-      "id": "inq-1dt7tzi",
-      "source": "inq",
-      "title": "Bus terminal operator in hot water over viral video",
-      "summary": "MANILA, Philippines — The Land Transportation Franchising and Regulatory Board (LTFRB) has issued a show-cause order against the operator of a bus terminal in Metro Manila after a viral video showed…",
-      "byline": "",
-      "section": "",
-      "published": "2026-12-27T21:29:32.000Z",
-      "firstSeen": "2026-12-27T22:01:25.731Z",
-      "url": "https://newsinfo.inquirer.net/2364387/bus-terminal-operator-in-hot-water-over-viral-video",
-      "image": {
-        "src": "https://newsinfo.inquirer.net/files/2022/09/LTFRB-BUS-09172022-300x169.png",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "MANILA, Philippines — The Land Transportation Franchising and Regulatory Board (LTFRB) has issued a show-cause order against the operator of a bus terminal in Metro Manila after a viral video showed the lack of facilities and seats for passengers waiting for buses. In a statement, the LTFRB noted that based on the video uploaded by [&hellip;]... Keep on reading: Bus terminal operator in hot water over viral video"
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
-    },
-    {
-      "id": "inq-tux95c",
-      "source": "inq",
-      "title": "Basti Roque’s mom rejects Herbosa’s theory on son’s death",
-      "summary": "MANILA, Philippines — The mother of Nico Sebastian “Basti” Roque on Sunday rejected former Health Secretary Ted Herbosa’s medical opinion that her son’s death on Dec. 2 may not have been caused by…",
-      "byline": "",
-      "section": "",
-      "published": "2026-12-27T21:27:01.000Z",
-      "firstSeen": "2026-12-27T22:01:27.513Z",
-      "url": "https://newsinfo.inquirer.net/2364384/basti-roques-mom-rejects-herbosas-theory-on-sons-death",
-      "image": {
-        "src": "https://newsinfo.inquirer.net/files/2026/12/News1357796-620x404.jpg",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "MANILA, Philippines — The mother of Nico Sebastian “Basti” Roque on Sunday rejected former Health Secretary Ted Herbosa’s medical opinion that her son’s death on Dec. 2 may not have been caused by hazing but could be due to Dengue Shock Syndrome (DSS). Herbosa, a member of Upsilon Sigma Phi—the University of the Philippines fraternity [&hellip;]... Keep on reading: Basti Roque’s mom rejects Herbosa’s theory on son’s death"
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
-    },
-    {
-      "id": "inq-1nil7c4",
-      "source": "inq",
-      "title": "Palace: No dropping cases vs Sara Duterte even with reconciliation",
-      "summary": "MANILA, Philippines — Any reconciliation between President Marcos and former Vice President Sara Duterte would not mean dropping the criminal charges against her, Malacañang said on Sunday. Palace…",
-      "byline": "",
-      "section": "",
-      "published": "2026-12-27T21:25:17.000Z",
-      "firstSeen": "2026-12-27T21:31:08.908Z",
-      "url": "https://newsinfo.inquirer.net/2364381/palace-no-dropping-cases-vs-sara-duterte-even-with-reconciliation",
-      "image": {
-        "src": "https://newsinfo.inquirer.net/files/2026/12/Front-Page1357686-620x403.jpg",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "MANILA, Philippines — Any reconciliation between President Marcos and former Vice President Sara Duterte would not mean dropping the criminal charges against her, Malacañang said on Sunday. Palace press officer Claire Castro said President Marcos remained open to talks with Duterte but “without preconditions.” “It doesn’t mean that by settling differences [with the President], one [&hellip;]... Keep on reading: Palace: No dropping cases vs Sara Duterte even with reconciliation"
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
-    },
-    {
-      "id": "inq-1u1wz8",
-      "source": "inq",
-      "title": "Hobbled by groin injury, Hollis-Jefferson knocks down shot to seal TNT title",
-      "summary": "Rondae Hollis-Jefferson—limping and all—hit a layup with 1.4 seconds remaining to lift TNT to a 116-115 victory over NLEX on Wednesday to complete a stunning comeback from two games down in the…",
-      "byline": "",
-      "section": "",
-      "published": "2026-12-27T21:21:00.000Z",
-      "firstSeen": "2026-12-27T21:31:08.978Z",
-      "url": "https://sports.inquirer.net/713012/hobbled-by-groin-injury-hollis-jefferson-knocks-down-shot-to-seal-tnt-title",
-      "image": {
-        "src": "https://sports.inquirer.net/files/2026/12/Sports1357810-620x413.jpg",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "Rondae Hollis-Jefferson—limping and all—hit a layup with 1.4 seconds remaining to lift TNT to a 116-115 victory over NLEX on Wednesday to complete a stunning comeback from two games down in the series and capture the PBA Governors’ Cup at Smart Araneta Coliseum. Hobbled by a groin injury, Hollis-Jefferson drove past Deonte Burton—who gave the [&hellip;]... Keep on reading: Hobbled by groin injury, Hollis-Jefferson knocks down shot to seal TNT title"
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "doorway HTTP 403; direct HTTP 403"
     },
     {
       "id": "grd-1ixx6wb",
@@ -2677,6 +2888,31 @@
       "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
     },
     {
+      "id": "mb-hf9s7r",
+      "source": "mb",
+      "title": "Kim Chiu, Romnick Sarmenta take home top acting honors at MMFF 2026 Gabi Ng Parangal",
+      "summary": "Filipino cinema had plenty to celebrate at the 52nd Metro Manila Film Festival Gabi Ng Parangal on Dec. 27 at the Isla Grand Ballroom of the Edsa-Shang-rila Manila. Among the night’s standout moments…",
+      "byline": "",
+      "section": "",
+      "published": "2026-12-27T17:44:00.000Z",
+      "firstSeen": "2026-12-28T00:31:09.757Z",
+      "url": "https://mb.com.ph/article/10949999/entertainment/movies-and-tv/kim-chiu-romnick-sarmenta-take-home-top-acting-honors-at-mmff-2026-gabi-ng-parangal",
+      "image": {
+        "src": "https://mb.com.ph/manilabulletin/uploads/images/2026/12/28/156715.webp",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Filipino cinema had plenty to celebrate at the 52nd Metro Manila Film Festival Gabi Ng Parangal on Dec. 27 at the Isla Grand Ballroom of the Edsa-Shang-rila Manila. Among the night’s standout moments was Kim Chiu's first MMFF Win. She took home the Best Actress award for her performance in \"A Perfect Marriage.\" Kim couldn't hold her excitement sharing how the moment actually made the baby in her tummy move. \"O my gosh! Akala ko manganganak na 'ko! Umiikot na yung ano—Baby, nanalo tayo! My God!' Kim said. \"Hindi ko po maabot ito kung hindi dahil sa 'A Perfect Marriage,' isang pelikula na hindi ko inakala na magagawa ko. Tungkol po ito sa kwento ng isang babae na pangarap mag-kaanak, kaya this is very close to my heart kasi I've always wanted to be a mom,\" she added. Meanwhile, Romnick Sarmenta bagged another MMFF trophy, taking home the Best Actor award for his performance in \"Los Salvajes Bravos.\" The films with the most awards at th 2026 Gabi ng Parangal were \"Amir\" and \"A Perfect Marriage,\" with eight awards each. \"Amir's\" eight trophies include 2nd Best Picture, Best Director, Best Child Performer, Best Cinematography, Best Sound, Best Visual Effects, Best Float, and the Fernando Poe Jr. Memorial Award. Meanwhile, \"A Perfect Marriage\" won 3rd Best Picture, Best Actress, Best Supporting Actor, Best Supporting Actress, Best Editing, Best Musical Score, Best Original Theme Song, and the Gender Sensitivity Award. Here is the full list of winners: Best Picture - \"Los Salvajes Bravos\" 2nd Best Picture – \"Amir\" 3rd Best Picture – \"A Perfect Marriage\" Best Actor Romnick Sarmenta Best Actress Kim Chiu Best Supporting Actor Zac Sibug Best Supporting Actress Eugene Domingo Best Child Performer Argus Aspiras Best Director Zig Dulay Best Screenplay Paolo Dy & Juan Ekis – Los Salvajes Bravos Best Cinematography Albert Banzon – Amir Best Editing Marya Ignacio – A Perfect Marriage Best Production Design Marielle Hizon – Los Salvajes Bravos Best Visual Effects TPO – Amir Best Musical Score Paolo Almaden – A Perfect Marriage Best Sound Immanuel Verona & Fatima Nerikka Salim – Amir Best Original Theme Song \"Sapat Na Tayo\" by Jonathan Manalo – \"A Perfect Marriage\" Best Float Amir Special Awards Gender Sensitivity Award - A Perfect Marriage Fernando Poe Jr. Memorial Award - Amir Gatpuno J. Villegas Cultural Award - Los Salvajes Bravos Kidlat Tahimik Award -2nd Miracle in Cell No. 7 MMFF Icon Award - Vic Sotto & Vice Ganda – The Greatest Showdown Best Student Short Film - Treaty of Purok Siyete Special Recognition Montesa Star of the Night - Christian Vasquez & Bea Binene Urban Smiles Brightest Smile - JM Ibarra & Fyang Smith"
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "direct circuit open after repeated HTTP 403"
+    },
+    {
       "id": "abs-26jk78",
       "source": "abs",
       "title": "PBA: Calvin Oftana savors 'sweetest Christmas' as TNT completes Governors' Cup three-peat",
@@ -3427,7 +3663,7 @@
       "truncated": true,
       "fx": 6,
       "source_of_text": "summary",
-      "why": "direct HTTP 403"
+      "why": "direct circuit open after repeated HTTP 403"
     },
     {
       "id": "mb-13pu30v",
@@ -3603,149 +3839,6 @@
       "fx": 6,
       "source_of_text": "summary",
       "why": "direct circuit open after repeated HTTP 403"
-    },
-    {
-      "id": "grd-1cn6zs6",
-      "source": "grd",
-      "title": "‘David v Goliath’: mother fights for safer buildings after son’s fatal balcony fall",
-      "summary": "Fiona Garrett launched the No More Falls campaign after her 23-year-old son died when a corroded railing gave way When Fiona Garrett received the news in January that her 23-year-old son had died…",
-      "byline": "Jessica Murray Social affairs correspondent",
-      "section": "Housing",
-      "published": "2026-12-27T16:00:55.000Z",
-      "firstSeen": "2026-12-27T16:31:14.640Z",
-      "url": "https://www.theguardian.com/society/2026/dec/27/david-v-goliath-mother-fights-for-safer-buildings-after-sons-fatal-balcony-fall",
-      "image": {
-        "src": "https://i.guim.co.uk/img/media/18c0e7cfbfacea6a3605755f1c0f8799b67ea904/0_87_1307_1044/master/1307.jpg?width=140&quality=85&auto=format&fit=max&s=2bcb8f04daa99f80e2fb1264a4453d8a",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "When Fiona Garrett received the news in January that her 23-year-old son had died suddenly, her mind raced through possibilities. At 17, Joshua Robbins had left rural Northern Ireland to live with his father in London, and she had worried about how he would cope with life in the capital."
-        },
-        {
-          "type": "p",
-          "text": "“I was terrified of the higher crime rates there,” Garrett said. “I immediately thought Josh had been stabbed or he’d been mugged or run over. I never thought it would be something to do with his housing.”"
-        },
-        {
-          "type": "p",
-          "text": "The truth seemed almost incomprehensible. On the evening of 29 January 2026, he stepped out of his fifth-floor flat in Holborn into the communal hallway to see if the takeaway he had ordered had arrived."
-        },
-        {
-          "type": "p",
-          "text": "He leaned against a metal railing to wave to the driver, and the railing, later found to have corroded, gave way. Robbins fell five floors to the ground outside and died on impact."
-        },
-        {
-          "type": "p",
-          "text": "A number of people at the block, Holland and Thurstan Dwellings in the heart of central London, witnessed the fall, and his father, Will, has been left traumatised by seeing the immediate aftermath."
-        },
-        {
-          "type": "p",
-          "text": "The Metropolitan police has opened a corporate manslaughter investigation into Islington and Shoreditch Housing Association (ISHA) which owns and manages the Victorian building that was converted into flats in the 1980s."
-        },
-        {
-          "type": "image",
-          "src": "https://i.guim.co.uk/img/media/a55e419c6dfd46095e7d408bf7a7b4581ac8223a/201_0_4640_3712/master/4640.jpg?width=445&dpr=1&s=none&crop=none",
-          "caption": "Fiona Garrett pictured in London in December. Photograph: Jill Mead/The Guardian"
-        },
-        {
-          "type": "p",
-          "text": "“It genuinely felt like a tornado ripped through my body,” Garrett said. “It felt like from that point on my life was never going to be the same, it was a crossroads and suddenly I was on a completely different path.”"
-        },
-        {
-          "type": "p",
-          "text": "Garrett described her son as a kind and shy young man who had loved gaming – “He would have been absolutely over the moon with the new Grand Theft Auto,” she said. He had a keen interest in history and the armed forces, and loved hearing stories from older people."
-        },
-        {
-          "type": "p",
-          "text": "Her grief over his death quickly galvanised into anger, and a desire for justice and change, regardless of the outcome of criminal proceedings."
-        },
-        {
-          "type": "p",
-          "text": "“I had to take his ashes home in a rucksack and I was just so angry because that was literally all I had left of a whole person, something that could fit into a small bag,” she said."
-        },
-        {
-          "type": "p",
-          "text": "“When I put it on my back, the weight on my shoulders felt like carrying a coffin."
-        },
-        {
-          "type": "p",
-          "text": "“I went into work mode and immediately started thinking, what can we do? I’ve been in that zone every since. I’m not saying it’s healthy, it’s a trauma response for sure, but it’s the only way I can deal with it.”"
-        },
-        {
-          "type": "image",
-          "src": "https://i.guim.co.uk/img/media/ed8fd393cd02456d6e2c55dca5320b796ba1329a/0_0_1088_1445/master/1088.jpg?width=445&dpr=1&s=none&crop=none",
-          "caption": "A young Joshua Robbins with his mother, Fiona Garrett. Photograph: Family handout"
-        },
-        {
-          "type": "p",
-          "text": "Garrett realised the laws around the maintenance of barriers featured a number of grey areas, and set about trying to make it black and white – she wants to create a legal duty for barriers to be stress-tested on a regular basis to prevent future falls."
-        },
-        {
-          "type": "p",
-          "text": "She started the No More Falls campaign and wrote a green paper centred on the Joshua Test, which would require owners and management companies to provide clear, recorded evidence that balconies and communal railings in residential buildings are fit for purpose."
-        },
-        {
-          "type": "p",
-          "text": "“It is about ensuring the structures people instinctively trust every day are not simply assumed to be safe, but can be shown to be safe,” she said. “After a period of five or 10 years, there needs to be a duty, like an MOT, to check.”"
-        },
-        {
-          "type": "p",
-          "text": "In her son’s case, the barrier had been freshly painted just a few weeks earlier – what is not clear is to what extent the corrosion was visible, and whose job it was to report and fix it."
-        },
-        {
-          "type": "p",
-          "text": "Over the past 12 months Garrett, who previously worked in politics and communications, has campaigned fiercely to get the issue noticed by those in power, including during the Holborn and St Pancras byelection in October."
-        },
-        {
-          "type": "p",
-          "text": "She has met the housing minister, Matthew Pennycook, and the Joshua Test has been included in an ongoing government consultation on building safety regulations focused on falling, collision and impact."
-        },
-        {
-          "type": "p",
-          "text": "With Britain’s housing stock getting older, and safety issues cropping up more frequently, Garrett said there was only going to be more urgency to tighten up these laws. She said while huge strides have been made in fire safety post-Grenfell, other areas have been left behind."
-        },
-        {
-          "type": "p",
-          "text": "She also has frustrations at how life has continued for ISHA. The housing association, as lead member of the North River Alliance consortium, has just been granted £86m in the Greater London authority’s affordable homes programme, even while the criminal investigation is ongoing."
-        },
-        {
-          "type": "p",
-          "text": "“It has been really upsetting because it’s like life carries on as normal while we’re still fighting for answers,” she said. “It’s a corporate entity so it’s very difficult because they’re faceless and they’re so vast. It feels like a David v Goliath battle."
-        },
-        {
-          "type": "image",
-          "src": "https://i.guim.co.uk/img/media/9f6d9a5ff89d9d5658862b128861a7b5742db954/456_0_4560_3648/master/4560.jpg?width=445&dpr=1&s=none&crop=none",
-          "caption": "Fiona Garrett in front of a building decorated with a mural featuring a quote from Malcolm X –   ‘The future belongs to those who prepare for it today.’ Photograph: Jill Mead/The Guardian"
-        },
-        {
-          "type": "p",
-          "text": "“But I have this real urge to turn my love for my son and my grief into helping people and stopping anyone else going through what we’re going through. I’m not going to rest.”"
-        },
-        {
-          "type": "p",
-          "text": "Pippa Fleetwood-Read, chief executive of ISHA, said: “Joshua’s death has been deeply saddening for everyone who knew him. Our thoughts and sincerest condolences are with his parents, family, friends and neighbours at what we know will be a difficult time of year."
-        },
-        {
-          "type": "p",
-          "text": "“We continue to give our full cooperation to the police and the coroner, and hope people understand that while investigations are ongoing it would not be appropriate for us to comment further.”"
-        },
-        {
-          "type": "p",
-          "text": "A Met police spokesperson said: “Our investigation remains ongoing, and we continue to liaise closely with the Crown Prosecution Service."
-        },
-        {
-          "type": "p",
-          "text": "“Complex investigations such as this can take some time, and detectives are pursuing several lines of inquiry, including commissioning an expert engineering report. Joshua’s family are being kept updated and are being supported by specialist officers.”"
-        },
-        {
-          "type": "p",
-          "text": "The Greater London authority has been contacted for comment."
-        }
-      ],
-      "truncated": false,
-      "fx": 6,
-      "source_of_text": "page"
     },
     {
       "id": "star-1dutbzu",
@@ -4450,23 +4543,23 @@
       "source_of_text": "page"
     },
     {
-      "id": "mb-1rj2eax",
+      "id": "mb-1fmmml6",
       "source": "mb",
-      "title": "Globe completes 5G upgrades in six Metro Manila cities",
-      "summary": "Telecommunications giant Globe Telecom Inc. is expanding its 5G coverage across Metro Manila to support the growing need for high-speed connectivity as everyday activities become increasingly…",
+      "title": "USDA raises Philippine rice import forecast as domestic harvest slips",
+      "summary": "The United States Department of Agriculture (USDA) has raised its forecast for the Philippines’ rice imports in the current marketing year (MY) to 5.7 million metric tons (MT) after shipments…",
       "byline": "",
       "section": "",
       "published": "2026-12-27T16:00:00.000Z",
-      "firstSeen": "2026-12-27T16:31:22.039Z",
-      "url": "https://mb.com.ph/article/10949987/business/the-stock-market/globe-completes-5g-upgrades-in-six-metro-manila-cities",
+      "firstSeen": "2026-12-27T16:31:27.193Z",
+      "url": "https://mb.com.ph/article/10949989/business/trade-industry/usda-raises-philippine-rice-import-forecast-as-domestic-harvest-slips",
       "image": {
-        "src": "https://mb.com.ph/manilabulletin/uploads/images/2026/12/27/156567.webp",
+        "src": "https://mb.com.ph/manilabulletin/uploads/images/2026/12/27/156527.webp",
         "caption": ""
       },
       "blocks": [
         {
           "type": "p",
-          "text": "Telecommunications giant Globe Telecom Inc. is expanding its 5G coverage across Metro Manila to support the growing need for high-speed connectivity as everyday activities become increasingly digital. In a statement, Globe said it recently completed network improvements in Caloocan, Quezon City, Makati, Taguig, Mandaluyong, and Manila to deliver faster, more responsive mobile connections in these areas. With much of the country’s business and commercial activity concentrated in Metro Manila, the company said reliable connectivity is crucial for customers moving between destinations throughout the day. “Metro Manila is always moving, and our network has to keep pace with the needs of our customers,” said Bong Rebutica, Globe’s general manager for the Greater Manila Area. Rebutica said the company’s commitment to investing across the region’s key cities will let customers enjoy a better mobile experience wherever their day takes them. “By expanding 5G coverage, we are helping customers stay connected for work, school, business, and the moments that matter to them,” he said. From January to September, Globe raised its capital expenditures (capex) by 14 percent year on year to ₱35.8 billion to improve network quality and capacity. The company said about 89 percent of its capex went to data-related requirements, including the installation of 1,481 5G sites to strengthen network coverage. These investments are expected to support Globe’s broader push to improve connectivity, helping businesses grow and enabling more Filipinos to participate in the digital economy. Globe’s 5G outdoor population coverage expanded to more than 98 percent across Metro Manila and key cities in the Visayas and Mindanao as of end-September. It also expanded its 5G footprint beyond key cities by adding 92 towns in the third quarter, bringing total coverage nationwide to 307 towns. The company said this widened its total population coverage in the country to at least 80 percent. Globe remains on track to spend at least $1 billion on capex this year to sustain network improvements while maintaining financial flexibility. Based on its financial report, Globe’s net income fell seven percent to ₱16.48 billion in the first nine months of the year from ₱17.69 billion in the same period last year amid higher expenses."
+          "text": "The United States Department of Agriculture (USDA) has raised its forecast for the Philippines’ rice imports in the current marketing year (MY) to 5.7 million metric tons (MT) after shipments accelerated in the third quarter. In a report published last week, the USDA projected that the Philippines will increase rice imports during MY 2026–2027 by 500,000 MT from its initial estimate of 5.2 million MT amid higher import volumes from July to September. “Imports from July to September 2026 were well above a year earlier, when the September–December 2025 import ban depressed volumes,” the agency said. Citing data from Trade Data Monitor, the USDA said the country imported 1.40 million MT in the third quarter of the year, up by nearly half from 944,000 MT in the same period last year. The USDA said increased imports during MY 2026–2027—which runs from July 2026 to June 2027—reflect the country’s efforts to offset a projected decline in domestic rice production. The agency cut its forecast for expected palay (unmilled rice) production during the marketing year to 19.20 million MT, down 1.2 percent from its initial estimate of 19.44 million MT. In milled-equivalent terms, it also downgraded the production forecast by 1.2 percent to 12.10 million MT from 12.25 million MT in its previous report. “The cuts reflect El Niño effects, reduced water for irrigation, and elevated input costs such as fertilizer and fuel,” the USDA said. In revising its output forecast, the USDA factored in a nearly 18 percent drop in third-quarter palay production to 3.08 million MT, down from 3.75 million MT a year earlier. The USDA also raised its estimate for the country’s MY 2026–2027 rice stocks by more than 13 percent to 2.98 million MT, up from 2.63 million MT originally. “The increase in imports more than offsets the decrease in milled production, so total supply rises, while beginning stocks and consumption are unchanged,” it said. The agency kept its rice consumption forecast at 17.65 million MT, noting that “population-driven demand continues to outweigh the effect of elevated retail prices.” Earlier, the USDA also raised its projection for the Philippines’ rice imports in calendar year 2026 to six million MT, up 500,000 MT from its previous outlook of 5.5 million MT. The revision was attributed to the country’s need to ensure sufficient supplies and buffer stocks amid concerns over El Niño’s potential impact on rice production. Agriculture Secretary Francisco Tiu Laurel recently told reporters that the government expects rice imports to reach around 6.1 million MT, exceeding the USDA’s updated projection. Latest government data showed the country had already imported 4.95 million MT of rice as of Nov. 26, up three percent from the previous record of 4.81 million MT set in 2024."
         }
       ],
       "truncated": true,
@@ -4625,6 +4718,31 @@
       "why": "direct circuit open after repeated HTTP 403"
     },
     {
+      "id": "mb-1rj2eax",
+      "source": "mb",
+      "title": "Globe completes 5G upgrades in six Metro Manila cities",
+      "summary": "Telecommunications giant Globe Telecom Inc. is expanding its 5G coverage across Metro Manila to support the growing need for high-speed connectivity as everyday activities become increasingly…",
+      "byline": "",
+      "section": "",
+      "published": "2026-12-27T16:00:00.000Z",
+      "firstSeen": "2026-12-27T16:31:22.039Z",
+      "url": "https://mb.com.ph/article/10949987/business/the-stock-market/globe-completes-5g-upgrades-in-six-metro-manila-cities",
+      "image": {
+        "src": "https://mb.com.ph/manilabulletin/uploads/images/2026/12/27/156567.webp",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Telecommunications giant Globe Telecom Inc. is expanding its 5G coverage across Metro Manila to support the growing need for high-speed connectivity as everyday activities become increasingly digital. In a statement, Globe said it recently completed network improvements in Caloocan, Quezon City, Makati, Taguig, Mandaluyong, and Manila to deliver faster, more responsive mobile connections in these areas. With much of the country’s business and commercial activity concentrated in Metro Manila, the company said reliable connectivity is crucial for customers moving between destinations throughout the day. “Metro Manila is always moving, and our network has to keep pace with the needs of our customers,” said Bong Rebutica, Globe’s general manager for the Greater Manila Area. Rebutica said the company’s commitment to investing across the region’s key cities will let customers enjoy a better mobile experience wherever their day takes them. “By expanding 5G coverage, we are helping customers stay connected for work, school, business, and the moments that matter to them,” he said. From January to September, Globe raised its capital expenditures (capex) by 14 percent year on year to ₱35.8 billion to improve network quality and capacity. The company said about 89 percent of its capex went to data-related requirements, including the installation of 1,481 5G sites to strengthen network coverage. These investments are expected to support Globe’s broader push to improve connectivity, helping businesses grow and enabling more Filipinos to participate in the digital economy. Globe’s 5G outdoor population coverage expanded to more than 98 percent across Metro Manila and key cities in the Visayas and Mindanao as of end-September. It also expanded its 5G footprint beyond key cities by adding 92 towns in the third quarter, bringing total coverage nationwide to 307 towns. The company said this widened its total population coverage in the country to at least 80 percent. Globe remains on track to spend at least $1 billion on capex this year to sustain network improvements while maintaining financial flexibility. Based on its financial report, Globe’s net income fell seven percent to ₱16.48 billion in the first nine months of the year from ₱17.69 billion in the same period last year amid higher expenses."
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "direct circuit open after repeated HTTP 403"
+    },
+    {
       "id": "mb-1j1r64u",
       "source": "mb",
       "title": "PIDS pushes for expanded LGU role in public transport governance",
@@ -4642,31 +4760,6 @@
         {
           "type": "p",
           "text": "Greater participation of capable local government units (LGUs), particularly in metropolitan regions, highly urbanized cities (HUCs), and provinces, could address fragmented services and weak coordination in the country’s public transport system, according to state-run policy think tank Philippine Institute for Development Studies (PIDS). In a discussion paper titled “Reforming Public Transport Governance in the Philippines” published last Dec. 23, PIDS visiting research fellow Varsolo C. Sunio and senior research fellow Kris F. Abrigo, alongside University of the Philippines (UP) Diliman Institute of Civil Engineering associate professor Sandy Mae A. Gaspay, and researchers Giselle M. Manuel, Jose Alvaro E. Pacheco, and Ma Flora May M. Cerna described the existing Philippine transport system as predominantly “liberal-centralized.” The authors noted in particular that the country’s road-based public transport, such as jeepneys and utility vehicle (UV) Express services, falls under a liberal regime. The provision of public transport in the country is largely driven by the private sector, which provides transportation services through franchises or certificates of public convenience (CPCs) issued and regulated by the Land Transportation Franchising and Regulatory Board (LTFRB). With the government’s relatively limited operational role, private operators assume most of the financial and operational responsibilities under national-level regulation, making this arrangement a liberal-centralized regime. While this arrangement has allowed extensive private-sector participation with a limited fiscal burden on the government, the study identified structural weaknesses, including fragmented service provision, weak system-level coordination, limited responsiveness to local conditions, and inequities arising from profit-driven service allocation. Operators tend to work independently, leaving routes, schedules, transfers, and fares poorly coordinated. In addition to this, private operators often prioritize profitable routes, leaving low-demand or less commercially viable areas underserved. Moreover, the authors highlighted that decisions made primarily at the national level may not adequately reflect the specific transport needs of certain cities and provinces. These weaknesses have also become apparent in the implementation of the Public Transport Modernization Program (PTMP), which, according to the study, has disproportionately shifted financing burdens, operational risks, and transition costs to transport operators. Cited in the study was the experience of a Filipino driver and his wife, featured in a video posted by Commuters 4 Change on its Facebook and Instagram pages last March, wherein the couple recounted earning only ₱300 after a 24-hour pasada. They explained that when diesel cost ₱50 per liter and the daily boundary was ₱1,000, they were still able to provide for their family. However, when fuel expenses rose to ₱2,100 while the boundary remained unchanged, they were left with almost no take-home income. The situation arose during the United States (US)-Iran war, which triggered a sharp increase in global oil prices. Citing a Manila Bulletin report last July, PIDS’ study noted that the Department of Social Welfare and Development (DSWD) had disbursed about ₱9.1 billion in ₱5,000 cash transfers to over 1.8 million public utility vehicle (PUV) drivers, delivery riders, and transport network vehicle service (TNVS) drivers nationwide. The one-time crisis relief assistance was provided under the DSWD’s Assistance to Individuals in Crisis Situation (AICS) program. The authors noted that the assistance was not a lasting mechanism for absorbing fuel-price or demand risks. “It reflects a pattern where the government tends to respond to symptoms with short-term aid rather than taking on a structural role in financing or risk-sharing, leaving the underlying vulnerability of transport workers and operators unresolved,” the authors said. To strengthen system-wide coordination, the study identified functions that capable LGUs may progressively assume, including route and transport network planning, coordination across transport operators and services, as well as monitoring of public transport performance within their jurisdictions. Alongside these reforms, the study recommended the enactment of either House Bill (HB) No. 5347, or the LGU Public Transportation Act, or HB 8291, or the LGU Transportation Act. Both measures would expand LGUs’ franchising authority over locally initiated and contracted public transport services. The authors stressed that devolved franchising authority should be conditional on demonstrated institutional capacity, while authority over routes crossing jurisdictional boundaries should remain with the national government (NG) or be assigned to a metropolitan-level authority. Pending legislation, qualified LGUs with approved local public transport route plans may be authorized to plan routes and recommend franchise grants, with the LTFRB confirming their recommendations. To encourage LGUs to improve their transport planning and management capabilities, the researchers also recommended that the Department of the Interior and Local Government (DILG) incorporate public transport governance indicators into the Seal of Good Local Governance (SGLG). Meanwhile, the study estimated that an HUC operating a network of 100 buses under a gross-cost service contracting arrangement could require an annual subsidy of about ₱130 million to ₱240 million, assuming fare revenues cover 60 percent of total contract costs. As such, the authors urged the Department of Budget and Management (DBM) to recognize subsidies for locally coordinated transport services as recurring funding requirements and ensure that these are earmarked and committed on a multiyear basis. The authors emphasized that these reforms involve not merely the transfer of authority across levels of government, but the establishment of a more coordinated governance regime aimed at providing accessible, affordable, and reliable public transportation. (John Exekiel De Guzman)"
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "direct circuit open after repeated HTTP 403"
-    },
-    {
-      "id": "mb-1fmmml6",
-      "source": "mb",
-      "title": "USDA raises Philippine rice import forecast as domestic harvest slips",
-      "summary": "The United States Department of Agriculture (USDA) has raised its forecast for the Philippines’ rice imports in the current marketing year (MY) to 5.7 million metric tons (MT) after shipments…",
-      "byline": "",
-      "section": "",
-      "published": "2026-12-27T16:00:00.000Z",
-      "firstSeen": "2026-12-27T16:31:27.193Z",
-      "url": "https://mb.com.ph/article/10949989/business/trade-industry/usda-raises-philippine-rice-import-forecast-as-domestic-harvest-slips",
-      "image": {
-        "src": "https://mb.com.ph/manilabulletin/uploads/images/2026/12/27/156527.webp",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "The United States Department of Agriculture (USDA) has raised its forecast for the Philippines’ rice imports in the current marketing year (MY) to 5.7 million metric tons (MT) after shipments accelerated in the third quarter. In a report published last week, the USDA projected that the Philippines will increase rice imports during MY 2026–2027 by 500,000 MT from its initial estimate of 5.2 million MT amid higher import volumes from July to September. “Imports from July to September 2026 were well above a year earlier, when the September–December 2025 import ban depressed volumes,” the agency said. Citing data from Trade Data Monitor, the USDA said the country imported 1.40 million MT in the third quarter of the year, up by nearly half from 944,000 MT in the same period last year. The USDA said increased imports during MY 2026–2027—which runs from July 2026 to June 2027—reflect the country’s efforts to offset a projected decline in domestic rice production. The agency cut its forecast for expected palay (unmilled rice) production during the marketing year to 19.20 million MT, down 1.2 percent from its initial estimate of 19.44 million MT. In milled-equivalent terms, it also downgraded the production forecast by 1.2 percent to 12.10 million MT from 12.25 million MT in its previous report. “The cuts reflect El Niño effects, reduced water for irrigation, and elevated input costs such as fertilizer and fuel,” the USDA said. In revising its output forecast, the USDA factored in a nearly 18 percent drop in third-quarter palay production to 3.08 million MT, down from 3.75 million MT a year earlier. The USDA also raised its estimate for the country’s MY 2026–2027 rice stocks by more than 13 percent to 2.98 million MT, up from 2.63 million MT originally. “The increase in imports more than offsets the decrease in milled production, so total supply rises, while beginning stocks and consumption are unchanged,” it said. The agency kept its rice consumption forecast at 17.65 million MT, noting that “population-driven demand continues to outweigh the effect of elevated retail prices.” Earlier, the USDA also raised its projection for the Philippines’ rice imports in calendar year 2026 to six million MT, up 500,000 MT from its previous outlook of 5.5 million MT. The revision was attributed to the country’s need to ensure sufficient supplies and buffer stocks amid concerns over El Niño’s potential impact on rice production. Agriculture Secretary Francisco Tiu Laurel recently told reporters that the government expects rice imports to reach around 6.1 million MT, exceeding the USDA’s updated projection. Latest government data showed the country had already imported 4.95 million MT of rice as of Nov. 26, up three percent from the previous record of 4.81 million MT set in 2024."
         }
       ],
       "truncated": true,
@@ -4772,83 +4865,6 @@
       "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
     },
     {
-      "id": "grd-pijuok",
-      "source": "grd",
-      "title": "Rail passengers urged to avoid Sunday travel across northern England and to Scotland",
-      "summary": "Strike action and train crew shortages expected to cause significant disruption, particularly on east coast mainline Rail passengers have been advised to avoid travelling on Sunday across northern…",
-      "byline": "Priya Bharadia",
-      "section": "Rail transport",
-      "published": "2026-12-27T15:28:41.000Z",
-      "firstSeen": "2026-12-27T16:01:12.444Z",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/27/rail-passengers-avoid-travel-northern-england-scotland",
-      "image": {
-        "src": "https://i.guim.co.uk/img/media/c6fc989eba21f3d77168bdf4281c4a09eea56b1a/70_0_4201_3361/master/4201.jpg?width=140&quality=85&auto=format&fit=max&s=af8b27ecf8d088d58b4003d63f9314cd",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "Rail passengers have been advised to avoid travelling on Sunday across northern England and on routes into Scotland due to significant disruption to some routes."
-        },
-        {
-          "type": "p",
-          "text": "The east coast mainline between Doncaster, York, Darlington, Newcastle and Edinburgh would be particularly affected, National Rail said, along with some routes across the north-west."
-        },
-        {
-          "type": "p",
-          "text": "A very limited number of TransPennine Express services will be operating, as members of the RMT union strike over pay and working conditions."
-        },
-        {
-          "type": "p",
-          "text": "CrossCountry and Northern services are also expected to face more problems with train crew availability. Both operators have eased ticket restrictions."
-        },
-        {
-          "type": "p",
-          "text": "CrossCountry said most services on its Bristol to Plymouth route would not run, and only some services would run on its routes between Edinburgh and Derby via Newcastle, Leeds and Sheffield; Manchester and Birmingham; Derby and Bristol; and Birmingham and Bristol."
-        },
-        {
-          "type": "p",
-          "text": "Passengers will also face disruption on routes from Nottingham to Coleshill Parkway and Cardiff, with rail replacement buses between Coleshill Parkway and Birmingham New Street."
-        },
-        {
-          "type": "p",
-          "text": "National Rail posted on X: “Where problems are expected, trains will be significantly disrupted and trains that do run are expected to be extremely busy, we strongly advise you to avoid travelling if you can.”"
-        },
-        {
-          "type": "p",
-          "text": "London North Eastern Railway (LNER) is planning to run a full timetable, but expects its services to be “exceptionally busy” with “significantly more customers on board than originally anticipated”. The operator has also advised customers to avoid travel if possible and said LNER tickets dated 27 December could be used until and including 30 December."
-        },
-        {
-          "type": "image",
-          "src": "https://i.guim.co.uk/img/media/280cde517c608d02f5e5c19f653cae0489b8c855/0_0_5472_3648/master/5472.jpg?width=445&dpr=1&s=none&crop=none",
-          "caption": "LNER advised customers to avoid travelling if possible on Sunday as its services were expected to be ‘exceptionally busy’.  Photograph: Murdo MacLeod/The Guardian"
-        },
-        {
-          "type": "p",
-          "text": "Sam Woolley, the director of operations at the Rail Delivery Group industry body, apologised for any disruption and urged passengers to avoid travelling if possible on the affected routes on Sunday. “If you do need to travel, please check your journey before setting off using nationalrail.co.uk or your train operator’s website,” he said."
-        },
-        {
-          "type": "p",
-          "text": "Network Rail’s festive engineering work is also continuing, with services at Birmingham New Street station not resuming until 29 December."
-        },
-        {
-          "type": "p",
-          "text": "Services at Paddington station in London will be affected until Monday 4 January, with no Great Western Railway trains to or from the station before then."
-        },
-        {
-          "type": "p",
-          "text": "No tickets are available for Edinburgh to London services and vice versa, according to analysis by the BBC on Sunday morning. The earliest available rail ticket from Edinburgh to London shown was for Tuesday."
-        },
-        {
-          "type": "p",
-          "text": "A customer from an affected area of the north of England, Sam Dickinson, who is an HR consultant, told the BBC he had experienced “disgraceful service” after “over 50 people on the platform [were] refused entry” for a Newcastle-bound service."
-        }
-      ],
-      "truncated": false,
-      "fx": 6,
-      "source_of_text": "page"
-    },
-    {
       "id": "grd-u7hygp",
       "source": "grd",
       "title": "‘No basis’ to suggest majority in Northern Ireland wish to leave UK, says NIO",
@@ -4941,78 +4957,6 @@
       "fx": 6,
       "source_of_text": "summary",
       "why": "headline only by design — this outlet blocks article pages"
-    },
-    {
-      "id": "grd-t19y1v",
-      "source": "grd",
-      "title": "Vodafone says ‘limited information about some customers’ accessed in cyber-attack",
-      "summary": "Telecoms firm is latest UK company to be hit but says fewer than 25,000 customers affected by 22 December breach Cybercriminals stepped up their attacks on major British businesses through the…",
-      "byline": "Julia Kollewe",
-      "section": "Vodafone",
-      "published": "2026-12-27T15:18:24.000Z",
-      "firstSeen": "2026-12-27T15:31:06.338Z",
-      "url": "https://www.theguardian.com/business/2026/dec/27/vodafone-says-limited-information-about-some-customers-affected-by-cyber-attack",
-      "image": {
-        "src": "https://i.guim.co.uk/img/media/893bd39eadb939f26880456f38c7d1be9f33be96/479_30_2834_2269/master/2834.jpg?width=140&quality=85&auto=format&fit=max&s=f8662254a5ffa9cf9797c34d484f3ade",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "Cybercriminals stepped up their attacks on major British businesses through the festive period with Vodafone becoming the latest to suffer an attack on its customer records systems."
-        },
-        {
-          "type": "p",
-          "text": "The FTSE 100-listed company, which operates the largest mobile phone network in the UK and has about 30 million customers, said the breach on 22 December affected “limited parts” of its systems and compromised “limited information about some customers”."
-        },
-        {
-          "type": "p",
-          "text": "It said fewer than 25,000 customers were affected and it had immediately taken the systems concerned offline. After the move, the telecoms company contacted each of these customers to advise them what steps they could take to protect themselves, it said. The incident had not affected communication services, it added."
-        },
-        {
-          "type": "p",
-          "text": "There has been a growing wave of cyber-attacks on large businesses and UK government departments, including the supermarket Sainsbury’s, the airlines Ryanair, Wizz Air and Jet2, the hotel chain Premier Inn, the fashion retailer New Look and the investment platforms AJ Bell and Hargreaves Lansdown. Eurostar was targeted by hackers days before Christmas."
-        },
-        {
-          "type": "p",
-          "text": "Vodafone said on Sunday: “We identified unauthorised access to limited parts of our digital environment and immediately took the affected systems offline to restrict that access."
-        },
-        {
-          "type": "p",
-          "text": "“Our investigation confirmed that an unauthorised third party accessed limited information about some customers. We notified affected customers directly about the incident, the information that may have been accessed, our response and steps they can take to protect themselves."
-        },
-        {
-          "type": "p",
-          "text": "“We’ve detected no further suspicious activity since the incident. We’ve notified UK authorities and regulators as standard practice and will continue taking steps to protect affected customers.”"
-        },
-        {
-          "type": "p",
-          "text": "The information accessed varied from customer to customer, and Vodafone said it had contacted each of them directly to explain what specific information of theirs was involved and any steps they needed to take."
-        },
-        {
-          "type": "p",
-          "text": "Earlier this year, Vodafone took full control of Vodafone Three, the UK’s biggest mobile operator, in a £4.3bn buyout deal with the Hong Kong conglomerate CK Hutchison."
-        },
-        {
-          "type": "p",
-          "text": "VodafoneThree serves about 28 million mobile customers and 1.9 million fixed broadband customers across the UK, including consumers and businesses."
-        },
-        {
-          "type": "p",
-          "text": "after newsletter promotion"
-        },
-        {
-          "type": "p",
-          "text": "Britain is being hit by more than 100 cyber-attacks a week that affect people’s personal information, the national data watchdog revealed in mid-December, with 2026 looking set to be the worst hacking year on record."
-        },
-        {
-          "type": "p",
-          "text": "The Information Commissioner’s Office said on 18 December that the number of reported hacks of personal information had reached 3,270 for the first nine months of this year, almost surpassing the total for 2025 with three months still to be counted."
-        }
-      ],
-      "truncated": false,
-      "fx": 6,
-      "source_of_text": "page"
     },
     {
       "id": "bbc-64l5fo",
@@ -7257,31 +7201,6 @@
       "why": "headline only by design — this outlet blocks article pages"
     },
     {
-      "id": "inqg-stsv8s",
-      "source": "inqg",
-      "title": "Singapore to keep up diplomatic momentum to achieve Asean goals",
-      "summary": "SINGAPORE – If 2026 was a big year for active diplomacy for Singapore, the coming one is set to be even more so. The Government has indicated that it intends to keep up the momentum of bilateral…",
-      "byline": "dlejano",
-      "section": "Asia & Pacific",
-      "published": "2026-12-27T12:15:48.000Z",
-      "firstSeen": "2026-12-27T04:31:11.125Z",
-      "url": "https://globalnation.inquirer.net/353943/singapore-to-keep-up-diplomatic-momentum-to-achieve-asean-goals",
-      "image": {
-        "src": "https://globalnation.inquirer.net/files/2026/12/Prime-Minister-Lawrence-Wong1.jpg",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "SINGAPORE – If 2026 was a big year for active diplomacy for Singapore, the coming one is set to be even more so. The Government has indicated that it intends to keep up the momentum of bilateral engagements, and has also set out ambitious goals for its chairmanship of ASEAN. Behind the firm handshakes, lengthy"
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
-    },
-    {
       "id": "bbc-d4922w",
       "source": "bbc",
       "title": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
@@ -7771,6 +7690,181 @@
         {
           "type": "p",
           "text": "With files from Emma Marshall"
+        }
+      ],
+      "truncated": false,
+      "fx": 6,
+      "source_of_text": "page"
+    },
+    {
+      "id": "cbc-fwqg8f",
+      "source": "cbc",
+      "title": "Painting from northern artist, Indigenous tradition inspire Winnipeg Jets jerseys",
+      "summary": "The newest Winnipeg Jets alternate jersey has its roots in northern Manitoba — and in First Nations tradition. A painting by a Cree artist, and the northern lights, helped inspire the jersey.",
+      "byline": "Eric Westhaver",
+      "section": "News/Canada/Manitoba",
+      "published": "2026-12-27T11:00:00.000Z",
+      "firstSeen": "2026-12-28T00:31:09.757Z",
+      "url": "https://www.cbc.ca/news/canada/manitoba/winnipeg-jets-jersey-northern-lights-9.7474017?cmp=rss",
+      "image": {
+        "src": "https://i.cbc.ca/ais/4d01cd22-1ffd-4055-9b69-764a38aca764,1798075340064/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C535%2C5712%2C3213%29%3BResize%3D620",
+        "caption": "The Winnipeg Jets Hometown Remix jerseys, released earlier this season, show a northern lights motif inspired by a painting by a northern Manitoba artist. (Jeremy Desroches/CBC)"
+      },
+      "blocks": [
+        {
+          "type": "h",
+          "text": "Piece by Jasyn Bighetty Lucas played key role in alternate uniform"
+        },
+        {
+          "type": "p",
+          "text": "The newest Winnipeg Jets alternate jersey has its roots in northern Manitoba — and in First Nations tradition."
+        },
+        {
+          "type": "p",
+          "text": "A painting by a Cree artist at True North Sports and Entertainment's Winnipeg headquarters, and the northern lights, helped inspire the jersey."
+        },
+        {
+          "type": "p",
+          "text": "The story behind the jersey design begins in northern Manitoba, with painter Jasyn Bighetty Lucas. Born in Flin Flon in 1979, Bighetty Lucas was adopted by a family in Thompson, part of the Sixties Scoop."
+        },
+        {
+          "type": "p",
+          "text": "A member of Mathias Colomb Cree Nation who recently moved to Pembroke, Ont., he often explores northern Manitoban and Cree imagery. Exploring meaningful parts of his own identity and finding peace within is part of making his art."
+        },
+        {
+          "type": "p",
+          "text": "\"I discovered that my paintings were not my paintings, but the paintings that the ancestors have provided me,\" Bighetty Lucas said."
+        },
+        {
+          "type": "p",
+          "text": "\"They have always been an integral part of my medicine and an essential part of my growth.\""
+        },
+        {
+          "type": "p",
+          "text": "The northern lights are key to that. In Cree culture, they are sacred — a visual representation of loved ones in the spirit world, watching and guiding the living below."
+        },
+        {
+          "type": "p",
+          "text": "One of his pieces, which is made up of a large painting and two smaller ones, combines that with the Jets. The painting shows a night scene, with a wolf howling at the sky and the northern lights overhead — including a Jets logo within the lights themselves."
+        },
+        {
+          "type": "p",
+          "text": "The original art piece by Jasyn Bighetty Lucas, as seen at True North's offices, that inspired the jersey design. (Supplied by True North Sports and Entertainment)"
+        },
+        {
+          "type": "p",
+          "text": "That piece came into the possession of Manitoba Keewatinowi Okimakanak Grand Chief Garrison Settee."
+        },
+        {
+          "type": "p",
+          "text": "Settee and Mark Chipman, a co-owner of the Jets, have worked together in the past. Chipman has donated signed jerseys and gifts to MKO for northern families going through hard times."
+        },
+        {
+          "type": "p",
+          "text": "Kevin Chief, True North's senior adviser of community development, relayed a story he'd been told by Chipman — that he had been walking near his cottage when he encountered a wolf."
+        },
+        {
+          "type": "p",
+          "text": "Kevin Chief, True North's senior adviser of community development, says the jersey is a celebration of Manitoba and Indigenous culture. (Jeremy Desroches/CBC)"
+        },
+        {
+          "type": "p",
+          "text": "\"He said it was, of course, somewhat alarming, but it was a bit of an awe moment. The wolf kind of just bowed its head and looked, and just kind of gracefully went back on its way,\" Chief said."
+        },
+        {
+          "type": "p",
+          "text": "Two days later, without hearing of the story, Settee gifted the three-painting piece to Chipman. It's mounted on the wall in True North's office in downtown Winnipeg."
+        },
+        {
+          "type": "p",
+          "text": "\"It meant a lot to him, and it has always sat in his office. Anyone who goes to visit Mark Chipman, it's the very first thing you see in the office,\" Chief said."
+        },
+        {
+          "type": "p",
+          "text": "The NHL and official jersey supplier Fanatics started the Hometown Remix program this year. According to the two groups, it's meant to \"uniquely and authentically celebrate the fans, fabric, and local culture of each NHL team and the cities they call home.\""
+        },
+        {
+          "type": "p",
+          "text": "All 32 teams are taking part, wearing the jerseys for some games."
+        },
+        {
+          "type": "p",
+          "text": "Winnipeg didn't have to go far for inspiration. Like Bighetty Lucas' painting, the new jersey shows striping and logos designed like the northern lights, along with other touches."
+        },
+        {
+          "type": "p",
+          "text": "A look inside the hem of the jersey. (Jeremy Desrochers/CBC)"
+        },
+        {
+          "type": "p",
+          "text": "A howling wolf, like the one Chipman saw and Bighetty Lucas painted, is inside the back hem."
+        },
+        {
+          "type": "p",
+          "text": "\"To be able to build in some of the beauty, the strength, the resiliency of Manitoba's North and then showcase it on jerseys — not only are they absolutely beautiful, but they've caught the attention of North American professional sports. They're unbelievable,\" Chief said."
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "More stories from Northern Manitoba"
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Settee said in a statement that it's an honour to know the gift to Chipman led to a northern Manitoba artist's role in the jersey."
+        },
+        {
+          "type": "p",
+          "text": "\"It's a beautiful way to showcase our talent,\" he said in the statement. \"The Winnipeg Jets aren't just a source of pride for southern Manitoba, but for all Manitobans.\""
+        },
+        {
+          "type": "h",
+          "text": "Artist to be honoured"
+        },
+        {
+          "type": "p",
+          "text": "Bighetty Lucas will be honoured during the home game against the Pittsburgh Penguins on Feb. 21. WASAC Night is an annual game where the Winnipeg Aboriginal Sport Achievement Centre and Indigenous youth and sport are celebrated."
+        },
+        {
+          "type": "p",
+          "text": "Chief is a fan of Bighetty Lucas' work and believes sharing art and culture is a way to build relationships between communities."
+        },
+        {
+          "type": "p",
+          "text": "\"We recognize that we can't tell people when something's important. You have to show people, and the best way to show people when something is important is to celebrate, through stories, through songs, through beautiful art,\" Chief said."
+        },
+        {
+          "type": "p",
+          "text": "\"I don't think there has been a more beautiful and better way to showcase and celebrate our collective history in Manitoba than through the art of Jasyn.\""
+        },
+        {
+          "type": "p",
+          "text": "Bighetty Lucas is a member of Mathias Colomb Cree Nation. A survivor of the Sixties Scoop, he often shares imagery from the north and Cree tradition in his work. (Zoom)"
+        },
+        {
+          "type": "p",
+          "text": "Bighetty Lucas said he's a fan of the jerseys."
+        },
+        {
+          "type": "p",
+          "text": "\"Right away, I was like, 'Oh my God, they're beautiful.' The colours are great, they look gorgeous, and they reminded me of the paintings that I've done,\" he said."
+        },
+        {
+          "type": "p",
+          "text": "\"I hope it brings a sense of good medicine, of family, of teamwork, brotherhood, sportsmanship, peace and healing and friendship. Some things you take on the ice, some things you leave on the ice.\""
+        },
+        {
+          "type": "p",
+          "text": "Northern lights, northern art inspire new Winnipeg Jets jerseys"
+        },
+        {
+          "type": "h",
+          "text": "ABOUT THE AUTHOR"
+        },
+        {
+          "type": "p",
+          "text": "Eric Westhaver is a journalist with CBC Manitoba, working out of Flin Flon. Born and raised in the north, Eric worked with the Flin Flon Reminder for nine years before joining CBC in 2025. His email is eric.westhaver@cbc.ca."
         }
       ],
       "truncated": false,
@@ -11248,31 +11342,6 @@
       "why": "direct circuit open after repeated HTTP 403"
     },
     {
-      "id": "mb-1qog05p",
-      "source": "mb",
-      "title": "Guard kills 2 in Bulacan Christmas rampage",
-      "summary": "A workplace dispute turned deadly on Christmas Day when a security guard allegedly shot two convenience store employees before turning the gun on himself in Guiguinto, Bulacan, leaving two dead and…",
-      "byline": "",
-      "section": "",
-      "published": "2026-12-27T06:40:00.000Z",
-      "firstSeen": "2026-12-27T07:01:12.466Z",
-      "url": "https://mb.com.ph/article/10949960/philippines/metro-manila/guard-kills-2-in-bulacan-christmas-rampage",
-      "image": {
-        "src": "https://mb.com.ph/manilabulletin/uploads/images/2026/12/27/156673.webp",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "A workplace dispute turned deadly on Christmas Day when a security guard allegedly shot two convenience store employees before turning the gun on himself in Guiguinto, Bulacan, leaving two dead and one wounded. The bloody incident occurred at a convenience store in Barangay Sta. Rita on December 25, shortly after the Noche Buena celebration. According to Police Major Demosthenes G. Desiderio Jr., Guiguinto officer-in-charge chief of police, the shooting was allegedly triggered by a work-related disagreement between the guard and a store employee. Police said the guard suddenly opened fire on two store workers, killing one on the spot and wounding another. The wounded employee, 22, managed to flee and reach a hospital, where he is recovering. After shooting the employees, the guard turned his gun on himself, dying from a self-inflicted gunshot wound. Desiderio said no customers were inside the store when the shooting erupted, preventing further casualties. With no other eyewitnesses, investigators are relying on the surviving employee to help establish the circumstances surrounding the deadly Christmas Day shooting."
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "direct circuit open after repeated HTTP 403"
-    },
-    {
       "id": "mb-dzb5vh",
       "source": "mb",
       "title": "Quirino under state of calamity as El Niño agri damage tops P308 M",
@@ -11290,6 +11359,31 @@
         {
           "type": "p",
           "text": "The provincial government of Quirino has declared a state of calamity after El Niño caused more than P308 million in agricultural losses, affecting 8,721 farmers and fisherfolk in the province. The Sangguniang Panlalawigan unanimously approved Resolution No. 574-2026 on Dec. 14, following a recommendation from the Provincial Disaster Risk Reduction and Management Council (PDRRMC). Provincial Agriculturist Jo Danice Bicos reported during a special PDRRMC meeting on Dec. 10 that the prolonged dry spell has affected 9,022.34 hectares of agricultural land in six municipalities. Bicos said of the total affected area, 3,138.42 hectares were classified as totally damaged, while 5,883.92 hectares sustained partial damage. Rice, corn, high-value crops, and fisheries logged P308,047,478.58 in damage. The provincial assessment showed that 30.65 percent of Quirino’s farmers were affected, exceeding the 30 percent livelihood-impact threshold cited by officials in recommending the calamity declaration. The declaration allows the provincial government to mobilize emergency funds and resources for relief and rehabilitation. It also triggers an automatic 60-day price freeze on basic necessities under Republic Act No. 7581, or the Price Act. Meanwhile, the administration of Gov. Julius Caesar Vaquilar, in partnership with Quirino Rep. Midy Cua, announced P5,000 in cash assistance for every qualified farmer and fisherfolk affected by the dry spell. Distribution was scheduled on Dec. 22 for beneficiaries from Aglipay, Cabarroguis, and Saguday, and Dec. 23 for Diffun at the Provincial Capitol Gymnasium in Cabarroguis. Beneficiaries from Maddela and Nagtipunan are scheduled to receive their assistance in January, with the specific dates and venues to be announced. If all 8,721 affected farmers and fisherfolk qualify, the cash assistance would amount to approximately P43.61 million. However, the provincial government has yet to disclose the final number of qualified beneficiaries and the total amount distributed. Nagtipunan declared a state of calamity on Sept. 7 due to the effects of El Niño. The Department of Trade and Industry clarified that the automatic price freeze covers basic necessities, while prime commodities are not automatically included but may be subjected to separate price-control measures under applicable regulations. In a Dec. 22 advisory, the Philippine Atmospheric, Geophysical, and Astronomical Services Administration confirmed that a very strong El Niño remains in the tropical Pacific and expected to persist into the first quarter of 2027, raising concerns over continued dry conditions and further agricultural losses."
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "direct circuit open after repeated HTTP 403"
+    },
+    {
+      "id": "mb-1qog05p",
+      "source": "mb",
+      "title": "Guard kills 2 in Bulacan Christmas rampage",
+      "summary": "A workplace dispute turned deadly on Christmas Day when a security guard allegedly shot two convenience store employees before turning the gun on himself in Guiguinto, Bulacan, leaving two dead and…",
+      "byline": "",
+      "section": "",
+      "published": "2026-12-27T06:40:00.000Z",
+      "firstSeen": "2026-12-27T07:01:12.466Z",
+      "url": "https://mb.com.ph/article/10949960/philippines/metro-manila/guard-kills-2-in-bulacan-christmas-rampage",
+      "image": {
+        "src": "https://mb.com.ph/manilabulletin/uploads/images/2026/12/27/156673.webp",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "A workplace dispute turned deadly on Christmas Day when a security guard allegedly shot two convenience store employees before turning the gun on himself in Guiguinto, Bulacan, leaving two dead and one wounded. The bloody incident occurred at a convenience store in Barangay Sta. Rita on December 25, shortly after the Noche Buena celebration. According to Police Major Demosthenes G. Desiderio Jr., Guiguinto officer-in-charge chief of police, the shooting was allegedly triggered by a work-related disagreement between the guard and a store employee. Police said the guard suddenly opened fire on two store workers, killing one on the spot and wounding another. The wounded employee, 22, managed to flee and reach a hospital, where he is recovering. After shooting the employees, the guard turned his gun on himself, dying from a self-inflicted gunshot wound. Desiderio said no customers were inside the store when the shooting erupted, preventing further casualties. With no other eyewitnesses, investigators are relying on the surviving employee to help establish the circumstances surrounding the deadly Christmas Day shooting."
         }
       ],
       "truncated": true,
@@ -12571,31 +12665,6 @@
       "why": "direct circuit open after repeated HTTP 403"
     },
     {
-      "id": "mb-vn45y",
-      "source": "mb",
-      "title": "Lacson to VP Sotto: Ignore the distractions, focus on the mission",
-      "summary": "Newly-installed Vice President Vicente “Tito” Sotto III should just ignore the distractions and focus on his mission as he begins his new role. Sen. Panfilo “Ping” Lacson said this is his New Year’s…",
-      "byline": "",
-      "section": "",
-      "published": "2026-12-27T05:01:00.000Z",
-      "firstSeen": "2026-12-27T05:31:12.753Z",
-      "url": "https://mb.com.ph/article/10949947/philippines/national/span-stylecolor-rgb0-0-0-font-family-gilroy-font-size-15px-font-weight-400-text-align-start-white-space-normal-display-inline-importantlacson-to-vp-sotto-ignore-the-distractions-focus-on-the-missionspan",
-      "image": {
-        "src": "https://mb.com.ph/manilabulletin/uploads/images/2026/12/27/156659.webp",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "Newly-installed Vice President Vicente “Tito” Sotto III should just ignore the distractions and focus on his mission as he begins his new role. Sen. Panfilo “Ping” Lacson said this is his New Year’s wish to his good friend and former colleague in the Senate after the new Vice President earned criticism from some sectors after he took on the role of the second highest public official in the country after Sara Duterte was convicted. Lacson said it is imperative for Sotto to set aside baseless accusations while remaining mindful of criticisms that “matter.” The senator made the call after Duterte made remarks saying Sotto should have not accepted the vice president position out of “delicadeza” since he was one of the senator-judges who voted to convict her during her impeachment trial. He advised the new vice president to dedicate his limited time and energy to doing what is right for the country and people. “My New Year’s wish (and unsolicited advice) for my good friend, VP Tito Sotto: Ignore the distractions; focus on the mission. Stop talking and thinking about her, but mind the criticisms that matter. Dedicate your energy and limited time to doing what is right for our country and people, and let your legacy write itself,” Lacson said in a post on X. https://x.com/iampinglacson/status/2137000146265366751 Following his installation as Vice President, Sotto has vowed to hit the ground running and disclosed plans to meet with his predecessors, including former Vice Presidents Leonor Robredo and Gloria Macapagal-Arroyo, to seek their advice on how to do his job. Sotto also assured he would not be distracted by criticisms including even after the ousted vice president made the “delicadeza” remark. The veteran lawmaker noted that assuming the vice presidency is a constitutional duty following his nomination by the President, who is required under the Constitution to nominate a replacement from among members of Congress. Earlier, Lacson called Sotto a “damn good” choice by the President for the post, citing his long years of public service in both the executive and legislative branches."
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "direct circuit open after repeated HTTP 403"
-    },
-    {
       "id": "abs-1mqw5cq",
       "source": "abs",
       "title": "Army, NPA clash in Batangas City on communist party anniversary",
@@ -12616,31 +12685,6 @@
       "fx": 6,
       "source_of_text": "summary",
       "why": "headline only by design — this outlet blocks article pages"
-    },
-    {
-      "id": "mb-qjsd37",
-      "source": "mb",
-      "title": "Man stabbed repeatedly in Mandaluyong; attacker nabbed",
-      "summary": "A 41-year-old man was repeatedly stabbed in the head, face, and body by a 44-year-old attacker who later barricaded himself inside an establishment in Mandaluyong City on Saturday, Dec. 26. Police…",
-      "byline": "",
-      "section": "",
-      "published": "2026-12-27T04:51:00.000Z",
-      "firstSeen": "2026-12-27T08:01:32.763Z",
-      "url": "https://mb.com.ph/article/10949970/philippines/metro-manila/span-stylecolor-rgb0-0-0-font-family-gilroy-font-size-15px-text-align-start-white-space-normal-display-inline-importantman-stabbed-repeatedly-in-mandaluyong-attacker-nabbedspan",
-      "image": {
-        "src": "https://mb.com.ph/manilabulletin/uploads/images/2026/12/27/156657.webp",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "A 41-year-old man was repeatedly stabbed in the head, face, and body by a 44-year-old attacker who later barricaded himself inside an establishment in Mandaluyong City on Saturday, Dec. 26. Police said the victim was walking in Barangay Addition Hills around 2:10 p.m. when the suspect suddenly approached him from behind and unleashed a vicious knife attack. The suspect fled after spotting concerned residents nearby and sought refuge inside a nearby establishment. Alerted by residents, police officers from Police Sub-Station 2 rushed to the scene, secured the area, and arrested the suspect. Both men were taken to the Mandaluyong City Medical Center, where the victim was treated for multiple stab wounds to the chest, back, face, and head. Police said the suspect had barricaded himself inside the establishment, inflicted wounds on his neck, face, and abdomen, and threatened to take his own life before officers arrested him. Both remained under medical observation. Investigators recovered a bloodstained, 10-inch kitchen knife believed to have been used in the attack. The motive remains unknown. Mandaluyong City Police Station officer-in-charge Col. Rey G. Ochavo praised the responding officers and thanked residents for immediately alerting authorities."
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "direct circuit open after repeated HTTP 403"
     },
     {
       "id": "rap-1khdf45",
@@ -14873,6 +14917,28 @@
       "source_of_text": "page"
     },
     {
+      "id": "abs-d0pzvf",
+      "source": "abs",
+      "title": "Christmas 2026: How Your Favorite Korean Stars Spent the Holidays",
+      "summary": "Whether at home or traveling for work or leisure this Christmas season, these stars are spreading holiday cheer on our social media feeds.",
+      "byline": "",
+      "section": "",
+      "published": "2026-12-27T00:45:32.000Z",
+      "firstSeen": "2026-12-28T00:31:11.599Z",
+      "url": "https://www.abs-cbn.com/people/2026/12/27/christmas-2026-how-your-favorite-korean-stars-spent-the-holidays-0740",
+      "image": null,
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Whether at home or traveling for work or leisure this Christmas season, these stars are spreading holiday cheer on our social media feeds."
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "headline only by design — this outlet blocks article pages"
+    },
+    {
       "id": "abs-d17gep",
       "source": "abs",
       "title": "Reid propels Hornets to hard-fought win over Hawks",
@@ -14887,50 +14953,6 @@
         {
           "type": "p",
           "text": "Naz Reid drove for the go-ahead basket with 70 seconds remaining as the Charlotte Hornets battled to a 111-107 NBA victory over the Atlanta Hawks on Saturday."
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "headline only by design — this outlet blocks article pages"
-    },
-    {
-      "id": "abs-1l8fop1",
-      "source": "abs",
-      "title": "Most Filipinos want US, Japan, Australia, Canada as maritime allies — survey",
-      "summary": "The United States, Japan, Australia and Canada have emerged as most Filipinos’ preferred partners in defending Philippine waters, a Pulse Asia survey commissioned by think tank Stratbase Institute…",
-      "byline": "",
-      "section": "",
-      "published": "2026-12-27T00:06:12.000Z",
-      "firstSeen": "2026-12-27T00:31:09.721Z",
-      "url": "https://www.abs-cbn.com/news/nation/2026/12/27/most-filipinos-want-us-japan-australia-canada-as-maritime-allies-survey-0806",
-      "image": null,
-      "blocks": [
-        {
-          "type": "p",
-          "text": "The United States, Japan, Australia and Canada have emerged as most Filipinos’ preferred partners in defending Philippine waters, a Pulse Asia survey commissioned by think tank Stratbase Institute found."
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "headline only by design — this outlet blocks article pages"
-    },
-    {
-      "id": "abs-1foye69",
-      "source": "abs",
-      "title": "Anak ng CEO? Batang 'nonchalant' sa money shower sa Cainta, viral",
-      "summary": "Kinaaliwan ng mga netizen ang video ng 4-anyos na si Mary Kate Farcon na \"nonchalant\" habang nag-uunahan sa \"money shower\" ang kaniyang mga pinsan sa salubong sa Pasko ng buong pamilya sa Brgy. San…",
-      "byline": "",
-      "section": "",
-      "published": "2026-12-27T00:05:26.000Z",
-      "firstSeen": "2026-12-27T00:31:09.786Z",
-      "url": "https://www.abs-cbn.com/lifestyle/people-culture-events/2026/12/27/anak-ng-ceo-batang-nonchalant-sa-money-shower-sa-cainta-viral-0805",
-      "image": null,
-      "blocks": [
-        {
-          "type": "p",
-          "text": "Kinaaliwan ng mga netizen ang video ng 4-anyos na si Mary Kate Farcon na \"nonchalant\" habang nag-uunahan sa \"money shower\" ang kaniyang mga pinsan sa salubong sa Pasko ng buong pamilya sa Brgy. San Isidro, Cainta, Rizal."
         }
       ],
       "truncated": true,
@@ -15165,6 +15187,50 @@
       "truncated": false,
       "fx": 6,
       "source_of_text": "page"
+    },
+    {
+      "id": "abs-h6cajv",
+      "source": "abs",
+      "title": "Wave of US military aircraft positioning near Cuba — AFP analysis",
+      "summary": "The movements came as speculation grew that the United States could launch an operation to oust the communist Cuban government, amid media reports that the White House and Pentagon were drawing up…",
+      "byline": "",
+      "section": "",
+      "published": "2026-12-26T23:54:07.000Z",
+      "firstSeen": "2026-12-28T00:31:13.358Z",
+      "url": "https://www.abs-cbn.com/news/world/2026/12/27/wave-of-us-military-aircraft-positioning-near-cuba-afp-analysis-0754",
+      "image": null,
+      "blocks": [
+        {
+          "type": "p",
+          "text": "The movements came as speculation grew that the United States could launch an operation to oust the communist Cuban government, amid media reports that the White House and Pentagon were drawing up plans for possible action."
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "headline only by design — this outlet blocks article pages"
+    },
+    {
+      "id": "abs-1kznynr",
+      "source": "abs",
+      "title": "Stuck in Taytay traffic, bride hops on tricycle to say 'I do' in Cainta on time",
+      "summary": "It was like a scene lifted straight out of a romantic comedy, except it actually happened to 30-year-old bride Princess Rogelyn Jayne Valdez-Ayes on what was supposed to be the most carefully planned…",
+      "byline": "",
+      "section": "",
+      "published": "2026-12-26T23:38:33.000Z",
+      "firstSeen": "2026-12-28T00:31:15.157Z",
+      "url": "https://www.abs-cbn.com/news/regions/2026/12/27/stuck-in-taytay-traffic-bride-hops-on-tricycle-to-say-i-do-in-cainta-on-time-0738",
+      "image": null,
+      "blocks": [
+        {
+          "type": "p",
+          "text": "It was like a scene lifted straight out of a romantic comedy, except it actually happened to 30-year-old bride Princess Rogelyn Jayne Valdez-Ayes on what was supposed to be the most carefully planned day of her life."
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "headline only by design — this outlet blocks article pages"
     },
     {
       "id": "dw-u05ni4",
@@ -18522,250 +18588,6 @@
       "why": "headline only by design — this outlet blocks article pages"
     },
     {
-      "id": "cbc-12ip3tw",
-      "source": "cbc",
-      "title": "Ex Trump aide's speech drew cheers — and praise from a white supremacist. Could he be a dark horse in 2028?",
-      "summary": "The 36-year-old conservative social media influencer, who drew cheers for his speech at a recent Turning Point USA event, has captured media attention that's raising speculation about a possible 2028…",
-      "byline": "Mark Gollom",
-      "section": "News/World",
-      "published": "2026-12-26T09:00:00.000Z",
-      "firstSeen": "2026-12-27T23:31:04.938Z",
-      "url": "https://www.cbc.ca/news/world/john-mcentee-possible-presidential-candidate-9.7472122?cmp=rss",
-      "image": {
-        "src": "https://i.cbc.ca/ais/565054e7-baf5-4936-a00c-397529086412,1798063557660/full/max/0/default.jpg?im=Crop%2Crect%3D%28429%2C0%2C3025%2C1701%29%3BResize%3D620",
-        "caption": "John McEntee, a former aide to U.S. President Donald Trump, was cheered by many of the young attendees at the recent annual conference for the right-wing organization Turning Point USA. (Jae C. Hong/The Associated Press)"
-      },
-      "blocks": [
-        {
-          "type": "h",
-          "text": "McEntee has gained millions of social media followers — and praise from white nationalist leader Nick Fuentes"
-        },
-        {
-          "type": "p",
-          "text": "While Vice-President JD Vance was being drowned out by a chorus of boos at the recent annual conference for the right-wing organization Turning Point USA, the name of another relatively unknown political figure was being cheered on by many of the young attendees."
-        },
-        {
-          "type": "p",
-          "text": "That name was John McEntee."
-        },
-        {
-          "type": "p",
-          "text": "And since taking the stage at Turning Point's AmericaFest conference in Phoenix, Ariz., last Friday, the 36-year-old former aide to U.S. President Donald Trump turned conservative social media influencer has captured media attention that's raising speculation about whether he'll launch a 2028 presidential bid."
-        },
-        {
-          "type": "p",
-          "text": "The push seems to be coming from many of his young, conservative fans, along with members of the political far-right, including an endorsement from white nationalist leader Nick Fuentes. But that link to the far-right and Fuentes is, in part, what has some Republicans questioning whether McEntee will ever be a serious candidate."
-        },
-        {
-          "type": "p",
-          "text": "\"Let's not spend too much time on him,\" Karl Rove, former senior adviser to George W. Bush, said on Fox News' The Brian Kilmeade Show, where he went on to refer to McEntee as just a \"tool\" for Fuentes."
-        },
-        {
-          "type": "list",
-          "ordered": false,
-          "items": [
-            "The U.S. presidential race will soon heat up. Here are the early contenders for each party",
-            "Republicans took big hits in the U.S. midterms. Does that mean Trump's political era is over?"
-          ]
-        },
-        {
-          "type": "p",
-          "text": "\"This is a stunt. This is the performance politics that we have fallen into,\" Rove said."
-        },
-        {
-          "type": "p",
-          "text": "\"Somebody inside Turning Point needs to figure out who was the genius who said, 'Let's have McEntee speak.'\""
-        },
-        {
-          "type": "p",
-          "text": "Still McEntee's speech, which in part lambasted the Iran war as a \"big, fat mistake,\" drew loud cheers of \"dark horse\" and \"McEntee\" from many in the crowd."
-        },
-        {
-          "type": "p",
-          "text": "Last Saturday, Vice-President JD Vance's speech at Turning Point USA's AmericaFest 2026 in Phoenix, Ariz., was met with a chorus of boos. (Mark Schiefelbein/The Associated Press)"
-        },
-        {
-          "type": "h",
-          "text": "Trouble for Vance?"
-        },
-        {
-          "type": "p",
-          "text": "According to The Associated Press, after his speech, McEntee was swarmed by scores of young men, \"most sporting the same clean-shaven look and haircuts, as they chanted his name.\" Security held back the throng that tried to follow McEntee out of the building, forming a blockade and closing doors behind him, AP reported."
-        },
-        {
-          "type": "p",
-          "text": "Many in the crowd, made up of almost entirely young, white men, also chanted: \"Rubio sucks!\" and \"Down with Vance,\" the New York Times reported."
-        },
-        {
-          "type": "p",
-          "text": "The results of a straw poll taken at the conference on Saturday asking attendees who they would choose as the 2028 Republican presidential candidate were shared with the New York Post. The outlet noted that despite the heckling, Vance was still the lead choice with 44 per cent, followed by Secretary of State Marco Rubio (30 per cent) and Florida Gov. Ron DeSantis (nine per cent.) McEntee came fourth with seven per cent of the vote."
-        },
-        {
-          "type": "list",
-          "ordered": false,
-          "items": [
-            "Why the U.S. midterms might have ended JD Vance's presidential hopes",
-            "JD Vance blames Iran war for midterm thumping. Is he really blaming Trump?"
-          ]
-        },
-        {
-          "type": "p",
-          "text": "But since his speech, McEntee has become the focal point of several articles with headlines like: A Trump Loyalist Disrupts Vance's Political Homecoming from the New York Times; Ex-Trump body man John McEntee stirs 2028 trouble for Vance, Rubio from The Hill; and Former Trump aide tests if online popularity can support a presidential bid from the Washington Post."
-        },
-        {
-          "type": "p",
-          "text": "\"The ensuing pandemonium signified — what, exactly? A palpable yearning for a fresh voice in Republican politics?\" wrote New York Times reporters Robert Draper and Emily Davies. \"A devious op engineered by the white nationalist personality Nicholas J. Fuentes, who for years has been banned from Turning Point events? A harbinger? Or a blip?\""
-        },
-        {
-          "type": "p",
-          "text": "Axios suggested that the event, which was supposed to be a \"homecoming coronation\" for Vance, instead turned into \"an unlikely launching pad for McEntee.\" The outlet also reported that the enthusiastic reception for McEntee prompted a \"friendly call\" with Trump on Sunday."
-        },
-        {
-          "type": "h",
-          "text": "So who is McEntee?"
-        },
-        {
-          "type": "p",
-          "text": "While he may not be a household name, McEntee has become a popular conservative social media influencer, with more than four million followers on TikTok and Instagram combined."
-        },
-        {
-          "type": "p",
-          "text": "He was a college quarterback at the University of Connecticut and became a production assistant for Fox News, according to Time. Then, in 2015, McEntee volunteered for Trump's first presidential campaign and was later hired as a full-time staffer."
-        },
-        {
-          "type": "p",
-          "text": "He eventually became Trump's personal aide and was often at the president's side, tasked with carrying his bags."
-        },
-        {
-          "type": "p",
-          "text": "U.S. President Donald Trump walks with McEntee, then the director of the Presidential Personnel Office, in Washington, D.C., on Sept. 11, 2020. (Andrew Harnik/The Associated Press)"
-        },
-        {
-          "type": "p",
-          "text": "The Washington Post reported that McEntee was removed from the White House in 2018 when he was 27 after a background investigation raised security concerns about his gambling. Two years later, he was back to run the White House personnel office."
-        },
-        {
-          "type": "p",
-          "text": "When Trump lost to Joe Biden in 2020, McEntee joined the Heritage Foundation, a conservative think-tank, as a senior adviser on Project 2025."
-        },
-        {
-          "type": "p",
-          "text": "He is also a registered lobbyist and told the Wall Street Journal that he does work for Chinese tech companies."
-        },
-        {
-          "type": "p",
-          "text": "In 2022, McEntee launched a conservative dating app known as The Right Stuff, funded by tech billionaire Peter Thiel, that has since been discontinued. Around the same time, he also began to develop a social media presence by posting short videos where he dished out political takes while eating."
-        },
-        {
-          "type": "p",
-          "text": "Three weeks ago, McEntee began livestreaming for hours at a time on the online streaming platform Kick."
-        },
-        {
-          "type": "p",
-          "text": "LISTEN | How white nationalist Nick Fuentes is moving to the mainstream:"
-        },
-        {
-          "type": "p",
-          "text": "Front Burner26:45Nick Fuentes and the mainstreaming of neo-Nazism"
-        },
-        {
-          "type": "h",
-          "text": "Praise from Fuentes"
-        },
-        {
-          "type": "p",
-          "text": "The Wall Street Journal describes his posts as consisting of \"own the libs\" humour, but McEntee courted controversy in 2024 after he posted a TikTok video where he talked about giving homeless people counterfeit money so they would use it, get arrested and be off the street. (McEntee insisted the comment was a joke.)"
-        },
-        {
-          "type": "p",
-          "text": "However, his online commentary seems to have tapped into a more isolationist streak among many young conservatives. His calls to restrict immigration and end foreign wars, along with his criticism of U.S. ties to Israel, seem to have drawn in those who are disillusioned with Trump's second term and oppose the administration's foreign policy, in particular the Iran war."
-        },
-        {
-          "type": "p",
-          "text": "McEntee has also drawn praise from Fuentes, along with James Fishback, the unsuccessful Florida gubernatorial candidate. Fishback recently told Politico that he and Fuentes are recruiting McEntee to launch a 2028 presidential bid."
-        },
-        {
-          "type": "list",
-          "ordered": false,
-          "items": [
-            "Charlie Kirk's death has revealed simmering divisions in MAGA world",
-            "Nick Fuentes and the mainstreaming of neo-Nazism"
-          ]
-        },
-        {
-          "type": "p",
-          "text": "A New York Times reporter covering McEntee's appearance at the convention said that Fuentes happened to be watching the livestream of McEntee's speech and texted them to say, \"Isn't he magnificent?\" adding a dark horse emoji."
-        },
-        {
-          "type": "p",
-          "text": "It was also Fuentes, according to media reports, who instructed his supporters, known as \"groypers,\" to boo Vance at the conference."
-        },
-        {
-          "type": "p",
-          "text": "In response to a question about Fuentes potentially endorsing him, McEntee told The Associated Press: \"There's no campaign yet, but we welcome everyone.\""
-        },
-        {
-          "type": "p",
-          "text": "White nationalist leader Nick Fuentes shown greeting supporters before speaking at a pro-Trump march on Nov. 14, 2020. (Jacquelyn Martin/The Associated Press)"
-        },
-        {
-          "type": "h",
-          "text": "Fringe appeal?"
-        },
-        {
-          "type": "p",
-          "text": "In an interview with CBC News, D.C.-based Republican strategist Jason Cabel Roe dismissed Fuentes and his supporters as \"not serious people,\" adding that talk of McEntee as a presidential candidate is \"ridiculous.\""
-        },
-        {
-          "type": "p",
-          "text": "\"I don't know that it gets very far beyond the fringes,\" said Roe, who was the deputy campaign manager for Mitt Romney in 2007 and the national media spokesperson for Rubio's 2016 campaign."
-        },
-        {
-          "type": "p",
-          "text": "\"I don't know that they are electorally of any significance or will be,\" he said."
-        },
-        {
-          "type": "p",
-          "text": "LISTEN | Does the Republican Party want distance from Trump for Christmas?:"
-        },
-        {
-          "type": "p",
-          "text": "Two Blocks from the White House31:40What does the Republican Party want for Christmas?"
-        },
-        {
-          "type": "p",
-          "text": "But Republican strategist Chet Love, co-founder of the Virginia-based public policy firm Cornerstone Generative Intelligence, said he believes the draw of McEntee isn't so much a \"white nationalist issue\" but rather that he represents the frustration many young conservatives have with youth unemployment."
-        },
-        {
-          "type": "p",
-          "text": "\"A lot of these young people are saying: 'We're spending billions of dollars in Ukraine and then Iran, but I'm now being crowded out, and I can't go get a minimum-wage job at the mall or somewhere else. And I don't really have a viable path for career advancement.'\""
-        },
-        {
-          "type": "list",
-          "ordered": false,
-          "items": [
-            "What the Republican midterm defeat means for Trump, the U.S. and Canada",
-            "JD Vance blames Iran war for midterm thumping. Is he really blaming Trump?"
-          ]
-        },
-        {
-          "type": "p",
-          "text": "Love said that's why McEntee's talk about \"no more foreign wars,\" along with his criticism of the U.S.-Israel relationship, resonates with this particular demographic."
-        },
-        {
-          "type": "p",
-          "text": "\"You have a lot of young people who are engaging politically in a system that is not working for them, and they're simply trying to find solutions to give them the opportunity and access to the American dream, as every other young person in this country is trying to do.\""
-        },
-        {
-          "type": "p",
-          "text": "But Love said that in terms of a real viable candidate who has a legitimate chance in 2028, \"we're too far away to really make that determination.\""
-        }
-      ],
-      "truncated": false,
-      "fx": 6,
-      "source_of_text": "page"
-    },
-    {
       "id": "bbc-bh8ats",
       "source": "bbc",
       "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
@@ -19304,50 +19126,6 @@
       "truncated": false,
       "fx": 6,
       "source_of_text": "page"
-    },
-    {
-      "id": "abs-12iw7s0",
-      "source": "abs",
-      "title": "Charlie Fleming shares preparation behind 18th birthday",
-      "summary": "Charlie Fleming shares a glimpse of her 18th birthday preparation.",
-      "byline": "",
-      "section": "",
-      "published": "2026-12-26T07:23:19.000Z",
-      "firstSeen": "2026-12-27T08:01:16.555Z",
-      "url": "https://www.abs-cbn.com/entertainment/showbiz/celebrities/2026/12/26/charlie-fleming-shares-preparation-behind-18th-birthday-1523",
-      "image": null,
-      "blocks": [
-        {
-          "type": "p",
-          "text": "Charlie Fleming shares a glimpse of her 18th birthday preparation."
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "headline only by design — this outlet blocks article pages"
-    },
-    {
-      "id": "abs-98mi5o",
-      "source": "abs",
-      "title": "Singer connects generations with a cappella mashup of ABS-CBN Christmas songs",
-      "summary": "From the iconic “Star ng Pasko” to this year’s “Share the Blessing,” singer and content creator Justin Taller gives ABS-CBN’s Christmas station ID songs the “Pitch Perfect” treatment.",
-      "byline": "",
-      "section": "",
-      "published": "2026-12-26T07:16:45.000Z",
-      "firstSeen": "2026-12-27T08:01:20.142Z",
-      "url": "https://www.abs-cbn.com/lifestyle/people-culture-events/2026/12/26/singer-connects-generations-with-a-cappella-mashup-of-abs-cbn-christmas-songs-1516",
-      "image": null,
-      "blocks": [
-        {
-          "type": "p",
-          "text": "From the iconic “Star ng Pasko” to this year’s “Share the Blessing,” singer and content creator Justin Taller gives ABS-CBN’s Christmas station ID songs the “Pitch Perfect” treatment."
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "headline only by design — this outlet blocks article pages"
     },
     {
       "id": "grd-1rdaq73",
@@ -22207,235 +21985,6 @@
         {
           "type": "p",
           "text": "“We still have no idea where we will live tomorrow,” she said."
-        }
-      ],
-      "truncated": false,
-      "fx": 6,
-      "source_of_text": "page"
-    },
-    {
-      "id": "bbc-1ota3xo",
-      "source": "bbc",
-      "title": "The Nairobi roundabout home to 50 churches",
-      "summary": "The roundabout lies on one on Nairobi's busiest roads, but the churches now face an uncertain future.",
-      "byline": "Thomas Mukhwana",
-      "section": "",
-      "published": "2026-12-25T00:09:13.000Z",
-      "firstSeen": "2026-12-25T14:30:46.319Z",
-      "url": "https://www.bbc.co.uk/news/articles/crq88298l0nlo?at_medium=RSS&at_campaign=rss",
-      "image": {
-        "src": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4781/live/1e7b2140-ffb7-11f1-83aa-1be806eb3ef7.jpg",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "Image source, Ken Mungai/BBC"
-        },
-        {
-          "type": "p",
-          "text": "The roundabout comes to life on Sundays, with churches blasting sermons, drums and songs throughout the day - and sometimes long into the night"
-        },
-        {
-          "type": "p",
-          "text": "ByThomas Mukhwana"
-        },
-        {
-          "type": "p",
-          "text": "Africa correspondentReporting fromNairobi"
-        },
-        {
-          "type": "p",
-          "text": "One roundabout in Nairobi will be especially busy this Christmas - it is home to about 50 different churches and people come from across Kenya's capital to worship there."
-        },
-        {
-          "type": "p",
-          "text": "They may not look much from the outside - many are shacks entirely made from corrugated iron painted in different colours - but for the faithful they are just as holy as St Peter's in Rome."
-        },
-        {
-          "type": "p",
-          "text": "Some have flags, while others just have their names written in bold at the entrance."
-        },
-        {
-          "type": "p",
-          "text": "The roundabout lies on one on Nairobi's busiest roads, Waiyaki Way, with a red dirt path cutting through the centre."
-        },
-        {
-          "type": "p",
-          "text": "However, these churches are now under threat of demolition. The national government is reconstructing and expanding the roundabout."
-        },
-        {
-          "type": "image",
-          "src": "https://c.files.bbci.co.uk/assets/b276c8ab-8634-4802-a80e-2da522099f14",
-          "caption": "Evelyne Mwende"
-        },
-        {
-          "type": "p",
-          "text": "BBC"
-        },
-        {
-          "type": "quote",
-          "text": "Every church has its own music, but nobody has issues with that. We live in peace because this is an area of worship\""
-        },
-        {
-          "type": "image",
-          "src": "https://ichef.bbci.co.uk/news/920/idt2/idt2/42ff2d51-ab51-4cfa-9757-9869e162aaf3/image/460",
-          "caption": "\"Every church has its own music, but nobody has issues with that. We live in peace because this is an area of worship\"\", Source: Evelyne Mwende, Source description: Kosovo's community leader, Image: Evelyne Mwende"
-        },
-        {
-          "type": "p",
-          "text": "It is known locally as \"Kosovo\". It is not clear why but people started settling here in 1991 - the same year that ethnic Albanian leaders declared Kosovo's independence from Serbia."
-        },
-        {
-          "type": "p",
-          "text": "Every Sunday morning, the roundabout comes to life with churches blasting sermons, drums and songs throughout the day and sometimes long into the night."
-        },
-        {
-          "type": "p",
-          "text": "This Christmas Day the traffic around the roundabout is likely to be light, the sounds instead from those attending services inside."
-        },
-        {
-          "type": "p",
-          "text": "\"Every church has its own music, but nobody has issues with that. We live in peace because this is an area of worship,\" Evelyne Mwende, the area's community leader, tells the BBC."
-        },
-        {
-          "type": "p",
-          "text": "Some of the churches are affiliated with denominations like Catholicism and Seventh Day Adventists, others have been set up by Evangelical pastors, while several are distinguished by ethnic group."
-        },
-        {
-          "type": "p",
-          "text": "About 86% of Kenyans are Christians, and churches are a crucial part of everyday life. Despite their unregulated and sometimes harmful operations that have drawn criticism, their impact extends deep into national politics."
-        },
-        {
-          "type": "p",
-          "text": "The unusual settlement began in 1991 when the roundabout was set aside to be a market."
-        },
-        {
-          "type": "p",
-          "text": "The BBC's Thomas Mukhwana meets worshippers at Kenya's \"holiest\" roundabout"
-        },
-        {
-          "type": "p",
-          "text": "One church became two and it slowly grew. At its height in the early 2000s, the roundabout was home to hundreds of churches."
-        },
-        {
-          "type": "p",
-          "text": "While most of the Sunday population is there once a week, some people live in shacks crammed between the churches primarily due to poverty."
-        },
-        {
-          "type": "p",
-          "text": "\"There are almost 60 households here,\" Mwende says. \"I have people in this community who are unable to pay rent elsewhere.\""
-        },
-        {
-          "type": "p",
-          "text": "Mwende runs a vegetable stall on the street that cuts through the roundabout, and started living here in 2014."
-        },
-        {
-          "type": "p",
-          "text": "\"This church is called Pentecostal Assembly - this is of the Luo tribe,\" she explains as she points at a church with speakers blaring out loud music and sermons."
-        },
-        {
-          "type": "p",
-          "text": "The religious songs and hymns greet worshippers as they cross the major highway to attend the service that is about to start."
-        },
-        {
-          "type": "image",
-          "src": "https://ichef.bbci.co.uk/ace/standard/3840/cpsprodpb/fac5/live/6700ccb0-fe15-11f1-83aa-1be806eb3ef7.jpg",
-          "caption": "Image caption, Many of the congregants who gather on Sunday come from low-income backgrounds"
-        },
-        {
-          "type": "p",
-          "text": "Many of the congregants who gather on Sunday come from low-income backgrounds"
-        },
-        {
-          "type": "p",
-          "text": "Mwende herself worships at another of the churches on the roundabout."
-        },
-        {
-          "type": "p",
-          "text": "She leads us into a dark shack with the words Power Seed Ministries written on the wall and apologises to the congregation for not dressing appropriately for the service."
-        },
-        {
-          "type": "p",
-          "text": "\"Praise the Lord,\" Mwende proclaims to the dozen or so people gathered, slightly bending a knee in respect. She then proceeds to introduce us as visitors."
-        },
-        {
-          "type": "p",
-          "text": "We have interrupted a fiery sermon, the whole church goes silent - it is hot inside, but the lead pastor Alfred Lunganyi continues to preach."
-        },
-        {
-          "type": "p",
-          "text": "He tells me that he started the church five years ago and it constitutes people from low-income backgrounds. \"They need us as they try to lift themselves up,\" Lunganyi says. \"It's not easy work.\""
-        },
-        {
-          "type": "p",
-          "text": "But among all this praise and worship there is now a level of uncertainty. The national government is reconstructing the roundabout. Some churches have already been demolished, including a church next door."
-        },
-        {
-          "type": "p",
-          "text": "\"It started a while ago,\" Mwende says. \"They first brought houses down and destroyed property. Now they've come back. It's been around two to three months since they returned.\""
-        },
-        {
-          "type": "image",
-          "src": "https://ichef.bbci.co.uk/ace/standard/3840/cpsprodpb/5145/live/8d0c9be0-ff01-11f1-9fa6-cf13276c3d88.jpg",
-          "caption": "Image caption, The water and sewage pipes for Kosovo have already been disconnected"
-        },
-        {
-          "type": "p",
-          "text": "The water and sewage pipes for Kosovo have already been disconnected"
-        },
-        {
-          "type": "p",
-          "text": "The water and sewage pipes Kosovo's population relied on have been disconnected because of the work. \"Everyone here now pays to use this toilet,\" Mwende says, pointing at a shack next to the road."
-        },
-        {
-          "type": "p",
-          "text": "Rising poverty levels across Kenya in recent decades have driven more people into informal settlements like Kosovo."
-        },
-        {
-          "type": "p",
-          "text": "Kenya has the 15th highest rate of extreme poverty in the world at 46% of the population, according to the global non-governmental organisation Oxfam."
-        },
-        {
-          "type": "p",
-          "text": "\"We don't have anywhere to go, we're all confused,\" Lunganyi says in a deeply troubled tone as he adjusts his red and purple skull cap."
-        },
-        {
-          "type": "image",
-          "src": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/3f54/live/476471f0-ffb3-11f1-b462-6bbda1ac84cb.png",
-          "caption": "Image caption, Some churches hold services every day - but Sunday is when the roundabout is most busy"
-        },
-        {
-          "type": "p",
-          "text": "Some churches hold services every day - but Sunday is when the roundabout is most busy"
-        },
-        {
-          "type": "p",
-          "text": "For now, though, the churches can still convene here with large excavators, men wearing Hi-Viz jackets and tractors parked outside."
-        },
-        {
-          "type": "p",
-          "text": "The roundabout is temporarily closed until February as construction continues but here in Kosovo have learnt to live with the fear of demolitions."
-        },
-        {
-          "type": "p",
-          "text": "On this hot Sunday afternoon, just days before Christmas, families are still arriving for church in their colourful clothes, mothers clutching the hands of their children and men wearing their dress shirts and black leather shoes."
-        },
-        {
-          "type": "p",
-          "text": "Back inside the church, Lunganyi is leading a hymn of hope and faith. \"O' Lord carry me through all the hills,\" the chorus says."
-        },
-        {
-          "type": "p",
-          "text": "A plea that has taken on new meaning given the threat they are facing."
-        },
-        {
-          "type": "h",
-          "text": "You may also be interested in:"
-        },
-        {
-          "type": "h",
-          "text": "BBC Africa podcasts"
         }
       ],
       "truncated": false,
