@@ -1,6 +1,6 @@
 {
   "version": "0.17.20",
-  "updated": "2026-12-29T19:01:35.453Z",
+  "updated": "2026-12-29T19:31:30.847Z",
   "sources": [
     {
       "id": "inq",
@@ -59,7 +59,7 @@
       "summary": "ABUJA, Nigeria — An overloaded truck carrying 112 passengers, livestock and goods crashed in northern Nigeria on Monday, killing at least 41 people and injuring 71 others, authorities said Tuesday.…",
       "byline": "Dona Policar",
       "section": "Africa",
-      "published": "2026-12-29T19:01:21.150Z",
+      "published": "2026-12-29T19:31:14.847Z",
       "firstSeen": "2026-12-29T12:22:51.662Z",
       "url": "https://globalnation.inquirer.net/354165/41-dead-71-injured-in-truck-crash-in-nigeria",
       "image": {
@@ -84,7 +84,7 @@
       "summary": "TAIPEI, Taiwan — Taiwan pushed back against U.S. President Donald Trump’s repeated suggestions that the self-ruled island is part of China, calling his comments “wrongful remarks” that don’t help…",
       "byline": "dsanchez",
       "section": "Asia & Pacific",
-      "published": "2026-12-29T19:01:21.092Z",
+      "published": "2026-12-29T19:31:12.939Z",
       "firstSeen": "2026-12-29T12:22:51.644Z",
       "url": "https://globalnation.inquirer.net/354163/taiwan-rejects-trumps-claims-that-island-is-part-of-china",
       "image": {
@@ -109,7 +109,7 @@
       "summary": "ULAANBAATAR, Mongolia — Mongolia welcomed an 11-year-old boy as the country&#8217;s spiritual leader on Tuesday, recognizing him as the 10th reincarnation of a figure known as the Jebtsundamba…",
       "byline": "Dona Policar",
       "section": "Asia",
-      "published": "2026-12-29T19:01:17.536Z",
+      "published": "2026-12-29T19:31:11.166Z",
       "firstSeen": "2026-12-29T12:22:51.591Z",
       "url": "https://globalnation.inquirer.net/354168/mongolia-enthrones-11-y-o-boy-as-spiritual-leader-drawing-chinas-ire",
       "image": {
@@ -134,7 +134,7 @@
       "summary": "HAVANA — World leaders scrambled to respond to the U.S. attack on a naval shipyard in Cuba’s capital — President Donald Trump’s latest use of force in a bid to reshape the Western Hemisphere and…",
       "byline": "ggaviola",
       "section": "Latest Global Nation Stories",
-      "published": "2026-12-29T19:01:17.502Z",
+      "published": "2026-12-29T19:31:11.070Z",
       "firstSeen": "2026-12-29T13:31:10.003Z",
       "url": "https://globalnation.inquirer.net/354171/leaders-around-the-globe-criticize-us-attack-on-cuba",
       "image": {
@@ -159,7 +159,7 @@
       "summary": "HAVANA, Cuba – World powers urged the United States on Tuesday to hold off from further attacks against Cuba, as President Donald Trump&#8217;s administration insisted that the &#8220;failed&#8221;…",
       "byline": "jvicente",
       "section": "Latest Global Nation Stories",
-      "published": "2026-12-29T19:01:17.424Z",
+      "published": "2026-12-29T19:31:11.017Z",
       "firstSeen": "2026-12-29T17:01:16.976Z",
       "url": "https://globalnation.inquirer.net/354185/world-powers-urge-no-fresh-us-attacks-on-cuba",
       "image": {
@@ -176,6 +176,81 @@
       "fx": 6,
       "source_of_text": "summary",
       "why": "doorway HTTP 403; direct HTTP 403"
+    },
+    {
+      "id": "grd-1iuhlkj",
+      "source": "grd",
+      "title": "US isolated as UN security council members condemn attack on Cuba",
+      "summary": "<p>Allies and other world powers at emergency meeting denounce Havana strikes as breach of international law</p><p>The<a href=\"https://www.theguardian.com/us-news\"> United States</a> stood…",
+      "byline": "Rory Carroll",
+      "section": "Cuba",
+      "published": "2026-12-29T19:06:27.000Z",
+      "firstSeen": "2026-12-29T19:31:11.063Z",
+      "url": "https://www.theguardian.com/world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump",
+      "image": {
+        "src": "https://i.guim.co.uk/img/media/00975ea721dd2abb05630c01148a683f76d5c8c3/237_0_6827_5464/master/6827.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=eb557a00144c20ed8ec1886c79a8361b",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "<p>Allies and other world powers at emergency meeting denounce Havana strikes as breach of international law</p><p>The<a href=\"https://www.theguardian.com/us-news\"> United States</a> stood diplomatically isolated on Tuesday as allies joined other world powers in condemning its <a href=\"https://www.theguardian.com/world/2026/dec/29/cuba-leader-no-surrender-us-trump-threatens-more-strikes\">attack on Cuba</a> as a breach of international law and demanded to see evidence to justify the bombing.</p><p>An emergency meeting of the UN security council turned into a series of denunciations and expressions of concern about the Trump administration’s military strike against Havana, while around the world protesters condemned Washington and burned American flags.</p> <a href=\"https://www.theguardian.com/world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump\">Continue reading...</a>"
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "direct circuit open after repeated HTTP 403"
+    },
+    {
+      "id": "grd-15jmezr",
+      "source": "grd",
+      "title": "Three killed as nor’easter hits US east coast while powerful storms target west",
+      "summary": "<p>Fallen trees cause deaths in storm-hit Virginia and New York, and people in multiple states without power</p><p>States along both coasts of the US are dealing with more severe weather as a…",
+      "byline": "Maya Yang",
+      "section": "US news",
+      "published": "2026-12-29T18:57:36.000Z",
+      "firstSeen": "2026-12-29T19:31:18.293Z",
+      "url": "https://www.theguardian.com/us-news/2026/dec/29/east-coast-severe-storm-weather-deaths",
+      "image": {
+        "src": "https://i.guim.co.uk/img/media/3d9b3b4800f0ba05aba1a7c8078b3b4f83558bad/297_0_1406_1125/master/1406.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=5f378b0781f97b2bb8364d6ce57ec181",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "<p>Fallen trees cause deaths in storm-hit Virginia and New York, and people in multiple states without power</p><p>States along both coasts of the US are dealing with more severe weather as a nor’easter hit the east and powerful storms target the west, bringing intense flooding and power outages.</p><p>On Monday, the nor’easter brought heavy rain, strong winds and snowfall across the Appalachian mountains and parts of New England after rapidly intensifying off the mid-Atlantic coast.</p> <a href=\"https://www.theguardian.com/us-news/2026/dec/29/east-coast-severe-storm-weather-deaths\">Continue reading...</a>"
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "direct circuit open after repeated HTTP 403"
+    },
+    {
+      "id": "grd-h1rec6",
+      "source": "grd",
+      "title": "Top conservative personalities criticize ‘lack of clarity’ in Trump’s Cuba strikes",
+      "summary": "<p>Ben Shapiro and Steve Bannon question US military action, though Fox News conservatives remain supportive</p><p>Prominent conservative media personalities, many of whom have broken with <a…",
+      "byline": "Jeremy Barr in Washington",
+      "section": "Trump administration",
+      "published": "2026-12-29T18:55:49.000Z",
+      "firstSeen": "2026-12-29T19:31:20.023Z",
+      "url": "https://www.theguardian.com/us-news/2026/dec/29/us-cuba-strikes-conservative-media-response",
+      "image": {
+        "src": "https://i.guim.co.uk/img/media/581f15a7a58744c235821196c7e667022d286bd9/0_124_2744_2195/master/2744.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=ca621967c7f979bffc0b6ad0846e363e",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "<p>Ben Shapiro and Steve Bannon question US military action, though Fox News conservatives remain supportive</p><p>Prominent conservative media personalities, many of whom have broken with <a href=\"https://www.theguardian.com/us-news/donaldtrump\">Donald Trump</a> over his ongoing and <a href=\"https://www.theguardian.com/media/2026/mar/06/conservative-media-open-warfare-over-iran\">unpopular war against Iran</a>, reacted skeptically throughout Monday to the Trump administration’s limited strikes on military and naval targets in Cuba, with hosts such as Ben Shapiro questioning the rationale for the attacks.</p><p>The range of opinions and skepticism reflected the wider schism among Republicans over US foreign policy, in which the isolationalist ‘America First’ philosophy clashes with hawkish interventions abroad.</p> <a href=\"https://www.theguardian.com/us-news/2026/dec/29/us-cuba-strikes-conservative-media-response\">Continue reading...</a>"
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "direct circuit open after repeated HTTP 403"
     },
     {
       "id": "grd-19z5lig",
@@ -225,7 +300,7 @@
       "truncated": true,
       "fx": 6,
       "source_of_text": "summary",
-      "why": "direct circuit open after repeated HTTP 403"
+      "why": "direct HTTP 403"
     },
     {
       "id": "inq-zrsibk",
@@ -1198,7 +1273,7 @@
       "truncated": true,
       "fx": 6,
       "source_of_text": "summary",
-      "why": "direct HTTP 403"
+      "why": "direct circuit open after repeated HTTP 403"
     },
     {
       "id": "dw-1y1k9ii",
@@ -4436,82 +4511,6 @@
       "why": "headline only by design — this outlet blocks article pages"
     },
     {
-      "id": "grd-1dj5q8b",
-      "source": "grd",
-      "title": "Woman fatally shot by Oregon police officer was unarmed, authorities say",
-      "summary": "<p>Katie Timmerman, 26, was traveling to see her family when she was killed in a store parking lot by a police officer</p><p>A woman who was shot and killed by a police officer outside a rural Oregon…",
-      "byline": "Edward Helmore",
-      "section": "Oregon",
-      "published": "2026-12-29T14:19:13.000Z",
-      "firstSeen": "2026-12-29T14:31:12.062Z",
-      "url": "https://www.theguardian.com/us-news/2026/dec/29/woman-fatally-shot-oregon-police-unarmed",
-      "image": {
-        "src": "https://i.guim.co.uk/img/media/36465f632ba721332e1836113a4e2d0f70e94a8c/532_0_5293_4237/master/5293.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=649da75e28ec351c795d34f0de7f7945",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "A woman who was shot and killed by a police officer outside a rural Oregon grocery store earlier this month was unarmed, lending further questions to the circumstances surrounding the shooting."
-        },
-        {
-          "type": "p",
-          "text": "Katie Timmerman, 26, was traveling to see her family in Utah on 15 December when she was killed in the parking lot of Reid’s Country Store after a confrontation with Burns county police officer Dustin Beers."
-        },
-        {
-          "type": "p",
-          "text": "Authorities said on Monday in a timeline of the events that Beers had advised his dispatch center via his police radio that he was being flagged down in the parking lot and Timmerman had approached the front passenger side of his patrol car as he walked behind it."
-        },
-        {
-          "type": "p",
-          "text": "“As she approached, she asked Officer Beers twice if he had a gun. Ms. Timmerman placed her belongings on the ground and began searching through a bag while making statements to Officer Beers,” the report said."
-        },
-        {
-          "type": "p",
-          "text": "“Officer Beers gave Ms. Timmerman two verbal warnings,” the statement continued. “Ms. Timmerman, after rummaging through her belongings, quickly moves in the direction of Officer Beers.”"
-        },
-        {
-          "type": "p",
-          "text": "Beers then fired his weapon three times as Timmerman moved toward him around the rear of the patrol vehicle. Two minutes later, additional officers arrived and immediately rendered aid to the stricken woman."
-        },
-        {
-          "type": "p",
-          "text": "“During the contact, a confrontation ensued, culminating in the use of deadly force,” police said. “The female was struck by gunfire and transported to a local hospital where she was pronounced deceased."
-        },
-        {
-          "type": "p",
-          "text": "“Investigators did not locate a weapon on Ms. Timmerman or among her belongings,” the report said, adding that police had provided body camera and surveillance film of the incident to the Harney county district attorney’s office for review."
-        },
-        {
-          "type": "p",
-          "text": "“We don’t know why the shooting happened, and police have not given her family any details or information. Her family has been kept in the dark, waiting on the investigation,” an online fundraising campaign created by Timmerman’s brother-in-law says."
-        },
-        {
-          "type": "p",
-          "text": "Ty Reid, the owner of the grocery store, released a statement on the business’s Facebook page on 23 December, in which he addressed questions about the “tragic incident that occurred on our property”."
-        },
-        {
-          "type": "p",
-          "text": "“I did not witness the incident, the interaction leading up to it, or the circumstances surrounding the initial contact. I was the only employee on the premises at the time,” Reid wrote."
-        },
-        {
-          "type": "p",
-          "text": "Timmerman’s sister, Audrey Motta-Wurst, told Utah news affiliate KTVX that the family was devastated. “I have this constant loop in my mind of how it must have felt for her to be shot like that, and I just sit and cry thinking of her all alone as she died,” Motta-Wurst said."
-        },
-        {
-          "type": "p",
-          "text": "“I want people to think about how normalized police shootings have become. This should not have happened, and this should never have happened to so many other countless families across the country.”"
-        },
-        {
-          "type": "p",
-          "text": "The Associated Press contributed reporting"
-        }
-      ],
-      "truncated": false,
-      "fx": 6,
-      "source_of_text": "page"
-    },
-    {
       "id": "dw-8s7nj2",
       "source": "dw",
       "title": "An 11-year-old takes Mongolia's highest Buddhist throne",
@@ -5657,114 +5656,6 @@
         {
           "type": "p",
           "text": "According to NewsGuard, the post was initially spread by an anti-communist Chinese user, who wrote: “Cubans openly unfurled banners calling for Cuba’s liberation, eagerly awaiting the arrival of a massive US army.” The post received more than 269,000 views and was then shared by pro-Trump and other anti-communist users. By the end of the day, the video had received more than 1m views."
-        }
-      ],
-      "truncated": false,
-      "fx": 6,
-      "source_of_text": "page"
-    },
-    {
-      "id": "grd-ot8hxl",
-      "source": "grd",
-      "title": "Experts and officials question what’s next after Trump’s strikes on Cuba",
-      "summary": "<p>Trump declared US airstrikes on Havana a success but it’s unclear what Washington plans to do and what the goal is</p><p>Donald Trump has declared the US airstrikes on Cuba a success. But the…",
-      "byline": "Angélica Franganillo Diaz in Miami",
-      "section": "Cuba",
-      "published": "2026-12-29T13:00:54.000Z",
-      "firstSeen": "2026-12-29T13:31:10.193Z",
-      "url": "https://www.theguardian.com/world/2026/dec/29/whats-next-trump-airstrikes-cuba",
-      "image": {
-        "src": "https://i.guim.co.uk/img/media/3c30d0ead2ec3e5b912bb305f84e647766bb6ff1/799_0_4285_3430/master/4285.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=0d5852dc417f3e7471777dfc1e8c3552",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "Donald Trump has declared the US airstrikes on Cuba a success. But the administration’s comments after the military action have left experts and officials questioning what comes next."
-        },
-        {
-          "type": "p",
-          "text": "Trump said on Monday that his secretary of state, Marco Rubio, had presented Havana with “the outline of our vision for how to achieve a new and free future for the Cuban people”."
-        },
-        {
-          "type": "p",
-          "text": "In a 15 December interview with Fox News, Rubio had said he wanted Cuba’s leaders to let people run their own businesses and accept that “it is OK to have people challenge your political system.” “It’s going to be a process, not a singular event,” he said."
-        },
-        {
-          "type": "p",
-          "text": "But it’s unclear who will be involved with planning what happens next, especially as Trump has largely eschewed congressional oversight for his foreign interventions, from Iran to Cuba."
-        },
-        {
-          "type": "p",
-          "text": "The US state department’s Cuba desk had no part in the decision to strike a naval shipyard in Havana on Monday, according to a source familiar with the desk. What role the desk’s Cuba specialists will play now remains unclear. (The Guardian has reached out to the state department for comment.)"
-        },
-        {
-          "type": "p",
-          "text": "Sebastián Arcos, interim director of Florida International University’s Institute for Cuban Studies, said some Cuban Americans are already planning for a transition, including Cuban-American business leaders."
-        },
-        {
-          "type": "p",
-          "text": "“I know people who have been meeting with the state department. I know people who are currently making plans for a transitional government here in Miami,” Arcos said. It is unclear whether Washington backs the latter."
-        },
-        {
-          "type": "p",
-          "text": "Trump has not said whom he would back to lead an interim government or whether he would accept members of Cuba’s current leadership. The Republican party has remained fractured over the issue and how far US intervention should go."
-        },
-        {
-          "type": "p",
-          "text": "Maria Elvira Salazar, a Miami Republican who chairs the House foreign affairs subcommittee on the western hemisphere, called for regime change in June. “There can be no democratic future for Cuba that leaves the Castro family in power,” she said in a statement after questioning Rubio."
-        },
-        {
-          "type": "p",
-          "text": "But William LeoGrande, a professor of government at American University in Washington who has called for lifting US sanctions on Cuba, doubted military pressure alone would dislodge Cuba’s leadership."
-        },
-        {
-          "type": "p",
-          "text": "“I don’t think there’s going to be regime change in Cuba unless the United States invades and occupies the island and installs a puppet government,” he said."
-        },
-        {
-          "type": "p",
-          "text": "“Easy to get in, not so easy to get out,” he said. “The United States would become responsible for 9 million people who don’t have enough to eat, don’t have any gasoline, don’t have electricity, don’t have any medicine.”"
-        },
-        {
-          "type": "p",
-          "text": "Ricardo Herrero heads the Cuba Study Group, a Cuban-American non-profit that advocates engagement with Havana and opposes blanket sanctions. “A prolonged confrontation could help the White House “command the news cycle” before congressional oversight hearings, he surmised, provided the costs remained manageable."
-        },
-        {
-          "type": "p",
-          "text": "Writing about the prospect of limited US strikes, Herrero warned that Cuba might retaliate. “I don’t expect Havana to budge, and its military is likely to fight back, potentially inviting further escalation,” he wrote."
-        },
-        {
-          "type": "p",
-          "text": "Meanwhile, Arcos argued that Cuba’s rigid political hierarchy made it harder for Washington to find a negotiating partner within the government than it had in Venezuela. Outside the government, he said, opponents faced persecution or prison."
-        },
-        {
-          "type": "p",
-          "text": "He also said Havana had passed up the chance to release political prisoners as a gesture of goodwill. Their fate could also determine whether Washington eases sanctions."
-        },
-        {
-          "type": "p",
-          "text": "Under the Helms-Burton Act, a transitional government would have to release all political prisoners and publicly commit to free and fair elections within 18 months of taking power, among other conditions, before Washington could move to suspend the embargo."
-        },
-        {
-          "type": "p",
-          "text": "How long Miami’s enthusiasm for the strikes lasts could itself influence Washington’s next move, said Fulton Armstrong, a former US national intelligence officer for Latin America who has criticized Trump’s efforts to cut off Cuba’s oil supply."
-        },
-        {
-          "type": "p",
-          "text": "“If current euphoria continues, no [additional] attacks,” Armstrong said. “If Miami people say: ‘Wait, that’s not regime change,’ then more pressure.”"
-        },
-        {
-          "type": "p",
-          "text": "For Rubio, the Miami-born son of Cuban immigrants, a pause could prove politically costly if his supporters in Miami see little change in Cuba."
-        },
-        {
-          "type": "p",
-          "text": "Eduardo Gamarra, a Florida International University political scientist who has tracked developments in Cuba for more than a year said the strikes had boosted Rubio’s standing in Miami. But if Cuba’s president, Miguel Díaz-Canel, stayed in power, Gamarra could imagine voters asking Rubio a question."
-        },
-        {
-          "type": "p",
-          "text": "“OK, you did that strike, but what did it mean? Nothing changed in Cuba,” Gamarra said."
         }
       ],
       "truncated": false,
@@ -7599,90 +7490,6 @@
       "fx": 6,
       "source_of_text": "summary",
       "why": "headline only by design — this outlet blocks article pages"
-    },
-    {
-      "id": "grd-1a58wfr",
-      "source": "grd",
-      "title": "Experts predict about 8,350 US deaths and $129bn in damages from Trump methane plan",
-      "summary": "<p>Former government officials used modelling tools to calculate the human toll of a methane air pollution rollback</p><p>A new analysis finds that the Environmental Protection Agency (EPA) <a…",
-      "byline": "Tom Perkins",
-      "section": "Trump administration",
-      "published": "2026-12-29T11:00:51.000Z",
-      "firstSeen": "2026-12-29T11:31:27.508Z",
-      "url": "https://www.theguardian.com/us-news/2026/dec/29/trump-methane-epa-deaths",
-      "image": {
-        "src": "https://i.guim.co.uk/img/media/8a696f61e55e37e1f678f34a5a5527f41f39e31c/9_0_3468_2775/master/3468.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=95a63d6cce224f8d3c7dc91b22add87d",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "A new analysis finds that the Environmental Protection Agency (EPA) plan to kill Biden-era methane air pollution limits would cause about 8,350 US deaths and about $159bn in economic damages – more than triple what Donald Trump’s administration estimates the move will save industry."
-        },
-        {
-          "type": "p",
-          "text": "The Trump EPA has stopped estimating the human health and economic toll of its regulatory cuts to air pollution, and only weighs the benefits to industry. But former agency air division officials now with the Environmental Protection Network (EPN) used the EPA’s peer-reviewed modelling tools to conduct the analysis."
-        },
-        {
-          "type": "p",
-          "text": "Methane is a potent greenhouse gas that creates ozone, a pollutant linked to a range of health problems, and it breaks down into formaldehyde, a carcinogenic compound, or other dangerous volatile organic compounds (VOCs)."
-        },
-        {
-          "type": "p",
-          "text": "The analysis estimated that through 2050, the rollbacks will lead to nearly 6,000 deaths via climate impacts, including stronger storms and heatwaves. Toxic air pollution would cause the remainder of the estimated deaths, attributable to respiratory or cardiovascular problems."
-        },
-        {
-          "type": "p",
-          "text": "The economic damages would tally about $129bn, while health impacts from VOC exposure would total about $31bn, the analysis found."
-        },
-        {
-          "type": "p",
-          "text": "The Trump EPA plan represents “an increment of avoidable death and destruction” said Joe Goffman, a former assistant administrator for the EPA’s office of air and radiation."
-        },
-        {
-          "type": "p",
-          "text": "“Once again people are going to be exposed to unnecessary pollution, and that much more methane is going to be released into the atmosphere, which will increase climate change effects, like higher risk of wildfire and severe storms, which can also ruin people economically,” Goffman added."
-        },
-        {
-          "type": "p",
-          "text": "Methane is the second largest driver of human-induced climate change after carbon dioxide, and accounts for about 30% of warming, the federal government has found. In 2024 the Biden administration put in place a methane rule that required oil and gas operators to eliminate and minimize leaking, flaring and venting of methane and of VOCs. It marked the first nationwide requirements to limit methane emissions from existing oil and gas facilities, and followed Obama-era rules that required all new plants to rein in pollution."
-        },
-        {
-          "type": "p",
-          "text": "In October the Trump EPA proposed a repeal of the rule, and public comment closed on 18 December. The EPA administrator, Lee Zeldin, said in a release at the time that Trump “promised to end the war on oil and natural gas”. Zeldin touted an estimated $45bn in savings for industry, and said the Biden EPA had underestimated the rules’ cost to oil and gas producers."
-        },
-        {
-          "type": "p",
-          "text": "Zeldin labelled them “burdensome” at a moment when oil companies were reporting record profits."
-        },
-        {
-          "type": "p",
-          "text": "In January 2026, the EPA made the announcement that it would end the decades-long practice of estimating the human and economic toll of air pollution. The Trump administration said the estimates were unreliable, and has said the methane changes “do not concern human health”."
-        },
-        {
-          "type": "p",
-          "text": "In its analysis of the new methane rule’s cost, the EPN found EPA data showed the changes would result in up to 88m additional tons of methane, 25m additional tons of smog-forming VOCs, and 3.3m additional tons of hazardous air pollutants (HAPs) between 2027 and 2050."
-        },
-        {
-          "type": "p",
-          "text": "Former EPA officials plugged that data into the peer-reviewed modelling tools the EPA used to use. EPN also found the changes would result in about 94,700 deaths and $529bn globally."
-        },
-        {
-          "type": "p",
-          "text": "Goffman highlighted the cost-benefit of the “super-emitter” portion of the current methane rule that the Trump EPA is proposing to kill. So-called super-emitters account for nearly two-thirds of methane emissions. The EPA found it would cost industry about $3m annually to implement the program, and yield about $1bn in changes."
-        },
-        {
-          "type": "p",
-          "text": "Goffman said there was little evidence that industry wanted to kill the Biden rule, which he said was in line with an ExxonMobil proposal to limit methane emissions. He said it appeared the administration was driven by “ideological derangement syndrome”."
-        },
-        {
-          "type": "p",
-          "text": "“This is an ideological exercise, pure and simple,” Goffman said."
-        }
-      ],
-      "truncated": false,
-      "fx": 6,
-      "source_of_text": "page"
     },
     {
       "id": "abs-ihxevo",
@@ -14575,132 +14382,6 @@
         {
           "type": "p",
           "text": "Bombs and severed ties: What's next after US strikes on Cuba?"
-        }
-      ],
-      "truncated": false,
-      "fx": 6,
-      "source_of_text": "page"
-    },
-    {
-      "id": "cbc-1vvhzfd",
-      "source": "cbc",
-      "title": "Schultz scores hat trick as Canada wins 8-1 over Latvia at world junior hockey championship",
-      "summary": "Maddox Schultz scored three times and added an assist as Canada trounced Latvia 8-1 at the world junior hockey championship Monday.",
-      "byline": "Joshua Clipperton",
-      "section": "News/Canada/Edmonton",
-      "published": "2026-12-29T02:08:17.000Z",
-      "firstSeen": "2026-12-29T02:31:25.243Z",
-      "url": "https://www.cbc.ca/news/canada/edmonton/canada-latvia-world-junior-hockey-schultz-9.7475887?cmp=rss",
-      "image": {
-        "src": "https://i.cbc.ca/ais/351381ea-7131-4681-a968-134a12152c15,1798509010071/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C333%2C6500%2C3656%29%3BResize%3D620",
-        "caption": "Canada's Maddox Schultz, back left, and Landon DuPont celebrate Schultz's goal during the second period of a preliminary round IIHF World Junior Hockey Championship game against Latvia in Edmonton on Monday. (Darryl Dyck/The Canadian Press)"
-      },
-      "blocks": [
-        {
-          "type": "h",
-          "text": "Maddox Schultz is the ninth 16-year-old to play for Canada at the annual tournament"
-        },
-        {
-          "type": "p",
-          "text": "Maddox Schultz scored three times and added an assist as Canada trounced Latvia 8-1 at the world junior hockey championship Monday."
-        },
-        {
-          "type": "p",
-          "text": "Beckett Hamilton — with two goals and four assists — Keaton Verhoeff, Jack Nesbitt and Caleb Desnoyers provided the rest of the offence for the Canadians. Jack Ivankovic made 14 saves. Tynan Lawrence added five assists."
-        },
-        {
-          "type": "p",
-          "text": "Daniels Reidzans replied for the Latvians. Patriks Plumins allowed five goals on 28 shots through 40 minutes. Ivans Kufterins made 13 saves in the third period."
-        },
-        {
-          "type": "p",
-          "text": "Schultz is the ninth 16-year-old to play for Canada at the annual men's under-20 tournament — joining the likes of Wayne Gretzky, Eric Lindros, Sidney Crosby, Connor McDavid and Connor Bedard — and is currently the projected No. 1 pick at the 2028 NHL draft."
-        },
-        {
-          "type": "p",
-          "text": "The tournament hosts kicked off the men's tournament with a 7-3 victory — Braeden Cootes had a hat trick that night — over Switzerland on Boxing Day, and continue Group B action Tuesday against Norway. Latvia faces the Norwegians on Wednesday after falling to Czechia 4-1 in their opener."
-        },
-        {
-          "type": "p",
-          "text": "Canada entered with five victories and an overtime loss against Latvia all-time at the world juniors, with the only defeat coming in a 3-2 shootout decision at the 2025 event in Ottawa when the hosts were eventually bounced ahead of the medal round."
-        },
-        {
-          "type": "list",
-          "ordered": false,
-          "items": [
-            "'You don't quit': Malhotra's meteoric rise continuing with Canada at world juniors"
-          ]
-        },
-        {
-          "type": "p",
-          "text": "The Canadians, who thumped the same opponent 10-0 in 2024, needed overtime to secure a 2-1 victory in group play last year."
-        },
-        {
-          "type": "p",
-          "text": "The hockey superpower is looking for a return to the top of the podium at the annual showcase following quarterfinal exits in 2024 and 2025 before securing bronze 12 months ago in Minnesota."
-        },
-        {
-          "type": "p",
-          "text": "Canada sleepwalked through Monday's opening 10 minutes — including two unnecessary penalties — before breaking through."
-        },
-        {
-          "type": "p",
-          "text": "Lawrence maintained possession in the offensive zone before firing in front toward Hamilton, who directed the puck home with his right skate at 11:23 as he battled with a Latvian defender."
-        },
-        {
-          "type": "p",
-          "text": "Plumins, a Toronto Maple Leafs prospect, stopped Hamilton's deflection of a Schultz shot early in the second, but Verhoeff potted the rebound at 3:26."
-        },
-        {
-          "type": "p",
-          "text": "Schultz, who received a good-luck text from Gretzky last week, then took a pass and fired the puck home just 37 seconds later to send Rogers Place into a frenzy."
-        },
-        {
-          "type": "list",
-          "ordered": false,
-          "items": [
-            "What to know ahead of the 2027 world juniors"
-          ]
-        },
-        {
-          "type": "p",
-          "text": "Reidzans got one back off a faceoff at 10:25 and Latvia killed a 5-on-3 power play that lasted 1:18, but Nesbitt made it 4-1 before the second double-minor expired at 14:35."
-        },
-        {
-          "type": "p",
-          "text": "Schultz ripped his second of the night off a Lawrence setup 48 seconds after that from the slot on Plumins, who stopped 45 shots and faced 91 attempts on goal in Sunday's loss to the Czechs."
-        },
-        {
-          "type": "p",
-          "text": "Hamilton, who wasn't invited to Canada's summer evaluation camp, scored his second of the night when he beat Kufterins at 2:31 of the third."
-        },
-        {
-          "type": "p",
-          "text": "Schultz buried his third of the night — from Hamilton and Lawrence — with 6:13 left in regulation before Desnoyer added another late."
-        },
-        {
-          "type": "h",
-          "text": "Familiar faces"
-        },
-        {
-          "type": "p",
-          "text": "Jim Hulton was behind the bench when Canada captured gold in 2005 with a roster that included Ryan Getzlaf."
-        },
-        {
-          "type": "p",
-          "text": "The pair are back together in Edmonton."
-        },
-        {
-          "type": "p",
-          "text": "Hulton and Getzlaf are both serving as assistant coaches on Misha Donskov's staff."
-        },
-        {
-          "type": "p",
-          "text": "\"Wonderful to reunite,\" Hulton said of the 2007 Stanley Cup winner. \"He understands the game really well. He understands how players think, how they feel. He's been around the game forever."
-        },
-        {
-          "type": "p",
-          "text": "\"Brings a really good perspective. … You always want to make sure that your message being sent is going to be received by the players. Ryan's really good at providing that feedback.\""
         }
       ],
       "truncated": false,
