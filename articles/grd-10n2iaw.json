@@ -1,0 +1,60 @@
+{
+  "id": "grd-10n2iaw",
+  "source": "grd",
+  "title": "Google reports cyber-attack on two of its AI Gemini models",
+  "summary": "<p>Tech company says an ‘attacker exploited a vulnerability involving an employee credential to obtain copies of code’</p><p>Google has reported a cyber-attack on two of its AI Gemini models and the…",
+  "byline": "Edward Helmore",
+  "section": "Google",
+  "published": "2026-12-29T15:44:53.000Z",
+  "firstSeen": "2026-12-29T16:01:15.102Z",
+  "url": "https://www.theguardian.com/technology/2026/dec/29/google-cyberattack-ai-gemini-models",
+  "image": {
+    "src": "https://i.guim.co.uk/img/media/784f98f44336972e68c7c2a2dc5f2dbc0eb6bb19/335_0_3331_2666/master/3331.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=ce61c60a34b217e0cf7f3b1be815a351",
+    "caption": ""
+  },
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Google has reported a cyber-attack on two of its AI Gemini models and the tech company said in a filing to US regulators that the “attacker exploited a vulnerability involving an employee credential to obtain copies of code”."
+    },
+    {
+      "type": "p",
+      "text": "The company said in a filing to the US Securities and Exchange Commission (SEC) on Tuesday that the “cyber intrusion” occurred on Christmas Eve and Christmas Day into versions of two widely available AI models – Gemini 4 Hydrogen and Gemini 4 Carbon."
+    },
+    {
+      "type": "p",
+      "text": "Google said its security teams blocked the attacker’s access to the testing environment and “there are no signs of model tampering, insider involvement, or unauthorized access to customer, user, or training data.”"
+    },
+    {
+      "type": "p",
+      "text": "The company also said it had seen “no indication that the perpetrator accessed its other models – including its unreleased, next-generation offerings, and its products and operations continue to operate normally”."
+    },
+    {
+      "type": "p",
+      "text": "“Google is working with law enforcement to investigate the incident and to identify the attacker,” the SEC filing added."
+    },
+    {
+      "type": "p",
+      "text": "In a statement on its website, Google said it has seen “a number of attempts to access, distill, or exfiltrate code of AI models from Google and other AI companies”."
+    },
+    {
+      "type": "p",
+      "text": "To counter the attack campaigns, the company pointed to an array of automated detection, anti-distillation sampling and rapid account enforcement with the layered controls of Google’s Secure AI Framework (SAIF)."
+    },
+    {
+      "type": "p",
+      "text": "“Countering fast-moving adversaries targeting leading AI companies requires collective defense,” it said, adding: “We’ll keep doing our part by sharing threat intelligence, coordinating with partners, restricting misuse, strengthening our defenses, and helping to raise the bar across the industry.”"
+    },
+    {
+      "type": "p",
+      "text": "The announcement comes amid a surge in cyber-attacks, many fueled by AI tools, into government agencies, corporations and infrastructure. Hackers are known to use modified AI tools, known as “forking”, to improve their utility for cyber-intrusions."
+    },
+    {
+      "type": "p",
+      "text": "Last month, the FBI warned that an AI tool called Artex was being used by hackers “with minimal technical expertise” to launch attacks against numerous targets at once."
+    }
+  ],
+  "truncated": false,
+  "fx": 6,
+  "source_of_text": "page"
+}
