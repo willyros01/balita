@@ -1,6 +1,6 @@
 {
   "version": "0.17.20",
-  "updated": "2026-12-29T22:01:28.968Z",
+  "updated": "2026-12-29T22:31:28.692Z",
   "sources": [
     {
       "id": "inq",
@@ -59,7 +59,7 @@
       "summary": "HAVANA, Cuba – World powers urged the United States on Tuesday to hold off from further attacks against Cuba, as President Donald Trump&#8217;s administration insisted that the &#8220;failed&#8221;…",
       "byline": "jvicente",
       "section": "Latest Global Nation Stories",
-      "published": "2026-12-29T22:01:14.579Z",
+      "published": "2026-12-29T22:31:11.262Z",
       "firstSeen": "2026-12-29T17:01:16.976Z",
       "url": "https://globalnation.inquirer.net/354185/world-powers-urge-no-fresh-us-attacks-on-cuba",
       "image": {
@@ -84,7 +84,7 @@
       "summary": "ROME—There is a new four-legged member of Pope Leo XIV’s household. The Vatican confirmed on Tuesday that Max, a fluffy, white chow chow puppy, was given to Leo as a gift and is being cared for by…",
       "byline": "jvicente",
       "section": "Europe",
-      "published": "2026-12-29T22:01:13.934Z",
+      "published": "2026-12-29T22:31:10.732Z",
       "firstSeen": "2026-12-29T21:01:16.127Z",
       "url": "https://globalnation.inquirer.net/354179/habemus-canem-papal-household-has-a-chow-chow",
       "image": {
@@ -100,7 +100,7 @@
       "truncated": true,
       "fx": 6,
       "source_of_text": "summary",
-      "why": "doorway circuit open after repeated HTTP 403; direct HTTP 403"
+      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
     },
     {
       "id": "inqg-d9fvg7",
@@ -109,7 +109,7 @@
       "summary": "Some 200 overseas Filipino workers (OFWs) employed at the United States naval base in Guantánamo Bay in Cuba remained safe following Monday’s US strike on Havana, according to Migrant Workers…",
       "byline": "jvicente",
       "section": "Headlines",
-      "published": "2026-12-29T22:01:13.870Z",
+      "published": "2026-12-29T22:31:10.680Z",
       "firstSeen": "2026-12-29T22:01:13.870Z",
       "url": "https://globalnation.inquirer.net/354176/pinoy-workers-at-gitmo-safe-following-us-strike-on-cuba",
       "image": {
@@ -125,7 +125,491 @@
       "truncated": true,
       "fx": 6,
       "source_of_text": "summary",
-      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
+      "why": "doorway HTTP 403; direct HTTP 403"
+    },
+    {
+      "id": "cbc-hcjh0n",
+      "source": "cbc",
+      "title": "3rd spacewalk's the charm: Astronauts complete cooling pump repairs on ISS, but face tricky re-entry",
+      "summary": "Canadian astronaut Joshua Kutryk and NASA astronaut Anil Menon have finished the last of three trips into space needed to replace a key cooling pump on the International Space Station (ISS), in an…",
+      "byline": "Alexandra Mae Jones",
+      "section": "News/Science",
+      "published": "2026-12-29T22:19:40.000Z",
+      "firstSeen": "2026-12-29T22:31:10.725Z",
+      "url": "https://www.cbc.ca/news/science/spacewalk-cooling-pump-replacement-airlock-9.7475754?cmp=rss",
+      "image": {
+        "src": "https://i.cbc.ca/ais/64908715-9d09-411b-9c56-af793274cfe3,1798574567047/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1905%2C1071%29%3BResize%3D620",
+        "caption": "This screenshot from a NASA livestream of a spacewalk on Tuesday shows Canadian Space Agency astronaut Joshua Kutryk working on the outside of the International Space Station. (NASA)"
+      },
+      "blocks": [
+        {
+          "type": "h",
+          "text": "Canadian astronaut Joshua Kutryk and NASA astronaut Anil Menon had to replace cooling loop that failed"
+        },
+        {
+          "type": "p",
+          "text": "Canadian astronaut Joshua Kutryk and NASA astronaut Anil Menon had just finished the last of three spacewalks needed to replace a key cooling pump on the International Space Station (ISS) when they suddenly encountered a new roadblock."
+        },
+        {
+          "type": "p",
+          "text": "Menon could not get back into the airlock to re-enter the space station."
+        },
+        {
+          "type": "p",
+          "text": "As crewmates and NASA astronauts Luke Delaney and Jessica Watkins looked on from inside the space station through a porthole into the airlock, Menon struggled to close the hatch behind him and Kutryk. Menon asked if those inside could see what he was snagged on."
+        },
+        {
+          "type": "p",
+          "text": "\"I can't really tell exactly what's catching it,\" Delaney said into the radio."
+        },
+        {
+          "type": "p",
+          "text": "Suggestions were tossed around. Mission Control in Houston, which was narrating the NASA livestream of the spacewalk, speculated for viewers that a tether could be snagged on a piece of equipment. There are no cameras in the airlock itself."
+        },
+        {
+          "type": "p",
+          "text": "\"I can't go out, and I can't go in. Can't go right, and I can't go left,\" Menon said at one point."
+        },
+        {
+          "type": "p",
+          "text": "After around six and a half minutes of careful manoeuvring, Menon was finally able to get into the airlock and close the thermal cover behind him."
+        },
+        {
+          "type": "p",
+          "text": "It was an eventful end to a series of unplanned spacewalks to pull off an urgent replacement of one of two external cooling loops, used to keep temperatures stable and prevent equipment from overheating, after it abruptly failed last week."
+        },
+        {
+          "type": "p",
+          "text": "This screenshot of a NASA livestream shows astronauts Luke Delaney, left, and Jessica Watkins looking into an airlock through a porthole on the ISS as crew members attempt to troubleshoot difficulties re-entering the airlock. (NASA)"
+        },
+        {
+          "type": "p",
+          "text": "Tuesday's spacewalk was the final step. After five and a half hours of hard work on the outside of the space station, Kutryk and Menon finished connecting all four fluid lines to the new module and hooking it up to the space station's systems. Shortly after, crew on the station and at Mission Control confirmed the replacement cooling loop was up and running."
+        },
+        {
+          "type": "p",
+          "text": "With cleanup and re-entry, the spacewalk officially lasted six hours and 27 minutes."
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "Canadian astronaut Joshua Kutryk tackles International Space Station repairs on 4th spacewalk",
+            "Canadian astronaut Joshua Kutryk conducts 3rd spacewalk"
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Once they had closed the airlock, both astronauts joked about retiring from spacewalks after these three, with Menon calling it an \"achievement unlocked\" to have \"got the pump module in and working over the holidays.\""
+        },
+        {
+          "type": "p",
+          "text": "\"It's been a heck of a week,\" Kutryk said. He added that he was \"very, very proud to be part of this effort.\""
+        },
+        {
+          "type": "p",
+          "text": "Canadian astronaut conducts 3rd spacewalk for critical ISS repair"
+        },
+        {
+          "type": "h",
+          "text": "Cooling pump failed last week"
+        },
+        {
+          "type": "p",
+          "text": "The problem started on Dec. 21 when one of the cooling loops shut down with no warning. These pumps work by circulating liquid ammonia coolant through the station to collect excess heat and transport it to radiators on the outside, venting it safely into space."
+        },
+        {
+          "type": "p",
+          "text": "While the station has been operating safely with the remaining cooling loop, astronauts had to power down non-essential equipment as a precaution, according to NASA. After attempts to restart the cooling loop from within the station failed, plans were made to replace it with a spare, which had been on board the station since 2009."
+        },
+        {
+          "type": "p",
+          "text": "The first spacewalk to address the issue took place on Christmas Eve. While the millions who celebrate the holiday were trimming their trees down on Earth, Kutryk and Menon were manoeuvring through space to carefully disconnect fluid lines and begin disassembling the faulty cooling loop, which is around the size of two refrigerators."
+        },
+        {
+          "type": "p",
+          "text": "After a stuck clamp derailed removal efforts on Dec. 24, the two astronauts had to tackle the problem fresh in their second spacewalk Sunday, where they were able to finish the removal of the failed module. The station's Canadian-built robotic arm, Canadarm 2, assisted in moving the problem pump to a temporary storage location so astronauts could then bolt the spare pump into place."
+        },
+        {
+          "type": "quote",
+          "text": "Pump module stowed ✅ With the failed pump bolted into its permanent storage location, Menon and Kutryk move on to clean up tasks. https://t.co/StHL9lOGWw&mdash;NASA"
+        },
+        {
+          "type": "p",
+          "text": "With Tuesday's spacewalk finishing the job by connecting the new pump to the space station's systems, the station will be able to power back up all the equipment that was shut down when the cooling loop failed, NASA says."
+        },
+        {
+          "type": "p",
+          "text": "Each of the three spacewalks has taken a little over six hours."
+        },
+        {
+          "type": "p",
+          "text": "Tuesday's spacewalk was Kutryk's fifth, Menon's eighth and the 12th spacewalk of the year for the station."
+        },
+        {
+          "type": "p",
+          "text": "Kutryk's first spacewalk occurred in October, and he currently holds the Canadian record for time spent walking in space."
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "Astronaut Joshua Kutryk's wife gives birth while he's aboard the International Space Station",
+            "A spacewalk to remember: Canadian astronaut Joshua Kutryk says seeing Earth 'changed' him"
+          ]
+        },
+        {
+          "type": "p",
+          "text": "It's been an eventful year for Kutryk — his wife, Heather Kutryk, gave birth to their third child in November, the first birth he had to miss due to being in space. He's scheduled to return home in March 2027."
+        },
+        {
+          "type": "p",
+          "text": "Since 1998, the year that astronauts first set foot in the ISS, there have been more than 280 spacewalks performed at the space station."
+        },
+        {
+          "type": "p",
+          "text": "The most spacewalks in one year at the ISS occurred in 2007, with 20 spacewalks. The longest spacewalk on record was nearly nine hours long, performed by U.S. astronauts James Voss and Susan Helms in 2001."
+        },
+        {
+          "type": "p",
+          "text": "Winnipeg students connect with astronaut aboard International Space Station"
+        },
+        {
+          "type": "h",
+          "text": "ABOUT THE AUTHOR"
+        },
+        {
+          "type": "p",
+          "text": "Alexandra Mae Jones is a senior writer for CBC News based in Toronto. She has written on a variety of topics, from health to pop culture to breaking news, and previously reported for CTV News and the Toronto Star. She joined CBC in 2024. You can reach her at alexandra.mae.jones@cbc.ca"
+        }
+      ],
+      "truncated": false,
+      "fx": 6,
+      "source_of_text": "page"
+    },
+    {
+      "id": "inq-jv13qj",
+      "source": "inq",
+      "title": "New Harry Potter series weaves record ratings magic for HBO",
+      "summary": "PARIS, France — A new television adaptation of Harry Potter has broken streaming records for owner HBO, with 46.8 million viewers watching worldwide in the first three days of its release, the…",
+      "byline": "dsingson",
+      "section": "",
+      "published": "2026-12-29T22:15:00.000Z",
+      "firstSeen": "2026-12-29T22:31:10.680Z",
+      "url": "https://cebudailynews.inquirer.net/798300/new-harry-potter-series-weaves-record-ratings-magic-for-hbo",
+      "image": {
+        "src": "https://cebudailynews.inquirer.net/files/2026/12/AFP__20261216__E2Q89HA__v1__HighRes__776597375-620x413.jpg",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "PARIS, France — A new television adaptation of Harry Potter has broken streaming records for owner HBO, with 46.8 million viewers watching worldwide in the first three days of its release, the company announced."
+        },
+        {
+          "type": "p",
+          "text": "The first television adaptation of JK Rowling’s famous books, with a new generation of actors taking the roles of Harry and his friends Ron Weasley and Hermione Granger, launched on December 25 on HBO Max."
+        },
+        {
+          "type": "p",
+          "text": "“The embrace of this story across the world exceeded even our highest expectations,” said Casey Bloys, chief content officer at HBO parent company Skydance, in a statement late Monday."
+        },
+        {
+          "type": "p",
+          "text": "The 46.8 million viewers worldwide broke HBO’s record for a series premiere by 18 million, the statement added."
+        },
+        {
+          "type": "p",
+          "text": "Rowling has said she is “delighted” with the new small-screen adaptation of her first book, “Harry Potter and the Philosopher’s Stone.”"
+        },
+        {
+          "type": "p",
+          "text": "Posting on social network X on Christmas Day, the billionaire heaped praise on the cast, including new Harry Potter actor Dominic McLaughlin, while appearing to send a barb towards the cast of the movie versions of her books."
+        },
+        {
+          "type": "p",
+          "text": "McLaughlin “is out of this world. Insane talent,” she wrote."
+        },
+        {
+          "type": "p",
+          "text": "She added that she had “said to my family before we pressed play: ‘this time, we did it right.'”"
+        },
+        {
+          "type": "p",
+          "text": "Rowling has publicly clashed with Potter film stars Daniel Radcliffe and Emma Watson, who played the boy wizard and best friend Hermione Granger in the 2001-2011 movies, over her stance on gender issues."
+        },
+        {
+          "type": "p",
+          "text": "The 61-year-old has long been at the forefront of the debate about gender identity in Britain and has denounced trans activism, leading to accusations she is transphobic."
+        },
+        {
+          "type": "p",
+          "text": "At the London world premiere on December 16, a small number of protesters held placards saying “Protect trans lives” and “Stop funding Rowling’s hate”."
+        },
+        {
+          "type": "h",
+          "text": "Record signups"
+        },
+        {
+          "type": "p",
+          "text": "Trade publications have described the HBO series as one of the most expensive television productions ever made at an estimated $200 million."
+        },
+        {
+          "type": "p",
+          "text": "The first two episodes include several new scenes, absent from both the books and the films, which were shot with Rowling’s input."
+        },
+        {
+          "type": "p",
+          "text": "“What a testament to @jk_rowling extraordinary imagination and the enduring magic of the world she created,” Skydance chairman and chief executive Larry Ellison wrote on X."
+        },
+        {
+          "type": "p",
+          "text": "The multi-billionaire ally of US President Donald Trump completed a takeover of HBO owner Warner Bros. in October last year, creating a new film and TV giant that includes Paramount, as well as news channels CNN and CBS."
+        },
+        {
+          "type": "p",
+          "text": "The initial two episodes of the eight-episode first season streamed on HBO Max in around 100 countries."
+        },
+        {
+          "type": "p",
+          "text": "The release also drove “record signups” for the streaming service, “with millions subscribing to the service over the weekend and setting a record for the most signups within 24 hours,” the company statement said."
+        },
+        {
+          "type": "p",
+          "text": "New episodes are set to be released every Sunday until February 7, with the identity of the actor playing villainous dark wizard Voldemort still unknown."
+        },
+        {
+          "type": "p",
+          "text": "Seven seasons of the TV adaptation are planned over the next decade."
+        }
+      ],
+      "truncated": false,
+      "fx": 6,
+      "source_of_text": "page"
+    },
+    {
+      "id": "grd-2kv98t",
+      "source": "grd",
+      "title": "Australian writer who won multiple literary prizes in his debut year accused of wholesale use of generative AI",
+      "summary": "<p>Kailum Graves, who won at least eight awards in 2026, has denied using generative AI, but some of the prize-givers now say they have serious concerns</p><p>An Australian writer has been accused of…",
+      "byline": "Stephanie Convery",
+      "section": "AI (artificial intelligence)",
+      "published": "2026-12-29T22:09:49.000Z",
+      "firstSeen": "2026-12-29T22:31:10.778Z",
+      "url": "https://www.theguardian.com/technology/2026/dec/30/australian-writer-who-won-multiple-literary-prizes-in-his-debut-year-accused-of-wholesale-use-of-generative-ai",
+      "image": {
+        "src": "https://i.guim.co.uk/img/media/ff19ecc64529708c89d8626584ccb47a0328fefc/0_0_3000_2401/master/3000.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=edbfce050b9f091c1635e4e24cc111ee",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "An Australian writer has been accused of winning a swathe of local and international literary prizes with AI-generated poetry and prose, including one worth $15,000 and another run by descendants of Jane Austen."
+        },
+        {
+          "type": "p",
+          "text": "Kailum Graves, an artist and writer based in Brisbane, had not published a single literary work before 2026, according to his extensive online CV."
+        },
+        {
+          "type": "p",
+          "text": "Over the past year, he has won at least eight literary awards and been shortlisted for six more. He has been published in more than a dozen local and international magazines. The value of the prizes and publication payments for his works is at least A$18,000 (£9,000, US$11,000) at a conservative estimate."
+        },
+        {
+          "type": "p",
+          "text": "But doubts have been rising over Graves’s sudden and unusual literary success."
+        },
+        {
+          "type": "p",
+          "text": "In November allegations were sent anonymously to numerous publishers and prizes, backed up by substantial supporting evidence, seen by Guardian Australia. The evidence included direct language analysis, cross-testing Graves’s work on the high-level AI detection tools Pangram and Winston against other works published on the same digital platforms, and “disruptive” testing, in which parts of suspected AI texts are rewritten by a human and scanned to test for accuracy on the known variations."
+        },
+        {
+          "type": "p",
+          "text": "In July, Graves had been announced as the winner of the Furphy Literary award, which came with a $15,000 cash prize. His prize-winning story, The Magpies Have Unionised, was described by judge John Harms as an “allegorical masterpiece”. When the text of the story was run through Pangram, the tool claimed it was 100% likely to have been generated by AI."
+        },
+        {
+          "type": "p",
+          "text": "A spokesperson for the Furphy prize said the terms and conditions clearly stated generative AI must not be used in submissions. The prize committee was “undertaking its own due diligence” in evaluating the claims against Graves and reviewing “the entire submission and judging process”."
+        },
+        {
+          "type": "p",
+          "text": "Earlier this year his short story Damaged in Transit won the $500 Jennifer Burbidge short story award."
+        },
+        {
+          "type": "p",
+          "text": "On Tuesday the story was no longer listed as the winner on the award’s website. The prize has a strict policy against AI use."
+        },
+        {
+          "type": "p",
+          "text": "Elisabeth Grove is the president of Willy Lit Fest, which runs the prize."
+        },
+        {
+          "type": "p",
+          "text": "Grove said she was furious at the possibility that the story was AI-generated but a combination of the anonymous evidence, the prize’s own investigation and the volume of Graves’s literary work in 2026 across a range of genres, when he had no other publishing history “but is clearly digitally very savvy”, led the organisers to conclude the allegations were most likely true."
+        },
+        {
+          "type": "p",
+          "text": "“Frankly, I’m pretty convinced by the range of evidence,” Grove said. She said it was “particularly painful” because the award was funded by a small finite endowment by local residents in memory of their disabled daughter, who died aged 21."
+        },
+        {
+          "type": "p",
+          "text": "Graves denied his writing was AI generated and offered to return the prize money to Willy Lit Fest."
+        },
+        {
+          "type": "p",
+          "text": "Also on Tuesday the publishers of the Queensland literary journal Jacaranda withdrew two pieces by Graves from publication after an investigation into allegations they were AI-generated."
+        },
+        {
+          "type": "p",
+          "text": "Jacaranda was “explicitly human-made and anti-AI” and took the allegations “extremely seriously”, publishers Euri Glenn and Niamh Wood said."
+        },
+        {
+          "type": "p",
+          "text": "Graves had won a writing competition with Jacaranda, receiving $100 in prize money and two free books worth $160."
+        },
+        {
+          "type": "p",
+          "text": "“While a nominal amount, as a non-profit volunteer-run organisation, any monetary prize is significant to us,” Glenn and Wood said. “We contacted the author directly and invited him to work with us in our investigation, in hopes of disproving these serious allegations.”"
+        },
+        {
+          "type": "p",
+          "text": "They had hoped Graves would share “early drafts and original document versions including version history” to help them verify the work was his. “However, Graves declined to share these with us. Unfortunately, the author’s unwillingness to cooperate in this process gave us limited capacity to investigate further, leaving us with limited options,” they said."
+        },
+        {
+          "type": "h",
+          "text": "‘Odd word choices’"
+        },
+        {
+          "type": "p",
+          "text": "The Tasmanian writer and editor Zowie Douglas-Kinghorn said she began raising concerns with local literary editors about Graves’s writing in June, while working as a proofreader for the state’s literary magazine Island."
+        },
+        {
+          "type": "p",
+          "text": "She said she was proofreading Graves’s shortlisted essay for the magazine’s annual nonfiction competition when she noticed what she described as hallmarks of AI prose, including particular forms of sentence construction, “odd word choices” and a page containing a dozen sentences set out using “the rule of three”."
+        },
+        {
+          "type": "p",
+          "text": "“It came up suspiciously often,” she said."
+        },
+        {
+          "type": "p",
+          "text": "Douglas-Kinghorn raised her concerns with Island’s editorial team but was later told that Graves had denied using AI for writing composition, and the article was published in Issue 179."
+        },
+        {
+          "type": "p",
+          "text": "Douglas-Kinghorn said she had come across AI-generated prose frequently in her non-literary work but was worried that literary editors may have “isolated themselves from it” and therefore were less likely to pick up on its patterns."
+        },
+        {
+          "type": "p",
+          "text": "She said she held such strong doubts about the essay’s composition that she resigned from her role at Island."
+        },
+        {
+          "type": "p",
+          "text": "Island has been approached for comment."
+        },
+        {
+          "type": "p",
+          "text": "About the same time, a piece by Graves was one of four winners of the Emerging Voices prize run by the Griffith Review. Winners were expected to share in $20,000 of prize money, to be disbursed at the discretion of the magazine’s editors. At the time of writing, Graves was the only one of the four winners whose work was not also marked as scheduled for publication in 2027. Griffith Review has been approached for comment."
+        },
+        {
+          "type": "p",
+          "text": "Graves did not respond directly to Guardian Australia’s questions but posted a statement late on Tuesday denying he had used AI to write his work, suggesting it may have been flagged as AI-generated because he used Grammarly to edit it."
+        },
+        {
+          "type": "p",
+          "text": "“I wrote the stories myself,” the statement said. “I did use Grammarly and have since been made aware that it incorporates artificial intelligence and can affect AI detection results.”"
+        },
+        {
+          "type": "p",
+          "text": "In earlier comments to the Courier-Mail, he said: “My writing, like my visual art, is human-made and informed by my lived experiences.”"
+        },
+        {
+          "type": "p",
+          "text": "Pangram claims its algorithm falsely identifies text as AI output only about one in every 10,000 times, and will flag the use of tools such as Grammarly in cases where they have substantially altered the text or provided “a sufficient amount of generative AI assistance in writing”."
+        },
+        {
+          "type": "p",
+          "text": "Pangram yielded the same result for many of Graves’s readily accessible literary works, including a short story, The Woman Who Borrowed Other People’s Endings, which won the Jane Austen Literacy Foundation writing competition in June, a competition run by a charity started by Austen’s fifth great niece Caroline Jane Knight."
+        },
+        {
+          "type": "p",
+          "text": "Among other available works flagged by Pangram as 100% AI is the short story The Bureau of Lost Distances, which won the $1,000 Write Around the Murray short story award."
+        },
+        {
+          "type": "p",
+          "text": "The administrators of these prizes for have been approached for comment."
+        },
+        {
+          "type": "p",
+          "text": "The possibility that Graves was being widely acclaimed for a body of work she suspected was largely AI-generated was “so demoralising for other writers”, Douglas-Kinghorn said. “And makes it harder for emerging writers to access those opportunities.”"
+        },
+        {
+          "type": "p",
+          "text": "Literary publishing is rarely lucrative. A 2025 survey of Australian writers by the Australian Society of Authors showed that 76% of respondents earned less than $15,000 from their writing in the previous financial year."
+        },
+        {
+          "type": "p",
+          "text": "Many publishers and prizes prohibit the use of generative AI. Many writers and editors also consider the use of generative AI to be unethical given the widely documented use of plagiarised works in developing these tools."
+        },
+        {
+          "type": "p",
+          "text": "“These prizes are supported by increasingly scarce grant funding, reader subscriptions and entry fees that writers pay to submit their work to the competition,” Douglas-Kinghorn said. “What if these writers knew that they were competing against generative AI?"
+        },
+        {
+          "type": "p",
+          "text": "“I think it’s quite an indictment on the state of literary criticism and the work of editing.”"
+        },
+        {
+          "type": "h",
+          "text": "Doubts raised overseas"
+        },
+        {
+          "type": "p",
+          "text": "Concern about Graves’s work has not been limited to Australian magazines."
+        },
+        {
+          "type": "p",
+          "text": "Earlier this year the US publication Glossy Planet Magazine appeared to retract from publication a story by Graves that won first prize, worth US$1,000, in its History Repeating challenge. Dylan Garity, a US-based writer and editor, said he had contacted Glossy Planet with concerns that Graves’s work was AI-generated."
+        },
+        {
+          "type": "p",
+          "text": "On 3 December the Irish journal Martello issued a lengthy apology for publishing a work the editors believed to be AI-generated, in an edition in which a poem by Graves appears. They said the author, who they did not name, denied the allegations. A source familiar with the situation confirmed that Graves was the writer in question."
+        },
+        {
+          "type": "p",
+          "text": "The editors did not retract the poem, saying they realised their submission guidelines “did not explicitly disallow AI-generated submissions” and they had not yet determined the precise parameters for “what we would consider objectionable”."
+        },
+        {
+          "type": "p",
+          "text": "However, they said: “We fucking hate generative AI being applied in any way to the creation of art. It gluttonously devours the labour and passion of real art, and vomits out a marketable pastiche that, like an invasive species, threatens the viability of the original.”"
+        },
+        {
+          "type": "p",
+          "text": "The Martello editors said they felt it was “deceptively easy to make an individual the scapegoat for the much broader issue of generative AI use in the arts”."
+        },
+        {
+          "type": "p",
+          "text": "“In our eyes, the more important lesson is for editors to start interrogating their own processes and thinking critically about their standards, and how they’ll handle something like this when it happens to them,” they said."
+        },
+        {
+          "type": "p",
+          "text": "Glossy Planet has been approached for comment."
+        },
+        {
+          "type": "p",
+          "text": "On his website, which was taken down late on Tuesday, Graves described himself as “critically obsessed with the Web and born-digital content”."
+        },
+        {
+          "type": "p",
+          "text": "“I don’t believe in copyright,” Graves told a podcast in 2017."
+        },
+        {
+          "type": "p",
+          "text": "“But I know that a lot of artists do. [But] I do feel like once it’s online, it’s kind of fair game and it’s public, basically public information … you kind of know once you publish something online that you’ve lost control of it.”"
+        }
+      ],
+      "truncated": false,
+      "fx": 6,
+      "source_of_text": "page"
     },
     {
       "id": "inq-728x",
@@ -150,7 +634,95 @@
       "truncated": true,
       "fx": 6,
       "source_of_text": "summary",
-      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
+      "why": "doorway HTTP 403; direct HTTP 403"
+    },
+    {
+      "id": "grd-puy3ig",
+      "source": "grd",
+      "title": "Trump likely violating constitution with Truth Social posts fed to Wall Street, judge finds",
+      "summary": "<p>President rebuked over service giving firms access to market-moving information sooner than general public</p><p>Donald Trump is likely violating the constitution by letting Wall Street firms pay…",
+      "byline": "Associated Press",
+      "section": "Donald Trump",
+      "published": "2026-12-29T21:59:52.000Z",
+      "firstSeen": "2026-12-29T22:31:12.689Z",
+      "url": "https://www.theguardian.com/us-news/2026/dec/29/trump-judge-truth-social-wall-street",
+      "image": {
+        "src": "https://i.guim.co.uk/img/media/ed8a0d9daef6517e50fe6da388de7a74c021f57e/578_0_3993_3194/master/3993.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=f537411eec50c166b794e423a1e60329",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Donald Trump is likely violating the constitution by letting Wall Street firms pay $100,000 a month to receive market-moving posts on his Truth Social platform sooner than the general public, a federal judge said Tuesday."
+        },
+        {
+          "type": "p",
+          "text": "In a written ruling, Judge J Paul Oetken cited a federal appeals court decision from 40 years ago that referenced the “evils inherent in allowing government to create a monopoly over the dissemination of public information in any form”."
+        },
+        {
+          "type": "p",
+          "text": "Oetken likened the exclusive service offered by Trump – the largest shareholder in Trump Media + Technology Group (TMTG), the parent company of Truth Social – to exactly what the appeals court sought to prohibit."
+        },
+        {
+          "type": "p",
+          "text": "The judge rejected arguments that letting Wall Street firms receive the information just milliseconds ahead of others was a harm too negligible to inflict irreparable harm."
+        },
+        {
+          "type": "p",
+          "text": "The defendants, Oetken wrote, “are mistaken”."
+        },
+        {
+          "type": "p",
+          "text": "The decision came in a lawsuit brought by the Intercept and the Freedom of the Press Foundation against Trump, Natalie Harp, Daniel Scavino, the executive office of the president and the White House office."
+        },
+        {
+          "type": "p",
+          "text": "Messages seeking comment were left Tuesday with lawyers on both sides of the case."
+        },
+        {
+          "type": "p",
+          "text": "The Securities and Exchange Commission, through a spokesperson, declined to comment."
+        },
+        {
+          "type": "p",
+          "text": "Seth Stern, chief of advocacy at the Freedom of the Press Foundation, said in a release: “Judge Oetken was exactly right to reject Trump’s attempt to turn the presidency into his personal piggy bank by selling early access to news he creates at the same time he bans journalists and disregards transparency laws."
+        },
+        {
+          "type": "p",
+          "text": "“Case in point: the ruling comes the day after Trump took to Truth Social to announce he’d bombed Cuba and threaten to do so again. Entities that paid Truth Social’s information ransom learned about the strikes before those that didn’t. The first amendment cannot tolerate this brazenly corrupt scheme,” Stern said."
+        },
+        {
+          "type": "p",
+          "text": "Brendan Ballou, chief executive of the Public Integrity Project, said: “We commend the court for halting this corrupt and unprecedented scheme to enrich the president.”"
+        },
+        {
+          "type": "p",
+          "text": "In deciding the scope of a potential order, the judge said he would not go as far as the plaintiffs had sought by blocking Trump from posting on Truth Social as long as he was operating the service first unveiled in August. He said any court order must be limited to the posting of government announcements."
+        },
+        {
+          "type": "p",
+          "text": "The judge also said he would not issue an order before lawyers in the case file additional arguments, which he said would be due by 15 January. He rejected a request by defendants to toss out the case."
+        },
+        {
+          "type": "p",
+          "text": "The lawsuit was filed in August in Manhattan to stop Trump from making money off a new, paid service at his Truth Social company that provided early, exclusive access to his posts on US policy to those willing to pay the extra fee."
+        },
+        {
+          "type": "p",
+          "text": "The lawsuit alleged that the service offers certain customers sneak peeks of his posts about US policy on war, tariffs and other issues milliseconds before others and that the practice violates the constitution."
+        },
+        {
+          "type": "p",
+          "text": "The new subscription service, called Truth API, first offered in August, charged Wall Street firms up to $100,000 a month to trade off the market-moving posts before others."
+        },
+        {
+          "type": "p",
+          "text": "At the time of the lawsuit, TMTG defended its practices, saying that selling fast access to traders was common in its industry. The company said plaintiffs were just trying to silence the president."
+        }
+      ],
+      "truncated": false,
+      "fx": 6,
+      "source_of_text": "page"
     },
     {
       "id": "inq-1p6q943",
@@ -175,7 +747,7 @@
       "truncated": true,
       "fx": 6,
       "source_of_text": "summary",
-      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
+      "why": "doorway HTTP 403; direct HTTP 403"
     },
     {
       "id": "inq-12g9lr3",
@@ -325,7 +897,7 @@
       "truncated": true,
       "fx": 6,
       "source_of_text": "summary",
-      "why": "direct circuit open after repeated HTTP 403"
+      "why": "direct HTTP 403"
     },
     {
       "id": "bbc-cwdxfr",
@@ -1112,38 +1684,40 @@
       "blocks": [
         {
           "type": "p",
-          "text": "<p>American Anil Menon and Canadian Joshua Kutryk spent six and a half hours finishing repair work to restore cooling</p><p><a href=\"https://www.theguardian.com/science/nasa\">Nasa</a> and the Canadian Space Agency (CSA) conducted a third and final spacewalk outside the <a href=\"https://www.theguardian.com/science/international-space-station\">International Space Station</a>, completing work to restore full functionality to one of the space station’s two external cooling loops, according to a <a href=\"https://www.nasa.gov/blogs/spacestation/2026/12/29/astronauts-complete-spacewalk-restore-station-cooling-functionality/\">statement from the US space agency.</a></p><p>Nasa astronaut Anil Menon and CSA astronaut Joshua Kutryk’s final spacewalk spanned six hours and 27 minutes. During that time, the duo connected four fluid lines to finish installing a spare pump module that would address the affected hardware, which helps regulate temperatures to keep station systems operating.</p> <a href=\"https://www.theguardian.com/science/2026/dec/29/international-space-station-repairs-spacewalk\">Continue reading...</a>"
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "direct HTTP 403"
-    },
-    {
-      "id": "inq-1ki8lnv",
-      "source": "inq",
-      "title": "‘Habemus canem’: Papal household has a chow chow",
-      "summary": "ROME—There is a new four-legged member of Pope Leo XIV’s household. The Vatican confirmed on Tuesday that Max, a fluffy, white chow chow puppy, was given to Leo as a gift and is being cared for by…",
-      "byline": "",
-      "section": "",
-      "published": "2026-12-29T21:00:07.000Z",
-      "firstSeen": "2026-12-29T21:01:16.127Z",
-      "url": "https://globalnation.inquirer.net/354179/habemus-canem-papal-household-has-a-chow-chow",
-      "image": {
-        "src": "https://globalnation.inquirer.net/files/2026/12/personal-pet-of-Pope-Leo-XIV-30December2026-620x382.jpg",
-        "caption": ""
-      },
-      "blocks": [
+          "text": "Nasa and the Canadian Space Agency (CSA) conducted a third and final spacewalk outside the International Space Station, completing work to restore full functionality to one of the space station’s two external cooling loops, according to a statement from the US space agency."
+        },
         {
           "type": "p",
-          "text": "ROME—There is a new four-legged member of Pope Leo XIV’s household. The Vatican confirmed on Tuesday that Max, a fluffy, white chow chow puppy, was given to Leo as a gift and is being cared for by members of the papal household. RAI state television showed footage of Max in a car in the Pope’s [&hellip;]... Keep on reading: ‘Habemus canem’: Papal household has a chow chow"
+          "text": "Nasa astronaut Anil Menon and CSA astronaut Joshua Kutryk’s final spacewalk spanned six hours and 27 minutes. During that time, the duo connected four fluid lines to finish installing a spare pump module that would address the affected hardware, which helps regulate temperatures to keep station systems operating."
+        },
+        {
+          "type": "p",
+          "text": "The spacewalks were scheduled after one cooling loop unexpectedly shut down on 21 December. Despite ground teams following standard procedures, their troubleshooting efforts were unsuccessful."
+        },
+        {
+          "type": "p",
+          "text": "As a result, Menon and Kutryk conducted three spacewalks to replace the faulty pump with a spare already at the space station."
+        },
+        {
+          "type": "p",
+          "text": "During the final spacewalk, the two also moved the failed module, which they removed on 27 December during a second spacewalk, to an external storage platform on the station’s port truss and completed work site cleanup."
+        },
+        {
+          "type": "p",
+          "text": "Following the operation on Tuesday, ground teams successfully started the newly installed spare pump, and the affected cooling loop is now operating normally."
+        },
+        {
+          "type": "p",
+          "text": "Teams will spend the coming days restoring power to nonessential systems and payloads intentionally shut down after the loop went offline."
+        },
+        {
+          "type": "p",
+          "text": "It was the eighth spacewalk for Menon and the fifth for Kutryk. It marked the 289th spacewalk in support of space station assembly, maintenance and upgrades."
         }
       ],
-      "truncated": true,
+      "truncated": false,
       "fx": 6,
-      "source_of_text": "summary",
-      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
+      "source_of_text": "page"
     },
     {
       "id": "cbc-1ok8ltf",
@@ -3509,70 +4083,6 @@
         {
           "type": "p",
           "text": "“This important development takes their previous work to the next level, bringing us closer to a future where more heart attacks could be predicted and prevented.”"
-        }
-      ],
-      "truncated": false,
-      "fx": 6,
-      "source_of_text": "page"
-    },
-    {
-      "id": "grd-pk12ib",
-      "source": "grd",
-      "title": "Trump administration asks supreme court to allow overhaul of $4bn homelessness program",
-      "summary": "<p>Lower court had earlier denied housing department’s push to reassign funds within the ‘Continuum of Care’ program</p><p>The Trump administration is <a…",
-      "byline": "Ariana Baio",
-      "section": "Trump administration",
-      "published": "2026-12-29T16:59:41.000Z",
-      "firstSeen": "2026-12-29T17:31:13.674Z",
-      "url": "https://www.theguardian.com/us-news/2026/dec/29/trump-administration-supreme-court-homelessness-program",
-      "image": {
-        "src": "https://i.guim.co.uk/img/media/b86cf5e8fefa7e59ccead46dea02cc56c32aa3b0/1205_0_6025_4820/master/6025.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=fee59a41b1bc6d4ae22091e9b3762ecb",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "The Trump administration is asking the supreme court for permission to overhaul a more than $4bn program to combat homelessness after a lower court ruled that it could not."
-        },
-        {
-          "type": "p",
-          "text": "At issue is the Department of Housing and Urban Development’s (HUD) attempt to reallocate roughly $1.3bn within the “Continuum of Care” program, which provides grants to non-profits, states, local governments, and tribes to provide housing and mental health services to unhoused people."
-        },
-        {
-          "type": "p",
-          "text": "Last month, a federal judge in Rhode Island ruled that HUD could not reallocate the funding from being used for permanent housing assistance. The administration wants to use the funds for temporary housing as well as addiction and mental health treatment instead."
-        },
-        {
-          "type": "p",
-          "text": "D John Sauer, the solicitor general, took issue with the district court’s decision, calling it “a particularly harmful example of a single district court’s usurping the authority of a federal agency”."
-        },
-        {
-          "type": "p",
-          "text": "“The district court has effectively seized control of the nation’s largest funding program for services for the homeless … ,” Sauer wrote in a request filed on Monday."
-        },
-        {
-          "type": "p",
-          "text": "Sauer is asking the supreme court to pause the lower court ruling."
-        },
-        {
-          "type": "p",
-          "text": "The administration’s request was made via the interim docket, otherwise known as the “shadow docket”. It’s asking Ketanji Brown Jackson, the justice who oversees requests from the first circuit court of appeals, to weigh in by 4 January."
-        },
-        {
-          "type": "p",
-          "text": "The “Continuum of Care” program has long prioritized a “housing first” approach by placing those in need of housing into permanent homes without requiring them to obtain a job or participate in mental health or addiction treatment."
-        },
-        {
-          "type": "p",
-          "text": "But Scott Turner, the secretary of HUD, had determined that the “Continuum of Care” program’s focus on creating permanently subsidized housing without certain conditions had “profoundly failed” to address the root cause of homelessness."
-        },
-        {
-          "type": "p",
-          "text": "That determination was made after Donald Trump signed an executive order directing HUD to end support for “housing first policies”, which the US president claimed “deprioritize accountability and fail to promote treatment, recovery and self-sufficiency”."
-        },
-        {
-          "type": "p",
-          "text": "At least 20 states and several non-profit groups had sued the administration, arguing that deprioritizing permanent housing projects was unlawful."
         }
       ],
       "truncated": false,
@@ -11842,213 +12352,6 @@
       "source_of_text": "page"
     },
     {
-      "id": "cbc-guqxe2",
-      "source": "cbc",
-      "title": "From Scorsese to Spider-Man: Your 2027 movie master list",
-      "summary": "2027 is stuffed to the brim with great films — so many it's hard to keep track. To help, CBC broke down some of the most anticipated ones you can put on your radar.",
-      "byline": "Jackson Weaver",
-      "section": "News/Entertainment",
-      "published": "2026-12-29T09:00:00.000Z",
-      "firstSeen": "2026-12-29T09:31:19.215Z",
-      "url": "https://www.cbc.ca/news/entertainment/2027-movies-to-watch-9.7464955?cmp=rss",
-      "image": {
-        "src": "https://i.cbc.ca/ais/3dbc8f35-6154-43ef-9eb9-413eca3e50d8,1797478856643/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C3122%2C1756%29%3BResize%3D620",
-        "caption": "An image from Spider-Man: Beyond the Spider-Verse is shown. It is one of the many anticipated movies headed to theatres in 2027. (Sony Pictures)"
-      },
-      "blocks": [
-        {
-          "type": "h",
-          "text": "This year isn't short on quality film. To help you navigate it, CBC compiled a list of some of the buzziest"
-        },
-        {
-          "type": "p",
-          "text": "Think 2026 was good for movies?"
-        },
-        {
-          "type": "p",
-          "text": "Well, it was — just check our overstuffed roundup. But that doesn't mean there's nothing on the horizon; 2027 is also stuffed to the brim with promising films — so many it's hard to keep track."
-        },
-        {
-          "type": "p",
-          "text": "To help, CBC broke down some of the most anticipated ones you can put on your radar."
-        },
-        {
-          "type": "h",
-          "text": "Grown-up (ish) comedy"
-        },
-        {
-          "type": "p",
-          "text": "From left: stills from The Chaperones and Artificial are shown. (A24, Neon)"
-        },
-        {
-          "type": "p",
-          "text": "After getting dumped by Amazon, controversial tragicomedy Artificial is finally headed to theatres. Following Israeli Canadian software engineer Ilya Sutskever (Yura Borisov) as he works for, then against, OpenAI CEO Sam Altman (Andrew Garfield), the movie's tone can't really be described as \"light.\" But despite the doom-and-gloom, AI-induced armageddon predictions that make the Luca Guadagnino-directed film something of a terrifying and depressing reality check, it still earned three Golden Globe nominations in the comedy categories. Audiences will get to decide for themselves how funny they find it when it hits theatres on Jan. 8."
-        },
-        {
-          "type": "p",
-          "text": "A little later, they can check out another genre-bender: India Donaldson's The Chaperones. Produced by Robert Pattinson's Icki Eneo Arlo and Brad Pitt's Plan B, the crime comedy stars Pattinson's The Batman co-star Paul Dano, according to studio A24, in a tale of \"three slacker friends who are hired to transport a troubled teen across the country.\" It is slated for a 2027 release after a Jan. 25 premiere at Sundance Film Festival."
-        },
-        {
-          "type": "p",
-          "text": "For fans of internet and sketch comedy, comedians from Almost Friday Media collaborate on Boys for Life, an ensemble comedy about reuniting friends starring Hereditary's Alex Wolff, out April 9."
-        },
-        {
-          "type": "p",
-          "text": "Then a little later, two old favourites return: Bradley Cooper (both acting and directing) and Margot Robbie lead an untitled Ocean's Eleven prequel premiering June 25, and Channing Tatum and Jonah Hill will debut 24 Jump Street on Dec. 10. The first entry in the trilogy about \"young\"-looking cops working undercover at high school may have been 21 Jump Street. But after the originally intended third film — a proposed Men in Black crossover in development for ten years — was scrapped, producers jokingly opted to skip 23 entirely."
-        },
-        {
-          "type": "p",
-          "text": "Watch out for: Andy Samberg-led sci-fi romance 42.6 Years; Jack Quaid and Brie Larson's R-rated Close Personal Friends; and Pete Davidson's long-awaited stoner-comedy Wizards!, which has spent years in post-production. All may see the light of day this year."
-        },
-        {
-          "type": "list",
-          "ordered": false,
-          "items": [
-            "Golden Globes: The Odyssey, The Invite, La Bola Negra lead nominations"
-          ]
-        },
-        {
-          "type": "h",
-          "text": "Nostalgia-heavy"
-        },
-        {
-          "type": "p",
-          "text": "From left: stills from The Legend of Zelda, The Lord of the Rings: The Hunt for Gollum, Narnia: The Magician's Nephew and Spider-Man: Beyond the Spider-Verse are shown. (Nintendo, Warner Bros., Netflix, Sony Pictures)"
-        },
-        {
-          "type": "p",
-          "text": "Continuing his triumphant \"Brenaissance,\" Brendan Fraser returns to the franchise he's perhaps best known for. Twenty-eight years after the release of action-adventure The Mummy, The Mummy: The Book of the Dead will reunite the Canadian actor with co-star Rachel Weisz when it hits theatres on Oct. 15. Even after winning a best actor Oscar in 2023, he recently admitted that reprising the role of Rick O'Connell has been a preoccupation for the past 20 years."
-        },
-        {
-          "type": "p",
-          "text": "For fantasy fans, two huge franchises are probing their back catalogues. Greta Gerwig's Narnia: The Magician's Nephew will return fans to the magical world of C.S. Lewis on Feb. 12, with Meryl Streep as the somewhat controversial lion Aslan and newcomer David McKenna (Lord of the Flies) as the titular nephew."
-        },
-        {
-          "type": "p",
-          "text": "Meanwhile, The Lord of the Rings: The Hunt for Gollum, starring and directed by Andy Serkis, will offer audiences a live-action return to Middle-earth for the first time in 13 years when it premieres on Dec. 17."
-        },
-        {
-          "type": "p",
-          "text": "Also starring and directing, Michael B. Jordan brings the art-heist remake The Thomas Crown Affair to theatres on March 5. Then on April 30, young Son of a Critch star Benjamin Evan Ainsworth will get his turn as Link in the live-action video game-adaptation The Legend of Zelda. Finally, there's one of the most anticipated trilogy closers of all time: animated feast for the eyes Spider-Man: Beyond the Spider-Verse is heading to theatres on June 18, four years after its preceding entry Across the Spider-Verse."
-        },
-        {
-          "type": "p",
-          "text": "Watch out for: Nicolas Cage's return as Yuri Orlov in Lords of War (Jan. 22); Mike Flanagan's horror reboot, The Exorcist: Martyrs, with Scarlett Johansson and Hamnet's Jacobi Jupe (March 12); Ryan Gosling's standalone Star Wars entry, Star Wars: Starfighter (May 28) directed by Montreal's Shawn Levy; Lily James and Pierce Brosnan rebooting Sylvester Stallone's Cliffhanger (Spring 2027); and Superman's return in Man of Tomorrow (July 9)."
-        },
-        {
-          "type": "list",
-          "ordered": false,
-          "items": [
-            "What we can all learn from Brendan Fraser's triumphant second act"
-          ]
-        },
-        {
-          "type": "h",
-          "text": "Canadiana drama"
-        },
-        {
-          "type": "p",
-          "text": "From left: director Sarah Polley, musician Billie Eilish, actor Matthew McConaughey and director Daniel Roher appear in a combination image. Eilish will appear in Polley's upcoming film The Bell Jar. McConaughey will star in Roher's Positano. (Getty Images)"
-        },
-        {
-          "type": "p",
-          "text": "Canadian movie fans are eating incredibly well in 2027 — that is, if the advertised titles end up getting actual release dates. Among the most anticipated is Sarah Polley's The Bell Jar, a psychological drama she adapted from Sylvia Plath's 1963 novel. Billie Eilish will star in the as-yet undated, Toronto-shot story of a magazine intern's mental health descent."
-        },
-        {
-          "type": "p",
-          "text": "Then Oscar-winning Canadian director and documentarian Daniel Roher (Tuner, Navalny) will try his hand at rom-coms with Netflix's Positano. Pairing Matthew McConaughey with Zoe Saldaña as, according to Netflix, a jewel thief and a \"mysterious woman,\" the undated film will see them \"plot a high-stakes score that's worth a lot more than just money.\""
-        },
-        {
-          "type": "p",
-          "text": "Horror fans will be delighted (or horrified) to learn Kyle Edward Ball will premiere The Land of Nod at Sundance on Jan. 24, before a theatrical release later in 2027. Almost nothing is known about the mysterious horror film. But the A24 production is set in a remote Arctic town and — judging by a recent teaser — is just as visually evocative as his deeply divisive, enigmatic and terrifying Skinamarink."
-        },
-        {
-          "type": "p",
-          "text": "For something lighter, look out for Canadian co–production Julián, the gorgeous animated family flick about a young boy's bruising journey to self-acceptance, in theatres March 26. Then there's Nirvanna the Band the Show the Movie creator Matt Johnson's new off-the-wall comedy, The Vice Guide, starring fellow Canadian Finn Wolfhard. That undated project tells the true story of an editor at the Canadian media empire who recruited drug mules for an international smuggling ring."
-        },
-        {
-          "type": "p",
-          "text": "Watch out for: Historical folk horror King's Daughters from Quebec's Pascal Plante; art-house auteur Philippe Lesage directing the endlessly underrated Théodore Pellerin in the romantic film I Just Want a Great Love Story; Serville Poblette's coming-of-age love letter to Toronto, Sunburn; Annie Murphy's endlessly endearing Toronto-set rom-com All That She Wants; Quebec's Félix Munger giving a brilliant performance in youth-in-peril film Toy Gun Bandit; Nunavut's Leo Matthew Temela impressing just as much in kid-on-the-run drama In Alaska; the Sarah Paulson and Naomi Watts family battleground flick Closing Night; and Jacob Tierney's Heated Rivalry movie. They could all find their way to theatres in 2027."
-        },
-        {
-          "type": "list",
-          "ordered": false,
-          "items": [
-            "This Toronto director turned his hometown into a film. Now, it’s premiering at TIFF"
-          ]
-        },
-        {
-          "type": "h",
-          "text": "Known entities"
-        },
-        {
-          "type": "p",
-          "text": "From left: stills from The Resurrection of the Christ: Part One and What Happens at Night are shown. (Lionsgate Publicity, Apple Studios)"
-        },
-        {
-          "type": "p",
-          "text": "A number of heavy-hitting directors have films expected in 2027 — though many are still without confirmed release dates."
-        },
-        {
-          "type": "p",
-          "text": "From Days of Heaven to Badlands, Terrence Malick is famed for his brooding, beautiful, contemplative filmmaking. His Jesus Christ narrative The Way of the Wind, possibly his final film, wrapped filming in 2019, though it still hasn't made its way to audiences. After failed predictions in 2025 and 2026, pundits are once again speculating it may finally arrive at festivals this year. Another project depicting the same religious figure, Mel Gibson's The Resurrection of the Christ: Part One, will be released on May 6 (Ascension Day)."
-        },
-        {
-          "type": "p",
-          "text": "Martin Scorsese is also back with What Happens at Night, starring Leonardo DiCaprio and Jennifer Lawrence in what is being described as the legendary director's first full-on, out-and-out horror film. Adapted from the gothic horror novel of the same name, it outlines a couple's attempts to adopt a child before the ailing wife dies. In an interview, Scorsese's daughter Francesca said the plot parallels the grief her father experiences watching his wife, Helen Morris, battle Parkinson's disease. Though without a confirmed release date, it is rumoured to be headed to Cannes this year."
-        },
-        {
-          "type": "p",
-          "text": "After the poor box-office performance of The Dog Stars, Ridley Scott is scheduled to release the decidedly more upbeat Treasure Island on Nov. 11 — though production was reportedly pushed back to early 2027 due to Scott's health. An adaptation of Robert Louis Stevenson's 1883 pirate adventure novel, Scott's version has Hugh Jackman as pirate Long John Silver, Hugh Grant as Squire John Trelawney and Adolescence star Owen Cooper as the young protagonist, Jim Hawkins, who goes hunting for gold after uncovering a treasure map. Manitoba's Summer H. Howell (who burst onto the scene with the surprisingly powerful 2026 Carrie adaptation) will also appear in an as-yet undisclosed role."
-        },
-        {
-          "type": "p",
-          "text": "Watch out for: Joel Coen's Oscar-touted American gothic mystery Jack of Spades; Brady Corbet's mysterious The Origin of the World, focused on \"American mysticism\" starring Cate Blanchett, Selena Gomez and Vancouver's Taylor Russell; and Michael Cera's directorial debut, the Pamela Anderson-led Love is Not the Answer. All could arrive in 2027. Bong Joon Ho's animated debut, the sea-creature family film Ally, is hitting South Korean theatres in July but does not yet have a North American release date."
-        },
-        {
-          "type": "list",
-          "ordered": false,
-          "items": [
-            "Ridley Scott's The Dog Stars bombs at the box office. Here's what that tells us about what audiences want"
-          ]
-        },
-        {
-          "type": "h",
-          "text": "Out-there options"
-        },
-        {
-          "type": "p",
-          "text": "From left: imags from Children of Blood and Bone and Spaceballs: The New One are shown. (Paramount Pictures, Amazon MGM Studios)"
-        },
-        {
-          "type": "p",
-          "text": "West African-inspired fantasy adaptation Children of Blood and Bone is an audacious project. Following a young woman's quest through magical kingdoms to restore magic while battling an oppressive king, the film is based on a young adult book series that already has a massive audience. But its premiere is contentious: author Tomi Adeyemi described the adaptation experience as so disastrous she would never allow her work to be adapted for the screen again. Adeyemi has since apologized, though the controversy has left the Amandla Stenberg, Viola Davis and Chiwetel Ejiofor-led film on somewhat shaky ground ahead of its Jan. 15 North American release."
-        },
-        {
-          "type": "p",
-          "text": "There are no great controversies with sci-fi spoof sequel Spaceballs: The New One — though not for lack of trying. In a mocking trailer, Canadian star Rick Moranis (returning to live-action film acting for the first time in 30 years) took shots at everything from Star Wars and Dune to Avatar. The film features Bill Pullman's son Lewis Pullman (Thunderbolts*) pit against Moranis' Dark Helmet in a story set 40 years after the events of the first film, as they attempt to save the galaxy. It will be in theatres April 23."
-        },
-        {
-          "type": "p",
-          "text": "And in the audacious Anything But Ghosts, director Curry Barker has teased that the horror-comedy actually exists within the same universe as his smash hit Obsession. Exactly what this means is still under wraps, though the plot will follow two con men (played by Barker and collaborator Cooper Tomlinson) pretending to be ghost hunters before stumbling upon actual supernatural horrors. Filmed in Vancouver, it boasts a cast including Aaron Paul, David Harbour, Matthew Lillard and Bryce Dallas Howard. It debuts on May 7."
-        },
-        {
-          "type": "p",
-          "text": "Watch out for: Ari Aster-produced, Connor O'Malley-led dark comedy Schiller Park; the Edgar Allen Poe reimagining The Masque of the Red Death from The Plague director Charlie Polinger; and competing, legally contentious anthology horror films from both A24 and Neon based on the collaborative SCP Foundation storytelling project (all undated). And there's Benny Safdie's surreal fantasy adventure Lizard Music, about a young boy befriending lizard musicians, an elderly man (played by an unrecognizably transformed Dwayne \"The Rock\" Johnson) and his elderly chicken (Dec. 25)."
-        },
-        {
-          "type": "list",
-          "ordered": false,
-          "items": [
-            "Obsession scares its way into box office history by surpassing $500M US worldwide"
-          ]
-        }
-      ],
-      "truncated": false,
-      "fx": 6,
-      "source_of_text": "page"
-    },
-    {
       "id": "abs-135vshp",
       "source": "abs",
       "title": "K-pop star Rain faces backlash over Myanmar show",
@@ -14702,106 +15005,6 @@
       "fx": 6,
       "source_of_text": "summary",
       "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
-    },
-    {
-      "id": "grd-1ui5x6x",
-      "source": "grd",
-      "title": "‘Extremely dangerous’ drug cocktail known as Happy Water seized for first time in Australia",
-      "summary": "<p>Happy Water has led to hospitalisations and deaths overseas, while batch found by federal police had high dose of MDMA</p><ul><li><p>Get our <a…",
-      "byline": "Melissa Davey Medical editor",
-      "section": "Illegal drugs",
-      "published": "2026-12-29T04:57:00.000Z",
-      "firstSeen": "2026-12-29T06:01:23.870Z",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/29/extremely-dangerous-drug-cocktail-happy-water-seized-for-first-time-australia-ntwnfb",
-      "image": {
-        "src": "https://i.guim.co.uk/img/media/db1973982450fdf0750e4e2074bce93a66dcd05f/0_40_4848_3877/master/4848.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=d346ed23af410e88f5cb88e5d6c9ae62",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "A highly dangerous synthetic drug cocktail popular in south-east Asia has been seized for the first time by the Australian federal police (AFP), which has warned not to be fooled by its name."
-        },
-        {
-          "type": "p",
-          "text": "The powdered, crystalline or liquid substance known as “Happy Water” is typically dissolved in drinks and, in the seized batch, was found to contain up to eight times the common dose of psychoactive drug MDMA."
-        },
-        {
-          "type": "p",
-          "text": "While there is no guaranteed safe dose of MDMA, a common dose is between 80 and 120mg."
-        },
-        {
-          "type": "p",
-          "text": "The AFP Det acting Supt Amy Knox said that overseas, Happy Water has led to hospitalisations and fatalities, and has been used by offenders to spike drinks and commit sexual assaults."
-        },
-        {
-          "type": "p",
-          "text": "“Given its unpredictable ingredients and the high and variable amounts of MDMA that can be present to cause toxicity and death, anyone considering taking Happy Water is taking a risk with their life,” she said."
-        },
-        {
-          "type": "p",
-          "text": "“One sachet could contain dangerously high amounts of MDMA, while another could contain an entirely different combination of illicit drugs, including methamphetamine or ketamine."
-        },
-        {
-          "type": "p",
-          "text": "“Don’t be fooled by the harmless-sounding name, Happy Water is an extremely dangerous cocktail of drugs.”"
-        },
-        {
-          "type": "p",
-          "text": "Also known as “k-powdered milk”, it often comes packaged in colourful sachets, with branding from high-profile names in industries such as luxury motoring, in a bid to suggest legitimacy."
-        },
-        {
-          "type": "p",
-          "text": "AFP officers found nine different packaging types during a September raid of a home in Sydney’s south-west where young children were living. In total, 315 sachets were seized which police initially suspected to be ketamine."
-        },
-        {
-          "type": "p",
-          "text": "Forensic testing was recently completed and found the sachets contained up to eight times the common dose of MDMA, alongside different combinations of methamphetamine, ketamine and caffeine."
-        },
-        {
-          "type": "p",
-          "text": "Three people have been charged. The AFP search also allegedly uncovering vacuum-sealed bags of a white powder suspected to be ketamine stored inside a tin of baby formula, about 2kg of suspected ketamine in plastic containers, multiple tablets suspected to be MDMA, about $30,000 cash, a replica firearm and other items suspected to be linked to drug trafficking."
-        },
-        {
-          "type": "p",
-          "text": "The chief addiction medicine specialist at NSW Health, Dr Hester Wilson, said high-dose MDMA can cause severe agitation, raised body temperature, seizures or fits, irregular heart rhythm and death."
-        },
-        {
-          "type": "p",
-          "text": "It is already circulating through the community, with NSW Health issuing previous warnings as recently as November."
-        },
-        {
-          "type": "p",
-          "text": "after newsletter promotion"
-        },
-        {
-          "type": "p",
-          "text": "“The risk of serious harm is increased when MDMA is taken with other stimulants,” Wilson said, adding risk increases when multiple doses are consumed over a short period."
-        },
-        {
-          "type": "p",
-          "text": "“Hot environments, such as at music festivals, also increase the risk of harm from MDMA,” she said."
-        },
-        {
-          "type": "p",
-          "text": "“Taking a break from dancing, seeking shade and drinking water are important measures to reduce the risk of overheating. It’s also very important to remember if you or a friend has taken drugs and feel unwell, you won’t get into trouble for seeking medical care.”"
-        },
-        {
-          "type": "p",
-          "text": "If you have information about the sale or distribution of illicit drugs, including Happy Water, in the community, contact Crime Stoppers on 1800 333 000."
-        },
-        {
-          "type": "p",
-          "text": "For free and confidential advice about alcohol and other drug treatment services call the National Alcohol and Other Drug Hotline on 1800 250 015"
-        },
-        {
-          "type": "p",
-          "text": "Access free 24/7 drug and alcohol counselling online"
-        }
-      ],
-      "truncated": false,
-      "fx": 6,
-      "source_of_text": "page"
     },
     {
       "id": "abs-fk0k0f",
@@ -19627,6 +19830,130 @@
         {
           "type": "p",
           "text": "Reuters and AFP contributed reporting"
+        }
+      ],
+      "truncated": false,
+      "fx": 6,
+      "source_of_text": "page"
+    },
+    {
+      "id": "bbc-2uyrlu",
+      "source": "bbc",
+      "title": "Funeral held for Hezbollah commander killed in Israeli strike",
+      "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+      "byline": "Raffi Berg, Helen Davidson",
+      "section": "",
+      "published": "2026-12-27T17:51:10.000Z",
+      "firstSeen": "2026-12-29T22:31:10.725Z",
+      "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+      "image": {
+        "src": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2488/live/fe05b970-01f5-11f2-aefa-21b6bf996b48.jpg",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Lebanese President Joseph Aoun condemned the strike that killed Abu Issa as \"unacceptable\", saying it \"adds to the series of violations by Israel\" of a US-brokered ceasefire deal."
+        },
+        {
+          "type": "p",
+          "text": "Israel's Defence Minister Avigdor Lieberman said its military \"will act on all fronts to prevent our enemies from recovering, building up their strength and returning to threaten\" his nation."
+        },
+        {
+          "type": "p",
+          "text": "Israel also killed a Hamas West Bank leader, Shakib al-Awiwi, in a strike near Gaza City on Saturday - one of 11 people Gaza's emergency services said were killed by Israel that day."
+        },
+        {
+          "type": "p",
+          "text": "Abu Issa was second in command to Hezbollah Secretary-General Naim Qassem, taking on the role about one year ago."
+        },
+        {
+          "type": "p",
+          "text": "Speaking at the funeral, the head of Hezbollah's executive council, Ali Damous, said \"in loyalty to the blood\" of Abu Issa \"we will continue our action with full determination and strength in rejection of the government's unjust decisions\"."
+        },
+        {
+          "type": "p",
+          "text": "He also warned that the killing \"opens a new phase ... marked by US-Israeli escalation, and will have dangerous consequences and repercussions not only for Lebanon, but for the whole region\"."
+        },
+        {
+          "type": "p",
+          "text": "He is the third Hezbollah military chief to have been killed by Israel since October 2023, when the group began firing at Israeli positions in what it said was in support of Palestinians in Gaza."
+        },
+        {
+          "type": "p",
+          "text": "After an initial ceasefire beginning in November 2024, fighting resumed in March this year when Hezbollah launched rockets into Israel in retaliation for the killing of Iran's supreme leader in an Israeli strike at the start of the US-Israeli war against Iran."
+        },
+        {
+          "type": "p",
+          "text": "Israel, Lebanon and the US agreed another ceasefire framework in June providing for Hezbollah's disarmament and the gradual withdrawal of Israeli forces from southern Lebanon."
+        },
+        {
+          "type": "p",
+          "text": "However, Hezbollah has rejected the plan, while Israeli forces continue to occupy dozens of towns and villages in southern Lebanon while carrying out strikes on what they say are Hezbollah fighters, weapons and infrastructure."
+        },
+        {
+          "type": "p",
+          "text": "Israel says it is allowed to launch operations in Lebanon that prevent Hezbollah from attacking it under the terms of the ceasefire agreement."
+        },
+        {
+          "type": "p",
+          "text": "It accused Abu Issa of directing combat operations and of being behind Hezbollah's \"force build up, operational planning and reconstruction efforts\"."
+        },
+        {
+          "type": "p",
+          "text": "Hezbollah said Abu Issa joined the ranks in the mid-1980s and participated in high-profile operations prior to the end of Israel's occupation of southern Lebanon in 2000."
+        },
+        {
+          "type": "p",
+          "text": "It said he led the organisation's military operations during Israel's \"Operation Protective Edge\" - the 2014 Gaza war - and oversaw operations to build capacity in his final role as military commander."
+        },
+        {
+          "type": "p",
+          "text": "At least 4,390 people have been killed in Israeli attacks in Lebanon since March, including 660 children and women, according to the Lebanese health ministry, whose figures do not differentiate between combatants and civilians."
+        },
+        {
+          "type": "p",
+          "text": "Israeli authorities say at least 41 Israeli soldiers and one military contractor have been killed during combat operations in Lebanon, while two civilians have been killed by Hezbollah attacks in Israel and a third civilian by Israeli shelling."
+        },
+        {
+          "type": "p",
+          "text": "The assassination of Abu Issa could have regional implications, Dr Randa Slim, head of the Middle East Program at the Stimson Center in Washington DC, told the BBC."
+        },
+        {
+          "type": "p",
+          "text": "\"Iran has vowed in the past that they would react to any attack on Beirut's southern suburbs, or any attack targeting senior Hezbollah people, with their own on Israel. We don't know if Iran will follow up on this claim, this vow, but we will see,\" she said."
+        },
+        {
+          "type": "p",
+          "text": "Separately, Israel's military and ShinBet - Israel's domestic security agency - said in a joint statement that a strike near Gaza City had \"eliminated\" Shakib al-Awiwi, whom they described as the head of Hamas' West Bank headquarters."
+        },
+        {
+          "type": "p",
+          "text": "It said Awiwi was among 1,000 individuals released in 2011 as part of a prisoner exchange for an Israeli soldier held hostage by Hamas, and had since been involved in \"directing Hamas efforts to advance attacks\" in the West Bank."
+        },
+        {
+          "type": "p",
+          "text": "Hamas acknowledged Awiwi's death, according to news agency AFP, saying he was \"a member of the movement's West Bank leadership office\"."
+        },
+        {
+          "type": "p",
+          "text": "The Palestinian Civil Defence in Gaza said one other person was killed in the operation against Awiwi and nine more in other Israeli operations on Saturday. Among the reported deaths was a 12-year-old child in Jabalia, it said."
+        },
+        {
+          "type": "p",
+          "text": "The IDF said it had \"eliminated [two] terrorists\" in northern Gaza who crossed the Yellow Line - which demarcates the two-thirds of the strip that Israeli troops occupy - and told AFP that it struck \"several terrorists\" in Gaza City and Al-Shati refugee camp."
+        },
+        {
+          "type": "p",
+          "text": "It told AFP that it was not aware of any incidents in Jabalia, where the child was allegedly killed, nor Khan Younis, where the civil defence agency had said another man had been shot."
+        },
+        {
+          "type": "p",
+          "text": "Palestinian health officials have previously said at least 57 Palestinians have been killed in attacks since Eisenkot took office, among ​them at least seven children and four women. Israel says it has killed at least 24 Hamas and allied Islamic Jihad militants in that time."
+        },
+        {
+          "type": "p",
+          "text": "More than 1,700 people in Gaza have been killed in Israeli attacks since the start of the ceasefire on 10 October last year, according to Gaza's Hamas-run health ministry, whose figures are considered reliable by the UN."
         }
       ],
       "truncated": false,
