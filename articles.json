@@ -1,6 +1,6 @@
 {
   "version": "0.17.20",
-  "updated": "2026-12-30T18:01:37.564Z",
+  "updated": "2026-12-30T18:31:42.742Z",
   "sources": [
     {
       "id": "inq",
@@ -53,38 +53,13 @@
   ],
   "articles": [
     {
-      "id": "inqg-7p1tbg",
-      "source": "inqg",
-      "title": "Pope urges urgent talks between US, Cuba",
-      "summary": "ROME (AP) — Pope Leo XIV called Wednesday for urgent talks between the United States and Cuba following U.S. military strikes on the island, demanding that the good of the Cuban people be central to…",
-      "byline": "dsanchez",
-      "section": "Americas",
-      "published": "2026-12-30T18:01:20.107Z",
-      "firstSeen": "2026-12-30T10:31:11.216Z",
-      "url": "https://globalnation.inquirer.net/354224/pope-urges-urgent-talks-between-us-cuba",
-      "image": {
-        "src": "https://globalnation.inquirer.net/files/2026/12/AP26364351567245-scaled.jpg",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "ROME (AP) — Pope Leo XIV called Wednesday for urgent talks between the United States and Cuba following U.S. military strikes on the island, demanding that the good of the Cuban people be central to any negotiations and that the island’s national sovereignty be respected. READ: Trump, officials give variety of reasons to justify Cuban"
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
-    },
-    {
       "id": "inqg-112c3w2",
       "source": "inqg",
       "title": "North Korean leader condemns US over Cuba",
       "summary": "SEOUL, South Korea — North Korean leader Kim Jong Un vowed to further expand his nuclear forces and “permanently cement” the country as a nuclear weapons state, citing what he described as an…",
       "byline": "dsanchez",
       "section": "Latest Global Nation Stories",
-      "published": "2026-12-30T18:01:18.116Z",
+      "published": "2026-12-30T18:31:14.212Z",
       "firstSeen": "2026-12-30T12:01:16.417Z",
       "url": "https://globalnation.inquirer.net/354227/north-korean-leader-condemns-us-over-cuba",
       "image": {
@@ -109,7 +84,7 @@
       "summary": "VATICAN CITY, Holy See — An influential Catholic cardinal accused of sexual assault by at least five women according to an AFP investigation has stepped down as archbishop of Rabat, the Vatican said…",
       "byline": "dsanchez",
       "section": "Africa",
-      "published": "2026-12-30T18:01:16.661Z",
+      "published": "2026-12-30T18:31:12.080Z",
       "firstSeen": "2026-12-30T12:31:12.057Z",
       "url": "https://globalnation.inquirer.net/354232/cardinal-accused-of-sexually-assaulting-women-steps-down-as-archbishop",
       "image": {
@@ -134,7 +109,7 @@
       "summary": "Personal belongings recovered from a World War II shipwreck in the Philippines have raised hopes of identifying American prisoners of war who died when U.S. forces attacked the Japanese &#8220;hell…",
       "byline": "dsanchez",
       "section": "Latest Global Nation Stories",
-      "published": "2026-12-30T18:01:16.023Z",
+      "published": "2026-12-30T18:31:12.025Z",
       "firstSeen": "2026-12-30T12:31:11.991Z",
       "url": "https://globalnation.inquirer.net/354235/finds-from-japanese-hell-ship-in-ph-offer-clues-to-missing-pows",
       "image": {
@@ -159,7 +134,7 @@
       "summary": "WEST PALM Beach, United States – US President Donald Trump said Wednesday that he believes Vladimir Putin wants to end the Ukraine war, in a statement sent just as an explosion rocked an office…",
       "byline": "jvicente",
       "section": "Latest Global Nation Stories",
-      "published": "2026-12-30T18:01:15.950Z",
+      "published": "2026-12-30T18:31:11.968Z",
       "firstSeen": "2026-12-30T17:31:10.601Z",
       "url": "https://globalnation.inquirer.net/354243/trump-says-strong-feeling-putin-wants-to-end-ukraine-war",
       "image": {
@@ -175,7 +150,699 @@
       "truncated": true,
       "fx": 6,
       "source_of_text": "summary",
+      "why": "doorway HTTP 403; direct HTTP 403"
+    },
+    {
+      "id": "inqg-7p1tbg",
+      "source": "inqg",
+      "title": "Pope urges urgent talks between US, Cuba",
+      "summary": "ROME (AP) — Pope Leo XIV called Wednesday for urgent talks between the United States and Cuba following U.S. military strikes on the island, demanding that the good of the Cuban people be central to…",
+      "byline": "dsanchez",
+      "section": "Americas",
+      "published": "2026-12-30T18:16:17.000Z",
+      "firstSeen": "2026-12-30T10:31:11.216Z",
+      "url": "https://globalnation.inquirer.net/354224/pope-urges-urgent-talks-between-us-cuba",
+      "image": {
+        "src": "https://globalnation.inquirer.net/files/2026/12/AP26364351567245-scaled.jpg",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "ROME (AP) — Pope Leo XIV called Wednesday for urgent talks between the United States and Cuba following U.S. military strikes on the island, demanding that the good of the Cuban people be central to any negotiations and that the island’s national sovereignty be respected. READ: Trump, officials give variety of reasons to justify Cuban"
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
       "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
+    },
+    {
+      "id": "inq-15zem4p",
+      "source": "inq",
+      "title": "Biz groups’ call for 2027: Focus on economic recovery",
+      "summary": "MANILA, Philippines — Foreign and local business groups are entering 2027 with the hope that the Philippine government will devote its attention to reviving a languishing economy, following a…",
+      "byline": "",
+      "section": "",
+      "published": "2026-12-30T18:09:00.000Z",
+      "firstSeen": "2026-12-30T18:31:11.968Z",
+      "url": "https://business.inquirer.net/628492/biz-groups-call-for-2027-focus-on-economic-recovery",
+      "image": {
+        "src": "https://business.inquirer.net/files/2026/02/Ortigas-Business-District-Pasig-Economy-buildings-10February2026_6-620x408.jpg",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "MANILA, Philippines — Foreign and local business groups are entering 2027 with the hope that the Philippine government will devote its attention to reviving a languishing economy, following a bruising year that had forced many businesses to scale back. “More than anything, I hope economic recovery becomes the central agenda of our national leadership in 2027,” [&hellip;]... Keep on reading: Biz groups’ call for 2027: Focus on economic recovery"
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
+    },
+    {
+      "id": "grd-7tw2s",
+      "source": "grd",
+      "title": "NHS has used private ambulance firms to respond to millions of 999 calls",
+      "summary": "<p>Politicians, unions and campaigners warn health service is ‘dangerously dependent’ on for-profit providers</p><ul><li><p><a…",
+      "byline": "Anna Bawden and Denis Campbell",
+      "section": "NHS",
+      "published": "2026-12-30T18:08:23.000Z",
+      "firstSeen": "2026-12-30T17:31:16.058Z",
+      "url": "https://www.theguardian.com/society/2026/dec/30/nhs-ambulance-services-private-firms-emergency-999-calls",
+      "image": {
+        "src": "https://i.guim.co.uk/img/media/31cd1e447e706fb51f9f70f90f230b61ea865891/0_0_4564_3651/master/4564.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=2fb13018e2b99f0f144897e822ea920a",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Overstretched NHS ambulance services are so short of crews that they have used private firms to respond to millions of 999 calls, a Guardian investigation has found."
+        },
+        {
+          "type": "p",
+          "text": "Private operators are being sent to hundreds of thousands of emergency calls a year, and in some areas of England non-NHS paramedics attend one in 10 of all such callouts."
+        },
+        {
+          "type": "p",
+          "text": "MPs, unions and campaigners warned that the “scandal” of widespread use of for-profit providers showed that the NHS had been left “dangerously dependent” on them."
+        },
+        {
+          "type": "p",
+          "text": "Oliver Parmar, an analyst at the market intelligence firm IBISWorld, estimates that NHS ambulance services in the UK spent £73m on private ambulance services to attend urgent and emergency calls in 2025-26 alone."
+        },
+        {
+          "type": "p",
+          "text": "The UK’s 14 NHS ambulance services have been struggling for years to cope with a surge in 999 calls, leading to long waits for paramedics to arrive. Such delays have repeatedly led to patients dying, coroners have found."
+        },
+        {
+          "type": "p",
+          "text": "Helen Morgan, the Liberal Democrat health spokesperson, said: “It is a scandal that one in 10 999 calls in some areas now have to be handed to private firms because our NHS ambulance services don’t have the crews or vehicles to answer them."
+        },
+        {
+          "type": "p",
+          "text": "“No one’s grandma should be left lying on the kitchen floor for hours waiting for an ambulance. Tens of millions of pounds are being spent plugging the gaps. That’s money that should be going into the NHS’s own paramedics and ambulances.”"
+        },
+        {
+          "type": "p",
+          "text": "The Guardian submitted freedom of information requests to every NHS ambulance service. Their replies showed that:"
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "Private ambulance crews attended 2,183,250 emergency calls to the 999 service in the five years between April 2020 and the end of March 2025.",
+            "The number of 999 calls to which private providers responded leapt by 35% from 389,730 in 2021-22 to 525,025 in 2024-25.",
+            "In some parts of England private firms attend as many as 10% of all incidents in which the NHS responds by sending an ambulance."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Simon Day, a paramedic and chair of the GMB union’s ambulance committee, said: “NHS ambulance services have been forced to become dangerously dependent on private operators because their budgets have been cut to the bone year after year."
+        },
+        {
+          "type": "p",
+          "text": "“It’s morally repugnant that our cherished health service has been left so short of cash and resources that it relies on private ambulances to attend emergency callouts.”"
+        },
+        {
+          "type": "p",
+          "text": "The organisation that represents NHS ambulance services said their “finite resources” meant they needed help from private firms to reach patients requiring urgent attention."
+        },
+        {
+          "type": "p",
+          "text": "Anna Parry, the managing director of the Association of Ambulance Chief Executives, said: “Ambulance services across the UK are working in an environment of sustained and significant demand for both emergency and non-emergency care."
+        },
+        {
+          "type": "p",
+          "text": "“Like many parts of the NHS, services may from time to time use independent sector providers to supplement their own resources and help ensure patients receive timely and appropriate care.”"
+        },
+        {
+          "type": "p",
+          "text": "She said private companies did not replace NHS ambulance services and freed up NHS crews to attend the most serious and life-threatening emergencies."
+        },
+        {
+          "type": "p",
+          "text": "The NHS’s biggest users of private ambulances were the South Western and South Central ambulance trusts, with each using them to attend more than 400,000 calls between 2020-21 and 2024-25. Private firms also responded to more than 200,000 calls each on behalf of the East Midlands, East of England and North West services."
+        },
+        {
+          "type": "p",
+          "text": "The West Midlands and the Isle of Wight ambulance services do not use private providers to answer 999 calls."
+        },
+        {
+          "type": "p",
+          "text": "The East Midlands service spent the most of any NHS service on private ambulance operators to assist frontline operations in 2025-26 – £18.7m – while the North West service spent £12.4m in that period."
+        },
+        {
+          "type": "p",
+          "text": "Dr Tony O’Sullivan, the co-chair of Keep Our NHS Public, said: “It is deeply disturbing that NHS ambulance services are so underfunded they cannot answer 999 calls without widespread reliance on private companies.”"
+        },
+        {
+          "type": "p",
+          "text": "after newsletter promotion"
+        },
+        {
+          "type": "p",
+          "text": "In 2021 Jacqueline Lake, then the senior coroner for Norfolk, heavily criticised Premier Rescue Ambulance Services in a prevention of future deaths report over the death in its care of Peggy Copeman, 81. At the inquest, it emerged that the PRAS crew that took her home from hospital failed to give “prompt medical attention” when she became unresponsive in the back of the vehicle, and two of them did not know how to perform CPR correctly. Copeman “had effectively died while sat between them”, the coroner found."
+        },
+        {
+          "type": "p",
+          "text": "The Care Quality Commission, the NHS care watchdog, cancelled the Taunton-based company’s licence to operate after the incident, which highlighted poor care by non-NHS providers."
+        },
+        {
+          "type": "image",
+          "src": "https://i.guim.co.uk/img/media/2ca42ffc0801d4a15551a719c48ddcdc4b47df46/750_0_6830_5464/master/6830.jpg?width=445&dpr=1&s=none&crop=none",
+          "caption": "Ambulances outside the Royal Liverpool hospital.   Photograph: Christopher Thomond/The Guardian"
+        },
+        {
+          "type": "p",
+          "text": "In 2019 the CQC published a damning report into the private ambulance sector. “Unacceptable” independent providers were putting patients at risk because of poorly trained staff, lack of knowledge about controlled drugs and low-quality care."
+        },
+        {
+          "type": "p",
+          "text": "Alan Howson, the executive chair of the Independent Ambulance Association trade body, said: “It’s fairly common practice for the NHS to ‘buy in’ additional capacity at times of demand, such as winter pressures. NHS ambulance trusts received 12m 999 calls in 2025-26, the highest number on record. Increasing internal capacity to meet this demand is challenging."
+        },
+        {
+          "type": "p",
+          "text": "“All providers contracted by the NHS must be CQC-registered and are also quality assured by the NHS ambulance trust commissioning them, so the quality of patient care isn’t compromised.”"
+        },
+        {
+          "type": "p",
+          "text": "There are signs that the surge in the NHS’s use of private ambulances is waning, in line with the Labour government’s policy to provide more public services in-house. In the 2025-26 financial year, English ambulance trusts bought a record 1,100 new double-crewed ambulances. Three services – Yorkshire, South East Coast and London – have recently stopped using private providers, while some others are cutting back. That trend has led to at least 10 firms entering insolvency proceedings since January, Parmar said."
+        },
+        {
+          "type": "p",
+          "text": "“Private emergency 999 ambulance providers in England will face shrinking, more volatile NHS demand, even as overall ambulance activity rises,” he added. “With each NHS ambulance trust effectively the only buyer of private 999 cover in its region, providers that lose contracts have few alternative customers to turn to. Falling demand cuts revenue while fixed costs like vehicles remain, eroding profitability and making more closures likely.”"
+        },
+        {
+          "type": "p",
+          "text": "NHS England said: “While almost 95% of 999 callouts are responded to with NHS-owned ambulances, qualified staff and vehicles from the private and voluntary sector have long provided additional support to local emergency care services where appropriate and needed to help speed up care."
+        },
+        {
+          "type": "p",
+          "text": "“Health service staff are continuing to deliver emergency care for millions in challenging circumstances, and the independent sector plays a vital role in delivering the best care for NHS patients, including supporting patients with mobility problems get to hospital appointments and providing ambulance coverage for major events.”"
+        },
+        {
+          "type": "p",
+          "text": "Additional reporting by Hanad Ahmed"
+        }
+      ],
+      "truncated": false,
+      "fx": 6,
+      "source_of_text": "page"
+    },
+    {
+      "id": "inq-wh40fc",
+      "source": "inq",
+      "title": "Telcos told to block financial cyberthreats amid holiday surge",
+      "summary": "MANILA, Philippines — The government has tapped telecommunications providers to help protect banks and financial technology (fintech) platforms during the holidays amid a reported surge in artificial…",
+      "byline": "",
+      "section": "",
+      "published": "2026-12-30T18:08:00.000Z",
+      "firstSeen": "2026-12-30T18:31:12.025Z",
+      "url": "https://business.inquirer.net/628490/telcos-told-to-block-financial-cyberthreats-amid-holiday-surge",
+      "image": {
+        "src": "https://business.inquirer.net/files/2025/04/Phone-stock28April2025-620x349.png",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "MANILA, Philippines — The government has tapped telecommunications providers to help protect banks and financial technology (fintech) platforms during the holidays amid a reported surge in artificial intelligence (AI)-enabled cyberthreats. The Cybercrime Investigation and Coordinating Council (CICC) executive committee adopted a recommendation to direct mobile network operators, through the National Telecommunications Commission (NTC), to block [&hellip;]... Keep on reading: Telcos told to block financial cyberthreats amid holiday surge"
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
+    },
+    {
+      "id": "inq-ono476",
+      "source": "inq",
+      "title": "Hot money inflows jumped in Nov on GS buying",
+      "summary": "MANILA, Philippines — Foreign investors stepped up their buying of Philippine government securities (GS) in November while turning into slight sellers of local equities, sending portfolio investments…",
+      "byline": "",
+      "section": "",
+      "published": "2026-12-30T18:07:00.000Z",
+      "firstSeen": "2026-12-30T18:31:12.048Z",
+      "url": "https://business.inquirer.net/628487/hot-money-inflows-jumped-in-nov-on-gs-buying",
+      "image": {
+        "src": "https://business.inquirer.net/files/2025/03/Bangko-Sentral-ng-Pilipinas-BSP-04March2025-620x349.jpg",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "MANILA, Philippines — Foreign investors stepped up their buying of Philippine government securities (GS) in November while turning into slight sellers of local equities, sending portfolio investments to their biggest monthly net inflow so far this year. According to data from the Bangko Sentral ng Pilipinas (BSP), inflow of foreign portfolio investments (FPI) exceeded outflows by [&hellip;]... Keep on reading: Hot money inflows jumped in Nov on GS buying"
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
+    },
+    {
+      "id": "inq-1fmlyk4",
+      "source": "inq",
+      "title": "DOTr opens bidding for P3.7-B automated fare collection system",
+      "summary": "MANILA, Philippines — The Department of Transportation (DOTr) has opened bidding for the planned Philippine Automated Fare Collection System (PAFCS), a P3.72-billion project that would let commuters…",
+      "byline": "",
+      "section": "",
+      "published": "2026-12-30T18:06:00.000Z",
+      "firstSeen": "2026-12-30T18:31:13.862Z",
+      "url": "https://business.inquirer.net/628485/dotr-opens-bidding-for-p3-7-b-automated-fare-collection-system",
+      "image": {
+        "src": "https://business.inquirer.net/files/2023/02/bus-dotr-02212023-300x169.jpg",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "MANILA, Philippines — The Department of Transportation (DOTr) has opened bidding for the planned Philippine Automated Fare Collection System (PAFCS), a P3.72-billion project that would let commuters pay with credit and debit cards, e-wallets and other cashless options. In an invitation to qualify and bid, the department sought a private-sector partner to operate, maintain and [&hellip;]... Keep on reading: DOTr opens bidding for P3.7-B automated fare collection system"
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
+    },
+    {
+      "id": "inq-au9vzr",
+      "source": "inq",
+      "title": "DOE eyes H2 2027 rebidding for Isabela coal contract",
+      "summary": "MANILA, Philippines — The Philippine government may relaunch an auction in the second half of 2027 for coal blocks in Isabela province after the sole bidder backed by businessman Ramon Ang failed to…",
+      "byline": "",
+      "section": "",
+      "published": "2026-12-30T18:05:00.000Z",
+      "firstSeen": "2026-12-30T18:31:15.802Z",
+      "url": "https://business.inquirer.net/628483/doe-eyes-h2-2027-rebidding-for-isabela-coal-contract",
+      "image": {
+        "src": "https://business.inquirer.net/files/2022/09/DOE-300x169.jpg",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "MANILA, Philippines — The Philippine government may relaunch an auction in the second half of 2027 for coal blocks in Isabela province after the sole bidder backed by businessman Ramon Ang failed to qualify, even as the consortium is poised to win a P15-billion Semirara contract. Energy Undersecretary Alessandro Sales said the agency will still [&hellip;]... Keep on reading: DOE eyes H2 2027 rebidding for Isabela coal contract"
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
+    },
+    {
+      "id": "inq-sx0tma",
+      "source": "inq",
+      "title": "Metrobank docuseries tackles money taboos as 6M Filipinos tune in",
+      "summary": "MANILA, Philippines — Filipinos can eagerly talk about practically any subject under the sun. Everything, apparently, except money. According to public historian professor Xiao Chua, talking about…",
+      "byline": "",
+      "section": "",
+      "published": "2026-12-30T18:04:00.000Z",
+      "firstSeen": "2026-12-30T18:31:19.199Z",
+      "url": "https://business.inquirer.net/628480/metrobank-docuseries-tackles-money-taboos-as-6m-filipinos-tune-in",
+      "image": {
+        "src": "https://business.inquirer.net/files/2026/12/Metrobank-31December2026-620x382.jpg",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "MANILA, Philippines — Filipinos can eagerly talk about practically any subject under the sun. Everything, apparently, except money. According to public historian professor Xiao Chua, talking about money is a quiet taboo. It is not openly discussed because the subject is deemed deeply personal and not to be shared with others. READ: Raising financially smart kids [&hellip;]... Keep on reading: Metrobank docuseries tackles money taboos as 6M Filipinos tune in"
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
+    },
+    {
+      "id": "inq-1q18y7n",
+      "source": "inq",
+      "title": "ERC shooting for January ruling on Meralco appeals",
+      "summary": "MANILA, Philippines — The Energy Regulatory Commission (ERC) aims to issue its final determination on Manila Electric Co.’s (Meralco) rate reset by early 2027 as it reviews appeals that seek to…",
+      "byline": "",
+      "section": "",
+      "published": "2026-12-30T18:03:00.000Z",
+      "firstSeen": "2026-12-30T18:31:20.968Z",
+      "url": "https://business.inquirer.net/628478/erc-shooting-for-january-ruling-on-meralco-appeals",
+      "image": {
+        "src": "https://business.inquirer.net/files/2022/10/ENERGY-REGULATORY-COMMISION-ERC-10032022-300x169.png",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "MANILA, Philippines — The Energy Regulatory Commission (ERC) aims to issue its final determination on Manila Electric Co.’s (Meralco) rate reset by early 2027 as it reviews appeals that seek to suspend the utility’s recent rate hike. ERC Chair and CEO Francis Saturnino Juan told reporters the regulator is resolving a motion for reconsideration (MR) filed by [&hellip;]... Keep on reading: ERC shooting for January ruling on Meralco appeals"
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
+    },
+    {
+      "id": "inq-y5j2vw",
+      "source": "inq",
+      "title": "A tale of product standards: ‘Polites’ should stop being ‘idiotes’",
+      "summary": "MANILA, Philippines — Two old Greek words evolved to indicate two types of people in a community. “Polites” were admired. They were generous, cared for the community and served as best they could.…",
+      "byline": "",
+      "section": "",
+      "published": "2026-12-30T18:02:00.000Z",
+      "firstSeen": "2026-12-30T18:31:21.168Z",
+      "url": "https://business.inquirer.net/628476/a-tale-of-product-standards-polites-should-stop-being-idiotes",
+      "image": {
+        "src": "https://www.inquirer.net/wp-content/uploads/2016/08/inquirer_def_img.jpg",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "MANILA, Philippines — Two old Greek words evolved to indicate two types of people in a community. “Polites” were admired. They were generous, cared for the community and served as best they could. “Idiotes” were selfish, cared only for themselves and exploited the community for whatever they could get from them. It is in this context [&hellip;]... Keep on reading: A tale of product standards: ‘Polites’ should stop being ‘idiotes’"
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
+    },
+    {
+      "id": "grd-1ji7m1p",
+      "source": "grd",
+      "title": "Son charged with murder of mother after body found in south London home",
+      "summary": "<p>Joseph Carew is accused of killing tennis club chair Melanie Carew at her home in Dulwich Village</p><p>A man has appeared in court charged with the murder of his mother after she was found dead…",
+      "byline": "Rachel Hall",
+      "section": "UK news",
+      "published": "2026-12-30T18:01:00.000Z",
+      "firstSeen": "2026-12-30T17:31:14.263Z",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/30/man-charged-murder-of-mother-body-found-south-london-home",
+      "image": {
+        "src": "https://i.guim.co.uk/img/media/1514c56ca8f4851525f6f18e73228fd0250a9162/0_288_952_762/master/952.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=e4fad327102bf30647584b0347b54bf3",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "A man has appeared in court charged with the murder of his mother after she was found dead in south London."
+        },
+        {
+          "type": "p",
+          "text": "Joseph Carew, 43, is accused of killing 69-year-old Melanie Carew, whose body was found at her home in Dulwich Village, south London, on Monday."
+        },
+        {
+          "type": "p",
+          "text": "The defendant, of Dulwich, spoke only to confirm his name, date of birth and address during the minutes-long hearing at Croydon magistrates court on Wednesday."
+        },
+        {
+          "type": "p",
+          "text": "Carew was not asked to indicate any pleas and the magistrate bench doesn’t have the power to decide bail in murder cases. The case has been sent to the Old Bailey, where Carew is due to appear for a hearing on 5 January."
+        },
+        {
+          "type": "p",
+          "text": "Officers arrived at the property in Delawyk Crescent, Dulwich, at about 3.30pm on Monday after a concern for welfare was reported. Joseph Carew was arrested at the scene on suspicion of murder."
+        },
+        {
+          "type": "p",
+          "text": "DCI Lucie Card, who is leading the investigation, said the incident was thought to have been isolated, “with no wider risk to the public”."
+        },
+        {
+          "type": "p",
+          "text": "Melanie Carew was the chair and safeguarding officer of nearby Camber Lawn tennis club. On its website, the Dulwich Common-based club said it was “still coming to terms with the devastating news of the death of our much-loved chair”."
+        },
+        {
+          "type": "p",
+          "text": "Gianluca Santoro, the club coach, told the Telegraph: “She was a great, very sweet, nice person. She was the chair of the club, she was very well known and very well liked. This is why I’m in shock.”"
+        },
+        {
+          "type": "image",
+          "src": "https://i.guim.co.uk/img/media/b3ffeb53becf618b353a718a8ac5ec46767a77c8/277_0_3447_2757/master/3447.jpg?width=445&dpr=1&s=none&crop=none",
+          "caption": "Forensic investigators inspect a property in Delawyk Crescent in Dulwich Village, south London. Photograph: Jordan Pettitt/PA"
+        },
+        {
+          "type": "p",
+          "text": "Neighbours described her as a “lovely lady”. Beryl Ola, 64, a neighbour of Carew’s on Delawyk Crescent, told the Press Association that the death was “very upsetting” and she was “heartbroken”."
+        },
+        {
+          "type": "p",
+          "text": "She said: “She was very, very, very nice, very cheerful, no problem – just a lovely lady."
+        },
+        {
+          "type": "p",
+          "text": "after newsletter promotion"
+        },
+        {
+          "type": "p",
+          "text": "“We are a close community. We live as one big family. This is a shock. I think we’ll all support each other. We’ll all stick together and support each other as best as we can, but it’s just so upsetting. I’m just heartbroken. Really, really heartbroken.”"
+        },
+        {
+          "type": "p",
+          "text": "Other people said Carew was active and could often be seen riding her bicycle as well as playing tennis."
+        },
+        {
+          "type": "p",
+          "text": "Steven Maidment, 57, a neighbour, said he was “shocked”. “I would see her about every now and again. She was a very friendly, nice lady,” he said."
+        },
+        {
+          "type": "p",
+          "text": "Helen Hayes, the MP for Dulwich and West Norwood, said: “I am in touch with the police about this situation and my thoughts are with the victim’s loved ones and neighbours at this very distressing time.”"
+        }
+      ],
+      "truncated": false,
+      "fx": 6,
+      "source_of_text": "page"
+    },
+    {
+      "id": "inq-1xbpcsi",
+      "source": "inq",
+      "title": "PSE to tweak trading board lots",
+      "summary": "MANILA, Philippines — The Philippine Stock Exchange (PSE) is counting on a new trading engine and a proposed one-share minimum for regular trades to deepen market liquidity in 2027. “In 2027, we will…",
+      "byline": "",
+      "section": "",
+      "published": "2026-12-30T18:01:00.000Z",
+      "firstSeen": "2026-12-30T18:31:22.769Z",
+      "url": "https://business.inquirer.net/628474/pse-to-tweak-trading-board-lots",
+      "image": {
+        "src": "https://business.inquirer.net/files/2025/09/Philippine-Stock-Exchange-logo-26September2025-620x386.png",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "MANILA, Philippines — The Philippine Stock Exchange (PSE) is counting on a new trading engine and a proposed one-share minimum for regular trades to deepen market liquidity in 2027. “In 2027, we will focus on deepening market liquidity by widening market access, expanding our product offerings, advancing sustainability and strengthening and modernizing our market structure,” [&hellip;]... Keep on reading: PSE to tweak trading board lots"
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
+    },
+    {
+      "id": "inq-a65pdz",
+      "source": "inq",
+      "title": "BIZ BUZZ: The biggest stock gainers, losers in 2026",
+      "summary": "MANILA, Philippines — The Philippine Stock Exchange Index (PSEi) rang out 2026 with a second straight annual loss. It closed at 5,725.05, down 327.87 points or 5.42 percent from its 2025 finish of…",
+      "byline": "",
+      "section": "",
+      "published": "2026-12-30T18:00:00.000Z",
+      "firstSeen": "2026-12-30T18:31:22.780Z",
+      "url": "https://business.inquirer.net/628498/biz-buzz-the-biggest-stock-gainers-losers-in-2026",
+      "image": {
+        "src": "https://business.inquirer.net/files/2026/06/BizBuzzLogo-620x324.jpg",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "MANILA, Philippines — The Philippine Stock Exchange Index (PSEi) rang out 2026 with a second straight annual loss. It closed at 5,725.05, down 327.87 points or 5.42 percent from its 2025 finish of 6,052.92. The year’s final session gave the benchmark a lift of 28.78 points, or 0.51 percent. The view from opening day was even [&hellip;]... Keep on reading: BIZ BUZZ: The biggest stock gainers, losers in 2026"
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
+    },
+    {
+      "id": "grd-w9l27w",
+      "source": "grd",
+      "title": "Hundreds of manatees take refuge from cold snap in waters of Florida state park",
+      "summary": "<p>More than 500 of the marine mammals throng Blue Spring state park as temperatures in St Johns River plummet</p><p>A cold snap in Florida has prompted a seasonal record of more than 500 manatees to…",
+      "byline": "Richard Luscombe in Miami",
+      "section": "Florida",
+      "published": "2026-12-30T17:59:14.000Z",
+      "firstSeen": "2026-12-30T18:31:21.014Z",
+      "url": "https://www.theguardian.com/us-news/2026/dec/30/manatees-florida-cold-snap-state-park",
+      "image": {
+        "src": "https://i.guim.co.uk/img/media/c9d12c4c52e6535104fd84a2aa1e0cb877605512/309_0_1349_1080/master/1349.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=ba098d2936d51c8ee9a9da129b39a4d9",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "A cold snap in Florida has prompted a seasonal record of more than 500 manatees to pack into the waters of a popular state park that wildlife advocates call their “hot tub”."
+        },
+        {
+          "type": "p",
+          "text": "Temperatures in the St Johns River plunged to 60.3F (15.7C) on Monday, causing hordes of the marine mammals to move into the warmer environs of Blue Spring state park in Florida’s Volusia county, about 35 miles (56km) north of Orlando."
+        },
+        {
+          "type": "p",
+          "text": "The gathering has excited visitors and volunteers from the park’s supporters group who say the numbers are the largest of the season so far."
+        },
+        {
+          "type": "p",
+          "text": "“Manatees cannot sustain temperatures below 68 degrees, and we saw a couple days of cold weather that allowed more manatees to come into the 72-degree hot tub of spring water,” said Erin Paulakovich, communications director for the Friends of Blue Spring state park advocacy group."
+        },
+        {
+          "type": "p",
+          "text": "“So far, the numbers hadn’t surpassed like 300. It’s truly an amazing spectacle, hundreds of manatees in their natural wild place. It’s very fulfilling for the organization to be able to support the park, and then every winter continue to see manatees seek refuge in the spring run.”"
+        },
+        {
+          "type": "p",
+          "text": "Paulakovich said the park, which is only accessible to the public with prior reservation, has previously hosted up to about 900 manatees at one time, and that the animals known as sea cows often venture back out during the day to forage."
+        },
+        {
+          "type": "p",
+          "text": "“There is some food in the spring, like palmettos and other stuff they’ll feed on, and algae,” she said. “But primarily during the day, when it gets warmer, manatees are going to go back into the St Johns River to get some vegetation, and then they’ll go back into the spring.”"
+        },
+        {
+          "type": "p",
+          "text": "The usually crystal clear waters of Blue Spring have been murkier in recent weeks after heavy rains and flooding in the region caused an overflow of river water. Boat tours, kayak rentals and fishing, all popular winter activities, are currently suspended."
+        },
+        {
+          "type": "p",
+          "text": "“The manatees are also rummaging up sediment in there which makes it darker, but they are still viewable,” Paulakovich said."
+        },
+        {
+          "type": "p",
+          "text": "Her group partners with the Save the Manatee Club, which maintains a daily tally of sightings on its blog during “manatee season”, which runs from November until about mid-March."
+        },
+        {
+          "type": "image",
+          "src": "https://i.guim.co.uk/img/media/e46e8622ac39b248f11c9dae23c2689020ce0109/0_0_3751_3000/master/3751.jpg?width=445&dpr=1&s=none&crop=none",
+          "caption": "Tourists mingle in the water amongst the manatees at Three Sisters Springs on 21 January 2026 in Crystal Springs, Florida. Large numbers of manatees congregate in the Crystal River refuge to shelter from cold spells. Photograph: Bruce Bennett/Getty Images"
+        },
+        {
+          "type": "p",
+          "text": "“Due to the poor water quality from the high water levels caused by the record-breaking amounts of rain, counts right now are pure estimates, [but] there are most likely more manatees than our count,” said Kelcey Innes, spokesperson for the group."
+        },
+        {
+          "type": "p",
+          "text": "The swollen water levels, and the cloudy conditions inside the protected manatee refuge make an accurate count, and identification of some of the spring’s regular visitors, more difficult, she said."
+        },
+        {
+          "type": "p",
+          "text": "Florida freshwater manatees, a subspecies of the West Indian manatee, are listed as threatened. An alarming die-off at the beginning of the decade, largely through water pollution, dropped numbers to near-record lows."
+        },
+        {
+          "type": "p",
+          "text": "Despite conservation efforts that have improved the population since, manatee advocates are still campaigning to move their status to endangered."
+        }
+      ],
+      "truncated": false,
+      "fx": 6,
+      "source_of_text": "page"
+    },
+    {
+      "id": "grd-198idu9",
+      "source": "grd",
+      "title": "Gucci battles PR disaster after boss says top customers ‘milked like cows’",
+      "summary": "<p>Luca de Meo describes high spenders as ‘crazies’ in leaked video comments that send shares of owner Kering sliding</p><p>The boss of Gucci is battling to contain a public relations disaster after…",
+      "byline": "Joanna Partridge",
+      "section": "Luxury goods sector",
+      "published": "2026-12-30T17:57:32.000Z",
+      "firstSeen": "2026-12-30T18:31:12.952Z",
+      "url": "https://www.theguardian.com/business/2026/dec/30/boss-of-gucci-owner-kering-top-customers-milk-like-cows-in-leaked-video",
+      "image": {
+        "src": "https://i.guim.co.uk/img/media/996ee08eec825af13c7df0eb32669c09998a7846/411_0_7200_5760/master/7200.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=cb7cb07dbcb6b3e6920aee2bbfffabce",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "The boss of Gucci is battling to contain a public relations disaster after describing his top customers as “crazies” whom the luxury fashion house has chosen to “milk like cows”."
+        },
+        {
+          "type": "p",
+          "text": "In a leaked video filmed at a recent employee meeting, Luca de Meo, the chief executive of Gucci’s owner, Kering, also said the company’s most valuable clients, who spend tens of thousands of euros a year on luxury goods, “must have some kind of illness”."
+        },
+        {
+          "type": "p",
+          "text": "The remarks, made at an employee town hall gathering earlier in December, were posted on Instagram on Tuesday, and by Wednesday had triggered a 4% drop in Kering’s share price."
+        },
+        {
+          "type": "p",
+          "text": "“The VIC [very important customers] are crazies who are able to spend €20, €30, €50 or €100,000 a year … I mean you must have some kind of illness to do something like this, but we like them a lot,” he said."
+        },
+        {
+          "type": "p",
+          "text": "“They are the ones we know, we go out with, we went to dinner in Venice at the festival, they become almost friends. It is always the same 20 or 30 people that we know and we milk like cows until exhaustion.”"
+        },
+        {
+          "type": "p",
+          "text": "It was the second leak from the event and will heap pressure on de Meo, who joined Kering in 2025 after a long career in the auto industry."
+        },
+        {
+          "type": "p",
+          "text": "The Financial Times reported earlier this month that de Meo had also blamed Gucci’s “depressed” staff for the luxury brand’s troubles, citing sources who attended the town hall."
+        },
+        {
+          "type": "p",
+          "text": "The paper said de Meo had told Gucci employees they were “unable to pick themselves up”. He reportedly then asked those who had worked for the fashion house for more than five years to raise their hands, before telling them they were to blame for its troubles because of their failure to engage with his turnaround plans."
+        },
+        {
+          "type": "p",
+          "text": "A spokesperson for the family of the French billionaire François-Henri Pinault, which controls Kering, said they continued to back de Meo, according to Reuters."
+        },
+        {
+          "type": "p",
+          "text": "In an effort to limit the backlash and stem further falls in Kering’s share price, de Meo released a video apology on his LinkedIn page on Wednesday, in which he called his words wrong and said he had intended to criticise the company rather than its customers."
+        },
+        {
+          "type": "image",
+          "src": "https://i.guim.co.uk/img/media/b6413c58a7eebac07ada6d5c0e094766d9840dfd/0_0_7888_5258/master/7888.jpg?width=445&dpr=1&s=none&crop=none",
+          "caption": "Gucci has traditionally accounted for about 40% of Kering group sales. Photograph: John Keeble/Getty"
+        },
+        {
+          "type": "p",
+          "text": "Kering group includes the fashion brands Saint Laurent, Bottega Veneta and Balenciaga, but Gucci is by far its largest in the stable and has traditionally accounted for about 40% of group sales."
+        },
+        {
+          "type": "p",
+          "text": "De Meo, 59, who led the French carmaker Renault for five years before joining Kering, was hired to turn the business around and arrest a slump in sales."
+        },
+        {
+          "type": "p",
+          "text": "Kering, like other groups in the sector, relied on wealthy, high-spending customers during what has been a lengthy post-pandemic luxury goods boom that led to comparisons to the roaring 20s after the first world war."
+        },
+        {
+          "type": "p",
+          "text": "after newsletter promotion"
+        },
+        {
+          "type": "p",
+          "text": "The splurge, however, has waned in recent months."
+        },
+        {
+          "type": "p",
+          "text": "Gucci again reported falling sales in its most recent results, with a 6% drop in the third quarter, as shoppers stayed away from its stores, particularly in China. Kering’s group sales slid by 1% during the same period."
+        },
+        {
+          "type": "p",
+          "text": "Global luxury spending was flat in 2026 at €1.53tn (£1.28tn), according to the latest study of the sector by the consultancy Bain & Company, as a result of geopolitical shocks, inflationary pressures and rising energy bills."
+        },
+        {
+          "type": "p",
+          "text": "Kering’s shares slumped to a 10-year low shortly before Christmas and have fallen further in the past few days. On Wednesday they fell by as much as 4.3% on the Paris Euronext exchange, before recovering some lost ground. They have tumbled 50% since the beginning of 2026."
+        },
+        {
+          "type": "p",
+          "text": "In his video apology, de Meo said he had always spoken directly but acknowledged he had gone too far. “What I intended to say about our clients was a criticism of ourselves. We have often taken our most loyal clients for granted and given too little back,” he said, adding Gucci needed to change its approach."
+        }
+      ],
+      "truncated": false,
+      "fx": 6,
+      "source_of_text": "page"
     },
     {
       "id": "cbc-dmqj1h",
@@ -286,29 +953,112 @@
       "source_of_text": "page"
     },
     {
-      "id": "grd-1ji7m1p",
+      "id": "grd-1azpufo",
       "source": "grd",
-      "title": "Man charged with murder after his mother found dead at south London home",
-      "summary": "<p>Joseph Carew is accused of killing Melanie Carew at her home in Dulwich Village</p><p>A man has appeared in court charged with the murder of his mother after she was found dead in south…",
-      "byline": "Rachel Hall",
-      "section": "UK news",
-      "published": "2026-12-30T17:42:14.000Z",
-      "firstSeen": "2026-12-30T17:31:14.263Z",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/30/man-charged-murder-of-mother-body-found-south-london-home",
+      "title": "Why does the NHS use private ambulances and how much does it pay for them?",
+      "summary": "<p>Six of England’s 11 ambulance services used independent providers in 2025-26</p><ul><li><p><a href=\"https://www.theguardian.com/society/2026/dec/30/nhs-ambulance-services-private-firms-emergency-99…",
+      "byline": "Denis Campbell Health policy editor",
+      "section": "NHS",
+      "published": "2026-12-30T17:43:03.000Z",
+      "firstSeen": "2026-12-30T18:31:19.479Z",
+      "url": "https://www.theguardian.com/society/2026/dec/30/explainer-nhs-use-private-ambulances-health",
       "image": {
-        "src": "https://i.guim.co.uk/img/media/a03f2964d4467759ffb59adc9dec796fec5ef998/781_0_3219_2575/master/3219.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=319b9920de95cafa41ebf7c2ee70c630",
+        "src": "https://i.guim.co.uk/img/media/cbf37b27c7ee34c1a60cccbe5e8172f684b2e6d1/446_0_2748_2199/master/2748.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=a5257b0b678403aec1e54de36c997ae0",
         "caption": ""
       },
       "blocks": [
         {
+          "type": "h",
+          "text": "Why do NHS ambulance services use private ambulance firms?"
+        },
+        {
           "type": "p",
-          "text": "<p>Joseph Carew is accused of killing Melanie Carew at her home in Dulwich Village</p><p>A man has appeared in court charged with the murder of his mother after she was found dead in south London.</p><p>Joseph Carew, 43, is accused of killing 69-year-old Melanie Carew, whose body was found at her home in Dulwich Village, south London, on Monday.</p> <a href=\"https://www.theguardian.com/uk-news/2026/dec/30/man-charged-murder-of-mother-body-found-south-london-home\">Continue reading...</a>"
+          "text": "The NHS calls on private ambulances because it does not have the capacity itself to respond to a rising number of 999 calls."
+        },
+        {
+          "type": "p",
+          "text": "NHS ambulance services are under “sustained and significant demand for both emergency and non-emergency care”, according to Anna Parry, the managing director of the Association of Ambulance Chief Executives (AACE)."
+        },
+        {
+          "type": "p",
+          "text": "“Like many parts of the NHS, services may from time to time use independent sector providers to supplement their own resources and help ensure patients receive timely and appropriate care,” she said."
+        },
+        {
+          "type": "p",
+          "text": "“These services do not replace NHS ambulance services but are commissioned to support them during periods of heightened demand, resource pressures or where additional capacity is required.”"
+        },
+        {
+          "type": "h",
+          "text": "How often do private, rather than NHS, crews attend 999 calls?"
+        },
+        {
+          "type": "p",
+          "text": "Private ambulance companies responded to 525,025 emergency calls in 2024-25, a 35% rise on the 389,730 total for 2021-22. In some parts of England, they are sent to one in 10 of all 999 calls."
+        },
+        {
+          "type": "p",
+          "text": "Private ambulance crews attended 2,183,250 emergency calls across the UK in the five years from April 2020 to the end of March 2025."
+        },
+        {
+          "type": "p",
+          "text": "Those figures are from freedom of information requests the Guardian submitted to the UK’s 14 NHS ambulance services."
+        },
+        {
+          "type": "h",
+          "text": "3. Do all NHS ambulance services use private companies for 999 calls?"
+        },
+        {
+          "type": "p",
+          "text": "No. Six of the 11 services in England did so in 2025-26 – South Western, South Central, East Midlands, East of England, North East and North West. But Yorkshire, Isle of Wight, South East Coast and West Midlands did not. It is unclear whether the London ambulance service paid independent providers for extra help."
+        },
+        {
+          "type": "h",
+          "text": "4. How much does the NHS pay private ambulance firms?"
+        },
+        {
+          "type": "p",
+          "text": "NHS ambulance services paid private companies £73m in 2025-26, according to Oliver Parmar, an analyst at Ibis World. “That figure has been falling over time,” he notes. “NHS trusts are trying to cut spend on private ambulances and increase investment in recruiting their own staff.”"
+        },
+        {
+          "type": "p",
+          "text": "NHS services usually use several private providers; for example, South Western has contracts with five. The East Midlands service uses just one: Central Medical Services."
+        },
+        {
+          "type": "p",
+          "text": "The Care Quality Commission, the NHS care watchdog for England, said in 2019 there were 246 independent ambulance providers of emergency or non-urgent services. However, only a few attend 999 calls."
+        },
+        {
+          "type": "p",
+          "text": "Parmar said: “At least 10 providers have entered insolvency since January 2026, so the group doing NHS emergency work is shrinking.”"
+        },
+        {
+          "type": "h",
+          "text": "5. Who is on board a private ambulance?"
+        },
+        {
+          "type": "p",
+          "text": "Private ambulances are contractually obliged to be double-crewed – have two staff on board – in the same way as NHS ones. Private staff can be paramedics, technicians or emergency care assistants."
+        },
+        {
+          "type": "p",
+          "text": "However, “the private ambulance service crew may or may not be qualified to the same level as the [NHS] trust’s own double-crewed ambulance crews”, AACE says. “The key point is that private ambulance service resources will only be dispatched to incidents that are appropriate for the level of training that the crew possess.”"
+        },
+        {
+          "type": "h",
+          "text": "6. Who decides whether an NHS or private crew attends a 999 call?"
+        },
+        {
+          "type": "p",
+          "text": "The NHS ambulance service control room makes that call. It dispatches private crews in the same way it does its own personnel. Some NHS services use independent sector staff to answer less serious calls only."
+        },
+        {
+          "type": "p",
+          "text": "NHS control room staff know who the private crews are from their computer-aided dispatch system. They decide which incidents it is appropriate for them to attend."
         }
       ],
-      "truncated": true,
+      "truncated": false,
       "fx": 6,
-      "source_of_text": "summary",
-      "why": "direct circuit open after repeated HTTP 403"
+      "source_of_text": "page"
     },
     {
       "id": "grd-1mcqr8x",
@@ -327,13 +1077,90 @@
       "blocks": [
         {
           "type": "p",
-          "text": "<p>Santa Cruz and Monterey counties saw nearly 6in of rain as Yosemite is forecast to receive up to 12in over next two days</p><p>A massive winter storm slammed the San Francisco Bay Area with more flash flooding on its second day on Wednesday and threatened to disrupt new year’s plans across <a href=\"https://www.theguardian.com/us-news/california\">California</a> with several more days of soaking rains, powerful winds and blizzard conditions in mountain areas.</p><p>Yosemite national park, about four hours east of <a href=\"https://www.theguardian.com/us-news/san-francisco\">San Francisco</a>, announced it would be closed to visitors from Wednesday until Friday morning because of the storm. The park said in a statement that there could be 8-12in (about 20-30cm) of rain over the next two and a half days, along with strong winds and snow.</p> <a href=\"https://www.theguardian.com/us-news/2026/dec/30/california-flooding-storms-yosemite\">Continue reading...</a>"
+          "text": "A massive winter storm slammed the San Francisco Bay Area with more flash flooding on its second day on Wednesday and threatened to disrupt new year’s plans across California with several more days of soaking rains, powerful winds and blizzard conditions in mountain areas."
+        },
+        {
+          "type": "p",
+          "text": "Yosemite national park, about four hours east of San Francisco, announced it would be closed to visitors from Wednesday until Friday morning because of the storm. The park said in a statement that there could be 8-12in (about 20-30cm) of rain over the next two and a half days, along with strong winds and snow."
+        },
+        {
+          "type": "p",
+          "text": "Evacuation orders were issued for parts of Santa Cruz county and Monterey county farther south as nearly 6in (15cm) of rain flooded rivers, creeks and roads in the early-morning hours. Flooding was also reported in San Jose, Monterey and other cities on Wednesday. Thousands of homes and businesses in the area were without power."
+        },
+        {
+          "type": "p",
+          "text": "The storm hit the Bay Area late on Tuesday and deluged Marin county, north of San Francisco, prompting evacuation orders in areas including San Anselmo. Some streets were under 3ft (1 meter) of water, and first responders rescued numerous people who became stranded. No major injuries were reported, but flooding damaged businesses and homes. Flood waters receded on Wednesday."
+        },
+        {
+          "type": "p",
+          "text": "There were also numerous road closures and about a dozen landslides in the county, said Dylan Flynn, a meteorologist for the National Weather Service (NWS)."
+        },
+        {
+          "type": "p",
+          "text": "“Serious amount of rain, almost a month worth of rain for us for the wet season, and we got it in a day,” he said. “Rivers were flooding. Urban areas were flooding. Small creeks and streams were flooding. Just a real mess.”"
+        },
+        {
+          "type": "image",
+          "src": "https://i.guim.co.uk/img/media/fb84086dba9342f4c0d99d2b1d97d1fe2c167371/536_0_6674_5343/master/6674.jpg?width=445&dpr=1&s=none&crop=none",
+          "caption": "Caesar Chang-Castillo inspects his flooded bike shop on 29 December 2026 in San Anselmo, California. Photograph: Josh Edelson/AP"
+        },
+        {
+          "type": "p",
+          "text": "The NWS said strong wind gusts were continuing in the region, with the potential to hit 80-90mph (129-145km/h)."
+        },
+        {
+          "type": "p",
+          "text": "More than 30 flights were canceled or delayed on Wednesday at the San Francisco international airport. Flynn said the airport recorded its wettest hour ever – with about 1.5in of rain – since record-keeping began in 1945."
+        },
+        {
+          "type": "p",
+          "text": "The state’s central coast and southern California were also bracing for heavy rains, particularly on Thursday night into New Year’s Day evening."
+        },
+        {
+          "type": "p",
+          "text": "Officials running the 138th Rose parade and the Rose Bowl game in Pasadena on New Year’s Day said the events were still on as scheduled, but they were keeping a close eye on the weather forecast."
+        },
+        {
+          "type": "p",
+          "text": "Considerable flood risk was predicted for the region, where the NWS predicted rainfall of 5-9in (13-23cm) in most areas through Friday and up to 16in (41cm) in the foothills and mountains in Los Angeles, Ventura and Santa Barbara counties."
+        },
+        {
+          "type": "p",
+          "text": "Mudslides also were possible along hillsides hit by past wildfires, the NWS said. High-wind warnings and advisories were posted for interior areas along the Interstate 5 corridor, where gusts could hit 70mph (113km/h), the NWS said."
+        },
+        {
+          "type": "p",
+          "text": "after newsletter promotion"
+        },
+        {
+          "type": "p",
+          "text": "State transportation officials closed a nearly 50-mile (80km) stretch of Highway 1 in the scenic Big Sur area due to high winds and the likelihood of mudslides."
+        },
+        {
+          "type": "image",
+          "src": "https://i.guim.co.uk/img/media/e9847be4c0d38aa99f5563946ce611c64ecfb9ca/652_0_6492_5197/master/6492.jpg?width=445&dpr=1&s=none&crop=none",
+          "caption": "Search and rescue crews assist people stranded during a storm on 29 December 2026 in San Anselmo, California. Photograph: Josh Edelson/AP"
+        },
+        {
+          "type": "p",
+          "text": "The new Los Angeles mayor, Nithya Raman, said evacuation warnings were being issued for the Palisades, Hurst and Sunset fire burn areas, while residents of 200 “particularly vulnerable” properties would be ordered to leave."
+        },
+        {
+          "type": "p",
+          "text": "The annual New Year’s Eve celebration in downtown Los Angeles set for Thursday night was canceled after organizers said on Tuesday that the forecast of heavy rain and lightning could make for unsafe conditions."
+        },
+        {
+          "type": "p",
+          "text": "Among the places under a flood watch was Death Valley national park. The area could see severe winds, freezing temperatures and 1-2in (2.5-5cm) of rain. The annual average precipitation is about 2.2in (5.6cm)."
+        },
+        {
+          "type": "p",
+          "text": "The park said on social media that visitors were “strongly encouraged” to leave the area before Wednesday night."
         }
       ],
-      "truncated": true,
+      "truncated": false,
       "fx": 6,
-      "source_of_text": "summary",
-      "why": "direct circuit open after repeated HTTP 403"
+      "source_of_text": "page"
     },
     {
       "id": "bbc-1dzz1ep",
@@ -514,7 +1341,7 @@
       "truncated": true,
       "fx": 6,
       "source_of_text": "summary",
-      "why": "doorway HTTP 403; direct HTTP 403"
+      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
     },
     {
       "id": "bbc-m92j3f",
@@ -961,8 +1788,8 @@
     {
       "id": "grd-yxd9uz",
       "source": "grd",
-      "title": "Prosecutors request jury sequestration and ban on courtroom video for Lindsay Clancy’s retrial",
-      "summary": "<p>Massachusetts mom, accused of killing her three children, to be retried in March after mistrial earlier this year</p><p>Prosecutors preparing for the retrial of Lindsay Clancy, the <a…",
+      "title": "Judge refuses prosecutors’ request to sequester jury in Lindsay Clancy retrial",
+      "summary": "<p>Massachusetts mom, accused of killing her three children, to be retried in March after mistrial earlier this year</p><p>A judge on Wednesday refused a request by the prosecution to sequester the…",
       "byline": "Edward Helmore",
       "section": "Massachusetts",
       "published": "2026-12-30T17:15:06.000Z",
@@ -975,13 +1802,84 @@
       "blocks": [
         {
           "type": "p",
-          "text": "<p>Massachusetts mom, accused of killing her three children, to be retried in March after mistrial earlier this year</p><p>Prosecutors preparing for the retrial of Lindsay Clancy, the <a href=\"https://www.theguardian.com/us-news/massachusetts\">Massachusetts</a> mother accused of killing her three children in 2023, have asked a court to sequester the jury, bar live courtroom video streaming and prohibit Clancy’s supporters from wearing pink to the courtroom.</p><p>The hearing on Wednesday in Plymouth, Massachusetts, comes nearly four months after a jury could not reach a unanimous verdict on whether Clancy was criminally responsible for the deaths of her children: Cora, five; Dawson, three; and eight-month-old Callan.</p> <a href=\"https://www.theguardian.com/us-news/2026/dec/30/lindsay-clancy-retrial-jury-sequestration-court\">Continue reading...</a>"
+          "text": "A judge on Wednesday refused a request by the prosecution to sequester the jury in the retrial next year of Lindsay Clancy, the Massachusetts mother accused of killing her three children in 2023."
+        },
+        {
+          "type": "p",
+          "text": "Prosecutors had asked a court to sequester the jury, bar live courtroom video streaming and prohibit Clancy’s supporters from wearing pink to the courtroom."
+        },
+        {
+          "type": "p",
+          "text": "The hearing on Wednesday in Plymouth, Massachusetts, comes nearly four months after a jury could not reach a unanimous verdict on whether Clancy was criminally responsible for the deaths of her children: Cora, five; Dawson, three; and eight-month-old Callan."
+        },
+        {
+          "type": "p",
+          "text": "Clancy is set to be retried on the same first-degree murder charges in March. She has pleaded not guilty. The first trial placed a spotlight on postpartum psychosis, with the defense arguing that Clancy should be acquitted by lack of criminal responsibility for the deaths of her children, and that her healthcare providers had been negligent in providing the mental health care she sought."
+        },
+        {
+          "type": "p",
+          "text": "On Wednesday, Judge William Sullivan denied prosecutors’ request to sequester the second jury, while decisions on other motions were not immediately ruled on."
+        },
+        {
+          "type": "p",
+          "text": "Prosecutors argued that live streams of the ‌first trial inflamed public ‌opinion about the case, caused jurors and witnesses to be harassed, and turned the “criminal justice system into a reality television show”."
+        },
+        {
+          "type": "p",
+          "text": "The court heard that Patrick Clancy was subjected to “the most extreme” harassment by his ex-wife’s supporters."
+        },
+        {
+          "type": "p",
+          "text": "“We had the opportunity to look at some pretty vile emails that were sent to him and his wife, his address was doxed, his phone number – because this case was livestreamed, his phone number got out,” assistant district attorney Jennifer Sprague said."
+        },
+        {
+          "type": "p",
+          "text": "“He was harassed, he had to move … We were trying to get him police assistance in New York to help him deal with that,” she added."
+        },
+        {
+          "type": "p",
+          "text": "They argued: “When the founders of this country ensured this right to a public trial … they could not have intended for a system in which the entire world would be able to watch every second of a trial as it occurred as such technology was not even dreamed of at that time.”"
+        },
+        {
+          "type": "p",
+          "text": "The office of the Plymouth county district attorney, Timothy Cruz, also has argued that supporters’ attire was intended to “influence ⁠or intimidate the jury”."
+        },
+        {
+          "type": "p",
+          "text": "“There were ‌people who were harassed and approached by the public in a manner that could be seen as intimidating,” Sprague said in court."
+        },
+        {
+          "type": "p",
+          "text": "Kevin Reddington, Clancy’s defense attorney, countered that Massachusetts judicial policy permits cameras in courthouses and that court officers “have enough to do without policing the color of clothes”."
+        },
+        {
+          "type": "p",
+          "text": "Reddington has argued that the proposed media restrictions go too far, saying in a recent court filing that they amount to a request for “restraint on the press itself”."
+        },
+        {
+          "type": "p",
+          "text": "“Taking the camera out of the courtroom would not silence one commentator. It would only take away the accurate record. The best answer to a false video is the real one,” he argued."
+        },
+        {
+          "type": "p",
+          "text": "Reddington has also asked Sullivan to order Massachusetts’ Duxbury police department to produce all “department reports, logs, dispatch records and notes regarding the person seen on the ground in the back yard of the Clancy home, who was identified as Ms Clancy”."
+        },
+        {
+          "type": "p",
+          "text": "During the first trial, jurors heard that Clancy had been found beneath her bedroom window before the children were found by Clancy’s then husband, Patrick Clancy, in the basement."
+        },
+        {
+          "type": "p",
+          "text": "Reddington asked the judge to order prosecutors to obtain and provide the records “as they relate to her condition at the scene, and to the police response”. He has previously called the police investigation “woefully deficient” in its collection of DNA and fingerprinting evidence."
+        },
+        {
+          "type": "p",
+          "text": "Clancy’s legal team is fighting to have the case dismissed on the grounds of double jeopardy, claiming that there was no “manifest necessity” for Judge Sullivan to declare a mistrial. A hearing into that appeal is scheduled for next month."
         }
       ],
-      "truncated": true,
+      "truncated": false,
       "fx": 6,
-      "source_of_text": "summary",
-      "why": "direct circuit open after repeated HTTP 403"
+      "source_of_text": "page"
     },
     {
       "id": "mb-bxcpg",
@@ -1198,31 +2096,6 @@
       "why": "doorway HTTP 403; direct HTTP 403"
     },
     {
-      "id": "grd-7tw2s",
-      "source": "grd",
-      "title": "NHS has used private ambulance firms to respond to millions of 999 calls",
-      "summary": "<p>Politicians, unions and campaigners warn health service is ‘dangerously dependent’ on for-profit providers </p><p>Overstretched NHS ambulance services are so short of crews that they have used…",
-      "byline": "Anna Bawden and Denis Campbell",
-      "section": "NHS",
-      "published": "2026-12-30T17:00:26.000Z",
-      "firstSeen": "2026-12-30T17:31:16.058Z",
-      "url": "https://www.theguardian.com/society/2026/dec/30/nhs-ambulance-services-private-firms-emergency-999-calls",
-      "image": {
-        "src": "https://i.guim.co.uk/img/media/34ffdb4acdb3bafdc2f20bad2f7a65773f241bd1/508_0_2916_2333/master/2916.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=1bb48dacec338b404f44762f96fe8bdc",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "<p>Politicians, unions and campaigners warn health service is ‘dangerously dependent’ on for-profit providers </p><p>Overstretched NHS ambulance services are so short of crews that they have used private firms to respond to millions of 999 calls, a Guardian investigation has found.</p><p>Private operators are being sent to hundreds of thousands of emergency calls a year, and in some areas of England non-NHS paramedics attend one in 10 of all such callouts.</p><p>Private ambulance crews attended 2,183,250 emergency calls to the 999 service in the five years between April 2020 and the end of March 2025. <br></p><p>The number of 999 calls to which private providers responded leapt by 35% from 389,730 in 2021-22 to 525,025 in 2024-25. <br></p><p>In some parts of England private firms attend as many as 10% of all incidents in which the NHS responds by sending an ambulance.</p> <a href=\"https://www.theguardian.com/society/2026/dec/30/nhs-ambulance-services-private-firms-emergency-999-calls\">Continue reading...</a>"
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "direct circuit open after repeated HTTP 403"
-    },
-    {
       "id": "inq-pfgl36",
       "source": "inq",
       "title": "Bohol firecracker, fruit vendors upbeat as New Year shoppers flock",
@@ -1264,38 +2137,64 @@
       "blocks": [
         {
           "type": "p",
-          "text": "<p>However, US president said his patience with Cuba is ‘not unlimited’ as secretary of state refused to divulge details of discussions</p><p><a href=\"https://www.theguardian.com/us-news/donaldtrump\">Donald Trump</a> boasted that <a href=\"https://www.theguardian.com/us-news/marco-rubio\">Marco Rubio</a>, his secretary of state, is having “extremely good talks” with unnamed officials in <a href=\"https://www.theguardian.com/world/cuba\">Cuba</a>, after the airstrikes on a military facility in Havana on Monday. “We want to see a free Cuba, and I think it’s going to happen. Hopefully, quickly,” Trump said.</p><p>He added that Rubio was speaking to Cuban officials on a “daily basis, on an hourly basis”.</p> <a href=\"https://www.theguardian.com/us-news/2026/dec/30/trump-cuba-rubio-talks\">Continue reading...</a>"
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "direct HTTP 403"
-    },
-    {
-      "id": "grd-1nrvtxv",
-      "source": "grd",
-      "title": "Badenoch and Farage criticised for silence over US attack on Cuba",
-      "summary": "<p>Tory and Reform leaders accused of being ‘remarkably relaxed’ about violation of national sovereignty</p><ul><li><p><a…",
-      "byline": "Rowena Mason Whitehall editor",
-      "section": "Foreign policy",
-      "published": "2026-12-30T16:34:47.000Z",
-      "firstSeen": "2026-12-30T16:57:43.110Z",
-      "url": "https://www.theguardian.com/politics/2026/dec/30/badenoch-farage-criticised-for-silence-us-attack-on-cuba",
-      "image": {
-        "src": "https://i.guim.co.uk/img/media/66d95439eb583b9dbfca50c1a75684f185a8443f/0_0_5000_4000/master/5000.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=489c87e088e606e5c864f9a55a348a79",
-        "caption": ""
-      },
-      "blocks": [
+          "text": "Donald Trump boasted that Marco Rubio, his secretary of state, is having “extremely good talks” with unnamed officials in Cuba, after the airstrikes on a military facility in Havana on Monday. “We want to see a free Cuba, and I think it’s going to happen. Hopefully, quickly,” Trump said."
+        },
         {
           "type": "p",
-          "text": "<p>Tory and Reform leaders accused of being ‘remarkably relaxed’ about violation of national sovereignty</p><ul><li><p><a href=\"https://www.theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates\">US attack on Cuba – latest updates</a></p></li></ul><p>Kemi Badenoch and Nigel Farage have been criticised for their silence over Donald Trump’s attack on Cuba this Christmas, with both party leaders yet to voice any view on the US president’s latest military action.</p><p>Andy Burnham, the prime minister, broke his silence on the strikes on military sites in Havana on Tuesday, <a href=\"https://www.theguardian.com/politics/2026/dec/29/uk-us-cuba-strike-ed-miliband\">saying the UK could not support it</a> and had seen no evidence to justify it, <a href=\"https://www.theguardian.com/politics/2026/dec/29/andy-burnham-avoids-risk-of-retaliation-by-pulling-punches-over-trumps-cuba-strikes-\">while stopping short</a> of saying it breached international law.</p> <a href=\"https://www.theguardian.com/politics/2026/dec/30/badenoch-farage-criticised-for-silence-us-attack-on-cuba\">Continue reading...</a>"
+          "text": "He added that Rubio was speaking to Cuban officials on a “daily basis, on an hourly basis”."
+        },
+        {
+          "type": "p",
+          "text": "Speaking with leaders from more than a dozen Latin American and Caribbean nations at a Mar-a-Lago dinner on Tuesday, the president warned that his patience with Cuba is “not unlimited” and vowed to do “whatever is necessary” to defend the US. The gathering brought together members of the Shield of Americas, a US-led coalition focused on combating drug trafficking and illegal immigration."
+        },
+        {
+          "type": "p",
+          "text": "But when pressed by members of the press about who exactly the administration is consulting Cuba, Rubio was tight-lipped, refusing to also note what was being discussed in his conversations."
+        },
+        {
+          "type": "p",
+          "text": "“It just doesn’t work that way,” he told reporters. “I don’t know of any diplomacy that works that way that could be successful. So it’s not a town hall meeting. It’s an important diplomatic initiative, and hopefully it’ll be successful for the good of the Cuban people. We’ll see.”"
+        },
+        {
+          "type": "p",
+          "text": "Rubio, a longtime Cuba hawk whose parents emigrated from the country during Fulgencio Batista’s regime before the Cuban Revolution in 1959, has frequently criticized the country’s governance. Earlier this month, the secretary of state said that Cuba was a “failed state” and over the last year has overseen a pressure campaign, replete with sanctions and fuel blockades to economically strangle the country."
+        },
+        {
+          "type": "p",
+          "text": "At Mar-a-Lago on Tuesday, Rubio claimed that the US is “not even looking to interfere”, instead claiming that the recent intervention is part of a wider strategy to guarantee democracy for Cuba. “What we are saying is the people of Cuba deserve what the people of the nations represented here today have, and that is the ability to determine who leads them and the direction that their country can go,” Rubio added."
+        },
+        {
+          "type": "p",
+          "text": "“He knows Cuba better than really, literally, I would think anybody. And he’s having very good talks,” Trump said of Rubio – who has been widely considered as a 2028 Republican presidential candidate, despite evading persistent questions about a potential run. However, the “America first” bloc of the GOP has expressed its frustration with the administration’s willingness to engage in foreign conflicts, particularly amid the war with Iran and the economic fallout that has followed in the US."
+        },
+        {
+          "type": "p",
+          "text": "The New York Times reported that Rubio had a brief phone call with Raúl Guillermo Rodríguez Castro, the grandson of the former president Raúl Castro, after Monday’s strikes. The Times cited several unnamed people familiar with the call, all of whom said it was brief and unsubstantive, but the secretary of state reportedly said that the US wanted to strike a deal though there could be additional military action in the absence of progress."
+        },
+        {
+          "type": "p",
+          "text": "after newsletter promotion"
+        },
+        {
+          "type": "p",
+          "text": "On Tuesday, Trump claimed that Cuba’s weapons stockpile was “very powerful”, while defending the attack just a day prior – a move he has heralded as a success, despite widespread international and domestic condemnation."
+        },
+        {
+          "type": "p",
+          "text": "“Some of them were older technology, but they were very powerful, nevertheless, and some were new technology, and we’re looking into where that came from. Could have been Iran,” the president said. However, several experts have said that they remain skeptical of the ammunition’s potency."
+        },
+        {
+          "type": "p",
+          "text": "Several of the leaders at the meeting at Mar-a-Lago are allies of Trump, and praised the strikes on Cuba. “Because Cuba has been a destabilizing factor of terror in the area … I just want to express my full support for all of the activities that President Trump has been carrying out,” said Javier Milei, Argentina’s president."
+        },
+        {
+          "type": "p",
+          "text": "Meanwhile, Miguel Díaz-Canel, Cuba’s president, told state media that surrendering to the US was out of the question. “We would be betraying all the generations that came before us in the struggle for independence, for sovereignty, for the revolution and for the achievements of the revolution,” he said in an interview with state media on Wednesday."
         }
       ],
-      "truncated": true,
+      "truncated": false,
       "fx": 6,
-      "source_of_text": "summary",
-      "why": "direct circuit open after repeated HTTP 403"
+      "source_of_text": "page"
     },
     {
       "id": "grd-1fj373d",
@@ -1314,13 +2213,48 @@
       "blocks": [
         {
           "type": "p",
-          "text": "<p>The funds may be used for crisis and suicide lifelines, youth mental health programs, and youth-focused initiatives</p><p>Snap agreed on Wednesday to pay up to $500m to settle a lawsuit brought by dozens of states that claimed the social media company violated child privacy laws and was designed to be addictive for young users. Snap, which owns <a href=\"https://www.theguardian.com/technology/snapchat\">Snapchat</a>, will also add safety features and make changes to its popular video messaging app.</p><p>The agreement forces Snap to pay an initial $350m over eight years to the states and territories involved in the settlement, along with an additional $150m if other states suing the company decide to join in the deal. The funds may be used for crisis and suicide lifelines, youth mental health programs and other youth-focused initiatives.</p> <a href=\"https://www.theguardian.com/technology/2026/dec/30/snapchat-child-privacy-lawsuit-settlement\">Continue reading...</a>"
+          "text": "Snap agreed on Wednesday to pay up to $500m to settle a lawsuit brought by dozens of states that claimed the social media company violated child privacy laws and was designed to be addictive for young users. Snap, which owns Snapchat, will also add safety features and make changes to its popular video messaging app."
+        },
+        {
+          "type": "p",
+          "text": "The agreement forces Snap to pay an initial $350m over eight years to the states and territories involved in the settlement, along with an additional $150m if other states suing the company decide to join in the deal. The funds may be used for crisis and suicide lifelines, youth mental health programs and other youth-focused initiatives."
+        },
+        {
+          "type": "p",
+          "text": "Snap’s agreement is part of a series of settlements between major social media companies and states, or individual plaintiffs, that have accused the tech giants of endangering children. Meta agreed to a multi-state settlement in August to pay up to $18bn over allegations of addictive design choices and earlier in the year lost a landmark case in New Mexico in which a jury found that the Facebook parent company knowingly harmed children’s mental health."
+        },
+        {
+          "type": "p",
+          "text": "Snap also settled a case last month brought by two teens who alleged that the platform’s addictive design features contributed to their damaged mental health and eating disorders. Thousands of other lawsuits brought by attorneys general, school districts and families against social media companies including Snap, TikTok, Meta and YouTube are still working their way through the legal system."
+        },
+        {
+          "type": "p",
+          "text": "Snap framed Wednesday’s agreement as a positive outcome for the company while outlining some of the new features it intends to roll out, including safeguards intended to make it harder for strangers to interact with teens and default settings around time limits on the app."
+        },
+        {
+          "type": "p",
+          "text": "“Today’s agreement introduces stronger protections for teens and more control for parents,” said Zachary Briers, general counsel of Snap Inc. “We’re grateful to the bipartisan group of attorneys general for working with us to reach this agreement.”"
+        },
+        {
+          "type": "p",
+          "text": "Several attorneys general lauded the settlement as a victory for child safety and the reining-in of big tech. They also touted the planned changes to Snapchat as transformative for how children will use the app."
+        },
+        {
+          "type": "p",
+          "text": "“Snapchat made reaching kids easy for predators and hard for parents. We’re stopping that,” said North Carolina’s attorney general, Jeff Jackson."
+        },
+        {
+          "type": "p",
+          "text": "California’s attorney general, Rob Bonta, whose state is home to several of the largest tech companies and will receive $49m from the deal, meanwhile vowed to continue pressuring Silicon Valley over how its products affect children."
+        },
+        {
+          "type": "p",
+          "text": "“Today is a major step forward but let me be clear: our work isn’t done,” Bonta said."
         }
       ],
-      "truncated": true,
+      "truncated": false,
       "fx": 6,
-      "source_of_text": "summary",
-      "why": "direct circuit open after repeated HTTP 403"
+      "source_of_text": "page"
     },
     {
       "id": "dw-150rlm3",
@@ -1894,13 +2828,75 @@
       "blocks": [
         {
           "type": "p",
-          "text": "<p>Deadly floods, mudslides and costly droughts devastate countries on both sides of the Pacific</p><p>Global temperatures have returned to <a href=\"https://dashboard.theclimatebrink.com/#global\">more than 2C</a> above preindustrial levels as the latest, record-breaking El Niño shows no sign of fading.</p><p>Worst hit is the Pacific region, which enters the new year buffeted by deadly floods in the east and economy-sapping droughts in the west.</p> <a href=\"https://www.theguardian.com/environment/2026/dec/30/temperatures-rise-again-el-nino-wreaks-havoc-pacific\">Continue reading...</a>"
+          "text": "Global temperatures have returned to more than 2C above preindustrial levels as the latest, record-breaking El Niño shows no sign of fading."
+        },
+        {
+          "type": "p",
+          "text": "Worst hit is the Pacific region, which enters the new year buffeted by deadly floods in the east and economy-sapping droughts in the west."
+        },
+        {
+          "type": "p",
+          "text": "The periodic discharge of heat from the world’s biggest ocean is adding to human-driven global heating and inflicting a rising toll on many countries. Over the Christmas period, flood and mudslide disasters killed at least 108 people in Ecuador, 73 in Peru and 19 in Bolivia."
+        },
+        {
+          "type": "p",
+          "text": "Farther inland, rainfall has displaced tens of thousands of people in Argentina as well as in Paraguay, where the president, Pedro Alliana, has declared a “climate catastrophe”."
+        },
+        {
+          "type": "image",
+          "src": "https://i.guim.co.uk/img/media/7309170b094307e04f1173a8422ce2755e0d751e/591_0_3818_3056/master/3818.jpg?width=445&dpr=1&s=none&crop=none",
+          "caption": "Flooding in the port city of Villeta in Paraguay, where the president has declared a national ‘climate catastrophe’. Photograph: César Olmedo/Reuters"
+        },
+        {
+          "type": "p",
+          "text": "Extreme weather continues to batter many Pacific seaboard nations. As of Wednesday, flood and landslide warnings had been issued from Canada in the north to Peru in the south."
+        },
+        {
+          "type": "p",
+          "text": "Northern California was hit by a powerful atmospheric river storm on Tuesday, submerging cars, prompting boat rescues on flooded streets and triggering evacuation orders in Santa Cruz and Marin counties. The heavy rain and gusts are forecast to move to the south of the state on New Year’s Eve."
+        },
+        {
+          "type": "image",
+          "src": "https://i.guim.co.uk/img/media/e9847be4c0d38aa99f5563946ce611c64ecfb9ca/652_0_6492_5197/master/6492.jpg?width=445&dpr=1&s=none&crop=none",
+          "caption": "Emergency workers carry out a rescue in flooded San Anselmo, northern California. Photograph: Josh Edelson/AP"
+        },
+        {
+          "type": "p",
+          "text": "As has been the case with previous El Niño events, the southern and western areas of the Pacific have suffered the opposite problem. Unusually low rainfall has forced the governments of Tonga and Solomon Islands to arrange deliveries of millions of litres of water to the worst-affected areas. Fiji is in a state of drought emergency and Samoa has prolonged its El Niño emergency response."
+        },
+        {
+          "type": "p",
+          "text": "This has prompted a major humanitarian relief effort by the United Nations, the Red Cross and the World Bank. China, the US, Germany and South Korea have provided money or aid. Australia has sent the defence vessel Reliant to ferry water to the parched South Pacific island communities. The New Zealand air force has sent water containers, hygiene kits and tarpaulins."
+        },
+        {
+          "type": "p",
+          "text": "after newsletter promotion"
+        },
+        {
+          "type": "image",
+          "src": "https://i.guim.co.uk/img/media/aa021efc9e0c3338a5140fdd1e4c1a8f79927d30/73_0_1605_1284/master/1605.jpg?width=445&dpr=1&s=none&crop=none",
+          "caption": "Workers unload water containers, hygiene kits and tarpaulins from New Zealand at Fua’amotu airport in Tonga. Photograph: New Zealand Defence Force/LAC Connor Williams/Reuters"
+        },
+        {
+          "type": "p",
+          "text": "The government of the Philippines has reported that more than a million of its citizens have been affected by El Niño-related problems, including droughts and fires. As many as 146 cities and municipalities have declared a state of calamity with schools suspended in 36 districts, according to an update on Wednesday from disaster management officials."
+        },
+        {
+          "type": "p",
+          "text": "Longer-term threats include reduced food production. Arid conditions are expected to hurt harvests across south-east Asia and Micronesia. The Philippines has reported a 152,000-tonne fall in rice yields and one of 165,000 tonnes for corn, with steeper declines expected in 2027. To make up for the shortfall, the government expects higher imports, which will add to inflation pressures on international markets."
+        },
+        {
+          "type": "p",
+          "text": "Mining output has also been hit. In Papua New Guinea, copper production at the Ok Tedi mine is forecast to fall 15% this year because low river levels have disrupted transport."
+        },
+        {
+          "type": "p",
+          "text": "No respite is expected for weeks. The World Meteorological Organization has forecast temperatures in the Niño 3.4 region of the Pacific to remain 3.7C above average until January and then to fall slightly in February and March. But the global impacts usually persist for several months after an El Niño has faded, prompting many meteorologists to predict that 2027 will be the world’s hottest ever year."
         }
       ],
-      "truncated": true,
+      "truncated": false,
       "fx": 6,
-      "source_of_text": "summary",
-      "why": "direct circuit open after repeated HTTP 403"
+      "source_of_text": "page"
     },
     {
       "id": "abs-3uavzs",
@@ -2816,7 +3812,7 @@
       "byline": "",
       "section": "",
       "published": "2026-12-30T15:49:09.000Z",
-      "firstSeen": "2026-12-30T18:01:15.950Z",
+      "firstSeen": "2026-12-30T18:31:11.968Z",
       "url": "https://www.abs-cbn.com/1756",
       "image": null,
       "blocks": [],
@@ -2833,7 +3829,7 @@
       "byline": "",
       "section": "",
       "published": "2026-12-30T15:45:56.000Z",
-      "firstSeen": "2026-12-30T18:01:16.023Z",
+      "firstSeen": "2026-12-30T18:31:12.025Z",
       "url": "https://www.abs-cbn.com/1802",
       "image": null,
       "blocks": [],
@@ -2850,7 +3846,7 @@
       "byline": "",
       "section": "",
       "published": "2026-12-30T15:45:14.000Z",
-      "firstSeen": "2026-12-30T18:01:16.823Z",
+      "firstSeen": "2026-12-30T18:31:12.767Z",
       "url": "https://www.abs-cbn.com/1751",
       "image": null,
       "blocks": [],
@@ -4045,95 +5041,6 @@
       "why": "headline only by design — this outlet blocks article pages"
     },
     {
-      "id": "inq-l58ibq",
-      "source": "inq",
-      "title": "CRFA U13 boys rule PFF-RFA regional tournament at home",
-      "summary": "CEBU CITY, Philippines — The Cebu Regional Football Association (CRFA) Boys U13 squad captured the Visayas Cluster championship in the Philippine Football Federation (PFF) Regional Football…",
-      "byline": "nnasol",
-      "section": "",
-      "published": "2026-12-30T14:25:00.000Z",
-      "firstSeen": "2026-12-30T14:31:33.902Z",
-      "url": "https://cebudailynews.inquirer.net/798564/crfa-u13-boys-rule-pff-rfa-regional-tournament-at-home",
-      "image": {
-        "src": "https://cebudailynews.inquirer.net/files/2026/12/957155428_2100592030633427_843876514905547161_n-620x413.jpg",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "CEBU CITY, Philippines — The Cebu Regional Football Association (CRFA) Boys U13 squad captured the Visayas Cluster championship in the Philippine Football Federation (PFF) Regional Football Association (RFA) Regional Tournament, which concluded on Wednesday, December 30, at the Dynamic Herb-Borromeo Sports Complex."
-        },
-        {
-          "type": "p",
-          "text": "CRFA narrowly edged the Iloilo-Guimaras Regional Football Association (IGRFA) on goal difference after both teams finished with identical 13-point records of four wins and one draw."
-        },
-        {
-          "type": "p",
-          "text": "The Cebuano booters posted a superior +17 goal difference compared to IGRFA’s +9 to claim the top spot."
-        },
-        {
-          "type": "p",
-          "text": "CRFA scored 21 goals throughout the tournament, led by top scorer Hesekia James Parrenas, who tallied seven goals. Niko Mark Cortez also delivered five goals for the champion squad."
-        },
-        {
-          "type": "p",
-          "text": "IGRFA’s Nijel James Cagampang led his team’s scoring with four goals."
-        },
-        {
-          "type": "p",
-          "text": "The Negros Oriental Regional Football Association (NORFA) completed the top three with seven points from two wins, two losses, and one draw."
-        },
-        {
-          "type": "p",
-          "text": "CRFA sealed its campaign with a dominant 7–0 victory over the Eastern Visayas Regional Football Association (EVRFA) on Tuesday."
-        },
-        {
-          "type": "p",
-          "text": "Parrenas spearheaded the rout with a first-half hat trick, scoring in the 10th, 13th, and 15th minutes. Cortez added another goal, while Jasper Leo Ofril, Jasonle Esparcia, and Sean Kristoff Buglosa also found the back of the net."
-        },
-        {
-          "type": "p",
-          "text": "IGRFA likewise closed its campaign on a winning note, beating the Negros Oriental-Siquijor Regional Football Association (NOSIRFA), 4–1."
-        },
-        {
-          "type": "p",
-          "text": "Meanwhile, CRFA’s U14 girls team missed out on a place in the national championships after settling for third place with 10 points from three wins, one loss, and one draw."
-        },
-        {
-          "type": "p",
-          "text": "NORFA topped the girls’ standings with 13 points from four wins and one draw, while IGRFA finished second with 12 points on four wins and one loss."
-        }
-      ],
-      "truncated": false,
-      "fx": 6,
-      "source_of_text": "page"
-    },
-    {
-      "id": "inq-645cem",
-      "source": "inq",
-      "title": "Cops warned: Drinking on duty, indiscriminate firing will be penalized",
-      "summary": "MANILA, Philippines – The Quezon City Police District (QCPD) has reminded police officers under its command that drinking while on duty or inside police camps, as well as the indiscriminate firing of…",
-      "byline": "",
-      "section": "",
-      "published": "2026-12-30T14:24:57.000Z",
-      "firstSeen": "2026-12-30T14:31:33.947Z",
-      "url": "https://newsinfo.inquirer.net/2365611/cops-warned-drinking-on-duty-indiscriminate-firing-will-be-penalized",
-      "image": {
-        "src": "https://newsinfo.inquirer.net/files/2022/08/QCPD-300x169.jpeg",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "MANILA, Philippines – The Quezon City Police District (QCPD) has reminded police officers under its command that drinking while on duty or inside police camps, as well as the indiscriminate firing of firearms during New Year revelries, will be met with penalties prescribed by law. In a statement on Wednesday, the QCPD said its director, Police Brig. Gen. Christopher Olazo, had directed personnel to observe existing directives and maintain self-discipline during the holiday season. READ: PNP on heightened alert for the New Year “The [QCPD], under the leadership of Police Brigadier General Christopher Olazo, District Director, reminds all personnel to strictly [&hellip;]... Keep on reading: Cops warned: Drinking on duty, indiscriminate firing will be penalized"
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
-    },
-    {
       "id": "abs-1ao40ts",
       "source": "abs",
       "title": "ANC: Marcos leads 130th Rizal Day rites amid rumors over his health",
@@ -4268,31 +5175,6 @@
       "fx": 6,
       "source_of_text": "summary",
       "why": "headline only by design — this outlet blocks article pages"
-    },
-    {
-      "id": "inq-147i3fd",
-      "source": "inq",
-      "title": "Generally fair weather expected on New Year's Eve - Pagasa",
-      "summary": "MANILA, Philippines — Generally fair weather is expected across the country on New Year’s Eve due to the easterlies, or warm winds from the Pacific Ocean, according to the state weather bureau. In…",
-      "byline": "",
-      "section": "",
-      "published": "2026-12-30T14:04:56.000Z",
-      "firstSeen": "2026-12-30T14:31:34.511Z",
-      "url": "https://newsinfo.inquirer.net/2365609/generally-fair-weather-expected-on-new-years-eve-pagasa",
-      "image": {
-        "src": "https://newsinfo.inquirer.net/files/2021/05/weather-update-sunnyday3-300x176.jpg",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "MANILA, Philippines — Generally fair weather is expected across the country on New Year’s Eve due to the easterlies, or warm winds from the Pacific Ocean, according to the state weather bureau. In its weather update for Wednesday afternoon, the Philippine Atmospheric, Geophysical and Astronomical Services Administration (Pagasa) said that only isolated rain showers due to localized thunderstorms are expected on Thursday, December 31. Pagasa weather specialist Daniel James Villamil, however, said that a new surge of the northeast monsoon or &#8220;amihan&#8221; will be felt by January, signaling colder weather in the coming weeks. “Pero sa mga susunod na araw, starting [&hellip;]... Keep on reading: Generally fair weather expected on New Year's Eve - Pagasa"
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
     },
     {
       "id": "grd-59c029",
@@ -4535,82 +5417,6 @@
       "source_of_text": "page"
     },
     {
-      "id": "inq-xmbkrs",
-      "source": "inq",
-      "title": "Cebu groups stand with Cuba amid recent US attack",
-      "summary": "Cebu City, Philippines — Cause-oriented groups led by Bagong Alyansang Makabayan (Bayan) Central Visayas launched a mobilization at Freedom Park, Cebu City on December 30, 2026, 11 a.m., condemning…",
-      "byline": "jleyson",
-      "section": "",
-      "published": "2026-12-30T14:00:00.000Z",
-      "firstSeen": "2026-12-30T14:31:35.773Z",
-      "url": "https://cebudailynews.inquirer.net/798588/cebu-groups-stand-with-cuba-amid-recent-us-attack",
-      "image": {
-        "src": "https://cebudailynews.inquirer.net/files/2026/12/8e2657a7-c8e8-491c-8115-4bea8c297ee6-620x349.jpeg",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "Cebu City, Philippines — Cause-oriented groups led by Bagong Alyansang Makabayan (Bayan) Central Visayas launched a mobilization at Freedom Park, Cebu City on December 30, 2026, 11 a.m., condemning the US’ attack on a military facility at Havana Port, Cuba, last December 28."
-        },
-        {
-          "type": "p",
-          "text": "The mobilization came after the Trump administration claimed that the operation was a “precision strike” to eliminate an “offensive drone and missile program” that posed a threat to US military forces."
-        },
-        {
-          "type": "p",
-          "text": "Kyle Enero, President of the BPO Industry Employees’ Network (BIEN) Cebu, alleged that the US attack was not a defensive response."
-        },
-        {
-          "type": "h",
-          "text": "‘Common enemy of the struggling people’"
-        },
-        {
-          "type": "p",
-          "text": "“Bakakon ang US. Pantalan, dili missile facility, ang gibomba nila,” he said. (The US is a liar. It was a port, not a missile facility, that they bombed.)"
-        },
-        {
-          "type": "p",
-          "text": "He also warned that the continued military aggression from the US on several countries could have a negative effect that may ripple to other nations, including the Philippines."
-        },
-        {
-          "type": "p",
-          "text": "Enero also stressed that the solidarity of the Filipino people with Cuba is needed, and that the oppressed must unite against the US, which he claimed was the “common enemy of the struggling people.”"
-        },
-        {
-          "type": "p",
-          "text": "The mobilization specifically called for the end of US imperialism amid the damage it has caused to other nations."
-        },
-        {
-          "type": "h",
-          "text": "US attacks on Cuba"
-        },
-        {
-          "type": "p",
-          "text": "The United States, under the command of President Donald Trump, launched a series of airstrikes on Havana Harbor in Cuba in the early morning hours of December 28."
-        },
-        {
-          "type": "p",
-          "text": "Cuban President Miguel Díaz-Canel reported one injured person and damaged infrastructure."
-        },
-        {
-          "type": "p",
-          "text": "The Trump administration described the operation as a “precision strike” to eliminate an alleged “offensive drone and missile program” posing a direct threat to their homeland.\\"
-        },
-        {
-          "type": "p",
-          "text": "Trump later acknowledged to reporters that intelligence did not indicate an imminent attack, though he argued “something would have happened at some point.”"
-        },
-        {
-          "type": "p",
-          "text": "Over 100 US-based international law experts and organizations like Amnesty International condemned the strikes as “manifestly unlawful” under international law, warning that preemptive attacks based on a country merely developing or holding weapons set a dangerous precedent. //"
-        }
-      ],
-      "truncated": false,
-      "fx": 6,
-      "source_of_text": "page"
-    },
-    {
       "id": "rap-upuo4e",
       "source": "rap",
       "title": "Basti Roque’s family grateful as CIDG recommends complaints &#124; The wRap",
@@ -4740,31 +5546,6 @@
       "truncated": false,
       "fx": 6,
       "source_of_text": "page"
-    },
-    {
-      "id": "inq-1kf752l",
-      "source": "inq",
-      "title": "Grand Lotto 6/55, Mega Lotto 6/45 draw results on Wednesday, Dec. 30",
-      "summary": "MANILA, Philippines—No bettor won the Grand Lotto 6/55 and Mega Lotto 6/45 jackpot in the draws held Wednesday night, December 30, according to the Philippine Charity Sweepstakes Office. Grand Lotto…",
-      "byline": "",
-      "section": "",
-      "published": "2026-12-30T13:54:53.000Z",
-      "firstSeen": "2026-12-30T14:31:37.547Z",
-      "url": "https://newsinfo.inquirer.net/2365602/grand-lotto-6-55-mega-lotto-6-45-draw-results-on-wednesday-dec-30",
-      "image": {
-        "src": "https://newsinfo.inquirer.net/files/2022/10/pcso-lotto-logo-filephoto-10222-4-300x169.png",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "MANILA, Philippines—No bettor won the Grand Lotto 6/55 and Mega Lotto 6/45 jackpot in the draws held Wednesday night, December 30, according to the Philippine Charity Sweepstakes Office. Grand Lotto 6/55 draw result: 42-39-44-10-07-55 Jackpot prize: ₱80.52 million READ: Lotto draw results on Tuesday, Dec. 29, 2026 Mega Lotto 6/45: 08-15-24-27-11-18 Jackpot prize: ₱15 million Minor games The PCSO also reported the following results: 4D Lotto: 5-5-4-9 – 14 winners of ₱74,156 each 3D Lotto (2 p.m.): 2-6-7 – 352 winners of ₱4,500 each 3D Lotto (5 p.m.): 3-0-8 – 516 winners of ₱4,500 each 3D Lotto (9 p.m.): 9-9-4 [&hellip;]... Keep on reading: Grand Lotto 6/55, Mega Lotto 6/45 draw results on Wednesday, Dec. 30"
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
     },
     {
       "id": "cbc-scev9x",
@@ -4908,111 +5689,6 @@
         {
           "type": "p",
           "text": "The bill would give Congress more oversight of chip sales and require safeguards to keep the chips from being diverted to China."
-        }
-      ],
-      "truncated": false,
-      "fx": 6,
-      "source_of_text": "page"
-    },
-    {
-      "id": "inq-1yz6s90",
-      "source": "inq",
-      "title": "Sotto to Sara Duterte: Impeachment court’s ruling final, unappealable",
-      "summary": "MANILA, Philippines — Vice President Vicente “Tito” Sotto III has reminded his predecessor, former vice president Sara Duterte, that the Senate impeachment court’s decision to convict and remove her…",
-      "byline": "",
-      "section": "",
-      "published": "2026-12-30T13:45:13.000Z",
-      "firstSeen": "2026-12-30T14:01:19.657Z",
-      "url": "https://newsinfo.inquirer.net/2365594/vp-tito-sotto-to-sara-duterte-impeachment-courts-ruling-unappealable",
-      "image": {
-        "src": "https://newsinfo.inquirer.net/files/2026/12/tito-sotto-23dec26-620x393.jpg",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "MANILA, Philippines — Vice President Vicente “Tito” Sotto III has reminded his predecessor, former vice president Sara Duterte, that the Senate impeachment court’s decision to convict and remove her from office is final and unappealable. Sotto said this in a text message to reporters on Wednesday, after being asked about Duterte’s statements before her family’s supporters in the Netherlands. In the interview, the former vice president said she remains to be the country’s second-highest elected official, saying that she only gave way to avoid conflict — and that her team has resorted to a legal front. “The decision of the [&hellip;]... Keep on reading: Sotto to Sara Duterte: Impeachment court’s ruling final, unappealable"
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
-    },
-    {
-      "id": "inq-o4tdg5",
-      "source": "inq",
-      "title": "Canoy flies to Puerto Rico for long-awaited world title shot vs Collazo",
-      "summary": "CEBU CITY, Philippines — Former world title challenger Joey Canoy has finally made his way to Puerto Rico for his long-awaited world championship showdown against reigning World Boxing Association…",
-      "byline": "nnasol",
-      "section": "",
-      "published": "2026-12-30T13:40:00.000Z",
-      "firstSeen": "2026-12-30T14:01:19.724Z",
-      "url": "https://cebudailynews.inquirer.net/798562/joey-canoy-flies-to-puerto-rico-for-world-title-shot-vs-oscar-collazo",
-      "image": {
-        "src": "https://cebudailynews.inquirer.net/files/2026/12/958774374_29744704131837711_314327686509814756_n-620x853.jpg",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "CEBU CITY, Philippines — Former world title challenger Joey Canoy has finally made his way to Puerto Rico for his long-awaited world championship showdown against reigning World Boxing Association (WBA) and The Ring minimumweight champion Oscar Collazo on January 9 in San Juan."
-        },
-        {
-          "type": "p",
-          "text": "Canoy flew to Puerto Rico just six days after his visa was approved, allowing the Filipino southpaw to push through with his much-anticipated title opportunity after more than six months of waiting."
-        },
-        {
-          "type": "p",
-          "text": "The 32-year-old Canoy (26–5–2, 15 KOs) was originally scheduled to challenge Collazo on June 20, but their first meeting was called off due to visa issues."
-        },
-        {
-          "type": "h",
-          "text": "Joey Canoy vs Oscar Collazo"
-        },
-        {
-          "type": "p",
-          "text": "The postponement forced the former world title challenger to wait for another opportunity to fight for the championship, which will now take place in Collazo’s home territory."
-        },
-        {
-          "type": "p",
-          "text": "Canoy enters the championship showdown with an impressive 11-fight unbeaten streak dating back to May 2021."
-        },
-        {
-          "type": "p",
-          "text": "He is also ranked No. 6 by The Ring among strawweight contenders, No. 2 in the World Boxing Council (WBC), No. 6 in both the WBA and World Boxing Organization (WBO), and No. 13 in the International Boxing Federation (IBF)."
-        },
-        {
-          "type": "p",
-          "text": "Standing in his way is the undefeated Collazo (15–0, 12 KOs), who will defend his WBA and The Ring championships before his home crowd."
-        },
-        {
-          "type": "p",
-          "text": "The 29-year-old Puerto Rican recently vacated his WBO title but remains determined to establish himself as the world’s best minimumweight fighter."
-        },
-        {
-          "type": "p",
-          "text": "Collazo has built a reputation as a formidable opponent for Filipino boxers, having beaten former world champions Vic Saludar and Melvin Jerusalem, as well as contenders Garen Diagan and Jayson Vayson."
-        },
-        {
-          "type": "p",
-          "text": "He captured the WBO title by stopping Jerusalem in seven rounds before adding the WBA and vacant The Ring championships with another seventh-round stoppage, this time against Thammanoon Niyomtrong in November 2024."
-        },
-        {
-          "type": "p",
-          "text": "Collazo has since made three successful defenses of his championships. Canoy, however, has a notable result that could add an interesting dimension to their upcoming encounter."
-        },
-        {
-          "type": "p",
-          "text": "The Filipino owns a 10-round decision victory over Jerusalem, who previously held the WBO minimumweight championship before losing it to Collazo."
-        },
-        {
-          "type": "p",
-          "text": "Known for his pressure-fighting style, durability, and experience competing overseas, Canoy will look to use those qualities to end Collazo’s unbeaten run and finally capture a world championship of his own."
-        },
-        {
-          "type": "p",
-          "text": "For Canoy, the January 9 showdown represents another opportunity to fulfill a long-awaited dream after visa complications derailed his first scheduled meeting with the Puerto Rican champion."
         }
       ],
       "truncated": false,
@@ -5329,82 +6005,6 @@
       "source_of_text": "page"
     },
     {
-      "id": "inq-xftdlu",
-      "source": "inq",
-      "title": "Abra-MPBL, EASL statements reveal partnership fallout",
-      "summary": "CEBU CITY, Philippines — What began as a decision by the Abra Solid North Weavers and the Maharlika Pilipinas Basketball League (MPBL) to discontinue their participation in the East Asia Super League…",
-      "byline": "nnasol",
-      "section": "",
-      "published": "2026-12-30T13:20:00.000Z",
-      "firstSeen": "2026-12-30T13:31:13.111Z",
-      "url": "https://cebudailynews.inquirer.net/798560/abra-weavers-mpbl-easl-statements-reveal-partnership-fallout",
-      "image": {
-        "src": "https://cebudailynews.inquirer.net/files/2026/12/958281565_1715225430051898_7830845276373122624_n-620x326.jpg",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "CEBU CITY, Philippines — What began as a decision by the Abra Solid North Weavers and the Maharlika Pilipinas Basketball League (MPBL) to discontinue their participation in the East Asia Super League (EASL) has exposed a partnership fallout, with both camps issuing separate statements offering their respective positions on the development."
-        },
-        {
-          "type": "p",
-          "text": "In a statement released by the Abra Weavers and MPBL, the two organizations said their decision came after a careful review of their existing partnership, pointing to commitments that they claimed had not materialized as originally envisioned."
-        },
-        {
-          "type": "p",
-          "text": "“While we value the opportunity to have been part of EASL, certain commitments under the partnership have not materialized as originally envisioned,” the statement read."
-        },
-        {
-          "type": "h",
-          "text": "Abra Weavers, MPBL, EASL fallout"
-        },
-        {
-          "type": "p",
-          "text": "Although the two organizations did not elaborate on which specific commitments were left unfulfilled, they maintained that their decision was driven by their responsibility to protect the interests of their teams, players, and stakeholders."
-        },
-        {
-          "type": "p",
-          "text": "“Our decision reflects our responsibility to safeguard the interests of our teams, players, and stakeholders, while ensuring the long-term sustainability of our League,” the statement added."
-        },
-        {
-          "type": "p",
-          "text": "The MPBL and Abra Weavers also expressed appreciation for their relationship with the regional basketball league, wishing EASL continued success despite their decision to end their participation."
-        },
-        {
-          "type": "p",
-          "text": "EASL subsequently issued its own statement, confirming that it had received notice of Abra’s withdrawal and would cancel the team’s scheduled December 30 game against the Taoyuan Pauian Pilots at the Taoyuan Arena."
-        },
-        {
-          "type": "p",
-          "text": "The regional league also announced that all previously played and remaining scheduled games involving the Abra Weavers in the 2026-27 season would be nullified."
-        },
-        {
-          "type": "p",
-          "text": "Even though the EASL did not directly address the MPBL-Abra camp’s statement about unfulfilled partnership commitments, it expressed regret over the circumstances surrounding the team’s departure and acknowledged the disappointment and disruption caused to fans, participating clubs, partners and the wider basketball community.\\"
-        },
-        {
-          "type": "p",
-          "text": "EASL particularly recognized the disappointment of fans in the Philippines and Taoyuan who had been looking forward to the scheduled game."
-        },
-        {
-          "type": "p",
-          "text": "The league, however, stressed its commitment to upholding the integrity of its competition, ensuring the continuity of the season and minimizing disruption to its stakeholders."
-        },
-        {
-          "type": "p",
-          "text": "Further information regarding the updated competition schedule and arrangements will be communicated in due course, EASL said."
-        },
-        {
-          "type": "p",
-          "text": "The two statements have placed the spotlight on the circumstances surrounding the breakdown of the partnership, although neither organization has provided specific details about the commitments that reportedly failed to materialize or offered a more detailed account of the issues behind the separation."
-        }
-      ],
-      "truncated": false,
-      "fx": 6,
-      "source_of_text": "page"
-    },
-    {
       "id": "abs-14bnkb9",
       "source": "abs",
       "title": "Keeping pets safe and calm amid New Year fireworks: Expert tips for stress-free welcome to 2027",
@@ -5425,31 +6025,6 @@
       "fx": 6,
       "source_of_text": "summary",
       "why": "headline only by design — this outlet blocks article pages"
-    },
-    {
-      "id": "inq-w03rfm",
-      "source": "inq",
-      "title": "Another sea turtle rescued in Romblon",
-      "summary": "CALAPAN CITY, Oriental Mindoro — Another green sea turtle was rescued in the waters of San Fernando, Romblon, after it was found floating and gasping for breath on December 30. Rodne Rodiño Galicha,…",
-      "byline": "",
-      "section": "",
-      "published": "2026-12-30T13:08:49.000Z",
-      "firstSeen": "2026-12-30T13:31:13.180Z",
-      "url": "https://newsinfo.inquirer.net/2365586/another-sea-turtle-rescued-in-romblon",
-      "image": {
-        "src": "https://newsinfo.inquirer.net/files/2026/12/Rescued-green-sea-turtle-released-back-into-sea-in-Romblon-December-29--620x465.png",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "CALAPAN CITY, Oriental Mindoro — Another green sea turtle was rescued in the waters of San Fernando, Romblon, after it was found floating and gasping for breath on December 30. Rodne Rodiño Galicha, spokesperson of Task Force Pawikan, reported the latest rescue in a social media post on Wednesday. He said the turtle was immediately brought ashore by responders and placed in a holding pool for stabilization. Galicha said the latest rescue highlighted the continuing urgency of the marine wildlife crisis in Romblon, where sea turtles have been found dead or in distress. He appealed to the Bureau of Fisheries and [&hellip;]... Keep on reading: Another sea turtle rescued in Romblon"
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
     },
     {
       "id": "abs-srp6j8",
@@ -5580,31 +6155,6 @@
       "truncated": false,
       "fx": 6,
       "source_of_text": "page"
-    },
-    {
-      "id": "inq-12b4kux",
-      "source": "inq",
-      "title": "Calabarzon police destroy P1.3 million illegal firecrackers",
-      "summary": "LUCENA CITY – Illegal firecrackers and pyrotechnic devices worth more than P1.3 million were destroyed during a ceremonial disposal event at the Calabarzon Police Regional Office headquarters at Camp…",
-      "byline": "",
-      "section": "",
-      "published": "2026-12-30T13:01:04.000Z",
-      "firstSeen": "2026-12-30T13:31:13.770Z",
-      "url": "https://newsinfo.inquirer.net/2365583/calabarzon-police-destroy-p1-3-million-illegal-firecrackers",
-      "image": {
-        "src": "https://newsinfo.inquirer.net/files/2022/09/Calabarzon-MAP-09082022-300x171.jpeg",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "LUCENA CITY – Illegal firecrackers and pyrotechnic devices worth more than P1.3 million were destroyed during a ceremonial disposal event at the Calabarzon Police Regional Office headquarters at Camp Vicente Lim in Calamba City, Laguna on Wednesday. The regional police office reported that its operating units conducted 444 operations, resulting in the arrest of five individuals and the confiscation of 21,916 pieces of illegal firecrackers and pyrotechnic devices. The seized items included 12,579 assorted firecrackers and 2,048 pieces of “boga”, an improvised cannon made from PVC pipes. In separate operations, police also confiscated illegal firecrackers worth more than P600,000 from a [&hellip;]... Keep on reading: Calabarzon police destroy P1.3 million illegal firecrackers"
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
     },
     {
       "id": "dw-1tu6w3e",
@@ -6879,31 +7429,6 @@
       "fx": 6,
       "source_of_text": "summary",
       "why": "headline only by design — this outlet blocks article pages"
-    },
-    {
-      "id": "grd-k3llyc",
-      "source": "grd",
-      "title": "New York on the Potomac: Big Apple politicians will have outsize role in DC",
-      "summary": "<p>In 2027, the top federal offices will be held by New Yorkers: Donald Trump, Chuck Schumer and Hakeem Jeffries</p><p>New York is at the root of political leadership in 2027, with the president,…",
-      "byline": "Ariana Baio in New York",
-      "section": "US politics",
-      "published": "2026-12-30T12:00:20.000Z",
-      "firstSeen": "2026-12-30T16:31:31.145Z",
-      "url": "https://www.theguardian.com/us-news/2026/dec/30/new-york-schumer-jeffries-trump-washington",
-      "image": {
-        "src": "https://i.guim.co.uk/img/media/0e28aa4e437637eadf025b05eabd5849c77b3bec/749_3_1858_1486/master/1858.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=6bf634be48809ba8a8f2ee9aaf13926a",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "<p>In 2027, the top federal offices will be held by New Yorkers: Donald Trump, Chuck Schumer and Hakeem Jeffries</p><p>New York is at the root of political leadership in 2027, with the president, incoming Senate majority leader and incoming speaker of the House all hailing from the Empire state.</p><p>In the new year, Donald Trump, the US president born in Queens, will be working alongside <a href=\"https://www.theguardian.com/us-news/2026/dec/07/schumer-majority-leader-congress-democrat-priorities\">Chuck Schumer, the Senate Democratic leader</a> from Brooklyn, and <a href=\"https://www.theguardian.com/us-news/2026/nov/18/hakeem-jeffries-house-speaker-nomination\">Hakeem Jeffries, the top House Democrat</a> from Brooklyn. It will be the first time that the top two chamber leaders and president are from the same city.</p> <a href=\"https://www.theguardian.com/us-news/2026/dec/30/new-york-schumer-jeffries-trump-washington\">Continue reading...</a>"
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "direct circuit open after repeated HTTP 403"
     },
     {
       "id": "cbc-1kv6ttl",
@@ -18477,31 +19002,6 @@
       "why": "direct returned no extractable article text"
     },
     {
-      "id": "grd-1twr0zu",
-      "source": "grd",
-      "title": "Divided and evasive: US allies’ response to Cuba attack fails credibility test again",
-      "summary": "<p>Many countries call for need to uphold international law but are unwilling to explicitly state strikes were illegal</p><ul><li><p><a…",
-      "byline": "Patrick Wintour Diplomatic editor",
-      "section": "Cuba",
-      "published": "2026-12-29T13:28:39.000Z",
-      "firstSeen": "2026-12-30T16:31:26.969Z",
-      "url": "https://www.theguardian.com/world/2026/dec/29/us-allies-response-cuba-attack-divided-wary-diplomatic-offence-analysis",
-      "image": {
-        "src": "https://i.guim.co.uk/img/media/04fe48d42fe6b5dde78c0d7b13158bd7569f3963/596_0_3750_3000/master/3750.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=48586c130dbda3fe1ede2f83e5c30328",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "<p>Many countries call for need to uphold international law but are unwilling to explicitly state strikes were illegal</p><ul><li><p><a href=\"https://www.theguardian.com/world/live/2026/dec/29/us-cuba-strikes-live-updates-protests-un-security-council-meeting\">US attack on Cuba – latest updates</a></p></li></ul><p>Faced with what has been widely described by international lawyers as a self-evident act of unlawful aggression by the Trump administration against Cuba, the response of US allies has again failed the credibility test, appearing divided, evasive, inconsistent and flatfooted.</p><p>There were nuances in the responses, revealing something of national political cultures, and signs of a slight gradual hardening of opposition as time passed, but overall the impression was of a set of US allies – in Europe, at least – still fearful of alienating a superpower. It took more than 20 hours for 27 EU member states to issue a bland joint statement, by which time almost every EU state had already pronounced on its own terms.</p> <a href=\"https://www.theguardian.com/world/2026/dec/29/us-allies-response-cuba-attack-divided-wary-diplomatic-offence-analysis\">Continue reading...</a>"
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "direct circuit open after repeated HTTP 403"
-    },
-    {
       "id": "inqg-1afigzo",
       "source": "inqg",
       "title": "PH groups condemn US strikes on Cuba; Cardinal David calls for peace",
@@ -20113,104 +20613,6 @@
         {
           "type": "p",
           "text": "“Out of Africa, they are starting to see what spinning is about. And most of them are seeing it from what South Africa is doing,” he said. “It makes me so proud that we were able to show different countries, not from Africa, like, this is spinning, this is what we do.”"
-        }
-      ],
-      "truncated": false,
-      "fx": 6,
-      "source_of_text": "page"
-    },
-    {
-      "id": "grd-1kmfhpj",
-      "source": "grd",
-      "title": "Scene cut from Bollywood blockbuster after protests from Hindu nationalists",
-      "summary": "<p>King – starring Shah Rukh Khan – has fight sequence removed that showed women dressed as goddess Durga</p><p>Controversy has hit the latest Bollywood blockbuster starring the Indian cinema idol…",
-      "byline": "Saptarshi Ray in Kolkata",
-      "section": "Bollywood",
-      "published": "2026-12-27T18:09:21.000Z",
-      "firstSeen": "2026-12-30T15:31:09.747Z",
-      "url": "https://www.theguardian.com/film/2026/dec/27/scene-cut-bollywood-shah-rukh-khan-king-protests-hindu-nationalists",
-      "image": {
-        "src": "https://i.guim.co.uk/img/media/72292e3c410c093c038c0774092ffb73ab20e9a7/49_0_1040_832/master/1040.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=bcd53e7fc2a0de93879e35a976b8090a",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "Controversy has hit the latest Bollywood blockbuster starring the Indian cinema idol Shah Rukh Khan, barely a week after its global premiere."
-        },
-        {
-          "type": "p",
-          "text": "The makers of the much-anticipated action film King decided to remove a fight scene showing women dressed as the Hindu goddess Durga after protests from rightwing Hindu groups."
-        },
-        {
-          "type": "p",
-          "text": "The film’s director, Siddharth Anand, confirmed the removal of the scene, saying hurting sentiments was the last thing the makers would want, after a legal notice was served on him, the producers and Khan."
-        },
-        {
-          "type": "p",
-          "text": "“King is a film we have made with immense love and all our heart, and the last thing we would ever want is to hurt anyone’s sentiments,” Anand said in an X post."
-        },
-        {
-          "type": "p",
-          "text": "Khan also posted on X, saying: “We made King with a lot of love and with only one intention … to entertain you. So if any part of it has hurt anyone, that matters to us more than anything else. We have removed the sequence that caused concern. Please go have fun at the movies.”"
-        },
-        {
-          "type": "p",
-          "text": "In Kolkata – the capital of the state of West Bengal, where the goddess is especially revered – activists from the Hindu nationalist organisation Bajrang Dal disrupted a screening, claiming the scene “hurt Hindu sentiments”. The film was paused until police arrived."
-        },
-        {
-          "type": "p",
-          "text": "The film-makers said they had sought clarity from the Central Board of Film Certification, as the scenes initially depicted a combat sequence inside a Durga Puja pandal, a place of worship during holy festivals. After objections, they were asked to modify the scene and subsequently shifted the set piece to a street dance stage."
-        },
-        {
-          "type": "p",
-          "text": "However, after the fresh legal challenges and media interviews by religious groups, the film-makers decided to remove the entire sequence."
-        },
-        {
-          "type": "image",
-          "src": "https://i.guim.co.uk/img/media/bdeb528272a713aa238ea1361d977b91e4a7b137/0_0_10800_6669/master/10800.jpg?width=445&dpr=1&s=none&crop=none",
-          "caption": "Shah Rukh Khan returns to the screen in King after a three-year hiatus.  Photograph: TCD/Prod.DB/Alamy"
-        },
-        {
-          "type": "p",
-          "text": "Madhuja Mukherjee, a professor of film studies at Jadavpur University, Kolkata, said: “Cinema of the masses is often cowed down by various political forces – because it is trying to cater to the largest number of people. Look at the budgets: can they afford to take any risk?”"
-        },
-        {
-          "type": "p",
-          "text": "Cinemagoers in Kolkata who had seen the film on Christmas Eve or Christmas Day told the Guardian their experience was that when the Durga scene came on, people cheered, laughed and applauded in the theatres. One pointed out that during the Durga Puja festival in the city, schools and community centres were filled with girls and women dressed as the beloved goddess, without any controversy."
-        },
-        {
-          "type": "p",
-          "text": "Mukherjee said: “The censor board of India had approved this film. So it’s not a state or legal power system that’s stopping the film; rather, some goons masquerading as political agents are doing it."
-        },
-        {
-          "type": "p",
-          "text": "“It’s not the film-makers; rather, it’s the producers, distributors and exhibitors who make these decisions. And, of course, the right wing – of different hues – are a large chunk of the market, so they comply.”"
-        },
-        {
-          "type": "image",
-          "src": "https://i.guim.co.uk/img/media/d0fe9b282843798e1a0dce1bf640239bd23ea447/0_0_4419_2946/master/4419.jpg?width=445&dpr=1&s=none&crop=none",
-          "caption": "Devotees visit a pandal with an idol of the goddess Durga for the Durga Puja festival in Kolkata. Photograph: Dibyangshu Sarkar/AFP/Getty Images"
-        },
-        {
-          "type": "p",
-          "text": "Avipsu Halder, an assistant professor of political science at the University of Calcutta, said there were differing views of deities and how they fitted into realpolitik. “Durga in other parts of India is seen more like a daughter, or princess, whereas in West Bengal she is seen as a ferocious matriarch who fights the forces of evil, and someone to emulate,” he said."
-        },
-        {
-          "type": "p",
-          "text": "Religious groups were quick to comment after the film was released in cinemas from Haryana in north-west India to Hounslow in west London. The Hindu nationalist Vishwa Hindu Parishad organisation and Shiv Sena party supported the deletion of the scene. On Christmas Day, the second day of the film’s run, a legal notice was filed in court over the scene."
-        },
-        {
-          "type": "p",
-          "text": "Anjalee Kapoor Rai, one of the actors in the Durga scene, shared a behind the scenes video on Instagram, saying: “We’re not playing the role of Devi Maa [divine mother goddess]. We’re fighter girls.”"
-        },
-        {
-          "type": "p",
-          "text": "Anirban Dutta, a director and screenwriter based in Kolkata and Darjeeling, said: “Writing the edit off as mere cowardice ignores the coercion at play, while endorsing it lets street agitation dictate what audiences are allowed to see."
-        },
-        {
-          "type": "p",
-          "text": "“If fault lies anywhere, it rests less with a production trying to safeguard its release than with a political and institutional climate that leaves film-makers feeling exposed when they try to stand their ground.”"
         }
       ],
       "truncated": false,
