@@ -1,6 +1,6 @@
 {
   "version": "0.17.20",
-  "updated": "2026-12-30T15:01:44.432Z",
+  "updated": "2026-12-30T15:31:34.060Z",
   "sources": [
     {
       "id": "inq",
@@ -59,7 +59,7 @@
       "summary": "ROME (AP) — Pope Leo XIV called Wednesday for urgent talks between the United States and Cuba following U.S. military strikes on the island, demanding that the good of the Cuban people be central to…",
       "byline": "dsanchez",
       "section": "Americas",
-      "published": "2026-12-30T15:01:23.423Z",
+      "published": "2026-12-30T15:31:11.296Z",
       "firstSeen": "2026-12-30T10:31:11.216Z",
       "url": "https://globalnation.inquirer.net/354224/pope-urges-urgent-talks-between-us-cuba",
       "image": {
@@ -84,7 +84,7 @@
       "summary": "SEOUL, South Korea — North Korean leader Kim Jong Un vowed to further expand his nuclear forces and “permanently cement” the country as a nuclear weapons state, citing what he described as an…",
       "byline": "dsanchez",
       "section": "Latest Global Nation Stories",
-      "published": "2026-12-30T15:01:22.708Z",
+      "published": "2026-12-30T15:31:10.135Z",
       "firstSeen": "2026-12-30T12:01:16.417Z",
       "url": "https://globalnation.inquirer.net/354227/north-korean-leader-condemns-us-over-cuba",
       "image": {
@@ -109,7 +109,7 @@
       "summary": "VATICAN CITY, Holy See — An influential Catholic cardinal accused of sexual assault by at least five women according to an AFP investigation has stepped down as archbishop of Rabat, the Vatican said…",
       "byline": "dsanchez",
       "section": "Africa",
-      "published": "2026-12-30T15:01:21.134Z",
+      "published": "2026-12-30T15:31:09.018Z",
       "firstSeen": "2026-12-30T12:31:12.057Z",
       "url": "https://globalnation.inquirer.net/354232/cardinal-accused-of-sexually-assaulting-women-steps-down-as-archbishop",
       "image": {
@@ -134,7 +134,7 @@
       "summary": "Personal belongings recovered from a World War II shipwreck in the Philippines have raised hopes of identifying American prisoners of war who died when U.S. forces attacked the Japanese &#8220;hell…",
       "byline": "dsanchez",
       "section": "Latest Global Nation Stories",
-      "published": "2026-12-30T15:01:21.061Z",
+      "published": "2026-12-30T15:31:08.898Z",
       "firstSeen": "2026-12-30T12:31:11.991Z",
       "url": "https://globalnation.inquirer.net/354235/finds-from-japanese-hell-ship-in-ph-offer-clues-to-missing-pows",
       "image": {
@@ -151,6 +151,591 @@
       "fx": 6,
       "source_of_text": "summary",
       "why": "doorway HTTP 403; direct HTTP 403"
+    },
+    {
+      "id": "cbc-jl6gab",
+      "source": "cbc",
+      "title": "Google says hacker stole code of two Gemini AI models in data breach",
+      "summary": "Google said code for its Gemini 4 AI models was stolen in a cyber intrusion by a hacker on Christmas Eve and Christmas Day.",
+      "byline": "CBC",
+      "section": "News/Business",
+      "published": "2026-12-30T15:27:00.000Z",
+      "firstSeen": "2026-12-30T15:31:08.954Z",
+      "url": "https://www.cbc.ca/news/business/google-gemini-hack-9.7477071?cmp=rss",
+      "image": {
+        "src": "https://i.cbc.ca/ais/1.3274767,1796240199758/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C114%2C3000%2C1687%29%3BResize%3D620",
+        "caption": "In a Tuesday blog post, Google said a rogue actor broke into a cloud testing environment hosting its Gemini models and obtained the code on Thursday and Friday last week. (Justin Sullivan/Getty Images)"
+      },
+      "blocks": [
+        {
+          "type": "h",
+          "text": "Company says it is working with law enforcement to investigate breach and identify attacker"
+        },
+        {
+          "type": "p",
+          "text": "A hacker stole software code from two of Google's recently released AI models, Gemini 4 Hydrogen and Gemini 4 Carbon, the Alphabet-owned company said on Tuesday, in what experts said was the first disclosed theft of AI technology from a major Silicon Valley firm."
+        },
+        {
+          "type": "p",
+          "text": "In a blog post, Google said the rogue actor exploited a vulnerability \"involving an employee credential\" to break into a cloud testing environment hosting its Gemini models and obtain the code on Thursday and Friday."
+        },
+        {
+          "type": "p",
+          "text": "The company did not detail the scope of the theft, and it did not respond to requests for comment about the breach."
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "1985 was dubbed the Year of the Spy in the U.S. Has it just lived through another in 2026?"
+          ]
+        },
+        {
+          "type": "p",
+          "text": "In its post, Google said the breach came amid multiple attempts to access, copy or work out the code used by AI models belonging to Google and other AI companies, which it did not name."
+        },
+        {
+          "type": "p",
+          "text": "The advanced technologies AI firms in the United States and elsewhere are developing have long been a focus of espionage, including from hackers."
+        },
+        {
+          "type": "p",
+          "text": "Almost any aspect of the firms' business — their source code, model weights and data, or information about their high-tech hardware — would be valuable. Model weights are particularly prized because they are the end product of expensive training that goes into building the models."
+        },
+        {
+          "type": "h",
+          "text": "Severity of threat unknown"
+        },
+        {
+          "type": "p",
+          "text": "Alphabet filed a disclosure with the U.S. Securities and Exchange Commission on the breach, which it classified under rules for material cybersecurity incidents. The company said there were \"no signs of model tampering, insider involvement, or unauthorized access to customer, user, or training data.\""
+        },
+        {
+          "type": "p",
+          "text": "Cybersecurity experts say the breach's severity depends on what exactly was stolen."
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "Timeline of major Canadian cyberattacks in 2026, the year our data was hacked"
+          ]
+        },
+        {
+          "type": "p",
+          "text": "\"Assuming 'model code' refers to their inferencing stack or surrounding systems, this isn't all that worrying,\" said Juan Andrés Guerrero-Saade, distinguished fellow for security and AI research at cybersecurity firm SentinelOne, referring to the software setup that runs a trained AI model to produce answers."
+        },
+        {
+          "type": "p",
+          "text": "\"If it's opaque shorthand for 'model weights,' then that's a different level of concern altogether. Model weights are considered the crown jewels of the AI trade. They represent the condensed results of a very expensive pipeline of data and computation that an attacker could probably make use of in replicating part of Google's offering.\""
+        },
+        {
+          "type": "p",
+          "text": "Hackers steal thousands of files in Alberta, N.S., cyberattacks"
+        },
+        {
+          "type": "p",
+          "text": "Any theft that could help a competitor match or leapfrog Google's development would be concerning, particularly because the two named models were released only weeks ago."
+        },
+        {
+          "type": "p",
+          "text": "Hydrogen, released last month, is meant to carry out cutting-edge development work. Carbon, released in late October, has advanced cybersecurity capabilities and — like similar cyber-focused models released by other AI firms — it has been withheld from the general public for safety reasons."
+        },
+        {
+          "type": "p",
+          "text": "Google said it was working with law enforcement to investigate the incident and identify the attacker."
+        },
+        {
+          "type": "p",
+          "text": "The U.S. Cybersecurity and Infrastructure Security Agency did not immediately respond to a request for comment. The Federal Bureau of Investigation declined to comment."
+        },
+        {
+          "type": "h",
+          "text": "High-value targets"
+        },
+        {
+          "type": "p",
+          "text": "The Google hack marks the first publicly known occurrence of code theft from a leading AI company, according to Isaac Evans, the founder and CEO of software security firm Semgrep. He said that might simply be because \"Google’s excellence at security means they might be more likely to detect a leak like this than other players.\""
+        },
+        {
+          "type": "p",
+          "text": "Matt Suiche, an engineer at agentic AI cybersecurity company Tolmo, said while it was the first such announcement, it would not likely be the last."
+        },
+        {
+          "type": "p",
+          "text": "\"We assume that frontier labs have been targeted because they are highly valuable targets now, if not the most valuable target in the realm of computing,\" Suiche said."
+        },
+        {
+          "type": "p",
+          "text": "He noted that Google's disclosure came two days after French AI company Mistral said it suffered a \"security incident\" that affected its testing environments."
+        },
+        {
+          "type": "p",
+          "text": "Mistral did not disclose when the incident happened or provide details of what was compromised. Reuters could not determine whether the incidents at Mistral and Google were related."
+        },
+        {
+          "type": "p",
+          "text": "Russian hackers are pursuing 'nefarious activities' against Canada: defence minister"
+        },
+        {
+          "type": "p",
+          "text": "Suiche said he \"wouldn't be surprised if other labs have also been hacked but haven't disclosed it.\""
+        },
+        {
+          "type": "h",
+          "text": "Spy games"
+        },
+        {
+          "type": "p",
+          "text": "Even before the Google disclosure, AI companies had grown increasingly worried about espionage."
+        },
+        {
+          "type": "p",
+          "text": "Nvidia CEO Jensen Huang briefly resigned, was reinstated and remains under pressure over his affair with Alice Huang, a woman whom some U.S. officials have accused of having ties to Chinese ​intelligence. Beijing has denied the allegations, while Reuters has not been able to reach Alice Huang for comment."
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "Big tech getting glimpse at espionage threats, which extend beyond sector"
+          ]
+        },
+        {
+          "type": "p",
+          "text": "In October, the FBI arrested an OpenAI employee from Saudi Arabia after he allegedly installed a hidden audio recording ‌device in an executive conference room. Prosecutors have said the man appeared to have received considerable support from the Saudi government."
+        },
+        {
+          "type": "p",
+          "text": "Amid those concerns, AI companies have rushed to boost spending on security and counterintelligence, Reuters reported last month, bringing on ex-spies and insider threat specialists."
+        }
+      ],
+      "truncated": false,
+      "fx": 6,
+      "source_of_text": "page"
+    },
+    {
+      "id": "gma-16ohnww",
+      "source": "gma",
+      "title": "24 Oras year-ender: Some lawmakers charged, detained over flood control mess",
+      "summary": "Some prominent lawmakers were charged, arrested, and detained in 2026 in connection with anomalous flood control projects.",
+      "byline": "GMA News",
+      "section": "",
+      "published": "2026-12-30T15:15:17.000Z",
+      "firstSeen": "2026-12-30T15:31:08.946Z",
+      "url": "https://www.gmanetwork.com/news/topstories/nation/1014171/24-oras-year-ender-some-lawmakers-charged-detained-over-flood-control-mess/story/",
+      "image": {
+        "src": "https://images.gmanews.tv/webpics/2025/09/destroyed_flood_control_2025_09_11_01_22_54.jpg",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Filtered By: Topstories"
+        },
+        {
+          "type": "p",
+          "text": "News"
+        },
+        {
+          "type": "p",
+          "text": "Published December 30, 2026 11:15pm"
+        },
+        {
+          "type": "p",
+          "text": "Some prominent lawmakers were charged, arrested, and detained in 2026 in connection with anomalous flood control projects."
+        },
+        {
+          "type": "p",
+          "text": "According to Maki Pulido's year-end report on \"24 Oras,\" some of them denied the allegations and pointed to politics as the cause behind the charges."
+        },
+        {
+          "type": "p",
+          "text": "Watch this video to recall the arrest of top politicians over the multi-billion-peso controversy."
+        },
+        {
+          "type": "p",
+          "text": "–Jean Mangaluz/NB, GMA News"
+        }
+      ],
+      "truncated": false,
+      "fx": 6,
+      "source_of_text": "page"
+    },
+    {
+      "id": "dw-1s83bk5",
+      "source": "dw",
+      "title": "Can AI replace India's traditional astrologers?",
+      "summary": "ChatGPT and AI-powered astrology apps are challenging India's traditional astrologers. But can technology replace the human trust at the heart of a centuries-old practice?",
+      "byline": "Mahima Kapoor",
+      "section": "",
+      "published": "2026-12-30T15:14:00.000Z",
+      "firstSeen": "2026-12-30T15:31:08.959Z",
+      "url": "https://www.dw.com/en/can-ai-replace-india-s-traditional-astrologers/a-80321191?maca=en-rss-en-all-1573-rdf",
+      "image": {
+        "src": "https://static.dw.com/image/80320428_6.jpg",
+        "caption": "Generations of Indian families often consult the same astrologer, much like a family doctorImage: Mahima Kapoor/DW"
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "\"When will my son get married?\" 62-year-old Daljit Kaur typed into ChatGPT late at night, struggling to sleep because of anxiety about her son's future."
+        },
+        {
+          "type": "p",
+          "text": "This wasn't the first time Kaur had sought predictions. Like millions in India, she believes celestial bodies rule human destinies and consults them through astrologers for every major step in her family's lives."
+        },
+        {
+          "type": "p",
+          "text": "Over the years, she had posed her most desperate questions to astrologers until she discovered artificial intelligence (AI)."
+        },
+        {
+          "type": "p",
+          "text": "\"We use ChatGPT for everything now, so why not astrology?\" her 30-year-old son chimed in. \"It has read our palms, decoded our birth charts, even predicted our daily horoscope,\" he said. \"And it's free.\""
+        },
+        {
+          "type": "p",
+          "text": "A 2021 Pew Research Center survey found that most Indians schedule important life events, such as weddings, according to auspicious dates. The practice is widespread across religious communities, including Hindus, Muslims, Sikhs and Jains."
+        },
+        {
+          "type": "p",
+          "text": "That's partly because astrology is deeply entrenched in Indian traditions. Generations of families often consult the same astrologer, much like a family doctor."
+        },
+        {
+          "type": "p",
+          "text": "But AI is challenging this tradition, with both newcomers and regular astrology users turning to chatbots in moments of uncertainty."
+        },
+        {
+          "type": "p",
+          "text": "DW spoke to several users, astrologers and industry experts to assess AI's face-off with India's traditional astrologers."
+        },
+        {
+          "type": "h",
+          "text": "Rise of the astro apps"
+        },
+        {
+          "type": "p",
+          "text": "India's astrology industry was valued at more than $7 billion (€6.6 billion) in 2024, according to a study by Bengaluru-based consultancy firm Redseer, which expects the online segment to grow tenfold by 2030."
+        },
+        {
+          "type": "p",
+          "text": "While astrology remains a largely informal industry, astrology apps saw over 190 million downloads in India in 2026, a 107% rise from 2025, according to a report by market intelligence firm Sensor Tower."
+        },
+        {
+          "type": "image",
+          "src": "https://static.dw.com/image/80320448_$%7BformatId%7D.jpg",
+          "caption": "Some traditional astrologers have reported a decline in their business over the last two yearsImage: Mahima Kapoor/DW"
+        },
+        {
+          "type": "p",
+          "text": "Market leaders like Astrotalk still rely on human astrologers for predictions but are increasingly adding AI services."
+        },
+        {
+          "type": "p",
+          "text": "At the same time, some traditional astrologers reported a decline in their business over the last two years."
+        },
+        {
+          "type": "p",
+          "text": "\"Our business has taken a hit; there is no doubt about it,\" one of three astrologers told DW as they sipped tea, waiting for customers outside a Hindu temple in central New Delhi."
+        },
+        {
+          "type": "p",
+          "text": "All three reported a roughly 30% drop in their earnings over the last year and fewer new customers."
+        },
+        {
+          "type": "p",
+          "text": "\"People, especially youngsters, come to us when they face problems like passing exams, jobs and marriage,\" 44-year-old Pandit Pavan told DW. \"But now they just feed questions into their phones,\" he said dejectedly."
+        },
+        {
+          "type": "h",
+          "text": "Why Indians are turning to AI astrologers"
+        },
+        {
+          "type": "p",
+          "text": "Users noted the convenience of AI during times of distress."
+        },
+        {
+          "type": "p",
+          "text": "\"It's easier to talk about my problems with AI,\" said 20-year-old Riya, who has been leaning into astrology to choose a career. She admitted that AI platforms took the pressure off and minimized embarrassment."
+        },
+        {
+          "type": "p",
+          "text": "\"You don't always want to admit you believe in divination. I was also not comfortable telling my family about my stress,\" she said."
+        },
+        {
+          "type": "p",
+          "text": "There were also more practical benefits. Jaskeerat, 34, who is still skeptical about astrology, said she only indulges in the practice when facing emotional upheaval."
+        },
+        {
+          "type": "p",
+          "text": "For her, that's often late at night when AI astrologers are the only option at her fingertips."
+        },
+        {
+          "type": "p",
+          "text": "\"I don't need an appointment; I don't have to go anywhere. Plus platforms like ChatGPT are free. Even the astrology apps are quite nominal when you compare it to what these long-time astrologers charge,\" she said."
+        },
+        {
+          "type": "h",
+          "text": "A matter of trust"
+        },
+        {
+          "type": "p",
+          "text": "As some astrologers lament the rise of AI competitors, others argue that AI can perform only basic tasks and cannot replace complex reasoning."
+        },
+        {
+          "type": "p",
+          "text": "\"Astrology, especially in India, is not as straightforward as you may think,\" said 58-year-old Vipin Vyas, surrounded by religious texts and posters at his place of business in Delhi."
+        },
+        {
+          "type": "p",
+          "text": "Over a half-hour conversation, customers' phone calls interrupted Vyas every few minutes. Some asked which gemstones they should wear, while others asked which prayers they should chant, both common remedies in astrology."
+        },
+        {
+          "type": "p",
+          "text": "\"It is one thing to make a chart, and another to tell someone what it means in the context of someone's life. For people like me who have studied astrology for decades, AI can never be a challenge,\" he said, smiling."
+        },
+        {
+          "type": "h",
+          "text": "How astrology can help you find love & yourself"
+        },
+        {
+          "type": "p",
+          "text": "Vyas explained that while his business had also taken a hit, it was back on the rise."
+        },
+        {
+          "type": "p",
+          "text": "\"A person may refer to AI once or maybe twice but will ultimately come to us because they get results,\" he said. \"It is about trust and authority. AI cannot offer either,\" he said."
+        },
+        {
+          "type": "p",
+          "text": "\"The only astrologers who may face difficulty are the scammers, and there are a lot of them out there,\" he said. \"Only those with skill and knowledge can survive.\""
+        },
+        {
+          "type": "p",
+          "text": "Anantaikaa Vig, who has practices astrology for seven years, said she had seen no major impact of AI on her business. However, she said people admitted they had consulted AI before contacting her."
+        },
+        {
+          "type": "p",
+          "text": "\"It seems to me that AI is introducing more questions in their minds than answering the ones they had,\" she told DW. \"People may use it for fun, or they may use it to understand terms. But ultimately, they come to me because AI cannot correctly interpret how a planet's position will impact a particular man or woman's life.\""
+        },
+        {
+          "type": "p",
+          "text": "Their argument was partly echoed by users who said AI's answers to astrological queries were vague, often contradictory and unlikely to inspire confidence."
+        },
+        {
+          "type": "h",
+          "text": "Can AI replace traditional astrologers?"
+        },
+        {
+          "type": "p",
+          "text": "Astrologers who develop AI algorithms for astrology apps told DW that the current models lacked sufficient sophistication, but warned that traditional astrologers should not underestimate their potential."
+        },
+        {
+          "type": "p",
+          "text": "Dinesh Gehlot, founder and CEO of Divine API, is an astrologer himself and creates algorithms for one of the leading astrology apps in India."
+        },
+        {
+          "type": "p",
+          "text": "\"The current models lack accuracy; it is true,\" he said. \"But we have models in development which are being fed with detailed data, and they can predict patterns and retain knowledge humans can't possibly hold in their minds.\""
+        }
+      ],
+      "truncated": false,
+      "fx": 6,
+      "source_of_text": "page"
+    },
+    {
+      "id": "grd-79ekn5",
+      "source": "grd",
+      "title": "Yorkshire family sentenced for keeping 84 dogs in ‘filth and squalor’",
+      "summary": "<p>One officer who attended house of David and Delphine Parkes last year vomited as the smell was so bad</p><p>A family that kept 84 dogs in “horrific” conditions in a house near Doncaster have been…",
+      "byline": "Robyn Vinter North of England correspondent",
+      "section": "Animal welfare",
+      "published": "2026-12-30T15:13:39.000Z",
+      "firstSeen": "2026-12-30T15:31:10.971Z",
+      "url": "https://www.theguardian.com/world/2026/dec/30/yorkshire-family-sentenced-for-keeping-84-dogs-in-filth-and-squalor",
+      "image": {
+        "src": "https://i.guim.co.uk/img/media/2c967780ffc3dfc56371690ace31663513030eef/55_821_2872_2297/master/2872.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=d4049b04bec7435dcf2aaca52a50c313",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "<p>One officer who attended house of David and Delphine Parkes last year vomited as the smell was so bad</p><p>A family that kept 84 dogs in “horrific” conditions in a house near Doncaster have been banned from keeping animals for life.</p><p>David Parkes, 61, received a six-month suspended sentence for neglecting the mostly springer spaniel-type dogs rescued from the property in Tickhill.</p> <a href=\"https://www.theguardian.com/world/2026/dec/30/yorkshire-family-sentenced-for-keeping-84-dogs-in-filth-and-squalor\">Continue reading...</a>"
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "direct circuit open after repeated HTTP 403"
+    },
+    {
+      "id": "inq-bzbewf",
+      "source": "inq",
+      "title": "Canlaon City imposes curfew, restricts firecrackers, gatherings",
+      "summary": "BACOLOD CITY – Mayor Jose Chubasco Cardenas of Canlaon City, Negros Oriental on Wednesday, Dec. 30, issued an executive order imposing a citywide curfew and temporary restrictions on firecrackers and…",
+      "byline": "",
+      "section": "",
+      "published": "2026-12-30T15:08:56.000Z",
+      "firstSeen": "2026-12-30T15:31:08.898Z",
+      "url": "https://newsinfo.inquirer.net/2365619/canlaon-city-imposes-curfew-restricts-firecrackers-gatherings",
+      "image": {
+        "src": "https://newsinfo.inquirer.net/files/2026/12/Kanlaon-evacuees-30December2026-620x382.jpg",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "BACOLOD CITY – Mayor Jose Chubasco Cardenas of Canlaon City, Negros Oriental on Wednesday, Dec. 30, issued an executive order imposing a citywide curfew and temporary restrictions on firecrackers and public gatherings that affect business hours amid the heightened unrest of Kanlaon Volcano. The Philippine Institute of Volcanology and Seismology (Phivolcs) on Dec. 22 raised the volcano’s status from alert level 2 (moderate level of unrest) to alert level 3 (intensified unrest/magmatic unrest), indicating an increased possibility of magmatic eruption and potential life-threatening volcanic hazards. READ: Mt. Kanlaon unrest displaces nearly 1,000 in Negros Phivolcs said that from 12 a.m. Tuesday [&hellip;]... Keep on reading: Canlaon City imposes curfew, restricts firecrackers, gatherings"
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
+    },
+    {
+      "id": "bbc-1dxhy9x",
+      "source": "bbc",
+      "title": "Bishop says more than 30 Christians beheaded in Mozambique",
+      "summary": "The latest attacks have drawn condemnation from countries around the world.",
+      "byline": "Basillioh Rukanga, Jose Tembe",
+      "section": "",
+      "published": "2026-12-30T15:01:36.000Z",
+      "firstSeen": "2026-12-30T15:31:08.954Z",
+      "url": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o?at_medium=RSS&at_campaign=rss",
+      "image": {
+        "src": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/db71/live/93deaed0-0461-11f2-bf77-69cfcc2b6d8b.jpg",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "The Mozambican government has condemned violence and \"religious persecution\" following several deadly attacks and the reported beheading of dozens of people abducted from churches more than a week ago."
+        },
+        {
+          "type": "p",
+          "text": "A Catholic bishop said 34 people had been found beheaded after being seized when gunmen stormed three churches at a remote village in the northern Niassa province on 20 December. Another 16 people were kidnapped and remain unaccounted for, he said."
+        },
+        {
+          "type": "p",
+          "text": "The attack took place during prayers, with two people shot dead in one of the churches, he added."
+        },
+        {
+          "type": "p",
+          "text": "The violence, which resulted in the burning of three chapels, also forced more than 1,800 people to flee their homes."
+        },
+        {
+          "type": "p",
+          "text": "Mozambique has been battling an Islamist insurgency in Cabo Delgado province for nearly a decade, which has spilled into neighbouring provinces."
+        },
+        {
+          "type": "p",
+          "text": "Archbishop-elect António Juliasse on Sunday described how the attacks happened: \"They closed the doors and killed two people in front of the whole community. Then they took around 50 men and men and released the women.\""
+        },
+        {
+          "type": "p",
+          "text": "\"We found 34 of the men beheaded but we do not know what happened to the others,\" he added, speaking during Mass."
+        },
+        {
+          "type": "p",
+          "text": "The AFP news agency reports that other church leaders could not immediately confirm any details, saying they were trying to get information from the remote area."
+        },
+        {
+          "type": "p",
+          "text": "Juliasse heads the Pemba diocese which includes Cabo Delgado, the northern province hardest hit by an insurgency linked to the Islamic State (IS) group since 2017."
+        },
+        {
+          "type": "p",
+          "text": "The Catholic bishop for Lichinga, Athanasius Amisse Canira, on 25 December described the destruction of places of worship and the \"murder of people gathered to celebrate and profess their faith\" as a \"deep wound\" not only for the Christian community, but for the whole of Mozambican society\"."
+        },
+        {
+          "type": "p",
+          "text": "\"No person should be persecuted, kidnapped or murdered because of their faith, their identity or simply for living in their own community,\" he said."
+        },
+        {
+          "type": "p",
+          "text": "The Islamic Council of Mozambique said the Muslim community extended its condolences to the bereaved families, local communities, the Catholic Church and all Christians affected, stressing that \"nothing justifies such cruelty\"."
+        },
+        {
+          "type": "p",
+          "text": "\"Terrorism has no religion. Anyone who commits such acts in the name of Islam betrays its principles and does not represent Muslims,\" it added."
+        },
+        {
+          "type": "p",
+          "text": "The attacks have been condemned around the world."
+        },
+        {
+          "type": "p",
+          "text": "The head of the Anglican Church, Sarah Mullally, said such deadly violence was \"unconscionable\", coming just days before Christmas."
+        },
+        {
+          "type": "p",
+          "text": "She further warned of what she called the rising targeted persecution of Christians around the world."
+        },
+        {
+          "type": "p",
+          "text": "In a statement, the US Bureau of African Affairs said it \"condemns the devastating murders of Christians\"."
+        },
+        {
+          "type": "p",
+          "text": "The government of neighbouring South Africa also condemned the \"horrific massacre which claimed the lives of 34 members of the Christian community\"."
+        },
+        {
+          "type": "p",
+          "text": "\"These acts of violence, terrorism and extremism by the perpetrators, including related abductions, are strongly condemned,\" the Department of International Relations said."
+        },
+        {
+          "type": "p",
+          "text": "Mozambique's defence ministry on Wednesday denounced the violence but gave no details of how many people had been killed."
+        },
+        {
+          "type": "p",
+          "text": "It said it would purse \"the terrorist group responsible for these acts\"."
+        },
+        {
+          "type": "p",
+          "text": "\"The government reaffirms that any act of religious persecution is unacceptable and contrary to the constitutional principles,\" it added."
+        },
+        {
+          "type": "p",
+          "text": "Since 2017, Cabo Delgado has experienced recurring violence despite periods of relative calm."
+        },
+        {
+          "type": "p",
+          "text": "The UN humanitarian agency Ocha recently flagged escalating violence and large-scale displacement in the province since last month, which it said had spilled to neighbouring Niassa and Nampula provinces."
+        },
+        {
+          "type": "p",
+          "text": "According to Catholic Church charity organisation Aid to the Church in Need, the violence in northern Mozambique has claimed more than 6,600 lives and displaced more than 1.2 million people from their homes since 2017."
+        }
+      ],
+      "truncated": false,
+      "fx": 6,
+      "source_of_text": "page"
+    },
+    {
+      "id": "grd-1gs2goi",
+      "source": "grd",
+      "title": "‘If they proscribe us, we get a different vehicle’: Palestine Action ban spawns new protest groups",
+      "summary": "<p>Silence Elbit Drones and People Against Genocide use similar tactics to PA and say they are making similar impact</p><p>When an Israeli arms manufacturer sold a UK drone engine factory that had…",
+      "byline": "Haroon Siddique Legal affairs correspondent",
+      "section": "Protest",
+      "published": "2026-12-30T15:00:23.000Z",
+      "firstSeen": "2026-12-30T15:31:11.308Z",
+      "url": "https://www.theguardian.com/world/2026/dec/30/palestine-action-ban-spawns-new-protest-groups",
+      "image": {
+        "src": "https://i.guim.co.uk/img/media/619d6e52bebd42e920882bbeea1b3350564119d8/9_60_4620_3695/master/4620.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=1705a8d41a3dd7b68b5ff761cf81fb16",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "<p>Silence Elbit Drones and People Against Genocide use similar tactics to PA and say they are making similar impact</p><p>When an Israeli arms manufacturer sold a UK drone engine factory that had repeatedly been targeted by Palestine Action, it was not just the banned group claiming victory.</p><p>The sale by Elbit Systems UK (ESUK) of UAV Engines was announced earlier this month, more than 17 months since Palestine Action <a href=\"https://www.theguardian.com/politics/2025/jul/04/ban-on-palestine-action-to-take-effect-after-legal-challenge-fails\">became the first direct action group to be proscribed</a> under the Terrorism Act.</p> <a href=\"https://www.theguardian.com/world/2026/dec/30/palestine-action-ban-spawns-new-protest-groups\">Continue reading...</a>"
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "direct circuit open after repeated HTTP 403"
     },
     {
       "id": "abs-14oneuf",
@@ -298,7 +883,7 @@
       "truncated": true,
       "fx": 6,
       "source_of_text": "summary",
-      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
+      "why": "doorway circuit open after repeated HTTP 403; direct HTTP 403"
     },
     {
       "id": "gma-hhknwg",
@@ -541,7 +1126,7 @@
       "truncated": true,
       "fx": 6,
       "source_of_text": "summary",
-      "why": "doorway circuit open after repeated HTTP 403; direct HTTP 403"
+      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
     },
     {
       "id": "abs-1ao40ts",
@@ -1014,6 +1599,85 @@
         {
           "type": "p",
           "text": "Over 100 US-based international law experts and organizations like Amnesty International condemned the strikes as “manifestly unlawful” under international law, warning that preemptive attacks based on a country merely developing or holding weapons set a dangerous precedent. //"
+        }
+      ],
+      "truncated": false,
+      "fx": 6,
+      "source_of_text": "page"
+    },
+    {
+      "id": "rap-upuo4e",
+      "source": "rap",
+      "title": "Basti Roque’s family grateful as CIDG recommends complaints &#124; The wRap",
+      "summary": "Today’s headlines: Basti Roque, US-Cuba relations, EXO",
+      "byline": "Rappler.com",
+      "section": "Editors' Pick",
+      "published": "2026-12-30T14:00:00.000Z",
+      "firstSeen": "2026-12-30T15:31:08.898Z",
+      "url": "https://www.rappler.com/video/daily-wrap/december-30-2026/",
+      "image": {
+        "src": "https://www.rappler.com/tachyon/2026/12/THE-WRAP-LS-MAIN-19.jpg",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Here are today’s headlines – the latest news in the Philippines and around the world:"
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "Basti Roque’s family grateful as CIDG recommends anti-hazing complaints"
+          ]
+        },
+        {
+          "type": "p",
+          "text": "The family of Nico Sebastian ‘Basti’ Roque says they are grateful for the progress they see on his case."
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "China holds naval, air patrols around disputed Scarborough Shoal"
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Southern Theater Command says China conducted naval and air patrols around Scarborough Shoal in the South China Sea on Wednesday, December 30."
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "Trump pressured to justify Cuba attack as US vows to drive out communism"
+          ]
+        },
+        {
+          "type": "p",
+          "text": "U.S. President Donald Trump says he attacked Cuba to eradicate communism as he faces pressure to provide evidence that Cuba posed a threat serious enough to justify Monday’s US bombing of Havana."
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "Holy Chow! Pope Leo welcomes new puppy Max into his household"
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Pope Leo welcomes a six-month-old Chow Chow puppy named Max into his household."
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "Chen, Baekhyun, Xiumin no longer part of EXO by January 2027"
+          ]
+        },
+        {
+          "type": "p",
+          "text": "EXO members Chen, Baekhyun, and Xiumin will no longer be part of the K-pop supergroup by January 2027. – Rappler.com"
         }
       ],
       "truncated": false,
@@ -3109,82 +3773,6 @@
       "why": "headline only by design — this outlet blocks article pages"
     },
     {
-      "id": "grd-mydqaz",
-      "source": "grd",
-      "title": "Bet365 boss receives £276m in pay and dividends, taking lifetime earnings past £3bn",
-      "summary": "<p>Denise Coates’s gambling firm reports record revenue of just above £4bn in year to end of March 2026</p><p>Britain’s richest businesswoman, the Bet365 tycoon Denise Coates, has awarded herself…",
-      "byline": "Rob Davies",
-      "section": "Executive pay and bonuses",
-      "published": "2026-12-30T12:18:25.000Z",
-      "firstSeen": "2026-12-30T11:01:14.527Z",
-      "url": "https://www.theguardian.com/business/2026/dec/30/bet365-boss-pay-dividends-earnings-denise-coates-gambling",
-      "image": {
-        "src": "https://i.guim.co.uk/img/media/0f22f8d4a9fe1bf2427889753ad338156f3b557f/460_1076_1876_1499/master/1876.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=92bbe816f5442a55782ee768c0edface",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "Britain’s richest businesswoman, the Bet365 tycoon Denise Coates, has awarded herself £276m in pay and dividends, taking her lifetime earnings from her global online gambling empire beyond £3bn."
-        },
-        {
-          "type": "p",
-          "text": "Bet365, which Coates started in a portable building in Stoke-on-Trent, reported record revenue of just above £4bn in the year to the end of March 2026."
-        },
-        {
-          "type": "p",
-          "text": "Pre-tax profit fell to £174m, compared with £338.5m in the previous year, because of rising costs associated with complying with gambling regulations around the world. The company’s operating profit was wiped out as a result, reporting a small £400,000 loss compared with last year when it was £227m in the black."
-        },
-        {
-          "type": "p",
-          "text": "Despite the slump in profit, the company’s highest-paid director, understood to be Coates, earned £106m. She is also entitled to more than 50% of a £338m dividend, taking her total income from Bet365 to £276m."
-        },
-        {
-          "type": "p",
-          "text": "Coates, who is famed for her generous pay and dividend packages but is also among the UK’s largest taxpayers, has now earned more than £3bn from running Bet365."
-        },
-        {
-          "type": "p",
-          "text": "The latest accounts for Bet365 cover a year in which the Guardian reported that Coates, 59, had begun sounding out banks to assist in a possible sale or investment valuing the business at £9bn or more."
-        },
-        {
-          "type": "p",
-          "text": "Bet365 is among several UK and Irish gambling companies that have expanded into the US since the supreme court struck down a ban on sports betting in 2018."
-        },
-        {
-          "type": "p",
-          "text": "Firms such as Entain, which owns Ladbrokes, and Flutter, which owns Paddy Power and Sky Bet, have focused on partnerships or mergers with big US players. However, while Bet365 is active in 18 states, it has yet to take part in industry consolidation. That is despite its technology and experience in the mature British gambling market making the Stoke-based business a potentially attractive prospect for US investors."
-        },
-        {
-          "type": "p",
-          "text": "Earlier this year, Coates was named by Forbes as the buyer of a $311m (£245m) beachfront property in Florida, reportedly the second-largest real estate deal in US history."
-        },
-        {
-          "type": "p",
-          "text": "The Coates family, including her father, Peter, and brother, John, are worth almost £10bn, according to the Sunday Times rich list."
-        },
-        {
-          "type": "p",
-          "text": "after newsletter promotion"
-        },
-        {
-          "type": "p",
-          "text": "The newspaper placed them fifth among the UK’s largest taxpayers, with a contribution of £227m, although this figure includes payroll taxes for Bet365 employees, as well as their personal tax contributions."
-        },
-        {
-          "type": "p",
-          "text": "Bet365 contributed a further £140m to the Denise Coates Foundation, a charitable organisation that has amassed a significant war chest but has donated much smaller amounts."
-        },
-        {
-          "type": "p",
-          "text": "The Guardian has previously reported that tax savings from transferring funds into the foundation may have exceeded the sums the foundation has actually donated to good causes."
-        }
-      ],
-      "truncated": false,
-      "fx": 6,
-      "source_of_text": "page"
-    },
-    {
       "id": "abs-8sfb3z",
       "source": "abs",
       "title": "TV PATROL: Ilang kilalang pangalan sa entertainment at sports pumanaw ngayong taon",
@@ -3799,87 +4387,6 @@
         {
           "type": "p",
           "text": "Reporters: Iya Gozum, John SitchonVideographers: Jon Vic Digma, Randall RosalesProducer: JC GotingaEditor: Jee GeronimoVideo editor: Emerald HidalgoGraphics artist: Marian HukomSupervising producer: Beth Frondoso"
-        }
-      ],
-      "truncated": false,
-      "fx": 6,
-      "source_of_text": "page"
-    },
-    {
-      "id": "grd-1j7424w",
-      "source": "grd",
-      "title": "Russ Winstanley, pioneering northern soul DJ, dies aged 74",
-      "summary": "<p>‘Mr Wigan Casino’ turned nightclub into venue that drew more than 4m visitors before becoming star in his own right</p><p>• <a…",
-      "byline": "Josh Halliday North of England editor",
-      "section": "Northern soul",
-      "published": "2026-12-30T11:56:43.000Z",
-      "firstSeen": "2026-12-30T10:31:11.296Z",
-      "url": "https://www.theguardian.com/music/2026/dec/30/russ-winstanley-pioneering-northern-soul-dj-wigan-casino-dies",
-      "image": {
-        "src": "https://i.guim.co.uk/img/media/03ad97336c4720d4de027431119fcc55bea7f815/0_0_2039_1632/master/2039.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=0f2596b5b601bb3031e2af3d1ff6300c",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "Tributes have been paid to the pioneering northern soul DJ Russ Winstanley, who has died aged 74."
-        },
-        {
-          "type": "p",
-          "text": "Winstanley founded the renowned Wigan Casino all-nighters in 1973, turning the venue into a global centre for soul music fans. By the time it closed in 1981, the nightclub in north-west England had attracted more than 4 million visitors – and Winstanley then became a star in his own right."
-        },
-        {
-          "type": "p",
-          "text": "Paul Weller, the Charlatans and Ocean Colour Scene are said to have asked for “Mr Wigan Casino” to DJ for them on tour, while he also presented shows on BBC local radio and XFM."
-        },
-        {
-          "type": "p",
-          "text": "His daughter Dionne Woodward described Winstanley as “the most wonderful daddy a girl could ever wish for”. She wrote on his Facebook page: “Christmas Day was spent making precious memories, opening presents and watching him enjoy time with his grandchildren. Little did we know just how precious those moments would become."
-        },
-        {
-          "type": "p",
-          "text": "“To so many, he was a northern soul legend, the man behind the iconic Wigan Casino, and someone who made such a huge impact on the music world. But to me, he was simply my daddy. Wigan has lost a true legend, but we have lost someone who was such a precious part of our family.”"
-        },
-        {
-          "type": "image",
-          "src": "https://i.guim.co.uk/img/media/0c475c7f06a03da7c66e543d2ec5c83bb5daef1e/5_0_1936_1276/master/1936.jpg?width=445&dpr=1&s=none&crop=none",
-          "caption": "Wigan Casino in 1977, during filming for the ITV programme This England. Photograph: ITV/Shutterstock"
-        },
-        {
-          "type": "p",
-          "text": "Winstanley, a local DJ, approached the struggling Wigan Casino about staging a northern soul night in 1973. Its parlous finances meant the manager, Gerry Marshall, had little choice but to give it a go."
-        },
-        {
-          "type": "p",
-          "text": "It was an enormous success, popularising rare soul and Motown records for a generation of fans in Britain and turning Wigan Casino into one of the world’s most famous nightclubs, spawning its own fashion and identity that continues to this day."
-        },
-        {
-          "type": "p",
-          "text": "The British soul artist Paul Stuart Davies said: “What this man did for the northern soul scene is unparalleled. In making Wigan Casino famous, he brought it out of the shadows and into the light. His own mantra was ‘don’t keep the faith – spread it’, much to the dismay of those who wanted to keep rare soul music underground and for their ears only.”"
-        },
-        {
-          "type": "p",
-          "text": "Before turning to the dancefloor, Winstanley went to Wigan grammar school, played rugby for England schoolboys and was a sprinter for his country."
-        },
-        {
-          "type": "p",
-          "text": "after newsletter promotion"
-        },
-        {
-          "type": "p",
-          "text": "His fellow DJ Alan King told the BBC: “The casino was the heart of soul, Russ was the heart of the casino.”"
-        },
-        {
-          "type": "p",
-          "text": "Writing on Facebook, King described Winstanley as “my hero, my mentor but above all I had the privilege to call him friend”. He added: “Russ was someone I looked up to as a young lad at the casino. Little did I know years on I would be DJ-ing, first of all for him then alongside him, for over 30 years.”"
-        },
-        {
-          "type": "p",
-          "text": "The radio and television presenter Terry Christian said: “The sheer belief that in 1973 there were enough northern soul fans across the United Kingdom to attend a huge ex-cabaret ballroom known as the casino club in Wigan. So many memories, so much influence on the whole of UK club culture – a truly organic and authentically working-class scene that was dismissed as a fad 50 years ago.”"
-        },
-        {
-          "type": "p",
-          "text": "Lindsay Hoyle, the speaker of the House of Commons and the MP for Chorley, near Wigan, described Winstanley as “a legend of northern soul” and shared a series of Motown records on his X profile. He said: “Russ may have left us but the music will live forever; that’s the legacy he has left.”"
         }
       ],
       "truncated": false,
@@ -5669,74 +6176,6 @@
         {
           "type": "p",
           "text": "In April, Mahmood signed a new multimillion-pound deal with France to curb Channel crossings. The three-year, £662m agreement promised riot police would be on beaches to stop people boarding boats."
-        }
-      ],
-      "truncated": false,
-      "fx": 6,
-      "source_of_text": "page"
-    },
-    {
-      "id": "inq-2vgdh9",
-      "source": "inq",
-      "title": "Ridon: Ousted Sara Duterte ‘still in denial stage’ over VP post",
-      "summary": "MANILA, Philippines –Ousted Vice President Sara Duterte seems to be in denial after asserting she remains in office following her conviction by the Senate impeachment court, Bicol Saro party-list…",
-      "byline": "nnasol",
-      "section": "",
-      "published": "2026-12-30T10:55:00.000Z",
-      "firstSeen": "2026-12-30T11:31:13.047Z",
-      "url": "https://cebudailynews.inquirer.net/798532/ridon-ousted-sara-duterte-still-in-denial-stage-over-vp-post",
-      "image": {
-        "src": "https://cebudailynews.inquirer.net/files/2026/12/1347096-1200x740.jpeg-620x382.jpg",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "MANILA, Philippines –Ousted Vice President Sara Duterte seems to be in denial after asserting she remains in office following her conviction by the Senate impeachment court, Bicol Saro party-list Rep. Terry Ridon said Wednesday."
-        },
-        {
-          "type": "p",
-          "text": "Ridon, who served as a prosecutor during Duterte’s impeachment trial, expressed hope that she would find peace and solace following the verdict and her removal from office, stating that no legal recourse remains available to her."
-        },
-        {
-          "type": "p",
-          "text": "“It seems the former vice president is still in the denial stage,” he said in a statement in Filipino."
-        },
-        {
-          "type": "p",
-          "text": "“We wish her peace in her heart so she can pick herself back up after her removal from office as vice president.”"
-        },
-        {
-          "type": "p",
-          "text": "Duterte’s months-long trial, which featured allegations ranging from misusing confidential funds to amassing unexplained wealth in office, ended with her conviction by the Senate on the sole unexplained wealth charge after prosecutors dropped the three other charges."
-        },
-        {
-          "type": "p",
-          "text": "Her conviction brought to a close only the third impeachment trial in Philippine history, and the second to run through to a verdict, removing her from office and barring her from holding public office for life."
-        },
-        {
-          "type": "p",
-          "text": "Impeachment is a constitutional remedy that allows Congress to remove high officials who have committed “culpable violation of the Constitution, treason, bribery, graft and corruption, other high crimes, or betrayal of public trust.”"
-        },
-        {
-          "type": "p",
-          "text": "Ridon said Duterte “no longer has any legal recourse.”"
-        },
-        {
-          "type": "p",
-          "text": "“The president has nominated her successor, which both the House of Representatives and the Senate have confirmed, and the new vice president has been sworn in before a Supreme Court justice,” he said."
-        },
-        {
-          "type": "p",
-          "text": "In a separate statement, Lanao del Sur Rep. Zia Alonto Adiong it was unmistakably clear that Duterte is no longer the nation’s second-highest official."
-        },
-        {
-          "type": "p",
-          "text": "“The former vice president must accept the reality that her defense team failed to convince the senator-judges and the Filipino people that she did not violate the Constitution,” he said in Filipino."
-        },
-        {
-          "type": "p",
-          "text": "“Our countrymen welcomed the verdict. It is clear that she is guilty,” he added. /gsg"
         }
       ],
       "truncated": false,
@@ -11159,56 +11598,6 @@
       "source_of_text": "page"
     },
     {
-      "id": "rap-1war5kv",
-      "source": "rap",
-      "title": "North Korea stole virtual assets worth $6.9B in 2026, Seoul says",
-      "summary": "North Korea continues to use hacking to raise foreign currency and evade international sanctions, South Korea's National Intelligence Service says",
-      "byline": "Reuters",
-      "section": "Asia Pacific",
-      "published": "2026-12-30T07:15:00.000Z",
-      "firstSeen": "2026-12-30T08:01:14.497Z",
-      "url": "https://www.rappler.com/world/asia-pacific/north-korea-stole-billions-virtual-assets-2026/",
-      "image": {
-        "src": "http://www.rappler.com/tachyon/2026/05/north-korea-cyber-1.jpg",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "North Korea continues to use hacking to raise foreign currency and evade international sanctions, South Korea's National Intelligence Service says"
-        },
-        {
-          "type": "p",
-          "text": "SEOUL, South Korea – North Korea stole virtual assets to the tune of 9.3 trillion won ($6.95 billion) from overseas firms in 2026, the most on record, South Korea’s National Intelligence Service (NIS) said in a report on Tuesday."
-        },
-        {
-          "type": "p",
-          "text": "Here are some details:"
-        },
-        {
-          "type": "list",
-          "ordered": false,
-          "items": [
-            "The estimate includes the heist at crypto exchange Binance in October, when the FBI blamed North Korea for the theft of more than $6 billion in crypto assets from the platform",
-            "North Korea continued to use hacking as a key means to raise foreign currency and evade international sanctions",
-            "South Korea also faced an “inflection point” in cyber threats in 2026, with growing espionage attempts and hacking using artificial intelligence",
-            "Hackers targeted South Korean government organizations and key facilities as well as private manufacturing and defense companies in 2026, NIS said. They exploited flaws in software or security devices, or broke in through suppliers’ less secure networks",
-            "Hackers this year increasingly used malicious codes or unauthorized access, rather than relying on email attacks, it added",
-            "State-backed groups will cooperate more closely with hackers, while one-person hacking efforts will rise, it said",
-            "North Korea is expected to continue hacking for financial gain while ransomware attacks will become an industrialised criminal business, the report said",
-            "About 70% of cyberattacks in South Korea have been against private companies and the remaining 30% have been against government bodies, a senior Blue House official said on Tuesday"
-          ]
-        },
-        {
-          "type": "h",
-          "text": "Mountain Beacon"
-        }
-      ],
-      "truncated": false,
-      "fx": 6,
-      "source_of_text": "page"
-    },
-    {
       "id": "mb-1181pug",
       "source": "mb",
       "title": "Memorial event for beloved monkey Punch set for Feb. 6",
@@ -11956,46 +12345,6 @@
       "fx": 6,
       "source_of_text": "summary",
       "why": "headline only by design — this outlet blocks article pages"
-    },
-    {
-      "id": "gma-1oj1yyf",
-      "source": "gma",
-      "title": "LOOK: Marcos bids farewell to outgoing Vietnam envoy Lai Thai Binh",
-      "summary": "President Ferdinand \"Bongbong\" Marcos Jr. on Wednesday bid farewell to Vietnamese Ambassador Lai Thai Binh, who concluded his tour of duty in the Philippines.",
-      "byline": "MARIEL CELINE SERQUIÑA, GMA News",
-      "section": "",
-      "published": "2026-12-30T06:15:04.000Z",
-      "firstSeen": "2026-12-30T06:31:11.035Z",
-      "url": "https://www.gmanetwork.com/news/topstories/nation/1014121/look-marcos-bids-farewell-to-outgoing-vietnam-envoy-lai-thai-binh/story/",
-      "image": {
-        "src": "https://images.gmanews.tv/webpics/2026/12/marcos_vietnam_envoy_2026_12_30_14_12_57.jpg",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "Published December 30, 2026 2:15pm"
-        },
-        {
-          "type": "p",
-          "text": "President Ferdinand \"Bongbong\" Marcos Jr. on Wednesday bid farewell to Vietnamese Ambassador Lai Thai Binh, who concluded his tour of duty in the Philippines."
-        },
-        {
-          "type": "p",
-          "text": "During the farewell call at Malacañang, Marcos recognized the envoy's contributions to further strengthen ties between the Philippines and Vietnam, which marked 50 years of formal diplomatic relations."
-        },
-        {
-          "type": "p",
-          "text": "The two countries elevated their ties through a Strategic Partnership in 2015 and an Enhanced Strategic Partnership in 2026."
-        },
-        {
-          "type": "p",
-          "text": "\"Through continued cooperation in trade, investment, agriculture, tourism, education, defense, and other key areas, the Philippines and Viet Nam remain committed to advancing shared interests and creating greater opportunities for their peoples,\" the Presidential Communications Office said. —AOL, GMA News"
-        }
-      ],
-      "truncated": false,
-      "fx": 6,
-      "source_of_text": "page"
     },
     {
       "id": "mb-q6utfl",
@@ -19591,87 +19940,6 @@
       "source_of_text": "page"
     },
     {
-      "id": "dw-iq5jqf",
-      "source": "dw",
-      "title": "Women finally compete at Four Hills ski jumping tournament",
-      "summary": "​​​​​​​The 75th edition of the Four Hills Tournament is the first to feature women competing parallel to the men. The prize money they are being offered is a fraction of what the men stand to earn.",
-      "byline": "Chuck Penfold",
-      "section": "",
-      "published": "2026-12-28T15:25:00.000Z",
-      "firstSeen": "2026-12-29T06:01:23.598Z",
-      "url": "https://www.dw.com/en/women-finally-compete-at-four-hills-ski-jumping-tournament/a-80308229?maca=en-rss-en-all-1573-rdf",
-      "image": {
-        "src": "https://static.dw.com/image/80308331_6.jpg",
-        "caption": "The 75th edition of the Four Hills Tournament features a women's competition Image: Oliver Lerch/GEPA pictures/IMAGO"
-      },
-      "blocks": [
-        {
-          "type": "h",
-          "text": "What is the Four Hills Tournament?"
-        },
-        {
-          "type": "p",
-          "text": "The Four Hills Tournament is a series of four World Cup ski-jumping events, almost always held in the same four locations and in the same order: Oberstdorf and Garmisch-Partenkirchen in Germany, then Innsbruck and Bischofshofen in Austria. It is held annually over about a week, just after Christmas. The event may not be that well known outside of the German speaking world, but in Germany and Austria it is a major sporting event that draws large crowds to each of the venues, while also attracting millions of television viewers. Likely helped by the Bundesliga's winter break, it draws in not just ski-jumping fans but casual followers alike."
-        },
-        {
-          "type": "h",
-          "text": "What's new about the 2026-27 edition of the Four Hills?"
-        },
-        {
-          "type": "p",
-          "text": "After many years of lobbying the 75th edition of the tournament is the first to feature a women's competition, parallel to the men's, on each of the four slopes. At each of the venues, the women jump on the first day, which concludes with the men's qualifying event. The men then complete their event on the following day."
-        },
-        {
-          "type": "p",
-          "text": "\"It's been an incredible journey — 74 years later, we finally have a Four Hills Tournament for women. It's significant not just for us, but for the sport as a whole. It also shows women in society that it's worth fighting for what you believe in,\" Germany's top female ski jumper, Agnes Reisch said at a pre-tournament event on Sunday. National team coach Heinz Kuttin described it as \"bigger than a World Championship or the Olympics. It's a true milestone.\""
-        },
-        {
-          "type": "h",
-          "text": "Is there a catch to women finally being given a chance to compete?"
-        },
-        {
-          "type": "p",
-          "text": "Yes, the women stand to win far less in prize money than their male counterparts, an issue that remains a major bone of contention in both ski jumping and many other sports. The 75th edition of the Four Hills features total prize money of €697,200 ($736,870), but nearly three-quarters of this, or €513,700, is set aside for the men. Winning the overall men's tournament will pay the men's victor €100,000, while the female winner will get just €30,000. The difference for individual wins is even starker: €15,000 for the men, just €5,000 for the women."
-        },
-        {
-          "type": "image",
-          "src": "https://static.dw.com/image/80308349_$%7BformatId%7D.jpg",
-          "caption": "Nika Prevc is the overwhelming favorite to win the women's competitionImage: Dominik Berchtold/IMAGO"
-        },
-        {
-          "type": "h",
-          "text": "Who are the favorites to win the first women's competition?"
-        },
-        {
-          "type": "p",
-          "text": "The clear favorite to become the first women's overall Four Hills champion is Slovenia's Nika Prevc, 21, a three-time Olympic medalist and reigning overall World Cup champion. Norwegians Anna Odine Stroem, Eirin Maria Kvandal, and Ingvild Synnove Midtskogen, are also among the contenders, as are Japan's Nozomi Maruyama and Yuki Ito."
-        },
-        {
-          "type": "h",
-          "text": "Who are the favorites on the men's side?"
-        },
-        {
-          "type": "p",
-          "text": "If this season's form is anything to go by, 20-year-old Stephan Embacher leads the charger. The Austrian currently tops the men's rankings, but several of his fellow Austrians can also be expected to make their mark."
-        },
-        {
-          "type": "p",
-          "text": "These include fellow youngsters Maximilian Ortner and Raffael Zimmermann, as well as veterans Daniel Tschofenig and Jan Hörl. Olympic gold medalist from 2022 Marius Lindvik secured two victories during the final dress rehearsal in Engelberg and is second in this year's rankings. Lindvik is also remembered for losing his silver medal at the 2025 FIS Nordic World Ski Championships, as part of the ski-jump-suit manipulation affair that embarrassed the Norwegian team. Defending Four Hills champion Domen Prevc of Slovenia (Nika's older brother) has been struggling for form. Germany's chances are poor, with the country's top-ranked ski jumper, Olympic champion Philipp Raimund, sitting at just 21st in the men's World Cup standings."
-        },
-        {
-          "type": "h",
-          "text": "When is the Four Hills Tournament being held?"
-        },
-        {
-          "type": "p",
-          "text": "It begins with the women's event in Oberstdorf on December 28, to be followed by the men's competition on December 29. After this, the tournament continues in Garmisch-Partenkirchen (December 31, January 1) and Innsbruck (January 2-3), before concluding in Bischofshofen January 5 and 6."
-        }
-      ],
-      "truncated": false,
-      "fx": 6,
-      "source_of_text": "page"
-    },
-    {
       "id": "cbc-1jzn2d4",
       "source": "cbc",
       "title": "U.S. strikes on Cuba recall the failed Bay of Pigs invasion",
@@ -20633,6 +20901,31 @@
       "truncated": false,
       "fx": 6,
       "source_of_text": "page"
+    },
+    {
+      "id": "grd-1kmfhpj",
+      "source": "grd",
+      "title": "Scene cut from Bollywood blockbuster after protests from Hindu nationalists",
+      "summary": "<p>King – starring Shah Rukh Khan – has fight sequence removed that showed women dressed as goddess Durga</p><p>Controversy has hit the latest Bollywood blockbuster starring the Indian cinema idol…",
+      "byline": "Saptarshi Ray in Kolkata",
+      "section": "Bollywood",
+      "published": "2026-12-27T18:09:21.000Z",
+      "firstSeen": "2026-12-30T15:31:09.747Z",
+      "url": "https://www.theguardian.com/film/2026/dec/27/scene-cut-bollywood-shah-rukh-khan-king-protests-hindu-nationalists",
+      "image": {
+        "src": "https://i.guim.co.uk/img/media/72292e3c410c093c038c0774092ffb73ab20e9a7/49_0_1040_832/master/1040.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=bcd53e7fc2a0de93879e35a976b8090a",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "<p>King – starring Shah Rukh Khan – has fight sequence removed that showed women dressed as goddess Durga</p><p>Controversy has hit the latest Bollywood blockbuster starring the Indian cinema idol Shah Rukh Khan, barely a week after <a href=\"https://www.theguardian.com/film/2026/dec/24/shah-rukh-khan-mania-king-bollywood-movie-india\">its global premiere</a>.</p><p>The makers of the much-anticipated action film <a href=\"https://www.theguardian.com/film/2026/dec/24/king-review-shah-rukh-khan-glorious-dadsploitation-suhana-khan\">King</a> decided to remove a fight scene showing women dressed as the Hindu goddess Durga after protests from rightwing Hindu groups.</p> <a href=\"https://www.theguardian.com/film/2026/dec/27/scene-cut-bollywood-shah-rukh-khan-king-protests-hindu-nationalists\">Continue reading...</a>"
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "direct circuit open after repeated HTTP 403"
     },
     {
       "id": "grd-1ecxtm3",

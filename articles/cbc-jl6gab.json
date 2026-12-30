@@ -1,0 +1,161 @@
+{
+  "id": "cbc-jl6gab",
+  "source": "cbc",
+  "title": "Google says hacker stole code of two Gemini AI models in data breach",
+  "summary": "Google said code for its Gemini 4 AI models was stolen in a cyber intrusion by a hacker on Christmas Eve and Christmas Day.",
+  "byline": "CBC",
+  "section": "News/Business",
+  "published": "2026-12-30T15:27:00.000Z",
+  "firstSeen": "2026-12-30T15:31:08.954Z",
+  "url": "https://www.cbc.ca/news/business/google-gemini-hack-9.7477071?cmp=rss",
+  "image": {
+    "src": "https://i.cbc.ca/ais/1.3274767,1796240199758/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C114%2C3000%2C1687%29%3BResize%3D620",
+    "caption": "In a Tuesday blog post, Google said a rogue actor broke into a cloud testing environment hosting its Gemini models and obtained the code on Thursday and Friday last week. (Justin Sullivan/Getty Images)"
+  },
+  "blocks": [
+    {
+      "type": "h",
+      "text": "Company says it is working with law enforcement to investigate breach and identify attacker"
+    },
+    {
+      "type": "p",
+      "text": "A hacker stole software code from two of Google's recently released AI models, Gemini 4 Hydrogen and Gemini 4 Carbon, the Alphabet-owned company said on Tuesday, in what experts said was the first disclosed theft of AI technology from a major Silicon Valley firm."
+    },
+    {
+      "type": "p",
+      "text": "In a blog post, Google said the rogue actor exploited a vulnerability \"involving an employee credential\" to break into a cloud testing environment hosting its Gemini models and obtain the code on Thursday and Friday."
+    },
+    {
+      "type": "p",
+      "text": "The company did not detail the scope of the theft, and it did not respond to requests for comment about the breach."
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "1985 was dubbed the Year of the Spy in the U.S. Has it just lived through another in 2026?"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "In its post, Google said the breach came amid multiple attempts to access, copy or work out the code used by AI models belonging to Google and other AI companies, which it did not name."
+    },
+    {
+      "type": "p",
+      "text": "The advanced technologies AI firms in the United States and elsewhere are developing have long been a focus of espionage, including from hackers."
+    },
+    {
+      "type": "p",
+      "text": "Almost any aspect of the firms' business — their source code, model weights and data, or information about their high-tech hardware — would be valuable. Model weights are particularly prized because they are the end product of expensive training that goes into building the models."
+    },
+    {
+      "type": "h",
+      "text": "Severity of threat unknown"
+    },
+    {
+      "type": "p",
+      "text": "Alphabet filed a disclosure with the U.S. Securities and Exchange Commission on the breach, which it classified under rules for material cybersecurity incidents. The company said there were \"no signs of model tampering, insider involvement, or unauthorized access to customer, user, or training data.\""
+    },
+    {
+      "type": "p",
+      "text": "Cybersecurity experts say the breach's severity depends on what exactly was stolen."
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Timeline of major Canadian cyberattacks in 2026, the year our data was hacked"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "\"Assuming 'model code' refers to their inferencing stack or surrounding systems, this isn't all that worrying,\" said Juan Andrés Guerrero-Saade, distinguished fellow for security and AI research at cybersecurity firm SentinelOne, referring to the software setup that runs a trained AI model to produce answers."
+    },
+    {
+      "type": "p",
+      "text": "\"If it's opaque shorthand for 'model weights,' then that's a different level of concern altogether. Model weights are considered the crown jewels of the AI trade. They represent the condensed results of a very expensive pipeline of data and computation that an attacker could probably make use of in replicating part of Google's offering.\""
+    },
+    {
+      "type": "p",
+      "text": "Hackers steal thousands of files in Alberta, N.S., cyberattacks"
+    },
+    {
+      "type": "p",
+      "text": "Any theft that could help a competitor match or leapfrog Google's development would be concerning, particularly because the two named models were released only weeks ago."
+    },
+    {
+      "type": "p",
+      "text": "Hydrogen, released last month, is meant to carry out cutting-edge development work. Carbon, released in late October, has advanced cybersecurity capabilities and — like similar cyber-focused models released by other AI firms — it has been withheld from the general public for safety reasons."
+    },
+    {
+      "type": "p",
+      "text": "Google said it was working with law enforcement to investigate the incident and identify the attacker."
+    },
+    {
+      "type": "p",
+      "text": "The U.S. Cybersecurity and Infrastructure Security Agency did not immediately respond to a request for comment. The Federal Bureau of Investigation declined to comment."
+    },
+    {
+      "type": "h",
+      "text": "High-value targets"
+    },
+    {
+      "type": "p",
+      "text": "The Google hack marks the first publicly known occurrence of code theft from a leading AI company, according to Isaac Evans, the founder and CEO of software security firm Semgrep. He said that might simply be because \"Google’s excellence at security means they might be more likely to detect a leak like this than other players.\""
+    },
+    {
+      "type": "p",
+      "text": "Matt Suiche, an engineer at agentic AI cybersecurity company Tolmo, said while it was the first such announcement, it would not likely be the last."
+    },
+    {
+      "type": "p",
+      "text": "\"We assume that frontier labs have been targeted because they are highly valuable targets now, if not the most valuable target in the realm of computing,\" Suiche said."
+    },
+    {
+      "type": "p",
+      "text": "He noted that Google's disclosure came two days after French AI company Mistral said it suffered a \"security incident\" that affected its testing environments."
+    },
+    {
+      "type": "p",
+      "text": "Mistral did not disclose when the incident happened or provide details of what was compromised. Reuters could not determine whether the incidents at Mistral and Google were related."
+    },
+    {
+      "type": "p",
+      "text": "Russian hackers are pursuing 'nefarious activities' against Canada: defence minister"
+    },
+    {
+      "type": "p",
+      "text": "Suiche said he \"wouldn't be surprised if other labs have also been hacked but haven't disclosed it.\""
+    },
+    {
+      "type": "h",
+      "text": "Spy games"
+    },
+    {
+      "type": "p",
+      "text": "Even before the Google disclosure, AI companies had grown increasingly worried about espionage."
+    },
+    {
+      "type": "p",
+      "text": "Nvidia CEO Jensen Huang briefly resigned, was reinstated and remains under pressure over his affair with Alice Huang, a woman whom some U.S. officials have accused of having ties to Chinese ​intelligence. Beijing has denied the allegations, while Reuters has not been able to reach Alice Huang for comment."
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Big tech getting glimpse at espionage threats, which extend beyond sector"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "In October, the FBI arrested an OpenAI employee from Saudi Arabia after he allegedly installed a hidden audio recording ‌device in an executive conference room. Prosecutors have said the man appeared to have received considerable support from the Saudi government."
+    },
+    {
+      "type": "p",
+      "text": "Amid those concerns, AI companies have rushed to boost spending on security and counterintelligence, Reuters reported last month, bringing on ex-spies and insider threat specialists."
+    }
+  ],
+  "truncated": false,
+  "fx": 6,
+  "source_of_text": "page"
+}
