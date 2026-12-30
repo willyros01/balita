@@ -1,6 +1,6 @@
 {
   "version": "0.17.20",
-  "updated": "2026-12-30T19:01:38.478Z",
+  "updated": "2026-12-30T19:31:33.485Z",
   "sources": [
     {
       "id": "inq",
@@ -59,7 +59,7 @@
       "summary": "SEOUL, South Korea — North Korean leader Kim Jong Un vowed to further expand his nuclear forces and “permanently cement” the country as a nuclear weapons state, citing what he described as an…",
       "byline": "dsanchez",
       "section": "Latest Global Nation Stories",
-      "published": "2026-12-30T19:01:18.661Z",
+      "published": "2026-12-30T19:31:10.136Z",
       "firstSeen": "2026-12-30T12:01:16.417Z",
       "url": "https://globalnation.inquirer.net/354227/north-korean-leader-condemns-us-over-cuba",
       "image": {
@@ -84,7 +84,7 @@
       "summary": "VATICAN CITY, Holy See — An influential Catholic cardinal accused of sexual assault by at least five women according to an AFP investigation has stepped down as archbishop of Rabat, the Vatican said…",
       "byline": "dsanchez",
       "section": "Africa",
-      "published": "2026-12-30T19:01:15.574Z",
+      "published": "2026-12-30T19:31:08.349Z",
       "firstSeen": "2026-12-30T12:31:12.057Z",
       "url": "https://globalnation.inquirer.net/354232/cardinal-accused-of-sexually-assaulting-women-steps-down-as-archbishop",
       "image": {
@@ -109,7 +109,7 @@
       "summary": "Personal belongings recovered from a World War II shipwreck in the Philippines have raised hopes of identifying American prisoners of war who died when U.S. forces attacked the Japanese &#8220;hell…",
       "byline": "dsanchez",
       "section": "Latest Global Nation Stories",
-      "published": "2026-12-30T19:01:15.068Z",
+      "published": "2026-12-30T19:31:08.288Z",
       "firstSeen": "2026-12-30T12:31:11.991Z",
       "url": "https://globalnation.inquirer.net/354235/finds-from-japanese-hell-ship-in-ph-offer-clues-to-missing-pows",
       "image": {
@@ -134,7 +134,7 @@
       "summary": "WEST PALM Beach, United States – US President Donald Trump said Wednesday that he believes Vladimir Putin wants to end the Ukraine war, in a statement sent just as an explosion rocked an office…",
       "byline": "jvicente",
       "section": "Latest Global Nation Stories",
-      "published": "2026-12-30T19:01:15.010Z",
+      "published": "2026-12-30T19:31:08.221Z",
       "firstSeen": "2026-12-30T17:31:10.601Z",
       "url": "https://globalnation.inquirer.net/354243/trump-says-strong-feeling-putin-wants-to-end-ukraine-war",
       "image": {
@@ -151,6 +151,31 @@
       "fx": 6,
       "source_of_text": "summary",
       "why": "doorway HTTP 403; direct HTTP 403"
+    },
+    {
+      "id": "grd-1roacpw",
+      "source": "grd",
+      "title": "Hogmanay revellers in Scotland could see snow this New Year’s Eve",
+      "summary": "<p>Met Office issues yellow weather warning for snow and ice across much of Scotland, with flurries falling in Edinburgh</p><p>It may not have been a white Christmas, with high temperatures making it…",
+      "byline": "Harry Cockburn",
+      "section": "Scotland",
+      "published": "2026-12-30T19:05:55.000Z",
+      "firstSeen": "2026-12-30T19:31:08.278Z",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/30/hogmanay-revellers-scotland-snow-new-years-eve",
+      "image": {
+        "src": "https://i.guim.co.uk/img/media/49db003e9c0c589d53018763893d6db079e3edaa/1365_0_6827_5464/master/6827.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=7860add686b98312d52ed1412df8d660",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "<p>Met Office issues yellow weather warning for snow and ice across much of Scotland, with flurries falling in Edinburgh</p><p>It may not have been a white Christmas, with high temperatures making it <a href=\"https://www.theguardian.com/uk-news/2026/dec/26/heavy-rain-forecast-weather-boxing-day-one-of-warmest-christmas-days-on-record\">one of the balmiest on record</a>, but the arrival of nippier weather means Hogmanay revellers in Scotland could see snow on New Year’s Eve.</p><p>The Met Office has issued a yellow weather warning for snow and ice on 31 December across much of Scotland, including Edinburgh and Glasgow, as well as some parts of Wales and England.</p><p>Victoria Embankment (between Blackfriars Bridge and Westminster Bridge)</p><p>Waterloo Bridge</p><p>Westminster Bridge</p><p>Parliament Square</p><p>Whitehall</p><p>Northumberland Avenue</p><p>Viewing areas south of the river</p> <a href=\"https://www.theguardian.com/uk-news/2026/dec/30/hogmanay-revellers-scotland-snow-new-years-eve\">Continue reading...</a>"
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "direct circuit open after repeated HTTP 403"
     },
     {
       "id": "bbc-8uczah",
@@ -4225,7 +4250,7 @@
       "byline": "",
       "section": "",
       "published": "2026-12-30T15:49:09.000Z",
-      "firstSeen": "2026-12-30T19:01:15.010Z",
+      "firstSeen": "2026-12-30T19:31:08.221Z",
       "url": "https://www.abs-cbn.com/1756",
       "image": null,
       "blocks": [],
@@ -4242,7 +4267,7 @@
       "byline": "",
       "section": "",
       "published": "2026-12-30T15:45:56.000Z",
-      "firstSeen": "2026-12-30T19:01:15.068Z",
+      "firstSeen": "2026-12-30T19:31:08.288Z",
       "url": "https://www.abs-cbn.com/1802",
       "image": null,
       "blocks": [],
@@ -4259,7 +4284,7 @@
       "byline": "",
       "section": "",
       "published": "2026-12-30T15:45:14.000Z",
-      "firstSeen": "2026-12-30T19:01:15.813Z",
+      "firstSeen": "2026-12-30T19:31:09.139Z",
       "url": "https://www.abs-cbn.com/1751",
       "image": null,
       "blocks": [],
@@ -5987,6 +6012,77 @@
         {
           "type": "p",
           "text": "The bill would give Congress more oversight of chip sales and require safeguards to keep the chips from being diverted to China."
+        }
+      ],
+      "truncated": false,
+      "fx": 6,
+      "source_of_text": "page"
+    },
+    {
+      "id": "cbc-102jb5d",
+      "source": "cbc",
+      "title": "Canadian man killed in Mexico was Ontario university student, school confirms",
+      "summary": "Authorities in Mexico say three Canadians were arrested on suspicion of murder in the death of a Canadian man at a hotel in the state of Quintana Roo. Social media posts and an online fundraiser…",
+      "byline": "CBC",
+      "section": "News/Canada/Toronto",
+      "published": "2026-12-30T13:40:38.000Z",
+      "firstSeen": "2026-12-30T19:31:08.278Z",
+      "url": "https://www.cbc.ca/news/canada/toronto/ontario-student-canadian-man-killed-mexico-9.7477011?cmp=rss",
+      "image": {
+        "src": "https://i.cbc.ca/ais/1758c269-d602-4914-9bad-ae8c3093e7f3,1798637349313/full/max/0/default.jpg?im=Crop%2Crect%3D%284%2C0%2C893%2C502%29%3BResize%3D620",
+        "caption": "Ontario Tech University said the death of Jordan De Leur, a third-year nuclear engineering student studying at the Oshawa, Ont., school, is a 'tremendous loss.' ((Go Fund Me))"
+      },
+      "blocks": [
+        {
+          "type": "h",
+          "text": "3 Canadians arrested on suspicion of murder in death of Canadian man at Mexican hotel"
+        },
+        {
+          "type": "p",
+          "text": "Authorities in Mexico say three Canadians were arrested on suspicion of murder in the death of a Canadian man at a hotel in the state of Quintana Roo."
+        },
+        {
+          "type": "p",
+          "text": "The state attorney general's office says in a statement that a preliminary investigation, which included a review of surveillance footage, suggests that \"personal conflicts\" led to the murder last week."
+        },
+        {
+          "type": "p",
+          "text": "It says an autopsy found the victim's cause of death was asphyxiation by manual strangulation."
+        },
+        {
+          "type": "p",
+          "text": "The statement referred to the arrested men only by their first names and did not list any charges, nor any other details about the case."
+        },
+        {
+          "type": "p",
+          "text": "The victim was identified in social media posts and an online fundraiser as Jordan De Leur, who studied at Ontario Tech University and was vacationing with family in Cancun when he died."
+        },
+        {
+          "type": "p",
+          "text": "University spokesperson Patricia Pickett confirmed De Leur was a third-year nuclear engineering student at the Oshawa, Ont., school."
+        },
+        {
+          "type": "p",
+          "text": "\"This is a tremendous loss for our campus community, and our thoughts are with Jordan's family, friends, classmates and all those who knew him,\" the university said in a statement."
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "Canadian tourist found dead, 3 Canadians arrested in Mexico"
+          ]
+        },
+        {
+          "type": "p",
+          "text": "\"During this difficult time, our priority is supporting our campus community and ensuring students, faculty and staff have access to the resources they need.\""
+        },
+        {
+          "type": "p",
+          "text": "Global Affairs Canada has said that it's aware of the death of a Canadian citizen and the arrests of three others in Mexico."
+        },
+        {
+          "type": "p",
+          "text": "The department said it was providing consular assistance and is in contact with local authorities"
         }
       ],
       "truncated": false,
@@ -10997,6 +11093,192 @@
       "source_of_text": "page"
     },
     {
+      "id": "cbc-cck4gf",
+      "source": "cbc",
+      "title": "Court order compels IRCC decision on Palestinian migrants' case, prompting questions about delays for others",
+      "summary": "Occupied West Bank resident Momin Abdalhafez will soon start a new chapter in his life after moving to Canada on a university scholarship. But he's only able to do so after a years-long immigration…",
+      "byline": "Raffy Boudjikanian",
+      "section": "News/Politics",
+      "published": "2026-12-30T09:00:00.000Z",
+      "firstSeen": "2026-12-30T09:31:07.394Z",
+      "url": "https://www.cbc.ca/news/politics/cbc-ca-poli-court-palestinian-migrants-9.7476682?cmp=rss",
+      "image": {
+        "src": "https://i.cbc.ca/ais/8c85f9f4-9b10-446d-986f-92f196d6a7e3,1798583461789/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C245%2C958%2C538%29%3BResize%3D620",
+        "caption": "Momin Abdelhafez and his wife Ghaydaa Khateeb intend to move to Canada from the Occupied West Bank after a two-year delay with their immigration file led to the Federal Court forcing Immigration, Refugees and Citizenship Canada (IRCC) to render a decision in their case. (Submitted by Momin Abdelhafa"
+      },
+      "blocks": [
+        {
+          "type": "h",
+          "text": "Court found Immigration Canada delays placed West Bank residents' lives at 'ever-increasing risk of violence'"
+        },
+        {
+          "type": "p",
+          "text": "After years of living in suspense and deferrals for his dreams of completing a PhD in computer science at the University of Waterloo, Momin Abdalhafez is one step closer to fulfilling his ambition, expecting to move from the Occupied West Bank to southwestern Ontario in early January with his wife, Ghaydaa Khateeb."
+        },
+        {
+          "type": "p",
+          "text": "\"We need to get everything ready, but we are excited for this opportunity,\" Abdalhafez told CBC News in an interview. \"Living in Canada and in this [Waterloo] scientific community will be great for us.\""
+        },
+        {
+          "type": "p",
+          "text": "Their pending move from Ramallah, however, comes only after a Federal Court order earlier this month forced Immigration, Refugees and Citizenship Canada to make a final decision on the couples' applications, which were opened in December 2024 and delayed due to security screenings."
+        },
+        {
+          "type": "p",
+          "text": "Palestinian men inspect damaged cars, which Palestinians say were burned by Israeli settlers, in Kafr Malik, near Ramallah, in the Israeli-occupied West Bank on Nov. 22. A Federal Court order found IRCC delays in making decisions on immigration applications for residents of the Occupied West Bank were placing applicants at 'an ever-increasing risk of violence.' (Mohamad Torokman/Reuters)"
+        },
+        {
+          "type": "p",
+          "text": "\"I find that the Applicants have done everything required of them to have their applications processed, while the Minister [of Immigration] has been sitting on their files for reasons that remain opaque,\" wrote Federal Court Justice Avvy Yao-Yao Go, on Dec. 4."
+        },
+        {
+          "type": "p",
+          "text": "Justice Go also chastised the department for a lack of transparency when it comes to processing times for applications from the West Bank."
+        },
+        {
+          "type": "p",
+          "text": "\"There is no evidence before me as to why that is so,\" she wrote. \"Counsel for [IRCC] was purely speculating when she submitted the reason IRCC cannot provide processing times is because of the evolving conflict in the region."
+        },
+        {
+          "type": "p",
+          "text": "\"The Court is left with no evidence from the Respondent other than a blanket statement that the security screening is outstanding.\""
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "Palestinian students say visa delays have stranded them despite admission to Canadian schools",
+            "As Palestinian students await Canadian visas, some are welcomed by France"
+          ]
+        },
+        {
+          "type": "p",
+          "text": "\"We were living in uncertainty,\" Abdalhafez said. \"We were not able to make long-term academic or professional decisions.\""
+        },
+        {
+          "type": "p",
+          "text": "He said he and his wife initially travelled to Amman, Jordan, from the West Bank in January 2025 to submit their biometrics — identifiers such as photos and fingerprints — for security screenings. The IRCC then began its background checks, never providing an explanation for delays."
+        },
+        {
+          "type": "p",
+          "text": "The couple launched court proceedings in October 2025, along with other Palestinian students."
+        },
+        {
+          "type": "p",
+          "text": "The only other information the IRCC required of the couple were links to their social media pages, which they said they provided in November 2025, and which the court order recognized."
+        },
+        {
+          "type": "h",
+          "text": "Court found IRCC's explanations lacking"
+        },
+        {
+          "type": "p",
+          "text": "Justice Go also found the federal government failed to provide Abdalhafez and Khateeb with adequate explanations for the delays, despite corresponding with them."
+        },
+        {
+          "type": "p",
+          "text": "Go pointed to a letter the department sent the couple in November 2026."
+        },
+        {
+          "type": "p",
+          "text": "\"Other than asking for some basic information that the Applicants have previously provided, IRCC did not list any specific concerns it has with respect to the Applicants,\" she wrote. \"Nor did it explain why IRCC is still assessing the Applicants' eligibility."
+        },
+        {
+          "type": "p",
+          "text": "With a Federal Court order compelling the Immigration Department to make a decision regarding the files of two Palestinian migrants, others are hoping for faster procedures in their own cases. (Joseph Tunney/CBC)"
+        },
+        {
+          "type": "p",
+          "text": "\"The delay in the processing of their applications put them in at an ever-increasing risk of violence while undermining the very purpose for which they seek to come to Canada in the first place,\" she wrote."
+        },
+        {
+          "type": "p",
+          "text": "She ordered the IRCC to make a decision within 30 days of Dec. 4. The department granted Abdalhafez a student visa and his wife a work permit by Dec. 16."
+        },
+        {
+          "type": "h",
+          "text": "Others waiting for court decisions"
+        },
+        {
+          "type": "p",
+          "text": "Canadian non-profit organization Palestinian Students and Scholars at Risk (PSSAR), has been helping Abdalhafez and other Palestinian students by connecting them to study opportunities in Canada."
+        },
+        {
+          "type": "p",
+          "text": "The PSSAR estimates some 130 students who have been accepted into universities in Canada are still waiting on decisions from the federal government."
+        },
+        {
+          "type": "p",
+          "text": "A handful of them have launched similar court proceedings as Abdalhafez."
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "Rights group details 'surge' in violent attacks on Palestinian health-care workers"
+          ]
+        },
+        {
+          "type": "p",
+          "text": "\"I lost my soul everyday, I lost my ambition,\" Alaa, a Palestinian from Gaza who is waiting on a decision while he lives in Cairo, Egypt, told CBC News last week."
+        },
+        {
+          "type": "p",
+          "text": "CBC is not using his full name due to his concerns for his safety, but has seen copies of his documentation showing his immigration application to Canada, as well as his acceptance letter to a PhD program in Montreal."
+        },
+        {
+          "type": "p",
+          "text": "\"I am here in Cairo without family, without work, without goal,\" Alaa said. His wife and four children remain in Gaza."
+        },
+        {
+          "type": "p",
+          "text": "130 Palestinian students accepted to Canadian universities stuck in Gaza"
+        },
+        {
+          "type": "p",
+          "text": "CBC News first spoke to Alaa in July 2025. He has since obtained a deferral for his program of study."
+        },
+        {
+          "type": "p",
+          "text": "Alaa expects the Federal Court to weigh in on his case in February, but the immigration lawyer representing him, Naseem Mithoowani, says she hopes the IRCC moves along quickly."
+        },
+        {
+          "type": "p",
+          "text": "\"Legally, the courts have said that you have to have a reason for a delayed application,\" she said, noting that in Abdalhafez's case, \"the government wasn't able to point to any reason for why this study permit application, which should take a matter of weeks, stretched over two years.\""
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "Twin sisters from Gaza killed after being accepted into University of Waterloo PhD program in Ontario"
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Mithoowani says the government not providing a reason for the delays was a pattern her office has noticed, and one she hopes will end based on the Federal Court's decision."
+        },
+        {
+          "type": "p",
+          "text": "\"I have never seen the kinds of delays and focus on security with any other population as I've seen with Palestinians trying to come to Canada,\" she said, adding that she believes little can explain it other than profiling."
+        },
+        {
+          "type": "p",
+          "text": "Minister of Immigration, Refugees and Citizenship Lena Diab waits to appear at the Standing Committee on Citizenship and Immigration in Ottawa on Nov. 26. Her department is refusing to answer specific questions about Palestinian migrants' cases, stating that the matter is before the courts. (Adrian Wyld/The Canadian Press)"
+        },
+        {
+          "type": "p",
+          "text": "The Immigration Department declined to answer specific questions about this story, saying in a statement that \"it is committed to safeguarding the integrity of Canada's immigration system and protecting the safety, security, and privacy of applicants.\""
+        },
+        {
+          "type": "p",
+          "text": "It said it cannot answer queries about any matters before the courts, adding it reviews any decision made by the Federal Court once it is publicly released and \"takes any actions required under the law.\""
+        }
+      ],
+      "truncated": false,
+      "fx": 6,
+      "source_of_text": "page"
+    },
+    {
       "id": "cbc-iuzs55",
       "source": "cbc",
       "title": "Big guns that served Canada in Afghanistan are no match for modern warfare, army chief warns",
@@ -11210,192 +11492,6 @@
         {
           "type": "p",
           "text": "The figures were indicative of what the army believed it needed, rather than what the federal government had agreed to buy."
-        }
-      ],
-      "truncated": false,
-      "fx": 6,
-      "source_of_text": "page"
-    },
-    {
-      "id": "cbc-cck4gf",
-      "source": "cbc",
-      "title": "Court order compels IRCC decision on Palestinian migrants' case, prompting questions about delays for others",
-      "summary": "Occupied West Bank resident Momin Abdalhafez will soon start a new chapter in his life after moving to Canada on a university scholarship. But he's only able to do so after a years-long immigration…",
-      "byline": "Raffy Boudjikanian",
-      "section": "News/Politics",
-      "published": "2026-12-30T09:00:00.000Z",
-      "firstSeen": "2026-12-30T09:31:07.394Z",
-      "url": "https://www.cbc.ca/news/politics/cbc-ca-poli-court-palestinian-migrants-9.7476682?cmp=rss",
-      "image": {
-        "src": "https://i.cbc.ca/ais/8c85f9f4-9b10-446d-986f-92f196d6a7e3,1798583461789/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C245%2C958%2C538%29%3BResize%3D620",
-        "caption": "Momin Abdelhafez and his wife Ghaydaa Khateeb intend to move to Canada from the Occupied West Bank after a two-year delay with their immigration file led to the Federal Court forcing Immigration, Refugees and Citizenship Canada (IRCC) to render a decision in their case. (Submitted by Momin Abdelhafa"
-      },
-      "blocks": [
-        {
-          "type": "h",
-          "text": "Court found Immigration Canada delays placed West Bank residents' lives at 'ever-increasing risk of violence'"
-        },
-        {
-          "type": "p",
-          "text": "After years of living in suspense and deferrals for his dreams of completing a PhD in computer science at the University of Waterloo, Momin Abdalhafez is one step closer to fulfilling his ambition, expecting to move from the Occupied West Bank to southwestern Ontario in early January with his wife, Ghaydaa Khateeb."
-        },
-        {
-          "type": "p",
-          "text": "\"We need to get everything ready, but we are excited for this opportunity,\" Abdalhafez told CBC News in an interview. \"Living in Canada and in this [Waterloo] scientific community will be great for us.\""
-        },
-        {
-          "type": "p",
-          "text": "Their pending move from Ramallah, however, comes only after a Federal Court order earlier this month forced Immigration, Refugees and Citizenship Canada to make a final decision on the couples' applications, which were opened in December 2024 and delayed due to security screenings."
-        },
-        {
-          "type": "p",
-          "text": "Palestinian men inspect damaged cars, which Palestinians say were burned by Israeli settlers, in Kafr Malik, near Ramallah, in the Israeli-occupied West Bank on Nov. 22. A Federal Court order found IRCC delays in making decisions on immigration applications for residents of the Occupied West Bank were placing applicants at 'an ever-increasing risk of violence.' (Mohamad Torokman/Reuters)"
-        },
-        {
-          "type": "p",
-          "text": "\"I find that the Applicants have done everything required of them to have their applications processed, while the Minister [of Immigration] has been sitting on their files for reasons that remain opaque,\" wrote Federal Court Justice Avvy Yao-Yao Go, on Dec. 4."
-        },
-        {
-          "type": "p",
-          "text": "Justice Go also chastised the department for a lack of transparency when it comes to processing times for applications from the West Bank."
-        },
-        {
-          "type": "p",
-          "text": "\"There is no evidence before me as to why that is so,\" she wrote. \"Counsel for [IRCC] was purely speculating when she submitted the reason IRCC cannot provide processing times is because of the evolving conflict in the region."
-        },
-        {
-          "type": "p",
-          "text": "\"The Court is left with no evidence from the Respondent other than a blanket statement that the security screening is outstanding.\""
-        },
-        {
-          "type": "list",
-          "ordered": false,
-          "items": [
-            "Palestinian students say visa delays have stranded them despite admission to Canadian schools",
-            "As Palestinian students await Canadian visas, some are welcomed by France"
-          ]
-        },
-        {
-          "type": "p",
-          "text": "\"We were living in uncertainty,\" Abdalhafez said. \"We were not able to make long-term academic or professional decisions.\""
-        },
-        {
-          "type": "p",
-          "text": "He said he and his wife initially travelled to Amman, Jordan, from the West Bank in January 2025 to submit their biometrics — identifiers such as photos and fingerprints — for security screenings. The IRCC then began its background checks, never providing an explanation for delays."
-        },
-        {
-          "type": "p",
-          "text": "The couple launched court proceedings in October 2025, along with other Palestinian students."
-        },
-        {
-          "type": "p",
-          "text": "The only other information the IRCC required of the couple were links to their social media pages, which they said they provided in November 2025, and which the court order recognized."
-        },
-        {
-          "type": "h",
-          "text": "Court found IRCC's explanations lacking"
-        },
-        {
-          "type": "p",
-          "text": "Justice Go also found the federal government failed to provide Abdalhafez and Khateeb with adequate explanations for the delays, despite corresponding with them."
-        },
-        {
-          "type": "p",
-          "text": "Go pointed to a letter the department sent the couple in November 2026."
-        },
-        {
-          "type": "p",
-          "text": "\"Other than asking for some basic information that the Applicants have previously provided, IRCC did not list any specific concerns it has with respect to the Applicants,\" she wrote. \"Nor did it explain why IRCC is still assessing the Applicants' eligibility."
-        },
-        {
-          "type": "p",
-          "text": "With a Federal Court order compelling the Immigration Department to make a decision regarding the files of two Palestinian migrants, others are hoping for faster procedures in their own cases. (Joseph Tunney/CBC)"
-        },
-        {
-          "type": "p",
-          "text": "\"The delay in the processing of their applications put them in at an ever-increasing risk of violence while undermining the very purpose for which they seek to come to Canada in the first place,\" she wrote."
-        },
-        {
-          "type": "p",
-          "text": "She ordered the IRCC to make a decision within 30 days of Dec. 4. The department granted Abdalhafez a student visa and his wife a work permit by Dec. 16."
-        },
-        {
-          "type": "h",
-          "text": "Others waiting for court decisions"
-        },
-        {
-          "type": "p",
-          "text": "Canadian non-profit organization Palestinian Students and Scholars at Risk (PSSAR), has been helping Abdalhafez and other Palestinian students by connecting them to study opportunities in Canada."
-        },
-        {
-          "type": "p",
-          "text": "The PSSAR estimates some 130 students who have been accepted into universities in Canada are still waiting on decisions from the federal government."
-        },
-        {
-          "type": "p",
-          "text": "A handful of them have launched similar court proceedings as Abdalhafez."
-        },
-        {
-          "type": "list",
-          "ordered": false,
-          "items": [
-            "Rights group details 'surge' in violent attacks on Palestinian health-care workers"
-          ]
-        },
-        {
-          "type": "p",
-          "text": "\"I lost my soul everyday, I lost my ambition,\" Alaa, a Palestinian from Gaza who is waiting on a decision while he lives in Cairo, Egypt, told CBC News last week."
-        },
-        {
-          "type": "p",
-          "text": "CBC is not using his full name due to his concerns for his safety, but has seen copies of his documentation showing his immigration application to Canada, as well as his acceptance letter to a PhD program in Montreal."
-        },
-        {
-          "type": "p",
-          "text": "\"I am here in Cairo without family, without work, without goal,\" Alaa said. His wife and four children remain in Gaza."
-        },
-        {
-          "type": "p",
-          "text": "130 Palestinian students accepted to Canadian universities stuck in Gaza"
-        },
-        {
-          "type": "p",
-          "text": "CBC News first spoke to Alaa in July 2025. He has since obtained a deferral for his program of study."
-        },
-        {
-          "type": "p",
-          "text": "Alaa expects the Federal Court to weigh in on his case in February, but the immigration lawyer representing him, Naseem Mithoowani, says she hopes the IRCC moves along quickly."
-        },
-        {
-          "type": "p",
-          "text": "\"Legally, the courts have said that you have to have a reason for a delayed application,\" she said, noting that in Abdalhafez's case, \"the government wasn't able to point to any reason for why this study permit application, which should take a matter of weeks, stretched over two years.\""
-        },
-        {
-          "type": "list",
-          "ordered": false,
-          "items": [
-            "Twin sisters from Gaza killed after being accepted into University of Waterloo PhD program in Ontario"
-          ]
-        },
-        {
-          "type": "p",
-          "text": "Mithoowani says the government not providing a reason for the delays was a pattern her office has noticed, and one she hopes will end based on the Federal Court's decision."
-        },
-        {
-          "type": "p",
-          "text": "\"I have never seen the kinds of delays and focus on security with any other population as I've seen with Palestinians trying to come to Canada,\" she said, adding that she believes little can explain it other than profiling."
-        },
-        {
-          "type": "p",
-          "text": "Minister of Immigration, Refugees and Citizenship Lena Diab waits to appear at the Standing Committee on Citizenship and Immigration in Ottawa on Nov. 26. Her department is refusing to answer specific questions about Palestinian migrants' cases, stating that the matter is before the courts. (Adrian Wyld/The Canadian Press)"
-        },
-        {
-          "type": "p",
-          "text": "The Immigration Department declined to answer specific questions about this story, saying in a statement that \"it is committed to safeguarding the integrity of Canada's immigration system and protecting the safety, security, and privacy of applicants.\""
-        },
-        {
-          "type": "p",
-          "text": "It said it cannot answer queries about any matters before the courts, adding it reviews any decision made by the Federal Court once it is publicly released and \"takes any actions required under the law.\""
         }
       ],
       "truncated": false,
@@ -13081,230 +13177,6 @@
         {
           "type": "p",
           "text": "Initial autopsy findings identified brainstem compression due to cerebellar tonsillar herniation as the cause of Roque's death. —RF, GMA News"
-        }
-      ],
-      "truncated": false,
-      "fx": 6,
-      "source_of_text": "page"
-    },
-    {
-      "id": "grd-1e9fshe",
-      "source": "grd",
-      "title": "UK house price growth ground to a halt in 2026 as Iran war drove up inflation – business live",
-      "summary": "<p>Average house price fell in December for fourth month running</p><p><strong>Here’s some early reaction to <a href=\"https://www.theguardian.com/business/live/2026/dec/30/uk-house-price-growth-intere…",
-      "byline": "Graeme Wearden",
-      "section": "Business",
-      "published": "2026-12-30T07:47:27.000Z",
-      "firstSeen": "2026-12-30T08:01:14.438Z",
-      "url": "https://www.theguardian.com/business/live/2026/dec/30/uk-house-price-growth-interest-rates-stock-markets-latest-news-updates",
-      "image": {
-        "src": "https://i.guim.co.uk/img/media/da8214c91059c188462422f5d2d81109a5837860/189_0_4858_3886/master/4858.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=d63021c41ae9a2181dc6c8cec66e0ea9",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "h",
-          "text": "Introduction: UK house price growth ground to a halt in 2026"
-        },
-        {
-          "type": "p",
-          "text": "Good morning, and welcome to our rolling coverage of business, the financial markets and the world economy."
-        },
-        {
-          "type": "p",
-          "text": "House price growth across the UK has stalled this year, new data shows, after rising interest rates pushed up borrowing costs and spooked households."
-        },
-        {
-          "type": "p",
-          "text": "Building society Nationwide’s latest house price data, just released, shows that the price of an average home fell by 0.1% year-on-year in December. That’s the weakest performance since January 2024."
-        },
-        {
-          "type": "p",
-          "text": "On a monthly basis, prices fell by 0.4% in December – the fourth monthly fall in a row."
-        },
-        {
-          "type": "p",
-          "text": "This pulled the average house price down to £270,693."
-        },
-        {
-          "type": "image",
-          "src": "https://i.guim.co.uk/img/media/c349228e7fbc4d0266a8d583fb3fe38c26c99b89/0_0_812_315/master/812.jpg?width=465&dpr=1&s=none&crop=none",
-          "caption": "Illustration: Nationwide"
-        },
-        {
-          "type": "p",
-          "text": "The housing market was hurt by the Iran war, as the jump in the oil price pushed up inflation, prompting the Bank of England to raise interest rates – and encouraging City traders to predict further hikes."
-        },
-        {
-          "type": "p",
-          "text": "Robert Gardner, Nationwide’s chief economist, explains:"
-        },
-        {
-          "type": "quote",
-          "text": "double quotation mark“The housing market had entered 2026 with a reasonable degree of momentum. Mortgage approvals for house purchase were running close to pre-pandemic norms in the early part of the year, supported by a gradual improvement in affordability as earnings continued to outpace house price growth and borrowing costs steadily moderated. “But momentum faded as the year progressed as the conflict in the Middle East drove up energy prices, reigniting inflation concerns and expectations of Bank Rate hikes. This pushed up the market interest rates that underpin fixed-rate mortgage pricing and weighed on household confidence."
-        },
-        {
-          "type": "h",
-          "text": "The agenda"
-        },
-        {
-          "type": "list",
-          "ordered": false,
-          "items": [
-            "7am GMT: Nationwide’s December house price index",
-            "11am GMT: French jobless data",
-            "Noon GMT: US weekly mortgage approvals data"
-          ]
-        },
-        {
-          "type": "p",
-          "text": "Key events"
-        },
-        {
-          "type": "list",
-          "ordered": false,
-          "items": [
-            "9m agoMeta AI chief apologises for 'totally dumb and wrong' language about 'stupid' humans",
-            "43m agoUK house prices stagnate: what the experts say",
-            "1h agoNationwide expects house prices to rise by 1% in 2027",
-            "1h agoThe regional picture: North was the best performing region in Q4",
-            "1h agoIntroduction: UK house price growth ground to a halt in 2026"
-          ]
-        },
-        {
-          "type": "h",
-          "text": "Meta AI chief apologises for 'totally dumb and wrong' language about 'stupid' humans"
-        },
-        {
-          "type": "p",
-          "text": "Overnight, Meta’s chief AI officer has apologised after a leaked recording revealed he used offensive language at an event this summer."
-        },
-        {
-          "type": "p",
-          "text": "The New York Times reported that Alexandr Wang had described humans as “stupid” and “retards”, as he explained how AI will be better at making money and building businesses than people."
-        },
-        {
-          "type": "p",
-          "text": "According to the NYT:"
-        },
-        {
-          "type": "quote",
-          "text": "double quotation mark“We will all recognise that obviously the A.I. is going to be better at making money than us,” he told the gathered entrepreneurs. “We’re such retards. Humans are so stupid."
-        },
-        {
-          "type": "p",
-          "text": "Wang has now apologized for his “totally dumb and wrong” language, adding:"
-        },
-        {
-          "type": "quote",
-          "text": "double quotation markAs Meta’s Chief AI Officer, I take seriously the risks associated with AI and believe it is important to discuss and debate them, but I firmly believe those risks can be mitigated which is the work we’re doing every day in our lab."
-        },
-        {
-          "type": "p",
-          "text": "During the discussion, Wang also argued it will become apparent that “capitalism is a false aim”, and a different economic system will be needed in the AI age."
-        },
-        {
-          "type": "p",
-          "text": "The NYT reports that Wang said he had developed a “sinking feeling” that these tech giants would become a “siphon” that “slowly hollowed out the entirety of human society and economy, kind of like slurping a bone marrow.”"
-        },
-        {
-          "type": "h",
-          "text": "UK house prices stagnate: what the experts say"
-        },
-        {
-          "type": "p",
-          "text": "Here’s some early reaction to this morning’s house price data from Nationwide, showing prices fell slightly over the last year."
-        },
-        {
-          "type": "p",
-          "text": "Karen Noye, mortgage expert at wealth manager Quilter:"
-        },
-        {
-          "type": "quote",
-          "text": "double quotation mark “The housing market will be hoping for a fresh start in 2027 after a year in which affordability pressures and stubbornly high borrowing costs have kept buyers largely on the sidelines. Nationwide’s latest figures show house prices fell by 0.4% in December and by 0.1% annually, bringing the average UK property price to £270,693. “2026 has been a difficult year for the housing market, with the conflict in the Middle East, rising energy prices and persistent inflation repeatedly shifting expectations for interest rates. The resulting uncertainty has weighed on buyer confidence, while the cost of both buying a home and borrowing the money to pay for it has continued to stretch household finances. With little prospect of significant relief in the near term, many prospective buyers have understandably been reluctant to commit. “The Bank of England’s decision to hold interest rates at its latest meeting offered some temporary breathing space, but it is unlikely to make much difference to mortgage borrowers. A rate rise is still widely expected in February, and lenders will already have factored this into their pricing. With the anticipated increase merely delayed rather than taken off the table, affordability remains under pressure as we enter the new year."
-        },
-        {
-          "type": "p",
-          "text": "Tomer Aboody, founding director of specialist lender MT Finance, says:"
-        },
-        {
-          "type": "quote",
-          "text": "double quotation mark “Higher living costs, combined with rising mortgage rates, are deterring buyers from transacting unless they have to, which is having an impact on prices. Those buyers who are determined to proceed are in a good position to negotiate with sellers due to the slowdown in enquiries. “Affordability is the major issue, with interest rates – which have been held steady for a while – now subject to change, as the Bank of England contemplates further increases on the back of rising inflation."
-        },
-        {
-          "type": "p",
-          "text": "Nigel Bishop of Recoco Property Search says:"
-        },
-        {
-          "type": "quote",
-          "text": "double quotation mark“December concluded this year’s subdued property market with weakened buyer demand. House price growth remained limited and, in some parts of the UK, property values declined. More vendors have put their property up for sale this month which should trigger an uplift in viewings in the New Year but is unlikely to boost prices as supply continues to outweigh demand.”"
-        },
-        {
-          "type": "image",
-          "src": "https://i.guim.co.uk/img/media/81dd63fcd022d697d88286f7f8e0cf8f32283d13/0_0_3355_2191/master/3355.jpg?width=465&dpr=1&s=none&crop=none",
-          "caption": "Photograph: Nationwide"
-        },
-        {
-          "type": "h",
-          "text": "Nationwide expects house prices to rise by 1% in 2027"
-        },
-        {
-          "type": "p",
-          "text": "With the new year almost upon us, what might happen to the UK housing market over the next 12 months?"
-        },
-        {
-          "type": "p",
-          "text": "Nationwide predict house prices will rise by “a modest 1% in 2027”, after stalling over the last year."
-        },
-        {
-          "type": "p",
-          "text": "But they caution that this depends on how the broader economy develops and how energy prices and market interest rates change."
-        },
-        {
-          "type": "p",
-          "text": "The financial markets predict the Bank of England will raise UK interest rates at least twice next year, which would lift its base rate to 4.5%."
-        },
-        {
-          "type": "p",
-          "text": "It’s notable how the North-South divide in UK houses has narrowed this year."
-        },
-        {
-          "type": "p",
-          "text": "Nationwide’s Robert Gardner says:"
-        },
-        {
-          "type": "quote",
-          "text": "double quotation mark“Broadly speaking, this continues a longer-term trend of stronger house price growth in less expensive parts of the country, which has led to a significant narrowing in regional house price differences over the past decade. For example, average house prices in London have fallen from 230% of the UK average in 2016, to 198% in 2023 and 191% today. Indeed, the ratio between average prices in the most and least expensive regions has declined from 3.8 to around 3.0 over the same period."
-        },
-        {
-          "type": "h",
-          "text": "The regional picture: North was the best performing region in Q4"
-        },
-        {
-          "type": "p",
-          "text": "Nationwide also reports that the North of England replaced Northern Ireland as the best performing region in the last quarter of 2026, with prices up 5.4% year on year."
-        },
-        {
-          "type": "p",
-          "text": "East Midlands was the weakest performing region, with an annual decline of 2.3% in Q4."
-        },
-        {
-          "type": "p",
-          "text": "Prices rose in six UK regions, and fell in seven, as this chart shows:"
-        },
-        {
-          "type": "image",
-          "src": "https://i.guim.co.uk/img/media/96e42ffaffa8ea4e8104fa08a053a34ea500ad8b/0_0_625_571/master/625.jpg?width=465&dpr=1&s=none&crop=none",
-          "caption": "Photograph: Nationwide"
-        },
-        {
-          "type": "list",
-          "ordered": false,
-          "items": [
-            "7am GMT: Nationwide’s December house price index",
-            "11am GMT: French jobless data",
-            "Noon GMT: US weekly mortgage approvals data"
-          ]
         }
       ],
       "truncated": false,
@@ -16261,58 +16133,6 @@
       "fx": 6,
       "source_of_text": "summary",
       "why": "headline only by design — this outlet blocks article pages"
-    },
-    {
-      "id": "cbc-4v2dtz",
-      "source": "cbc",
-      "title": "Man taken to hospital after electronic charger burns him on Toronto-bound United flight",
-      "summary": "A man has been taken to hospital after sustaining burns from an electronic charging device on a Toronto-bound United flight at Chicago's O'Hare airport on Tuesday night.",
-      "byline": "Eleanor Yuneun Park",
-      "section": "News/Canada/Toronto",
-      "published": "2026-12-30T03:58:04.000Z",
-      "firstSeen": "2026-12-30T04:01:12.463Z",
-      "url": "https://www.cbc.ca/news/canada/toronto/united-flight-ohare-airport-electronic-charger-9.7476929?cmp=rss",
-      "image": {
-        "src": "https://i.cbc.ca/ais/1d17e0f8-aeaf-47d5-a0dc-580c11e6a820,1798601697782/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C213%2C6000%2C3375%29%3BResize%3D620",
-        "caption": "A man was taken to hospital after suffering burns from an electronic charging device in a Toronto-bound United flight in Chicago. (Gene J. Puskar/AP)"
-      },
-      "blocks": [
-        {
-          "type": "h",
-          "text": "Incident happened Tuesday evening at Chicago's O'Hare airport before takeoff"
-        },
-        {
-          "type": "p",
-          "text": "A man has been taken to hospital after sustaining burns from an electronic charging device on a Toronto-bound United flight at Chicago's O'Hare airport on Tuesday night."
-        },
-        {
-          "type": "p",
-          "text": "Chicago police say the incident happened around 7:10 p.m. A customer's personal electronic device caught fire, and the flight returned to the gate before takeoff, according to United Airlines."
-        },
-        {
-          "type": "p",
-          "text": "The man was taken to Resurrection hospital in \"fair condition,\" police say, adding that the incident is classified as a non-criminal, accidental injury."
-        },
-        {
-          "type": "p",
-          "text": "About 162 passengers of the flight were deplaned and the airline arranged for another aircraft to Toronto, according to United Airlines."
-        },
-        {
-          "type": "p",
-          "text": "Six crew were onboard, and no additional injuries have been reported, the airline says."
-        },
-        {
-          "type": "h",
-          "text": "ABOUT THE AUTHOR"
-        },
-        {
-          "type": "p",
-          "text": "Eleanor Yuneun Park is a journalist at CBC Toronto. She previously worked as a Content Editor at the Globe & Mail. She has an honours bachelor of arts in English and Religion from the University of Toronto. You can reach her at eleanor.yuneun.park@cbc.ca."
-        }
-      ],
-      "truncated": false,
-      "fx": 6,
-      "source_of_text": "page"
     },
     {
       "id": "abs-1yvrxdp",
