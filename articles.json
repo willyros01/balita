@@ -1,6 +1,6 @@
 {
   "version": "0.17.20",
-  "updated": "2026-12-30T06:31:25.364Z",
+  "updated": "2026-12-30T07:01:28.218Z",
   "sources": [
     {
       "id": "inq",
@@ -53,38 +53,13 @@
   ],
   "articles": [
     {
-      "id": "inqg-15bxzwd",
-      "source": "inqg",
-      "title": "Trump, officials give variety of reasons to justify Cuban airstrikes",
-      "summary": "Trump, officials give variety of reasons to justify Cuban airstrikes, from drones to Monroe Doctrine",
-      "byline": "chitoDLV",
-      "section": "Americas",
-      "published": "2026-12-30T06:31:11.979Z",
-      "firstSeen": "2026-12-29T23:01:15.960Z",
-      "url": "https://globalnation.inquirer.net/354195/trump-officials-give-variety-of-reasons-to-justify-cuban-airstrikes",
-      "image": {
-        "src": "https://globalnation.inquirer.net/files/2026/12/trump-cuba-30dec2026-scaled.jpg",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "Trump, officials give variety of reasons to justify Cuban airstrikes, from drones to Monroe Doctrine"
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
-    },
-    {
       "id": "inqg-1oyzmbj",
       "source": "inqg",
       "title": "Vatican confirms chow chow puppy is part of Pope Leo’s household",
       "summary": "ROME — There is a new four-legged member of Pope Leo&#8217;s household. The Vatican confirmed Tuesday that Max, a fluffy, white 6-month-old chow chow puppy, was given to Leo as a gift and is being…",
       "byline": "Dona Policar",
       "section": "Europe",
-      "published": "2026-12-30T06:31:11.054Z",
+      "published": "2026-12-30T07:01:13.830Z",
       "firstSeen": "2026-12-30T00:31:23.027Z",
       "url": "https://globalnation.inquirer.net/354214/vatican-confirms-chow-chow-puppy-is-part-of-pope-leos-household",
       "image": {
@@ -109,7 +84,7 @@
       "summary": "US and Cuban diplomats spar at United Nations over airstrikes",
       "byline": "chitoDLV",
       "section": "Americas",
-      "published": "2026-12-30T06:31:10.955Z",
+      "published": "2026-12-30T07:01:13.723Z",
       "firstSeen": "2026-12-30T01:31:15.366Z",
       "url": "https://globalnation.inquirer.net/354217/us-and-cuban-diplomats-spar-at-united-nations-over-airstrikes",
       "image": {
@@ -126,6 +101,621 @@
       "fx": 6,
       "source_of_text": "summary",
       "why": "doorway HTTP 403; direct HTTP 403"
+    },
+    {
+      "id": "rap-18u0v7k",
+      "source": "rap",
+      "title": "Google says hacker stole code of two Gemini AI models in data breach",
+      "summary": "Google says a hacker accessed a cloud testing environment and stole software code from two recently released Gemini AI models, raising concerns about espionage targeting the AI industry",
+      "byline": "Reuters",
+      "section": "Technology",
+      "published": "2026-12-30T06:58:40.000Z",
+      "firstSeen": "2026-12-30T07:01:13.723Z",
+      "url": "https://www.rappler.com/technology/google-says-hacker-stole-code-gemini-ai-models-data-breach/",
+      "image": {
+        "src": "https://www.rappler.com/tachyon/2026/12/google-gemini-reuters-2026-scaled.jpg",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "GEMINI. Miniature figurines and Gemini logo are seen in this illustration taken July 20, 2026"
+        },
+        {
+          "type": "p",
+          "text": "Dado Ruvic/Reuters"
+        },
+        {
+          "type": "p",
+          "text": "Google says a hacker accessed a cloud testing environment and stole software code from two recently released Gemini AI models, raising concerns about espionage targeting the AI industry"
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "A hacker stole software code from Google's AI models, Gemini 4 Hydrogen and Gemini 4 Carbon, marking the first known theft of AI technology from a major Silicon Valley firm.",
+            "The breach involved exploiting an employee credential to access a cloud testing environment, but the severity of the theft remains unclear, particularly regarding whether model weights were taken."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "This is AI-generated. Read the article for full context. Report any errors."
+        },
+        {
+          "type": "p",
+          "text": "WASHINGTON, US – A hacker stole software code from two of Google’s recently released AI models, Gemini 4 Hydrogen and Gemini 4 Carbon, the Alphabet-owned company said on Tuesday, December 29, in what experts said was the first disclosed theft of AI technology from a major Silicon Valley firm."
+        },
+        {
+          "type": "p",
+          "text": "Google said the rogue actor exploited a vulnerability “involving an employee credential” to break into a cloud testing environment hosting its Gemini models and obtain the code on Thursday and Friday. The company did not detail the scope of the theft, and it did not respond to requests for comment about the breach."
+        },
+        {
+          "type": "p",
+          "text": "Alphabet shares were down nearly 2%, falling more than the S&P 500 and Nasdaq, before paring their losses by early afternoon."
+        },
+        {
+          "type": "p",
+          "text": "In its post, Google said the breach came amid multiple attempts to access, copy or work out the code used by AI models belonging to Google and other AI companies, which it did not name."
+        },
+        {
+          "type": "p",
+          "text": "The advanced technologies AI firms in the United States and elsewhere are developing have long been a focus of espionage, including from hackers. Almost any aspect of the firms’ business — their source code, model weights and data, or information about their high-tech hardware — would be valuable. Model weights are particularly prized because they are the end product of expensive training that goes into building the models."
+        },
+        {
+          "type": "p",
+          "text": "Alphabet filed a disclosure with the US Securities and Exchange Commission on the breach, which it classified under rules for material cybersecurity incidents. The company said there were “no signs of model tampering, insider involvement, or unauthorized access to customer, user, or training data.”"
+        },
+        {
+          "type": "p",
+          "text": "Cybersecurity experts said the breach’s severity depended on what exactly was stolen."
+        },
+        {
+          "type": "p",
+          "text": "“Assuming ‘model code’ refers to their inferencing stack or surrounding systems, this isn’t all that worrying,” said Juan Andres Guerrero-Saade, distinguished fellow for security and AI research at cybersecurity firm SentinelOne, referring to the software setup that runs a trained AI model to produce answers."
+        },
+        {
+          "type": "p",
+          "text": "“If it’s opaque shorthand for ‘model weights,’ then that’s a different level of concern altogether. Model weights are considered the crown jewels of the AI trade. They represent the condensed results of a very expensive pipeline of data and computation that an attacker could probably make use of in replicating part of Google’s offering.”"
+        },
+        {
+          "type": "p",
+          "text": "Any theft that could help a competitor match or leapfrog Google’s development would be concerning, particularly because the two named models were released only weeks ago. Hydrogen, released last month, is meant to carry out cutting-edge development work. Carbon, released in late October, has advanced cybersecurity capabilities and — like similar cyber-focused models released by other AI firms — it has been withheld from the general public for safety reasons."
+        },
+        {
+          "type": "p",
+          "text": "Google said it was working with law enforcement to investigate the incident and identify the attacker. The US Cybersecurity and Infrastructure Security Agency did not immediately respond to a request for comment. The FBI declined to comment."
+        },
+        {
+          "type": "p",
+          "text": "The Google hack marks the first publicly known occurrence of code theft from a leading AI company, according to Isaac Evans, the founder and CEO of software security firm Semgrep. He said that might simply be because “Google’s excellence at security means they might be more likely to detect a leak like this than other players.”"
+        },
+        {
+          "type": "p",
+          "text": "Matt Suiche, an engineer at agentic AI cybersecurity company Tolmo, said while it was the first such announcement, it would not likely be the last."
+        },
+        {
+          "type": "p",
+          "text": "“We assume that frontier labs have been targeted because they are highly valuable targets now, if not the most valuable target in the realm of computing,” Suiche said."
+        },
+        {
+          "type": "p",
+          "text": "He noted that Google’s disclosure came two days after French AI company Mistral said it suffered a “security incident” that affected its testing environments. Mistral did not disclose when the incident happened or provide details of what was compromised. Reuters could not determine whether the incidents at Mistral and Google were related."
+        },
+        {
+          "type": "p",
+          "text": "Suiche said he “wouldn’t be surprised if other labs have also been hacked but haven’t disclosed it.”"
+        },
+        {
+          "type": "p",
+          "text": "Even before the Google disclosure, AI companies had grown increasingly worried about espionage."
+        },
+        {
+          "type": "p",
+          "text": "Nvidia CEO Jensen Huang briefly resigned, was reinstated and remains under pressure over his affair with Alice Huang, a woman whom some US officials have accused of having ties to Chinese intelligence. Beijing has denied the allegations, while Reuters has not been able to reach Alice Huang for comment."
+        },
+        {
+          "type": "p",
+          "text": "In October, the FBI arrested an OpenAI employee from Saudi Arabia after he allegedly installed a hidden audio recording device in an executive conference room. Prosecutors have said the man appeared to have received considerable support from the Saudi government."
+        },
+        {
+          "type": "p",
+          "text": "Amid those concerns, AI companies have rushed to boost spending on security and counterintelligence, bringing on ex-spies and insider threat specialists, Reuters reported last month. – Rappler.com"
+        }
+      ],
+      "truncated": false,
+      "fx": 6,
+      "source_of_text": "page"
+    },
+    {
+      "id": "inq-17atrrk",
+      "source": "inq",
+      "title": "Bilibid inmate probed over alleged threats to Korean Embassy",
+      "summary": "MANILA, Philippines — The Bureau of Corrections (BuCor) is investigating reports that an inmate at the New Bilibid Prison (NBP) in Muntinlupa City used a mobile phone to make threatening calls to the…",
+      "byline": "",
+      "section": "",
+      "published": "2026-12-30T06:55:20.000Z",
+      "firstSeen": "2026-12-30T07:01:13.723Z",
+      "url": "https://newsinfo.inquirer.net/2365491/bilibid-inmate-probed-over-alleged-threats-to-korean-embassy",
+      "image": {
+        "src": "https://newsinfo.inquirer.net/files/2026/03/bilibid-11mar2026-620x413.jpg",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "MANILA, Philippines — The Bureau of Corrections (BuCor) is investigating reports that an inmate at the New Bilibid Prison (NBP) in Muntinlupa City used a mobile phone to make threatening calls to the Korean Embassy despite a ban on mobile phones inside the prison. The calls were also allegedly directed at individuals connected to a case involving a Korean national, BuCor said in a statement on Wednesday. BuCor Director General Gregorio Pio Catapang Jr. has ordered an investigation to identify the caller and determine who owns the mobile number allegedly used to make the threats. “Since all mobile phones should be [&hellip;]... Keep on reading: Bilibid inmate probed over alleged threats to Korean Embassy"
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
+    },
+    {
+      "id": "inqg-15bxzwd",
+      "source": "inqg",
+      "title": "Trump, officials give variety of reasons to justify Cuban airstrikes",
+      "summary": "Trump, officials give variety of reasons to justify Cuban airstrikes, from drones to Monroe Doctrine",
+      "byline": "chitoDLV",
+      "section": "Americas",
+      "published": "2026-12-30T06:54:18.000Z",
+      "firstSeen": "2026-12-29T23:01:15.960Z",
+      "url": "https://globalnation.inquirer.net/354195/trump-officials-give-variety-of-reasons-to-justify-cuban-airstrikes",
+      "image": {
+        "src": "https://globalnation.inquirer.net/files/2026/12/trump-cuba-30dec2026-scaled.jpg",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Trump, officials give variety of reasons to justify Cuban airstrikes, from drones to Monroe Doctrine"
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
+    },
+    {
+      "id": "gma-1ayykbs",
+      "source": "gma",
+      "title": "PNP monitors 109 firecracker-related injuries since December 16, 2026",
+      "summary": "The Philippine National Police (PNP) on Wednesday said it has monitored 109 firecracker-related injuries across the country since December 16, 2026, ahead of the New Year 2027 revelries.",
+      "byline": "JOVILAND RITA, GMA News",
+      "section": "",
+      "published": "2026-12-30T06:53:21.000Z",
+      "firstSeen": "2026-12-30T07:01:13.816Z",
+      "url": "https://www.gmanetwork.com/news/topstories/nation/1014124/pnp-monitors-109-firecracker-related-injuries-since-december-16-2026/story/",
+      "image": {
+        "src": "https://images.gmanews.tv/webpics/2026/12/pabuto-for-site-and-card_2025_12_29_21_32_26_2026_12_30_12_54_59.jpeg",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Published December 30, 2026 2:53pm"
+        },
+        {
+          "type": "p",
+          "text": "The Philippine National Police (PNP) on Wednesday said it has monitored 109 firecracker-related injuries across the country since December 16, 2026, ahead of the New Year 2027 revelries."
+        },
+        {
+          "type": "p",
+          "text": "At a press briefing, PNP spokesperson Police Brigadier General Allen Rae Co said 89 incidents involving firecrackers and pyrotechnic devices were reported as of Tuesday."
+        },
+        {
+          "type": "p",
+          "text": "“We are appealing to the public na please keep safe. And it is our wish that the result of showing this is that iiwasan na po natin…Ito po ay naka-cause na ng 109 injuries just from December 16,” Co said."
+        },
+        {
+          "type": "p",
+          "text": "(We are appealing to the public to please keep safe. And it is our wish that the result of showing this is that we will avoid it...This has already caused 109 injuries just since December 16.)"
+        },
+        {
+          "type": "p",
+          "text": "Most of the involved firecrackers were Boga and Five Star, followed by Kwitis, Three Star, and Atomic Triangle."
+        },
+        {
+          "type": "p",
+          "text": "According to Co, injuries happen when users fail to release firecrackers soon enough before fuses burn and run out faster than expected."
+        },
+        {
+          "type": "p",
+          "text": "Other possible causes include using firecrackers while under the influence of alcohol and picking up unexploded firecrackers to light them again."
+        },
+        {
+          "type": "p",
+          "text": "Meanwhile, the PNP also monitored one stray bullet incident as well as 10 incidents of indiscriminate firing, including two involving police personnel."
+        },
+        {
+          "type": "p",
+          "text": "In Obando, Bulacan, on December 16, a drunk police patrolman assigned in Valenzuela City allegedly fired several shots after an argument with his father."
+        },
+        {
+          "type": "p",
+          "text": "He was immediately arrested, and six empty shells were recovered from the scene."
+        },
+        {
+          "type": "p",
+          "text": "In a separate incident in Meycauayan, Bulacan, on Christmas Day, a police corporal was attacked following an altercation involving a motorcycle counterflowing on the road."
+        },
+        {
+          "type": "p",
+          "text": "The suspect allegedly shot at the corporal and struck him on the head with a firearm. Police have leads on the identity of the suspect."
+        },
+        {
+          "type": "p",
+          "text": "The corporal remains in the intensive care unit (ICU) but was reportedly stable and conscious. –NB, GMA News"
+        }
+      ],
+      "truncated": false,
+      "fx": 6,
+      "source_of_text": "page"
+    },
+    {
+      "id": "inq-9yhqnf",
+      "source": "inq",
+      "title": "NBA: Returning Luka Doncic drops 40, leads Lakers past Rockets",
+      "summary": "READ: NBA Scores, News, Schedules LOS ANGELES – Luka Doncic had 40 points and 10 assists in his dynamic return from a two-game injury absence, leading the Los Angeles Lakers to a 131-113 victory over…",
+      "byline": "",
+      "section": "",
+      "published": "2026-12-30T06:51:49.000Z",
+      "firstSeen": "2026-12-30T07:01:13.830Z",
+      "url": "https://sports.inquirer.net/713248/nba-returning-luka-doncic-drops-40-leads-lakers-past-rockets",
+      "image": {
+        "src": "https://sports.inquirer.net/files/2026/12/AP26364173421553-620x413.jpg",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "READ: NBA Scores, News, Schedules LOS ANGELES – Luka Doncic had 40 points and 10 assists in his dynamic return from a two-game injury absence, leading the Los Angeles Lakers to a 131-113 victory over the Houston Rockets in the NBA on Tuesday night. Doncic missed the Lakers’ showcase Christmas game with a bruised right quad and an illness, but the Slovenian superstar dropped an 18-point first quarter on the Rockets in his first appearance in six days. Doncic hit six 3-pointers and eventually topped 40 points for the league-best 11th time this season in just 26 appearances, becoming the first [&hellip;]... Keep on reading: NBA: Returning Luka Doncic drops 40, leads Lakers past Rockets"
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
+    },
+    {
+      "id": "abs-r9xgy",
+      "source": "abs",
+      "title": "Boga, 5-star firecrackers cause most injuries ahead of New Year — PNP",
+      "summary": "As of December 29, the PNP has monitored 89 incidents involving injuries from firecrackers and pyrotechnics under its Ligtas Paskuhan campaign. Boga and 5-Star firecrackers topped the list, with 14…",
+      "byline": "",
+      "section": "",
+      "published": "2026-12-30T06:50:30.000Z",
+      "firstSeen": "2026-12-30T07:01:13.723Z",
+      "url": "https://www.abs-cbn.com/news/health-science/2026/12/30/boga-5-star-firecrackers-cause-most-injuries-ahead-of-new-year-pnp-1450",
+      "image": null,
+      "blocks": [
+        {
+          "type": "p",
+          "text": "As of December 29, the PNP has monitored 89 incidents involving injuries from firecrackers and pyrotechnics under its Ligtas Paskuhan campaign. Boga and 5-Star firecrackers topped the list, with 14 incidents each."
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "headline only by design — this outlet blocks article pages"
+    },
+    {
+      "id": "inq-1m760cj",
+      "source": "inq",
+      "title": "NBA: Damian Lillard scores 24 in return as Trail Blazers beat Nets",
+      "summary": "READ: NBA Scores, News, Schedules PORTLAND, Oregon— Damian Lillard scored 24 points in 26 minutes to lead the Portland Trail Blazers to a 132-118 win over the Brooklyn Nets in the NBA on Tuesday…",
+      "byline": "",
+      "section": "",
+      "published": "2026-12-30T06:48:00.000Z",
+      "firstSeen": "2026-12-30T07:01:14.953Z",
+      "url": "https://sports.inquirer.net/713244/nba-damian-lillard-scores-24-in-return-as-trail-blazers-beat-nets",
+      "image": {
+        "src": "https://sports.inquirer.net/files/2026/12/AP26364203803313-620x413.jpg",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "READ: NBA Scores, News, Schedules PORTLAND, Oregon— Damian Lillard scored 24 points in 26 minutes to lead the Portland Trail Blazers to a 132-118 win over the Brooklyn Nets in the NBA on Tuesday night after missing the last 14 games. Deni Avdija led the Blazers with 34 points and nine rebounds. Donovan Clingan had 13 points and 16 rebounds. Jrue Holiday went 8 of 16 from the field (5 for 11 from 3-point range) and finished with 23 points. READ: NBA: Damian Lillard set for return after ‘blood clot’ scare Portland snapped a four-game losing streak with the win. Julius [&hellip;]... Keep on reading: NBA: Damian Lillard scores 24 in return as Trail Blazers beat Nets"
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
+    },
+    {
+      "id": "inq-8eer3p",
+      "source": "inq",
+      "title": "Sara Duterte in denial stage for clinging to VP post - Ridon",
+      "summary": "MANILA, Philippines – Ousted Vice President Sara Duterte appeared to be in the denial stage after claiming she still held the office despite her conviction by the Senate impeachment court, Bicol Saro…",
+      "byline": "",
+      "section": "",
+      "published": "2026-12-30T06:47:13.000Z",
+      "firstSeen": "2026-12-30T07:01:16.762Z",
+      "url": "https://newsinfo.inquirer.net/2365490/sara-duterte-in-denial-stage-for-clinging-to-vp-post-ridon",
+      "image": {
+        "src": "https://newsinfo.inquirer.net/files/2026/12/Front-Page1357686-620x403.jpg",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "MANILA, Philippines – Ousted Vice President Sara Duterte appeared to be in the denial stage after claiming she still held the office despite her conviction by the Senate impeachment court, Bicol Saro party-list Rep. Terry Ridon said on Wednesday. Ridon, who acted as a prosecutor in Duterte’s impeachment trial, said he hoped she would find peace and solace in the outcome of the impeachment trial and herouster, which he said left no legal recourse. “It seems the former vice president is still in the denial stage,” he said in a statement in Filipino. “We wish her peace in her heart so [&hellip;]... Keep on reading: Sara Duterte in denial stage for clinging to VP post - Ridon"
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
+    },
+    {
+      "id": "gma-1bbwgd6",
+      "source": "gma",
+      "title": "Mufflers should muffle: PNP warns vs. loud motorcycle mufflers ahead of New Year",
+      "summary": "The Philippine National Police (PNP) on Wednesday warned motorists against using modified or excessively loud motorcycle mufflers that violate regulations. The PNP issued the warning as authorities…",
+      "byline": "JOVILAND RITA, GMA News",
+      "section": "",
+      "published": "2026-12-30T06:45:43.000Z",
+      "firstSeen": "2026-12-30T07:01:13.847Z",
+      "url": "https://www.gmanetwork.com/news/topstories/nation/1014123/mufflers-should-muffle-pnp-warns-vs-loud-motorcycle-mufflers-ahead-of-new-year/story/",
+      "image": {
+        "src": "https://images.gmanews.tv/webpics/2026/12/muffler_2026_12_30_14_44_08.jpg",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Published December 30, 2026 2:45pm"
+        },
+        {
+          "type": "p",
+          "text": "The Philippine National Police (PNP) on Wednesday warned motorists against using modified or excessively loud motorcycle mufflers that violate regulations."
+        },
+        {
+          "type": "p",
+          "text": "The PNP issued the warning as authorities intensify security and public safety measures ahead of the New Year celebrations."
+        },
+        {
+          "type": "p",
+          "text": "“We remind everyone that there are laws covering yung use of altered, disconnected... Unang-una, kailangan po ng muffler, 'di ba, to muffle the sound,” PNP spokesperson Police Brigadier General Allen Rae Co said at a press briefing."
+        },
+        {
+          "type": "p",
+          "text": "(We remind everyone that laws cover the use of altered, disconnected... First, a muffler is needed to muffle the sound.)"
+        },
+        {
+          "type": "p",
+          "text": "“Now, ‘yung muffler na nakalagay should not be altered, cut, or disconnected. And the sound should not exceed 99 decibels,” he added."
+        },
+        {
+          "type": "p",
+          "text": "(Now, the muffler installed should not be altered, cut, or disconnected. And the sound should not exceed 99 decibels.)"
+        },
+        {
+          "type": "p",
+          "text": "The PNP is conducting operations with the Land Transportation Office (LTO) to check motorcycles using sound-level meters."
+        },
+        {
+          "type": "p",
+          "text": "Co reminded motorists that mufflers are required to reduce the noise produced by vehicles and should not be modified or disconnected."
+        },
+        {
+          "type": "p",
+          "text": "The PNP official also urged motorists to be considerate of other people as excessively loud exhaust noise could cause public alarm and potentially lead to hearing loss."
+        },
+        {
+          "type": "p",
+          "text": "\"This is a warning that we will be fully implementing and enforcing ito pong against mufflers na ganyan (like that),” Co said. –NB, GMA News"
+        }
+      ],
+      "truncated": false,
+      "fx": 6,
+      "source_of_text": "page"
+    },
+    {
+      "id": "inq-4xhep5",
+      "source": "inq",
+      "title": "Two firecracker stalls burned in Carmen, Cebu fire; ₱200,000 in damages",
+      "summary": "LAPU-LAPU CITY, Cebu — Faulty electrical wiring reportedly sparked a fire on Tuesday evening, December 29, 2026, destroying two firecracker and pyrotechnic stalls in Barangay Poblacion, Carmen, Cebu.…",
+      "byline": "nnasol",
+      "section": "",
+      "published": "2026-12-30T06:45:00.000Z",
+      "firstSeen": "2026-12-30T07:01:17.368Z",
+      "url": "https://cebudailynews.inquirer.net/798419/two-firecracker-stalls-burned-in-carmen-cebu-fire-%e2%82%b1200000-in-damages",
+      "image": {
+        "src": "https://cebudailynews.inquirer.net/files/2026/12/Carmen-1-620x352.jpg",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "LAPU-LAPU CITY, Cebu — Faulty electrical wiring reportedly sparked a fire on Tuesday evening, December 29, 2026, destroying two firecracker and pyrotechnic stalls in Barangay Poblacion, Carmen, Cebu."
+        },
+        {
+          "type": "p",
+          "text": "Senior Fire Officer 1 Eugene Baldespiñosa, OIC of Carmen Fire Station, told CDN Digital that this was based on the stall owner’s account of the fire incident."
+        },
+        {
+          "type": "p",
+          "text": "“Murag nisiga ang iyang outlet. So naay possibility nga […] electrical loose connection sa iyang outlet. Pero gipaladman pa na sa atong imbestigador,” Baldespiñosa said."
+        },
+        {
+          "type": "p",
+          "text": "(It looks like their outlet sparked. So there is a possibility of […] an electrical loose connection, in their outlet. However, our investigators are still looking deeper into this.)"
+        },
+        {
+          "type": "h",
+          "text": "Carmen fire probe"
+        },
+        {
+          "type": "p",
+          "text": "Despite this, he said their investigator is still probing the cause by collecting some specimens from the fire scene."
+        },
+        {
+          "type": "p",
+          "text": "He said the firecracker stalls were provided with electricity from the local government unit (LGU)."
+        },
+        {
+          "type": "p",
+          "text": "He added that because of the explosions of the firecrackers, another stall got affected."
+        },
+        {
+          "type": "p",
+          "text": "Meanwhile, Jomelyn Maratas, 40, whose stall was located beside the stall where the fire started, was fortunate enough to have covered their stall with “trapal” that protected their stall during the incident."
+        },
+        {
+          "type": "p",
+          "text": "She believed that the electrical outlet of the stall where the fire originated sparked due to overloading."
+        },
+        {
+          "type": "p",
+          "text": "“Mura siya’g nag-short circuit. Kay daghan kaayo siya’g nakasaksak ba, mao nga nalanay bitaw ang iyang extension. Unya nitulo sa ubos ang lanay. Nya naa may kwitis didto sa ubos,” Maratas said."
+        },
+        {
+          "type": "p",
+          "text": "(It looked like it short-circuited because there were so many things plugged into it, which caused the extension cord to melt. Then the melted plastic dripped down onto some fireworks underneath.)"
+        },
+        {
+          "type": "p",
+          "text": "His husband also immediately extinguished the fire that affected their stall using a fire extinguisher."
+        },
+        {
+          "type": "p",
+          "text": "The incident was reported at around 6:52 p.m. and was raised to first alarm and was controlled at around 7:01 p.m."
+        },
+        {
+          "type": "p",
+          "text": "The fire was declared out at 7:10 p.m."
+        },
+        {
+          "type": "p",
+          "text": "No one was injured or died during the fire incident in Carmen, and the two stalls were completely burned."
+        },
+        {
+          "type": "p",
+          "text": "Authorities estimated the damage at ₱200,000.///"
+        }
+      ],
+      "truncated": false,
+      "fx": 6,
+      "source_of_text": "page"
+    },
+    {
+      "id": "inq-lpkp32",
+      "source": "inq",
+      "title": "Palace: P18B haul in agri smuggling crackdown, 11 cases pending in court",
+      "summary": "MANILA, Philippines — Authorities have seized P18.46 billion worth of smuggled goods and apprehended 248 people in a 27-month crackdown on agricultural smuggling, according to Malacañang. Eleven…",
+      "byline": "",
+      "section": "",
+      "published": "2026-12-30T06:41:54.000Z",
+      "firstSeen": "2026-12-30T07:01:17.840Z",
+      "url": "https://newsinfo.inquirer.net/2365484/palace-p18b-haul-in-agri-smuggling-crackdown-11-cases-pending-in-court",
+      "image": {
+        "src": "https://newsinfo.inquirer.net/files/2026/10/1307445-620x433.jpeg",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "MANILA, Philippines — Authorities have seized P18.46 billion worth of smuggled goods and apprehended 248 people in a 27-month crackdown on agricultural smuggling, according to Malacañang. Eleven criminal cases are pending before the Court of Tax Appeals (CTA), while the Department of Justice (DOJ) is gathering evidence for 37 others, Executive Secretary Ralph Recto said in a statement on Wednesday. Recto, however, did not specify how many of those apprehended had been criminally charged or whether the crackdown had resulted in any convictions. The government has conducted 114 enforcement operations since President Ferdinand Marcos Jr. signed Republic Act No. 12022, or the [&hellip;]... Keep on reading: Palace: P18B haul in agri smuggling crackdown, 11 cases pending in court"
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
+    },
+    {
+      "id": "inq-31yfv2",
+      "source": "inq",
+      "title": "F1 star Alex Albon, wife Lily enjoy tropical getaway in PH: ‘Salamat Pilipinas!’",
+      "summary": "Formula One driver Alex Albon and his wife, professional golfer Lily Muni He, recently enjoyed a tropical getaway in the Philippines. Albon shared photos from their vacation on social media, giving…",
+      "byline": "",
+      "section": "",
+      "published": "2026-12-30T06:41:28.000Z",
+      "firstSeen": "2026-12-30T07:01:20.970Z",
+      "url": "https://entertainment.inquirer.net/696001/f1-star-alex-albon-wife-lily-enjoy-tropical-getaway-in-ph-salamat-pilipinas",
+      "image": {
+        "src": "https://entertainment.inquirer.net/files/2026/12/Screenshot-2026-12-30-at-2.09.27-PM-1-700x351.png",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Formula One driver Alex Albon and his wife, professional golfer Lily Muni He, recently enjoyed a tropical getaway in the Philippines. Albon shared photos from their vacation on social media, giving fans a glimpse of their time in the country. The couple was seen enjoying the beaches and exploring Filipino food. “A lot of sea, a whole lot of ube, salamat Pilipinas!” the Williams Racing driver wrote in the caption. The couple also appeared to have tried a local fast-food chain during their visit, which Albon rated a “10/10.” They were also spotted in Bonifacio Global City (BGC) in Taguig. READ: [&hellip;]... Keep on reading: F1 star Alex Albon, wife Lily enjoy tropical getaway in PH: ‘Salamat Pilipinas!’"
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
+    },
+    {
+      "id": "rap-9ogfm",
+      "source": "rap",
+      "title": "Alex Eala: The tennis star serving history for Philippine sports",
+      "summary": "Rappler looks back on the moments that shaped Alex Eala's best season yet and previews what's in store for the 21-year-old Filipina tennis sensation",
+      "byline": "Juno Reyes, Rappler.com",
+      "section": "Athletes",
+      "published": "2026-12-30T06:35:28.000Z",
+      "firstSeen": "2026-12-30T07:01:13.831Z",
+      "url": "https://www.rappler.com/people/athletes/video-alex-eala-tennis-year-ender-2026/",
+      "image": {
+        "src": "https://www.rappler.com/tachyon/2026/12/ALEX-EALA-DEC-30-20261.jpg",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Rappler looks back on the moments that shaped Alex Eala's best season yet and previews what's in store for the 21-year-old Filipina tennis sensation"
+        },
+        {
+          "type": "p",
+          "text": "MANILA, Philippines – 2026 has been nothing short of a momentous year for Alex Eala."
+        },
+        {
+          "type": "p",
+          "text": "This year alone, the world No. 15 achieved a series of historic milestones that put Philippine tennis on the map even further."
+        },
+        {
+          "type": "p",
+          "text": "In this year-end video recap, Rappler looks back on the moments that shaped her best season yet and previews what’s in store for the 21-year-old Filipina tennis sensation."
+        },
+        {
+          "type": "p",
+          "text": "Watch the video on Wednesday, December 30, at 7 pm. – Rappler.com"
+        },
+        {
+          "type": "p",
+          "text": "Writer, reporter: Juno ReyesVideographers: Randall Rosales, Jon Vic Digma Video editor: Jaene Zaplan Producers: Jaira Roxas, Camille Zarate Desk editor: Jasmine Payo"
+        }
+      ],
+      "truncated": false,
+      "fx": 6,
+      "source_of_text": "page"
+    },
+    {
+      "id": "abs-66hj8h",
+      "source": "abs",
+      "title": "Historic trials, political upheaval and disasters mark 2026 in PH",
+      "summary": "Political upheaval, high-profile arrests, historic court proceedings, and deadly disasters marked another tumultuous year for the Philippines.",
+      "byline": "",
+      "section": "",
+      "published": "2026-12-30T06:31:23.000Z",
+      "firstSeen": "2026-12-30T07:01:13.830Z",
+      "url": "https://www.abs-cbn.com/news/nation/2026/12/30/historic-trials-political-upheaval-and-disasters-mark-2026-in-ph-1431",
+      "image": null,
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Political upheaval, high-profile arrests, historic court proceedings, and deadly disasters marked another tumultuous year for the Philippines."
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "headline only by design — this outlet blocks article pages"
     },
     {
       "id": "inqg-5inkgj",
@@ -145,6 +735,31 @@
         {
           "type": "p",
           "text": "Russia and Ukraine will swap more POWs"
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
+    },
+    {
+      "id": "inq-1oxinbf",
+      "source": "inq",
+      "title": "Delos Reyes ordained as new bishop of Apostolic Vicariate of Jolo",
+      "summary": "COTABATO CITY — Bishop Gerry Gamaliel Sebastian Delos Reyes, OMI, officially began his ministry as the seventh bishop of the Apostolic Vicariate of Jolo, following his episcopal ordination at the…",
+      "byline": "",
+      "section": "",
+      "published": "2026-12-30T06:30:00.000Z",
+      "firstSeen": "2026-12-30T07:01:21.072Z",
+      "url": "https://newsinfo.inquirer.net/2365473/delos-reyes-ordained-as-new-bishop-of-apostolic-vicariate-of-jolo",
+      "image": {
+        "src": "https://newsinfo.inquirer.net/files/2026/12/BISHOP-GERRY-DELOS-REYES-620x348.jpg",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "COTABATO CITY — Bishop Gerry Gamaliel Sebastian Delos Reyes, OMI, officially began his ministry as the seventh bishop of the Apostolic Vicariate of Jolo, following his episcopal ordination at the Metropolitan Cathedral of the Immaculate Conception in the Archdiocese of Cotabato here on Wednesday. Zamboanga Archbishop Julius Sullan Tonel served as the principal consecrator during the episcopal ordination. He was assisted by Papal Nuncio to the Philippines Archbishop Charles Brown and Cotabato Archbishop Emeritus Orlando Cardinal Quevedo. Retired Archbishop Angelito Lampon delivered the homily during the ordination Mass, recounting how Delos Reyes, 62, was encouraged to pursue the priesthood by the [&hellip;]... Keep on reading: Delos Reyes ordained as new bishop of Apostolic Vicariate of Jolo"
         }
       ],
       "truncated": true,
@@ -247,7 +862,7 @@
       "truncated": true,
       "fx": 6,
       "source_of_text": "summary",
-      "why": "direct circuit open after repeated HTTP 403"
+      "why": "direct HTTP 403"
     },
     {
       "id": "abs-qxwtys",
@@ -525,6 +1140,42 @@
       "fx": 6,
       "source_of_text": "summary",
       "why": "direct circuit open after repeated HTTP 403"
+    },
+    {
+      "id": "bbc-a5bwlz",
+      "source": "bbc",
+      "title": "Cuba should have 'democracy at all costs', Fidel Castro's exiled daughter tells BBC",
+      "summary": "Alina Fernández, who lives in the US, says she hopes that military action against Cuba will help bring political change in her homeland.",
+      "byline": "",
+      "section": "",
+      "published": "2026-12-30T06:10:02.000Z",
+      "firstSeen": "2026-12-30T07:01:13.830Z",
+      "url": "https://www.bbc.co.uk/news/videos/cwlyy3x7j8xmo?at_medium=RSS&at_campaign=rss",
+      "image": {
+        "src": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2552/live/08c9b400-0409-11f2-b462-6bbda1ac84cb.jpg",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "The exiled daughter of Cuban revolutionary leader Fidel Castro has said she supports the US taking military action in her homeland."
+        },
+        {
+          "type": "p",
+          "text": "Alina Fernández, who lives in the US and has long criticised Cuba's government, told the BBC's Samira Hussain that her first reaction to the strikes was \"a gut-wrenching feeling of hope\", before adding \"something needs to be done\"."
+        },
+        {
+          "type": "p",
+          "text": "Asked whether the military action was justified, she said \"Cuba has done a lot of damage around the world\"."
+        },
+        {
+          "type": "p",
+          "text": "Her comments follow the US facing fierce criticism at the United Nations from world powers critical of its strikes."
+        }
+      ],
+      "truncated": false,
+      "fx": 6,
+      "source_of_text": "page"
     },
     {
       "id": "inq-z435fj",
@@ -1361,7 +2012,7 @@
       "truncated": true,
       "fx": 6,
       "source_of_text": "summary",
-      "why": "doorway HTTP 403; direct HTTP 403"
+      "why": "doorway circuit open after repeated HTTP 403; direct HTTP 403"
     },
     {
       "id": "rap-1igadot",
@@ -1565,15 +2216,15 @@
       "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
     },
     {
-      "id": "mb-13icav6",
+      "id": "mb-m67stw",
       "source": "mb",
-      "title": "Oh, the places we went: 12 travel highlights of 2026",
+      "title": "Oh, the places we went to: 12 travel highlights of 2026",
       "summary": "Travel in 2026 was not without its complications—rising fuel costs, geopolitical tensions, and increasingly expensive holidays tested our appetite for exploration. And yet, there was much to…",
       "byline": "",
       "section": "",
       "published": "2026-12-30T05:40:00.000Z",
-      "firstSeen": "2026-12-30T06:01:15.033Z",
-      "url": "https://mb.com.ph/article/10950280/lifestyle/travel/oh-the-places-we-went-12-travel-highlights-of-2026",
+      "firstSeen": "2026-12-30T07:01:21.088Z",
+      "url": "https://mb.com.ph/article/10950280/lifestyle/travel/oh-the-places-we-went-to-12-travel-highlights-of-2026",
       "image": {
         "src": "https://mb.com.ph/manilabulletin/uploads/images/2026/12/30/157331.webp",
         "caption": ""
@@ -1712,56 +2363,6 @@
       "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
     },
     {
-      "id": "inq-1f9bfqt",
-      "source": "inq",
-      "title": "Rider killed, 4 hurt in Lucena road crash",
-      "summary": "LUCENA CITY – A 26-year-old motorcycle rider was killed while four other motorists and passengers were injured after three motorcycles collided along the Dalahican-Cotta bypass road in Lucena City…",
-      "byline": "",
-      "section": "",
-      "published": "2026-12-30T05:31:56.000Z",
-      "firstSeen": "2026-12-30T06:01:22.144Z",
-      "url": "https://newsinfo.inquirer.net/2365423/rider-killed-4-hurt-in-lucena-road-crash",
-      "image": {
-        "src": "https://newsinfo.inquirer.net/files/2025/04/Lucena-Quezon-Province-Map-17april2025-620x349.png",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "LUCENA CITY – A 26-year-old motorcycle rider was killed while four other motorists and passengers were injured after three motorcycles collided along the Dalahican-Cotta bypass road in Lucena City Tuesday night, police said. The fatality was carrying a minor back rider when their motorcycle veered into the opposite lane and collided with two motorcycles traveling in the opposite direction at around 10:45 p.m. Neither the 26-year-old rider nor the minor passenger was wearing a crash helmet, according to police. READ: 2-26 Holiday season road crash injuries up 20.76% – DOH The impact threw the rider off his motorcycle, killing him. The [&hellip;]... Keep on reading: Rider killed, 4 hurt in Lucena road crash"
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
-    },
-    {
-      "id": "inq-1u2slhd",
-      "source": "inq",
-      "title": "NBA: Shai Gilgeous-Alexander scores 40 as Thunder beat Bucks",
-      "summary": "READ: NBA Scores, News, Schedules OKLAHOMA CITY— Shai Gilgeous-Alexander scored 40 points in his return from a sprained ankle and the Oklahoma City Thunder beat the Milwaukee Bucks 116-104 in the NBA…",
-      "byline": "",
-      "section": "",
-      "published": "2026-12-30T05:31:02.000Z",
-      "firstSeen": "2026-12-30T06:01:23.865Z",
-      "url": "https://sports.inquirer.net/713233/nba-shai-gilgeous-alexander-scores-40-as-thunder-beat-bucks",
-      "image": {
-        "src": "https://sports.inquirer.net/files/2026/12/AP26364052455042-620x413.jpg",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "READ: NBA Scores, News, Schedules OKLAHOMA CITY— Shai Gilgeous-Alexander scored 40 points in his return from a sprained ankle and the Oklahoma City Thunder beat the Milwaukee Bucks 116-104 in the NBA on Tuesday night. Gilgeous-Alexander, who sat out the Thunder&#8217;s win over Houston on Sunday, was 17 of 25 from the field and made all three of his 3-point attempts against the Bucks. Jared McCain and Isaiah Hartenstein each scored 16 points for Oklahoma City, which has won four straight and eight of 10. Brayden Burries scored 24 points, Tyler Herro added 21 points in his second game back from [&hellip;]... Keep on reading: NBA: Shai Gilgeous-Alexander scores 40 as Thunder beat Bucks"
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
-    },
-    {
       "id": "mb-kf9nqg",
       "source": "mb",
       "title": "Pangilinan on Rizal Day: ‘Filipinos are the main characters in nation’s story’",
@@ -1785,31 +2386,6 @@
       "fx": 6,
       "source_of_text": "summary",
       "why": "direct circuit open after repeated HTTP 403"
-    },
-    {
-      "id": "inq-1us3xg0",
-      "source": "inq",
-      "title": "NBA: Wembanyama returns from injury to lead Spurs past Grizzlies",
-      "summary": "READ: NBA Scores, News, Schedules Memphis, Tennessee— Victor Wembanyama had 25 points, nine rebounds and seven blocks on Tuesday night as the San Antonio Spurs built a big first-half lead and coasted…",
-      "byline": "",
-      "section": "",
-      "published": "2026-12-30T05:27:11.000Z",
-      "firstSeen": "2026-12-30T06:01:23.961Z",
-      "url": "https://sports.inquirer.net/713230/nba-wembanyama-returns-from-injury-to-lead-spurs-past-grizzlies",
-      "image": {
-        "src": "https://sports.inquirer.net/files/2026/12/AP26364102028157-620x413.jpg",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "READ: NBA Scores, News, Schedules Memphis, Tennessee— Victor Wembanyama had 25 points, nine rebounds and seven blocks on Tuesday night as the San Antonio Spurs built a big first-half lead and coasted to their sixth straight victory in the NBA with a 123-104 win over the Memphis Grizzlies. Wembanyama sat out the Spurs win Sunday over Atlanta with a left ankle sprain. His blocks and presence in the middle led to a poor shooting night for the Grizzlies, who made 35% for the game, including just 22% in the first half. Dylan Harper had 20 points and six assists, while Stephon [&hellip;]... Keep on reading: NBA: Wembanyama returns from injury to lead Spurs past Grizzlies"
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
     },
     {
       "id": "mb-ole0p4",
@@ -1837,15 +2413,15 @@
       "why": "direct circuit open after repeated HTTP 403"
     },
     {
-      "id": "mb-1imydkg",
+      "id": "mb-1t3tut0",
       "source": "mb",
-      "title": "Quiapo Church releases schedule for 2027 Feast of Jesus Nazareno",
-      "summary": "Quiapo Church has released the schedule of activities for the 2027 Feast of Jesus Nazareno, with religious activities set to begin on Dec. 31, 2026, ahead of the much-anticipated Jan. 9 celebration.…",
+      "title": "Quiapo Church unveils schedule for 2027 Feast of Jesus Nazareno",
+      "summary": "Quiapo Church will kick off activities for the 2027 Feast of Jesus Nazareno on Dec. 31, 2026, ahead of the Jan. 9 celebration. The activities will open with a Thanksgiving Procession at midnight on…",
       "byline": "",
       "section": "",
       "published": "2026-12-30T05:26:00.000Z",
-      "firstSeen": "2026-12-30T06:01:20.354Z",
-      "url": "https://mb.com.ph/article/10950273/philippines/metro-manila/spanquiapo-church-releases-schedule-for-2027-feast-of-jesus-nazarenospan",
+      "firstSeen": "2026-12-30T07:01:22.664Z",
+      "url": "https://mb.com.ph/article/10950273/philippines/metro-manila/quiapo-church-unveils-schedule-for-2027-feast-of-jesus-nazareno",
       "image": {
         "src": "https://mb.com.ph/manilabulletin/uploads/images/2026/12/30/157321.webp",
         "caption": ""
@@ -1853,7 +2429,7 @@
       "blocks": [
         {
           "type": "p",
-          "text": "Quiapo Church has released the schedule of activities for the 2027 Feast of Jesus Nazareno, with religious activities set to begin on Dec. 31, 2026, ahead of the much-anticipated Jan. 9 celebration. The activities will open with a Thanksgiving Procession at midnight on Dec. 31, followed by interactive booths at the church from 9 a.m. to 3 p.m. The nine-day novena in honor of Jesus Nazareno will also begin on Dec. 31 and run until Jan. 8. Daily novena prayers will be held at 11:30 a.m., followed by Mass at 12:15 p.m. Bishops from different dioceses across the country will preside over the daily novena Masses. Other activities at Quiapo Church include barangay visitations from Jan. 2 to 6, with catechesis scheduled at 6 p.m. and Mass at 7 p.m. The traditional Pabihis, or the rite of dressing the image of Jesus Nazareno, will take place on Jan. 4 at 1:30 p.m. The church will also hold 34 Fiesta Masses from Jan. 8 to 9 to accommodate devotees attending the annual celebration. At the Quirino Grandstand, the activities will begin on Jan. 3 with a 3 p.m. Mass, followed by the blessing of replica images and estandartes of Jesus Nazareno. A send-off ceremony for troops is scheduled on Jan. 5 at 4 p.m., followed by a Mass for volunteers at 6 p.m. The Pahalik will begin on Jan. 6. The Nazareno 2027 program will be held at the grandstand on Jan. 8, starting with a band parade at 3 p.m. The Panalangin sa Takipsilim will follow this at 5 p.m., and a vigil and program will be held from 6 p.m. to 11 p.m. On Jan. 9, the Feast of Jesus Nazareno, the Misa Mayor will be held at midnight. The vigil and program will continue at 1 a.m., followed by the Panalangin sa Bukang-Liwayway at 4 a.m. The annual feast is one of the country's major religious celebrations, drawing devotees from across the Philippines to Quiapo to express their faith and devotion to Jesus Nazareno."
+          "text": "Quiapo Church will kick off activities for the 2027 Feast of Jesus Nazareno on Dec. 31, 2026, ahead of the Jan. 9 celebration. The activities will open with a Thanksgiving Procession at midnight on Dec. 31, followed by interactive booths at the church from 9 a.m. to 3 p.m. The nine-day novena in honor of Jesus Nazareno will also begin on Dec. 31 and run until Jan. 8. Daily novena prayers will be held at 11:30 a.m., followed by Mass at 12:15 p.m. Bishops from different dioceses across the country will preside over the daily novena Masses. Other activities at Quiapo Church include barangay visitations from Jan. 2 to 6, with catechesis scheduled at 6 p.m. and Mass at 7 p.m. The traditional Pabihis, or the rite of dressing the image of Jesus Nazareno, will take place on Jan. 4 at 1:30 p.m. The church will also hold 34 Fiesta Masses from Jan. 8 to 9 to accommodate devotees attending the annual celebration. At the Quirino Grandstand, the activities will begin on Jan. 3 with a 3 p.m. Mass, followed by the blessing of replica images and estandartes of Jesus Nazareno. A send-off ceremony for troops is scheduled on Jan. 5 at 4 p.m., followed by a Mass for volunteers at 6 p.m. The Pahalik will begin on Jan. 6. The Nazareno 2027 program will be held at the grandstand on Jan. 8, starting with a band parade at 3 p.m. The Panalangin sa Takipsilim will follow this at 5 p.m., and a vigil and program will be held from 6 p.m. to 11 p.m. On Jan. 9, the Feast of Jesus Nazareno, the Misa Mayor will be held at midnight. The vigil and program will continue at 1 a.m., followed by the Panalangin sa Bukang-Liwayway at 4 a.m. The annual feast is one of the country's major religious celebrations, drawing devotees from across the Philippines to Quiapo to express their faith and devotion to Jesus Nazareno."
         }
       ],
       "truncated": true,
@@ -1966,6 +2542,31 @@
       "source_of_text": "page"
     },
     {
+      "id": "mb-2ac13i",
+      "source": "mb",
+      "title": "Valenzuela cracks down on noisy motorcycles after residents’ complaints",
+      "summary": "The Valenzuela City government confiscated 184 illegal motorcycle tailpipes and impounded 22 motorcycles following numerous complaints from residents over excessive noise in residential areas. The…",
+      "byline": "",
+      "section": "",
+      "published": "2026-12-30T05:23:00.000Z",
+      "firstSeen": "2026-12-30T07:01:22.669Z",
+      "url": "https://mb.com.ph/article/10950295/philippines/metro-manila/valenzuela-cracks-down-on-noisy-motorcycles-after-residents-complaints",
+      "image": {
+        "src": "https://mb.com.ph/manilabulletin/uploads/images/2026/12/30/157318.webp",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "The Valenzuela City government confiscated 184 illegal motorcycle tailpipes and impounded 22 motorcycles following numerous complaints from residents over excessive noise in residential areas. The operations were conducted by the Traffic Management Office (TMO) in coordination with the Valenzuela City Police Station (VCPS). The city government said the increasing number of complaints prompted stricter monitoring and enforcement of the existing city ordinance against excessively loud motorcycles. “Nakaaabala po ito sa kapayapaan ng ating mga komunidad. Karapatan ng bawat pamilya ang magkaroon ng tahimik at maayos na kapaligiran (This disturbs the peace in our communities. Every family has the right to a quiet and orderly environment),” the city government said. The TMO was directed to intensify monitoring in areas where complaints had been reported and ensure motorists' compliance with existing regulations. Residents were also encouraged to identify their barangay and the specific locations where noisy motorcycles were frequently observed to help authorities take appropriate action. The city government assured residents that enforcement operations would continue to maintain peace and order in residential communities. “Patuloy po ang ating kampanya at hindi po tayo titigil sa pagpapatupad ng ating ordinansa upang mapanatili ang katahimikan at kaayusan sa bawat komunidad (Our campaign will continue, and we will not stop enforcing our ordinance to maintain peace and order in every community),” it said. The local government also thanked residents for their continued cooperation and assured them that their complaints would be acted upon."
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "direct circuit open after repeated HTTP 403"
+    },
+    {
       "id": "abs-ntpqej",
       "source": "abs",
       "title": "Sara Duterte: ‘Ako pa rin naman talaga ang vice president’",
@@ -2008,31 +2609,6 @@
       "fx": 6,
       "source_of_text": "summary",
       "why": "headline only by design — this outlet blocks article pages"
-    },
-    {
-      "id": "inq-hgji01",
-      "source": "inq",
-      "title": "Over 100,000 police, firefighters deployed nationwide for New Year",
-      "summary": "Over 100,000 police, firefighters deployed nationwide for New Year... Keep on reading: Over 100,000 police, firefighters deployed nationwide for New Year",
-      "byline": "",
-      "section": "",
-      "published": "2026-12-30T05:19:25.000Z",
-      "firstSeen": "2026-12-30T05:31:09.662Z",
-      "url": "https://newsinfo.inquirer.net/2365413/police-firefighters-deployed-nationwide-for-new-year",
-      "image": {
-        "src": "https://newsinfo.inquirer.net/files/2026/12/20261228MB-02-620x457.jpg",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "Over 100,000 police, firefighters deployed nationwide for New Year... Keep on reading: Over 100,000 police, firefighters deployed nationwide for New Year"
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
     },
     {
       "id": "abs-1xi8saa",
@@ -2080,56 +2656,6 @@
       "fx": 6,
       "source_of_text": "summary",
       "why": "direct circuit open after repeated HTTP 403"
-    },
-    {
-      "id": "inq-1qtepxt",
-      "source": "inq",
-      "title": "NBA: Naz Reid's double-double powers streaking Hornets past Magic",
-      "summary": "READ: NBA Scores, News, Schedules CHARLOTTE, N.C— Naz Reid had 20 points and 10 rebounds as the surging Charlotte Hornets beat the Orlando Magic 102-79 in the NBA on Tuesday night for their fifth…",
-      "byline": "",
-      "section": "",
-      "published": "2026-12-30T05:15:56.000Z",
-      "firstSeen": "2026-12-30T05:31:09.719Z",
-      "url": "https://sports.inquirer.net/713227/nba-naz-reids-double-double-powers-streaking-hornets-past-magic",
-      "image": {
-        "src": "https://sports.inquirer.net/files/2026/12/AP26364039331810-620x499.jpg",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "READ: NBA Scores, News, Schedules CHARLOTTE, N.C— Naz Reid had 20 points and 10 rebounds as the surging Charlotte Hornets beat the Orlando Magic 102-79 in the NBA on Tuesday night for their fifth straight victory. Brandon Miller added 18 points and seven boards for the Hornets (14-18), who won for the ninth time in 10 games despite playing without injured point guard Coby White. Christian Anderson scored 18 off the bench. Reid also provided five assists, three blocks and two steals. Kevin Porter Jr. led the Magic (17-15) with 19 points off the bench, but Orlando shot 4 for 32 [&hellip;]... Keep on reading: NBA: Naz Reid's double-double powers streaking Hornets past Magic"
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
-    },
-    {
-      "id": "inq-og0xr8",
-      "source": "inq",
-      "title": "NBA: Kelly Oubre Jr. hits game-winning 3 as Pacers rally past Clippers",
-      "summary": "READ: NBA Scores, News, Schedules INDIANAPOLIS— Kelly Oubre Jr. hit the winning 3-point shot as the Indiana Pacers used a 40-point fourth quarter to erase a 23-point deficit and beat the Los Angeles…",
-      "byline": "",
-      "section": "",
-      "published": "2026-12-30T05:12:44.000Z",
-      "firstSeen": "2026-12-30T05:31:09.743Z",
-      "url": "https://sports.inquirer.net/713224/nba-kelly-oubre-jr-hits-game-winning-3-as-pacers-rally-past-clippers",
-      "image": {
-        "src": "https://sports.inquirer.net/files/2026/12/AP26364098711785-620x413.jpg",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "READ: NBA Scores, News, Schedules INDIANAPOLIS— Kelly Oubre Jr. hit the winning 3-point shot as the Indiana Pacers used a 40-point fourth quarter to erase a 23-point deficit and beat the Los Angeles Clippers 120-118 in the NBA on Tuesday night. Oubre Jr. hit from the left corner with 7.7 seconds to go to secure the win. The Pacers trailed by 15 points with just over five minutes left in the game but outscored the Clippers 23-6 the rest of the way. Oubre finished with 19 points. The Pacers were led by Pascal Siakam, who scored 26 points and was the [&hellip;]... Keep on reading: NBA: Kelly Oubre Jr. hits game-winning 3 as Pacers rally past Clippers"
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
     },
     {
       "id": "mb-spxt9m",
@@ -2275,54 +2801,29 @@
       "source_of_text": "page"
     },
     {
-      "id": "inq-1ao6ldc",
-      "source": "inq",
-      "title": "NBA: Nickeil Alexander-Walker score 17 in 4th as Hawks beat Bulls",
-      "summary": "READ: NBA Scores, News, Schedules ATLANTA— Nickeil Alexander-Walker scored 28 points, Dyson Daniels had 18 points and 15 rebounds, and the Atlanta Hawks beat the visiting Chicago Bulls 112-111 in the…",
+      "id": "mb-74mp3k",
+      "source": "mb",
+      "title": "Parañaque center helps over 1,400 children with special needs",
+      "summary": "More than 1,400 children have benefited from Parañaque City's Center for Children with Special Needs (CSN Center) since it opened four years ago, including over 200 new beneficiaries in 2026. Mayor…",
       "byline": "",
       "section": "",
       "published": "2026-12-30T05:09:00.000Z",
-      "firstSeen": "2026-12-30T05:31:11.557Z",
-      "url": "https://sports.inquirer.net/713217/nba-nickeil-alexander-walker-score-17-in-4th-as-hawks-beat-bulls",
+      "firstSeen": "2026-12-30T07:01:22.686Z",
+      "url": "https://mb.com.ph/article/10950294/philippines/metro-manila/paranaque-center-helps-over-1400-children-with-special-needs",
       "image": {
-        "src": "https://sports.inquirer.net/files/2026/12/AP26364106752399-620x413.jpg",
+        "src": "https://mb.com.ph/manilabulletin/uploads/images/2026/12/30/157305.webp",
         "caption": ""
       },
       "blocks": [
         {
           "type": "p",
-          "text": "READ: NBA Scores, News, Schedules ATLANTA— Nickeil Alexander-Walker scored 28 points, Dyson Daniels had 18 points and 15 rebounds, and the Atlanta Hawks beat the visiting Chicago Bulls 112-111 in the NBA on Tuesday night. Alexander-Walker scored 17 points and was 4 of 6 from 3-point range in the final 12 minutes, putting the Hawks (19-13) on top in a back-and-forth fourth quarter. Chicago pulled ahead early and held onto the lead all first half, holding a 50-44 advantage at the intermission. Atlanta went on a 21-8 run in the third quarter to reclaim the lead. Daniels sparked Atlanta&#8217;s third-quarter surge [&hellip;]... Keep on reading: NBA: Nickeil Alexander-Walker score 17 in 4th as Hawks beat Bulls"
+          "text": "More than 1,400 children have benefited from Parañaque City's Center for Children with Special Needs (CSN Center) since it opened four years ago, including over 200 new beneficiaries in 2026. Mayor Edwin Olivarez disclosed the figures as the city-run center marked its fourth anniversary, highlighting its growing reach among families in the city. According to Olivarez, the center has served a total of 1,415 children since it began operations, with beneficiaries almost equally distributed between the city's two districts, covering all 16 barangays. The mayor assured that the local government would continue supporting the center and its personnel to further improve services for children with special needs. Aside from providing assistance to children, the center also recognizes the needs of parents, who play an important role in their children's care and development. As part of its fourth anniversary celebration, the center conducted an assessment and planning workshop to identify areas for improvement and strengthen its programs."
         }
       ],
       "truncated": true,
       "fx": 6,
       "source_of_text": "summary",
-      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
-    },
-    {
-      "id": "inq-1635rrt",
-      "source": "inq",
-      "title": "Dole to inspect employers over unpaid 13th-month pay",
-      "summary": "MANILA, Philippines — The Department of Labor and Employment (Dole) will prioritize employers who fail to pay their workers&#8217; 13th-month pay for inspection in 2027, after the Dec. 24 payment…",
-      "byline": "",
-      "section": "",
-      "published": "2026-12-30T05:08:42.000Z",
-      "firstSeen": "2026-12-30T05:31:13.607Z",
-      "url": "https://newsinfo.inquirer.net/2365417/dole-to-inspect-employers-over-unpaid-13th-month-pay",
-      "image": {
-        "src": "https://newsinfo.inquirer.net/files/2024/02/Department-of-Labor-and-Employment-DOLE-training-2024-300x169.png",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "MANILA, Philippines — The Department of Labor and Employment (Dole) will prioritize employers who fail to pay their workers&#8217; 13th-month pay for inspection in 2027, after the Dec. 24 payment deadline lapses. Dole-Bureau of Working Conditions Director Atty. Alvin Curada on Wednesday urged employers who have yet to release the benefit to do so immediately, stressing that they should have paid their qualified employees before Christmas Eve. “They should have paid it a long time ago. As [Labor] Secretary Francis Tolentino has said, we should have paid the 13th-month pay by Dec. 24,” Curada said in a statement. Tolentino has directed [&hellip;]... Keep on reading: Dole to inspect employers over unpaid 13th-month pay"
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
+      "why": "direct circuit open after repeated HTTP 403"
     },
     {
       "id": "mb-arnd1z",
@@ -5545,56 +6046,6 @@
       "truncated": false,
       "fx": 6,
       "source_of_text": "page"
-    },
-    {
-      "id": "mb-1c382cn",
-      "source": "mb",
-      "title": "HSBC Premier: Banking without borders",
-      "summary": "HSBC Philippines is bringing a new era of global banking to customers whose ambitions, families and finances extend beyond borders. Its refreshed Premier proposition, launched this year across…",
-      "byline": "",
-      "section": "",
-      "published": "2026-12-30T01:50:00.000Z",
-      "firstSeen": "2026-12-30T02:31:12.065Z",
-      "url": "https://mb.com.ph/article/10950239/lifestyle/luminaries-and-life/hsbc-premier-banking-without-borders",
-      "image": {
-        "src": "https://mb.com.ph/manilabulletin/uploads/images/2026/12/30/157191.webp",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "HSBC Philippines is bringing a new era of global banking to customers whose ambitions, families and finances extend beyond borders. Its refreshed Premier proposition, launched this year across Manila, Cebu and Davao, brings together international banking, wealth expertise and lifestyle benefits through four pillars: Wealth, Health, Travel and International. Designed for globally minded professionals, entrepreneurs and families, HSBC Premier helps customers build and diversify wealth through multi-currency solutions, dedicated relationship support and access to local and international investment opportunities. Customers can also manage deposits in Philippine peso and 11 foreign currencies, while Global View and Global Transfers make it easier to view eligible HSBC accounts worldwide and move funds between linked accounts in real time. For families with children who plan to study abroad, HSBC has partnered with Crimson Education to help fast-track their journey towards a world-class education, including up to 10 percent off education packages. Best-in-class travel benefits through the HSBC Premier Travel Card include a zero percent* FX fee on overseas and online purchases, alongside airport lounge access, airport transfers and meet-and-greet services, travel insurance and rewards. Through its partnership with OneVasco, HSBC Premier Cardholders can also get a 10 percent discount on all visa application services. Health benefits include VIP healthcare services from Chong Hua Hospital, Davao Doctors Hospital, Healthway Cancer Care Hospital, The Medical City Ortigas and Shinagawa Diagnostic and Preventive Care. From Manila to Cebu and Davao, HSBC is bringing its international network closer to customers — helping them grow, protect and move their wealth with confidence, wherever life takes them. *Mastercard converts foreign currency transactions to Philippine Pesos and charges 0.99 percent FX cross border service fee."
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "direct circuit open after repeated HTTP 403"
-    },
-    {
-      "id": "mb-1xqvszy",
-      "source": "mb",
-      "title": "Mazda Fan Festa 2026 at Fuji Speedway",
-      "summary": "How valuable is heritage to a car company? Some car companies — particularly many Chinese new energy auto manufacturers — would pay a handsome sum for it. In fact, you might notice a few that are…",
-      "byline": "",
-      "section": "",
-      "published": "2026-12-30T01:49:00.000Z",
-      "firstSeen": "2026-12-30T03:31:18.960Z",
-      "url": "https://mb.com.ph/article/10950248/drive/mazda-fan-festa-2026-at-fuji-speedway",
-      "image": {
-        "src": "https://mb.com.ph/manilabulletin/uploads/images/2026/12/30/157208.webp",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "How valuable is heritage to a car company? Some car companies — particularly many Chinese new energy auto manufacturers — would pay a handsome sum for it. In fact, you might notice a few that are beginning to build their own. Some, like Jaguar with nearly a century of it, seem to think it’s not worth much in the era of electrified vehicles. Others, like Mazda, believe that it’s what defines them and steers their future. These days, one can’t really talk about Mazda without bringing up one of its most important contributions to the automobile — the rotary engine — even though it’s no longer offered in our local market. Mazda regularly reminds us that this, and many of its past innovations continue to inspire and steer its future. There’s no better way to see just how important heritage is to Mazda than attending their own dedicated festival, designed for the brand, its fans, and even future owners. Mazda Philippines was kind enough to fly us over to Japan to attend the Mazda Fan Festa at the Fuji Speedway to get a glimpse of what it is attempting to kickstart in the Philippines. Mazda Fan Festa The Mazda Fan Festa is an annual event that gathers members of Mazda company, its racers, its fans, and even present and future owners to celebrate all things Mazda in one venue. Held at the Fuji Speedway, it’s a weekend-long event where everything Mazda is within arm’s reach. It’s not solely an OEM event where the latest new models are present. Mazda pulls out some of its most revered racecars from its garage and museum to come out and play. Owners of heritage models are invited to come too. The many Mazda tuning houses are present with booths selling their latest wares. Even aftermarket companies that offer less racey modifications like camper tents, or even wheelchair accessibility options for the vehicle join. Even the gatcha machines are Mazda-themed, with each one offering some kind of Mazda-related paraphernalia. In essence, if you love Mazda this is the place to be. If you already own a Mazda or are restoring one, this is the perfect place to get that hard-to-find part. If you don’t own one yet, you might be enticed to get one, seeing all the possibilities. Even toys and paraphernalia are in abundance. Perhaps the most interesting sight was the body kit and kit car companies; some with mild modifications and others with more extreme kits that alter the vehicle’s look entirely. Of course, Mazda has its own brand new vehicles on display. The entire lineup was present, along with a limited run Fuji Speedway Edition MX-5. Even upcoming models like the all-electric Mazda 6 and CX-5 were there. Roaring race cars The highlight of the day was the hot laps of its historic race cars. Gran Turismo players ought to be familiar with some of them, like the JGTC RX-7, the Spirit Racing MX-5, the Cosmo 110S, and of course, the Le Mans-winning 787B. The 1991 24 Hours of Le Mans was won by the #55 Mazdaspeed 787B driven by F1 drivers Johnny Herbert, Volker Weidler, and Bertrand Gachot. It was the first Japanese automaker to win Le Mans, as well as being the first and probably only rotary-powered vehicle to do so. One would think that such a historic vehicle would be kept in a museum, under lock and key. However, this vehicle is far from retired. In fact, it stretches its legs more often than you think. No surprise then that a crowd had quickly gathered around this particular car in the paddock building as it was started up. It’s primed, revved a few times to get it up to temperature and left to idle before getting another round of revs. It was soon rolled out onto the race track’s main straight. Yes, even this museum piece is going for a few laps. Joining it on the grid were several historic Mazda race cars already parked and ready for the hot laps. Of course, before they set off, special fans were allowed to walk along the straight, among the cars to take pictures and savor the experience, just like a typical Formula 1 grid walk. Mazda Philippines was kind enough to arrange this privilege for us. After a few minutes, it was time to clear the grid, go back to the paddock and let the cars run. Words really can’t describe the unique scream of the 787B’s rotaries at full song. It’s even more incredible to hear a whole chorus of them. Even if you weren’t at or near the grid, the roar of the engines echoed throughout the entire race track complex. Fan Festa Philippines This is exactly the kind of passion and excitement Mazda Philippines is trying to bring to the Philippines. Scheduled on race weekends of the Manila Sports Car Club (MSCC) Miata Spec Series, the Mazda Fan Festa PH hopes to recreate this same excitement (in smaller scale) at every track the Spec Series races at. Its hope is to turn race weekends into an enjoyable family affair, something hardcore fans, enthusiasts, and even those who don’t even own a Mazda can enjoy. The event is still small, but if more crowds come, it can certainly grow. Many enthusiasts are bemoaning the demise of the internal combustion engine. Yet at events like these, it’s clear that it’s still alive and kicking and could continue to do so for a long time."
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "direct circuit open after repeated HTTP 403"
     },
     {
       "id": "abs-vf3h06",
@@ -12645,252 +13096,6 @@
       "source_of_text": "page"
     },
     {
-      "id": "gma-1uwctes",
-      "source": "gma",
-      "title": "SC: Corporations may be deemed public figures in libel cases of public interest",
-      "summary": "The Supreme Court (SC) said that corporations may be deemed public figures in libel cases involving matters of public interest and concern, adding that liability for defamatory statements requires…",
-      "byline": "LYJAH TIFFANY BONZO, GMA News",
-      "section": "",
-      "published": "2026-12-29T14:02:19.000Z",
-      "firstSeen": "2026-12-29T14:31:10.776Z",
-      "url": "https://www.gmanetwork.com/news/topstories/nation/1014067/sc-corporations-may-be-deemed-public-figures-in-libel-cases-of-public-interest/story/",
-      "image": {
-        "src": "https://images.gmanews.tv/webpics/2026/04/supremecourtbuilding1_2026_04_27_16_27_28.jpg",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "The Supreme Court (SC) said that corporations may be deemed public figures in libel cases involving matters of public interest and concern, adding that liability for defamatory statements requires proof of actual malice."
-        },
-        {
-          "type": "p",
-          "text": "In a 61-page decision, the SC En Banc affirmed the libel conviction of news publisher and editor Fernan Gianan, ruling that although the article he edited concerned a company involved in public matters, it was published with actual malice."
-        },
-        {
-          "type": "p",
-          "text": "In the case, Gianan edited an article titled “FIELCO’s Act of Betrayal” written by Rosulo Manlangit, which accused private corporation Sunwest Water and Electric Company Inc. (SUWECO) of providing First Catanduanes Electric Cooperative Inc. (FICELCO) officials with free meals, drinks, casino chips, and resort accommodations to secure a favorable amendment to their electricity supply agreement."
-        },
-        {
-          "type": "p",
-          "text": "The article also accused SUWECO of violating the law in its use of generator sets."
-        },
-        {
-          "type": "p",
-          "text": "“By their actions… petitioner and accused Manlangit did not even bother to entertain any doubts about what was to be continued in the article, nor did they attempt to check whether they should be aware of any falsity,” the SC decision read."
-        },
-        {
-          "type": "p",
-          "text": "“This, to the Court, is malicious and as culpable as intentionally writing a damning piece about SUWECO with full knowledge that the imputations were non-existent inventions of deciduous minds. Ergo, the intentional absence of care is tantamount to actual malice,” it added."
-        },
-        {
-          "type": "p",
-          "text": "The Regional Trial Court convicted Gianan and Manlangit of cyber libel, sentenced them to up to three years in prison, and ordered them to pay SUWECO P8 million in moral damages and P1.265 million in attorney’s fees."
-        },
-        {
-          "type": "p",
-          "text": "The Court of Appeals (CA) affirmed their conviction, but replaced their prison sentences with a fine of P7,500 each. It also reduced the awards to P1 million in moral damages and P300,000 in attorney’s fees."
-        },
-        {
-          "type": "p",
-          "text": "Manlangit did not appeal the CA ruling before the High Court, but Gianan did. He argued that SUWECO was a public figure and that the article constituted fair commentary on the province’s electricity supply crisis, claiming it was protected as privileged communication."
-        },
-        {
-          "type": "p",
-          "text": "The SC upheld Gianan’s conviction, finding that the article was defamatory and that actual malice had been established. However, it disagreed with the lower courts’ findings that SUWECO was not a public figure."
-        },
-        {
-          "type": "p",
-          "text": "Two-step test"
-        },
-        {
-          "type": "p",
-          "text": "Under the Revised Penal Code, libel is committed when a person publishes a malicious written imputation that identifies another and accuses them of a crime, vice, defect, act, or circumstance tending to cause dishonor, discredit, or contempt—unless the statement is privileged communication or a fair and true report."
-        },
-        {
-          "type": "p",
-          "text": "To determine whether a person or institution is a public figure in a libel case, the SC adopted a two-step test, both elements of which must be met:"
-        },
-        {
-          "type": "list",
-          "ordered": false,
-          "items": [
-            "The person or institution was involved in a matter of genuine public interest when the statement was published; and",
-            "The defamatory statement was significantly related to that matter."
-          ]
-        },
-        {
-          "type": "p",
-          "text": "In this case, the High Court found that the article identified SUWECO and accused it of bribery and other wrongdoing that could damage the company’s reputation. It also ruled that SUWECO was a public figure for purposes of the article."
-        },
-        {
-          "type": "p",
-          "text": "SUWECO is a company that generates electricity and operates the only hydropower plant in Catanduanes. Its operations had already received media attention before the article was published."
-        },
-        {
-          "type": "p",
-          "text": "However, Gianan was still convicted because the High Court found actual malice in the article."
-        },
-        {
-          "type": "p",
-          "text": "Sources cited by the author did not support the serious accusations against SUWECO, and Manlangit had not fully read the electricity supply agreement and its amendments before writing the piece."
-        },
-        {
-          "type": "p",
-          "text": "Gianan, meanwhile, admitted that he approved its publication without verifying the allegations or obtaining SUWECO’s side."
-        },
-        {
-          "type": "p",
-          "text": "Cyber libel to libel"
-        },
-        {
-          "type": "p",
-          "text": "The SC upheld Gianan’s conviction for ordinary libel, instead of cyber libel, under the Revised Penal Code."
-        },
-        {
-          "type": "p",
-          "text": "It clarified that even though the article appeared online, Gianan could only be convicted of ordinary libel because the Information against him “did not allege that the article was published through a computer system or similar means.”"
-        },
-        {
-          "type": "p",
-          "text": "“Convicting him of cyber libel without including this allegation would violate his constitutional right to be informed of the nature and cause of the accusation against him,” the SC noted."
-        },
-        {
-          "type": "p",
-          "text": "With this, the High Court reduced Gianan’s fine to P6,000, the amount prescribed by law when the offense was committed."
-        },
-        {
-          "type": "p",
-          "text": "The SC imposed a fine instead of imprisonment in line with Administrative Circular No. 08-2008, which favors fines over jail time in libel cases under certain circumstances to protect freedom of expression and the public’s right to discuss matters of public concern."
-        },
-        {
-          "type": "p",
-          "text": "Moral damages"
-        },
-        {
-          "type": "p",
-          "text": "The SC laid down the following guidelines for awarding moral damages to corporations that prevail in defamation cases:"
-        },
-        {
-          "type": "list",
-          "ordered": false,
-          "items": [
-            "The actual harm to the corporation’s business standing and public reputation, including its ability to conduct its business effectively;",
-            "The connection between the defamatory statement and the alleged injury to the corporation’s reputation or goodwill;",
-            "Whether actual malice was established, particularly when the corporation is considered a public figure;",
-            "The nature, context, and reach of the defamatory statement, including its potential for wider dissemination and lasting impact in cyber libel cases;",
-            "The effect of the defamatory statement on the corporation’s reputation and goodwill, rather than any claim of emotional distress;",
-            "Whether actual or compensatory damages are enough to address the harm, particularly damage to public trust or long-term reputational injury;",
-            "Whether the amount of moral damages is proportionate to the seriousness of the defamatory statement and the extent of the injury; and",
-            "Whether the corporation has clearly identified the reputational injury it suffered and presented concrete evidence to support its claim."
-          ]
-        },
-        {
-          "type": "p",
-          "text": "The High Court noted that while corporations cannot suffer emotional distress, defamatory statements can still damage their reputation and goodwill."
-        },
-        {
-          "type": "p",
-          "text": "To claim moral damages, a corporation must present concrete proof of that injury and link it directly to the defendant’s actions, as mere allegations will not suffice."
-        },
-        {
-          "type": "p",
-          "text": "The SC added that moral damages must be proportionate to the seriousness of the defamatory statement and the extent of the harm caused."
-        },
-        {
-          "type": "p",
-          "text": "These new guidelines will only apply to future cases and not to Gianan’s petition, since applying them would require sending the case back to the trial court to reassess damages under standards that did not yet exist when it was originally decided."
-        },
-        {
-          "type": "p",
-          "text": "In Gianan’s case, the SC found no reversible error in the CA’s decision to reduce the moral damages from P8 million to P1 million and attorney’s fees to P300,000."
-        },
-        {
-          "type": "p",
-          "text": "The decision was penned by Associate Justice Samuel Gaerlan and promulgated on October 21, 2025. –NB, GMA News"
-        }
-      ],
-      "truncated": false,
-      "fx": 6,
-      "source_of_text": "page"
-    },
-    {
-      "id": "rap-asfugm",
-      "source": "rap",
-      "title": "Philippines pushes for ‘maximum restraint’ amid US-Cuba tensions &#124; The wRap",
-      "summary": "Today’s headlines: US-Cuba relations, Russia, Alex Eala",
-      "byline": "Rappler.com",
-      "section": "Editors' Pick",
-      "published": "2026-12-29T14:00:00.000Z",
-      "firstSeen": "2026-12-29T15:01:14.083Z",
-      "url": "https://www.rappler.com/video/daily-wrap/december-29-2026/",
-      "image": null,
-      "blocks": [
-        {
-          "type": "p",
-          "text": "Here are today’s headlines – the latest news in the Philippines and around the world:"
-        },
-        {
-          "type": "list",
-          "ordered": false,
-          "items": [
-            "Philippines urges ‘maximum restraint’ after US attack on Cuba"
-          ]
-        },
-        {
-          "type": "p",
-          "text": "The Philippines calls for ‘maximum restraint’ after the U.S. attack on Cuba, but does not condemn the act that left at least one person injured and damaged military facilities in Havana."
-        },
-        {
-          "type": "list",
-          "ordered": false,
-          "items": [
-            "Villar’s Brittany Hotel closes"
-          ]
-        },
-        {
-          "type": "p",
-          "text": "The Villar group’s Brittany Hotel BGC announces its closure on Tuesday, December 29."
-        },
-        {
-          "type": "list",
-          "ordered": false,
-          "items": [
-            "PH urges Russia to withdraw Filipinos from military front lines"
-          ]
-        },
-        {
-          "type": "p",
-          "text": "The Philippines is urging Russia to withdraw Filipinos allegedly recruited into its military and deployed to the front lines of its war against Ukraine."
-        },
-        {
-          "type": "list",
-          "ordered": false,
-          "items": [
-            "Alex Eala caps breakthrough year with Coke, Jollibee, PAL endorsements"
-          ]
-        },
-        {
-          "type": "p",
-          "text": "Filipina tennis star Alex Eala was named the 12th highest-paid female athlete, according to Sportico."
-        },
-        {
-          "type": "list",
-          "ordered": false,
-          "items": [
-            "MMFF 2026 Best Actress award lets Kim Chiu end year on high note"
-          ]
-        },
-        {
-          "type": "p",
-          "text": "Kim Chiu ends the year on a high note by winning Best Actress at the 2026 Metro Manila Film Festival for her role in ‘A Perfect Marriage.’ – Rappler.com"
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "feed"
-    },
-    {
       "id": "cbc-17h7rxg",
       "source": "cbc",
       "title": "Experts warn B.C. is a prime target for cybercriminals. Here's what you should know",
@@ -13226,66 +13431,6 @@
       "why": "headline only by design — this outlet blocks article pages"
     },
     {
-      "id": "gma-ugsz4s",
-      "source": "gma",
-      "title": "PhilHealth warns vs smishing scam on medical assistance program",
-      "summary": "The Philippine Health Insurance Corporation (PhilHealth) has no 2026 Medical Assistance Program. The state-run health insurance corporation said this as it warned the public not to click links in…",
-      "byline": "GMA News",
-      "section": "",
-      "published": "2026-12-29T13:51:01.000Z",
-      "firstSeen": "2026-12-29T14:01:14.048Z",
-      "url": "https://www.gmanetwork.com/news/topstories/nation/1014047/philhealth-warns-vs-smishing-scam-on-medical-assistance-program/story/",
-      "image": {
-        "src": "https://images.gmanews.tv/webpics/2026/06/Screenshot_2026-06-23_185140_2026_06_23_18_53_19.png",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "Published December 29, 2026 9:51pm"
-        },
-        {
-          "type": "p",
-          "text": "The Philippine Health Insurance Corporation (PhilHealth) has no 2026 Medical Assistance Program, from which text message recipients may secure unclaimed benefits."
-        },
-        {
-          "type": "p",
-          "text": "PhilHealth made the statement after it received information about text messages from an unknown number saying that there is an unclaimed benefit from the health insurance company under its 2026 Medical Assistance Program."
-        },
-        {
-          "type": "p",
-          "text": "The state-run health insurance corporation said this as it warned the public not to click links in messages they receive."
-        },
-        {
-          "type": "p",
-          "text": "\"Tandaan, hindi nagpapadala ang PhilHealth ng mga mensahe na humihingi ng personal na impormasyon, naniningil ng bayarin, o nag-aalok ng benepisyo at claim sa pamamagitan ng hindi beripikadong links,\" PhilHealth said in an advisory on Tuesday."
-        },
-        {
-          "type": "p",
-          "text": "(Remember, PhilHealth does not send messages asking for your personal information, seeking payment, or offering benefits and claims through unverified links.)"
-        },
-        {
-          "type": "p",
-          "text": "\"Huwag i-click ang kahina-hinalang links o magbigay ng personal na impormasyon at One-Time PIN (OTP). Maaaring makuha ng mga scammer ang inyong impormasyon at gamitin ito sa panloloko o pananamantala sa iba,\" it added."
-        },
-        {
-          "type": "p",
-          "text": "(Do not click malicious links or give any personal information or OTP. Scammers might acquire your information and use it to deceive or take advantage of others.)"
-        },
-        {
-          "type": "p",
-          "text": "Smishing is a text-message scam where victims receive messages from numbers impersonating trusted people, tricking them into sharing passwords, money, or sensitive data, and even installing malware."
-        },
-        {
-          "type": "p",
-          "text": "PhilHealth urged the public to report these messages to the PhilHealth Corporate Action Center through (02) 8662-2588 or report@cicc.gov.ph. –Mariel Celine Serquiña/NB, GMA News"
-        }
-      ],
-      "truncated": false,
-      "fx": 6,
-      "source_of_text": "page"
-    },
-    {
       "id": "bbc-11qzekw",
       "source": "bbc",
       "title": "US strike on Havana in maps and images",
@@ -13353,123 +13498,6 @@
       "fx": 6,
       "source_of_text": "summary",
       "why": "headline only by design — this outlet blocks article pages"
-    },
-    {
-      "id": "rap-7kxemj",
-      "source": "rap",
-      "title": "[Vantage Point] The company behind Brittany BGC’s shuttered doors",
-      "summary": "Corporate disclosures in Manila and outline a troubled hospitality venture that predates the liquidity pressures now shadowing the Villar group",
-      "byline": "Val A. Villanueva",
-      "section": "Business",
-      "published": "2026-12-29T13:01:37.000Z",
-      "firstSeen": "2026-12-29T13:31:10.003Z",
-      "url": "https://www.rappler.com/voices/thought-leaders/vantage-point-dusit-company-behind-villar-brittany-bgc-shuttered-doors/",
-      "image": {
-        "src": "https://www.rappler.com/tachyon/2026/12/villar-paper-empire-december-9-2026.jpg",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "Behind the abrupt closure of the Villars’ upscale BGC hotel lies a tangled corporate trail: a departing Thai investor, an abandoned P360-million share purchase, and a subsequent agreement to exchange equity for real estate. The shutdown raises urgent questions about ownership, accountability, and the sprawling Villar empire."
-        },
-        {
-          "type": "p",
-          "text": "The most telling clue about the closure of Brittany Hotel in Bonifacio Global City (BGC) is neither its farewell notice nor the latest financial report of Vista Land & Lifescapes Inc."
-        },
-        {
-          "type": "p",
-          "text": "It is a March 2025 membership brochure. Tucked near the back of the glossy material is a simple instruction for bank payments: deposit the membership fee into an account in the name of Dusit Hospitality Education Philippines Inc., or DHEP."
-        },
-        {
-          "type": "p",
-          "text": "Why was a company still bearing the name of a former Thai partner designated to receive membership payments after the hotel adopted the Brittany brand? The answer lies in corporate filings in Manila and Bangkok, where disclosures outline a troubled venture that predates the liquidity pressures now shadowing the Villar group."
-        },
-        {
-          "type": "p",
-          "text": "On Tuesday, December 29, Brittany Hotel BGC announced it was closing its doors during the Christmas holidays, without explaining why. The 125-room property was also home to Origine, a Spanish restaurant listed in the Michelin Guide."
-        },
-        {
-          "type": "p",
-          "text": "The treatment of any outstanding prepaid bookings and unused membership benefits can be established only by reconciling customer payments, refunds and other settlements."
-        },
-        {
-          "type": "p",
-          "text": "The hotel operated at the Bonifacio Civic Center Tower on McKinley Parkway, a mixed-use development featured in LicaLand’s property portfolio. The precise ownership of the hotel premises, the legal identity of any leaseholder and the terms of any lease termination remain to be established. Knowing who owns the concrete tells us very little about the capitalization, solvency, or liabilities of the entity running the business inside."
-        },
-        {
-          "type": "p",
-          "text": "When the venture launched in 2019, the vision was far grander. Thailand’s Dusit International set out to build an integrated hospitality hub combining a commercial hotel—dusitD2 The Fort Manila—with the Dusit Hospitality Management College, giving students hands-on training inside a live hotel."
-        },
-        {
-          "type": "p",
-          "text": "Dusit’s annual report identified DHEP as the operator behind both arms, with Dusit Thani Philippines holding a 40% stake. Within months of opening, however, the Thai partner was already looking for the exit. Dusit’s 2019 annual report pointed to project delays and the risk of fresh capital calls, noting that a sale would help shore up working capital and trim debt."
-        },
-        {
-          "type": "p",
-          "text": "On March 5, 2020, Dusit Thani Philippines agreed to sell 3,599,997 DHEP shares to Fine Properties Inc., a core vehicle in the Villar network, for P359,999,700. That deal never closed; Dusit’s audited accounts confirmed it remained incomplete at the end of 2021."
-        },
-        {
-          "type": "p",
-          "text": "What followed demands far closer scrutiny. On July 31, 2022, Dusit Thani Philippines signed another agreement to dispose of its DHEP investment, this time in exchange for condominium units, office space, and parking spaces valued at P100.11 million. Its financial statement note did not name the buyer or establish that the properties had been transferred."
-        },
-        {
-          "type": "p",
-          "text": "The stated consideration was roughly 72% below the figure in the unsuccessful 2020 agreement. That gap does not establish an equivalent investment loss: market conditions had changed, and the precise ownership bases and terms of the two transactions must be reconciled. It nevertheless underscores a starkly different financial proposition from the one originally negotiated with Fine Properties."
-        },
-        {
-          "type": "p",
-          "text": "Dusit also attributed increased loss-sharing from DHEP in 2022 to declining investment value and higher administrative costs. In February 2023, management’s filing with Thailand’s securities regulator described the divestment as having occurred in the fourth quarter of 2022."
-        },
-        {
-          "type": "p",
-          "text": "Yet its audited statements as of December 31, 2022 still classified the investment as held for sale—an accounting classification that ends equity accounting without proving legal title actually changed hands."
-        },
-        {
-          "type": "p",
-          "text": "Who ultimately bought those shares? Which specific properties were to be exchanged, who held title to them, and what appraisals, if any, supported their P100.11-million valuation? Those are straightforward questions for any investor, especially inside a conglomerate known for vast land banks and interlocking affiliates."
-        },
-        {
-          "type": "p",
-          "text": "Vista Land’s 2023 annual report featured Brittany Hotel BGC under its new brand. Still, the corporate thread lingered in plain sight. Premiere Island Power Reit Corp.’s (PREIT) 2024 annual report listed Cynthia Javarez as DHEP’s chairperson while also naming her president of Fine Properties, treasurer and chief risk officer of Vista Land, and chairperson of Prime Asset Ventures."
-        },
-        {
-          "type": "p",
-          "text": "Meanwhile, the March 2025 brochure offered perks across Brittany Hotel BGC, Brittany Hotel Villar City in Bacoor, and Mella Hotel in Las Piñas—all while designating DHEP as the bank payment recipient for the membership program."
-        },
-        {
-          "type": "p",
-          "text": "That setup carries a sharp accounting edge. Vista Land’s audited 2025 financial statements list Vista Hospitality Management Corp. and Mella Hotel Inc. as consolidated subsidiaries, but do not name DHEP in that list. Shared executives and a common brand do not automatically establish shared legal ownership or liability—nor do they prove that the listed developer absorbed DHEP’s losses or guaranteed its debts."
-        },
-        {
-          "type": "p",
-          "text": "Still, the paper trail warrants a hard look at DHEP’s own audited filings: its capitalization, shareholder advances, any lease commitments, accumulated deficits, and related-party deals. Equally vital is tracing actual membership receipts and reconciling any outstanding prepaid benefits against the liabilities of each participating operator, as well as checking Securities and Exchange Commission records for current ownership and relevant records for any outstanding employee or supplier claims."
-        },
-        {
-          "type": "p",
-          "text": "To be sure, Metro Manila’s hotel sector faces real headwinds. Colliers’ first-half 2026 hotel property market report put occupancy at 63%, even as average room rates increased. An individual hotel can close on its own economics without signaling distress elsewhere in its group."
-        },
-        {
-          "type": "p",
-          "text": "Even so, the timing is awkward. Vista Land missed its December 7 deadline on P3.17 billion in bonds before reporting settlement on December 15 through shareholder advances. Its amended exchange disclosure on December 28 also confirmed an extension until January 27, 2027, on another P8.2 billion in corporate notes, with refinancing approvals and terms still being finalized. Nothing yet links those pressures directly to Brittany’s shutdown."
-        },
-        {
-          "type": "p",
-          "text": "My earlier reporting on the Villar empire examined the gulf between stated property values and actual cash flow. DHEP poses a simpler test: can customers and investors tell which company holds the assets, receives the cash, and carries the debts behind a single brand? Signage comes down easily. Financial obligations do not. – Rappler.com"
-        },
-        {
-          "type": "image",
-          "src": "https://www.rappler.com/tachyon/2026/12/villar-paper-empire-december-9-2026.jpg?fit=449%2C449",
-          "caption": "[Vantage Point] Villar’s paper empire meets its cash reckoning"
-        },
-        {
-          "type": "p",
-          "text": "Below are some Vantage Points pieces you might have missed:"
-        }
-      ],
-      "truncated": false,
-      "fx": 6,
-      "source_of_text": "page"
     },
     {
       "id": "abs-1loulpt",
@@ -16731,50 +16759,6 @@
       "why": "headline only by design — this outlet blocks article pages"
     },
     {
-      "id": "abs-slwv58",
-      "source": "abs",
-      "title": "Lasing na nanakit ng 2 pulis sa Binondo, arestado",
-      "summary": "Arestado ang isang lalaki matapos magwala at manakit ng dalawang pulis na umaawat sa kanya habang lasing sa Plaza Santa Cruz, Binondo, Maynila, nitong Lunes ng gabi, Disyembre 28.",
-      "byline": "",
-      "section": "",
-      "published": "2026-12-29T07:31:29.000Z",
-      "firstSeen": "2026-12-29T08:01:15.475Z",
-      "url": "https://www.abs-cbn.com/news/nation/2026/12/29/lasing-na-nanakit-ng-2-pulis-sa-binondo-arestado-1531",
-      "image": null,
-      "blocks": [
-        {
-          "type": "p",
-          "text": "Arestado ang isang lalaki matapos magwala at manakit ng dalawang pulis na umaawat sa kanya habang lasing sa Plaza Santa Cruz, Binondo, Maynila, nitong Lunes ng gabi, Disyembre 28."
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "headline only by design — this outlet blocks article pages"
-    },
-    {
-      "id": "abs-18ko70u",
-      "source": "abs",
-      "title": "NBA: Celtics bag 12th straight win with Cavs victory",
-      "summary": "Payton Pritchard scored 28 points as the Boston Celtics unleashed a barrage of three-pointers to extend their winning streak to 12 games with a 134-120 defeat of the Cleveland Cavaliers on Monday.",
-      "byline": "",
-      "section": "",
-      "published": "2026-12-29T07:29:02.000Z",
-      "firstSeen": "2026-12-29T07:31:14.464Z",
-      "url": "https://www.abs-cbn.com/sports/basketball/2026/12/29/nba-celtics-bag-12th-straight-win-with-cavs-victory-1529",
-      "image": null,
-      "blocks": [
-        {
-          "type": "p",
-          "text": "Payton Pritchard scored 28 points as the Boston Celtics unleashed a barrage of three-pointers to extend their winning streak to 12 games with a 134-120 defeat of the Cleveland Cavaliers on Monday."
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "headline only by design — this outlet blocks article pages"
-    },
-    {
       "id": "inqg-1zhfd0",
       "source": "inqg",
       "title": "World condemns Trump’s strikes on Cuba",
@@ -16928,28 +16912,6 @@
       "truncated": false,
       "fx": 6,
       "source_of_text": "page"
-    },
-    {
-      "id": "abs-lorjcf",
-      "source": "abs",
-      "title": "Trump claims oil exports as justification to attack Cuba",
-      "summary": "One of the Trump administration's stated reasons for attacking Cuba on Monday was its supposed threat to US oil and natural gas exports, a claim which experts say is dubious.",
-      "byline": "",
-      "section": "",
-      "published": "2026-12-29T06:35:00.000Z",
-      "firstSeen": "2026-12-29T07:01:15.216Z",
-      "url": "https://www.abs-cbn.com/news/world/2026/12/29/trump-claims-oil-exports-as-justification-to-attack-cuba-1435",
-      "image": null,
-      "blocks": [
-        {
-          "type": "p",
-          "text": "One of the Trump administration's stated reasons for attacking Cuba on Monday was its supposed threat to US oil and natural gas exports, a claim which experts say is dubious."
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "headline only by design — this outlet blocks article pages"
     },
     {
       "id": "dw-d1thnz",
@@ -17738,38 +17700,6 @@
         {
           "type": "p",
           "text": "“The onus is on jetski riders to adhere to the regulations and make sure that they keep everyone safe. We want everyone safe at our beaches this summer,” he said."
-        }
-      ],
-      "truncated": false,
-      "fx": 6,
-      "source_of_text": "page"
-    },
-    {
-      "id": "bbc-qynh0m",
-      "source": "bbc",
-      "title": "Bombs and severed ties: What's next after US strikes on Cuba?",
-      "summary": "The BBC's Tom Bateman explains what happens next after the US hit a Cuban military base in the early hours of Monday morning.",
-      "byline": "",
-      "section": "",
-      "published": "2026-12-29T01:01:47.000Z",
-      "firstSeen": "2026-12-29T05:31:18.316Z",
-      "url": "https://www.bbc.co.uk/news/videos/c6n88rgk1e30o?at_medium=RSS&at_campaign=rss",
-      "image": {
-        "src": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ee53/live/c304cdb0-0322-11f2-b462-6bbda1ac84cb.jpg",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "The US struck a Cuban military base early on Monday morning, and in a Fox News interview, President Donald Trump said US forces dropped 32 bombs during the strikes."
-        },
-        {
-          "type": "p",
-          "text": "Cuba's President Miguel Díaz-Canel said one person had been injured in the \"limited but completely unjustified\" strikes, and said they violate international law. Havana has now severed diplomatic relations with the US."
-        },
-        {
-          "type": "p",
-          "text": "The BBC's Tom Bateman explains what happens next."
         }
       ],
       "truncated": false,
