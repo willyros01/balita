@@ -1,6 +1,6 @@
 {
   "version": "0.17.20",
-  "updated": "2026-12-31T11:01:49.253Z",
+  "updated": "2026-12-31T11:31:30.129Z",
   "sources": [
     {
       "id": "inq",
@@ -59,7 +59,7 @@
       "summary": "TULUNGAGUNG, Indonesia — A strong earthquake struck off Indonesia’s East Java coast on Thursday, damaging buildings but no casualties have been reported, the local disaster agency said. The US…",
       "byline": "Dona Policar",
       "section": "Asia",
-      "published": "2026-12-31T11:01:29.729Z",
+      "published": "2026-12-31T11:31:14.293Z",
       "firstSeen": "2026-12-31T05:31:09.982Z",
       "url": "https://globalnation.inquirer.net/354292/magnitude-6-0-earthquake-strikes-off-indonesias-java-island",
       "image": {
@@ -84,7 +84,7 @@
       "summary": "PANAMA CITY, Panama — Former Panamanian president Ricardo Martinelli was sentenced in absentia to 10 years in prison on Wednesday on a money laundering conviction involving the Brazilian construction…",
       "byline": "dsanchez",
       "section": "Latest Global Nation Stories",
-      "published": "2026-12-31T11:01:29.512Z",
+      "published": "2026-12-31T11:31:13.970Z",
       "firstSeen": "2026-12-31T08:01:31.932Z",
       "url": "https://globalnation.inquirer.net/354297/ex-panama-president-hit-with-10-year-prison-term-for-money-laundering",
       "image": {
@@ -109,7 +109,7 @@
       "summary": "HAVANA, Cuba &#8211; A defiant Cuban President Miguel Diaz-Canel vowed Wednesday that his country will never &#8220;kneel&#8221; before the US &#8220;empire,&#8221; as Washington pressed for an end…",
       "byline": "ggaviola",
       "section": "Latest Global Nation Stories",
-      "published": "2026-12-31T11:01:27.687Z",
+      "published": "2026-12-31T11:31:11.270Z",
       "firstSeen": "2026-12-31T08:01:31.866Z",
       "url": "https://globalnation.inquirer.net/354300/cuba-vows-never-to-kneel-before-us-in-wake-of-airstrike",
       "image": {
@@ -134,7 +134,7 @@
       "summary": "WASHINGTON, United States — President Donald Trump has signed legislation banning the sale of Chinese automobiles in the United States until at least 2042, US lawmakers said, drawing strong criticism…",
       "byline": "dsanchez",
       "section": "Latest Global Nation Stories",
-      "published": "2026-12-31T11:01:27.644Z",
+      "published": "2026-12-31T11:31:10.369Z",
       "firstSeen": "2026-12-31T08:31:08.744Z",
       "url": "https://globalnation.inquirer.net/354303/trump-signs-bill-banning-chinese-car-sales-in-us-for-15-years-lawmakers",
       "image": {
@@ -150,7 +150,619 @@
       "truncated": true,
       "fx": 6,
       "source_of_text": "summary",
-      "why": "doorway HTTP 403; direct HTTP 403"
+      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
+    },
+    {
+      "id": "inqg-176ustg",
+      "source": "inqg",
+      "title": "New Year tour bus crash in Turkey kills 23",
+      "summary": "DIYARBAKIR, Turkey — A coach carrying tourists from eastern Turkey to Georgia to celebrate New Year skidded off an icy mountainous highway early Thursday, killing 23 people and injuring 25 others.…",
+      "byline": "dsanchez",
+      "section": "Latest Global Nation Stories",
+      "published": "2026-12-31T11:31:10.318Z",
+      "firstSeen": "2026-12-31T11:31:10.318Z",
+      "url": "https://globalnation.inquirer.net/354307/new-year-tour-bus-crash-in-turkey-kills-23",
+      "image": {
+        "src": "https://globalnation.inquirer.net/files/2026/12/AFP__20261231__E3PK4T4__v2__HighRes__TurkeyAccident-scaled.jpg",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "DIYARBAKIR, Turkey — A coach carrying tourists from eastern Turkey to Georgia to celebrate New Year skidded off an icy mountainous highway early Thursday, killing 23 people and injuring 25 others. &#8220;Unfortunately, 23 people have lost their lives and 25 others have been injured,&#8221; Interior Minister Mustafa Ciftci wrote on X. It occurred in the"
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
+    },
+    {
+      "id": "abs-109xsw8",
+      "source": "abs",
+      "title": "At least 37 flights set to take off in 2027 and land in 2026",
+      "summary": "A few lucky travellers will get to celebrate the New Year twice this year, and they will not be flying in a special time machine -- just ordinary planes.",
+      "byline": "",
+      "section": "",
+      "published": "2026-12-31T11:21:15.000Z",
+      "firstSeen": "2026-12-31T11:31:10.318Z",
+      "url": "https://www.abs-cbn.com/news/world/2026/12/31/at-least-37-flights-set-to-take-off-in-2027-and-land-in-2026-1921",
+      "image": null,
+      "blocks": [
+        {
+          "type": "p",
+          "text": "A few lucky travellers will get to celebrate the New Year twice this year, and they will not be flying in a special time machine -- just ordinary planes."
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "headline only by design — this outlet blocks article pages"
+    },
+    {
+      "id": "grd-17hdf9v",
+      "source": "grd",
+      "title": "Dozens feared dead after avalanche ‘buries’ Kashmir village amid worst winter storm in decades",
+      "summary": "Rescue teams working at Indian Kashmiri village Gund Gul Sheikh have so far recovered 28 bodies At least 60 people are feared to have been killed in a massive avalanche that engulfed a village in…",
+      "byline": "Peter Beaumont and agencies",
+      "section": "Kashmir",
+      "published": "2026-12-31T11:12:01.000Z",
+      "firstSeen": "2026-12-31T09:31:07.847Z",
+      "url": "https://www.theguardian.com/world/2026/dec/31/people-dead-in-kashmir-avalanche-gg-sheikh-heaviest-snowfall-in-decades",
+      "image": {
+        "src": "https://i.guim.co.uk/img/media/9217058f4fff08d13ad76fc9cbb7301c2995a054/584_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=172856db0c82e954acc1f469279e6dea",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "At least 60 people are feared to have been killed in a massive avalanche that engulfed a village in Indian Kashmir, amid some of the heaviest snowfall in the area in half a century."
+        },
+        {
+          "type": "p",
+          "text": "Many houses in the village of Gund Gul Sheikh, access ⁠to which has been cut off for a week after heavy snowfall, are likely to have been buried under the avalanche, officials said. Twenty-eight bodies have been recovered so far."
+        },
+        {
+          "type": "p",
+          "text": "“The whole village is buried under the avalanche,” said Sujit Kumar, inspector general of police in Kashmir, who said that rescue teams had been sent to the area. “Our teams have rushed there and we are ascertaining damage,” he said."
+        },
+        {
+          "type": "p",
+          "text": "Reports suggest the avalanche occurred earlier this week, cutting off communication with the village, which is located near the so-called line of control."
+        },
+        {
+          "type": "image",
+          "src": "https://i.guim.co.uk/img/media/22ede39caa376c200196af1acf1efa4f8c3dc98f/0_0_5724_3816/master/5724.jpg?width=445&dpr=1&s=none&crop=none",
+          "caption": "The village of Gund Gul Sheikh, which had been cut off for a week after heavy snowfall before the avalanche. Photograph: Ishtiyaq Rasool/AP"
+        },
+        {
+          "type": "p",
+          "text": "Located nearly 200km from Srinagar, Kashmir’s largest city, the village sits at an altitude of about 2,400 metres (7,900ft), surrounded by snow-covered mountains. Travelling there by car takes about six hours from Srinagar but the region tends to be cut off during winter months due to heavy snow."
+        },
+        {
+          "type": "p",
+          "text": "“The death toll caused by the avalanche in GG Sheikh ​village is yet to be ascertained ‌but all indications are ‌that it will be around 60,” Omar Abdullah, the chief minister of ‌India’s Jammu and Kashmir region, said in a post on X."
+        },
+        {
+          "type": "p",
+          "text": "“It is a deeply sad and regrettable situation. The country was preparing to celebrate the new year, and no one could have anticipated such a major tragedy. Twenty-eight people have lost their lives, and 60 remain missing,” deputy chief minister, Surinder Choudhary, added."
+        },
+        {
+          "type": "p",
+          "text": "India’s defence minister, Rajnath Singh, said he was “deeply pained by the tragic loss of lives” in the avalanche. “I pray for the safety of those still missing and the speedy recovery of the injured,” he said in a social media post."
+        },
+        {
+          "type": "p",
+          "text": "Local officials said Jammu and Kashmir had been in the midst of the worst winter storm in more than half a century, with heavy snowfall and rain reported since Friday."
+        },
+        {
+          "type": "p",
+          "text": "Teams from the national disaster response agency were being mobilised and were attempting to reach the remote area, Abdullah said."
+        },
+        {
+          "type": "p",
+          "text": "Meteorologists say heavy snowfall caused ​by back-to-back western disturbances – storm systems ​that form over the Mediterranean and bring winter rain and ​snow to northern ‌India – has led ​to multiple avalanches in ​the Himalayan region, cutting off crucial access routes and leaving thousands stranded."
+        },
+        {
+          "type": "p",
+          "text": "Even before the disaster at Gund Gul Sheikh, at least 25 people had died in related incidents as severe weather triggered avalanches, flash floods and landslides that damaged homes and brought daily life to a standstill."
+        },
+        {
+          "type": "p",
+          "text": "Several villages ‌have been cut off for the past week due to heavy snowfall, lawmaker Nazir Ahmad Khan, who represents the ​region, told Reuters. “There have been multiple avalanches in the snowbound areas, and it is not yet clear how many people are trapped,” he said."
+        },
+        {
+          "type": "p",
+          "text": "“The state disaster response force, army and police are making efforts to reach the affected areas, ⁠but heavy snowfall and adverse weather conditions are hampering rescue operations,” he ​added."
+        },
+        {
+          "type": "p",
+          "text": "Scientists warn that human-induced climate change is making extreme weather events more frequent and intense."
+        },
+        {
+          "type": "p",
+          "text": "On Tuesday, the local meteorological department said the region had been hit by more than 37cm (14.6in) of snow and rain, the most in 56 years. Some areas have been buried under up to 13ft (3.9 metres) of snow, with landslides and avalanches cutting off remote communities."
+        },
+        {
+          "type": "p",
+          "text": "December is a major tourist month in the picturesque Himalayan region and draws many travellers for new year celebrations. Flights from Srinagar resumed on Tuesday but many tourists remained stranded in Sonmarg during one of Kashmir’s busiest winter holiday periods."
+        }
+      ],
+      "truncated": false,
+      "fx": 6,
+      "source_of_text": "page"
+    },
+    {
+      "id": "bbc-sf8q6k",
+      "source": "bbc",
+      "title": "Tour bus crashes in Turkey, killing 23 and injuring 25",
+      "summary": "The vehicle had been travelling to Georgia for new year's celebrations before it plunged 50m down a slope.",
+      "byline": "Ruth Comerford",
+      "section": "",
+      "published": "2026-12-31T11:08:35.000Z",
+      "firstSeen": "2026-12-31T11:31:10.369Z",
+      "url": "https://www.bbc.co.uk/news/articles/cxg55q0zp831o?at_medium=RSS&at_campaign=rss",
+      "image": {
+        "src": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4bdb/live/096f76c0-0502-11f2-b462-6bbda1ac84cb.jpg",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Twenty-five people are receiving medical attention in hospital, while three are in a critical condition, Health Minister Kemal Memişoğlu said on X."
+        },
+        {
+          "type": "p",
+          "text": "The nationalities of the passengers have not yet been confirmed."
+        },
+        {
+          "type": "p",
+          "text": "Footage released in the early hours showed the wreckage of the white coach lying on its side in the snow at the bottom of a ravine, missing its roof."
+        },
+        {
+          "type": "p",
+          "text": "Erzurum Governor Aydin Barus said the bus had 45 passengers and three staff when it crashed."
+        },
+        {
+          "type": "p",
+          "text": "Barus said the tour bus was not being driven appropriately for the conditions, adding that the road was covered in black ice."
+        },
+        {
+          "type": "p",
+          "text": "Local media reports two days before noted snow and rain in the region and advice from the regional directorate of meteorology on the dangers of ice and frost."
+        },
+        {
+          "type": "p",
+          "text": "The bus was reportedly part of a seven-vehicle tour travelling from the Turkish south-eastern province of Diyarbakır to neighbouring Georgia, as part of a new year tourist trip."
+        },
+        {
+          "type": "p",
+          "text": "Eyewitness Cihan Simsek said he saw the coach \"plunging down the side of the road\"."
+        },
+        {
+          "type": "p",
+          "text": "\"At the bottom, I saw nine or 10 people who'd been thrown from the bus. They were the ones who weren't wearing seatbelts. I wrapped my coat around the first woman I reached and carried her back up,\" he told the AFP news agency."
+        },
+        {
+          "type": "p",
+          "text": "\"I remember carrying seven or eight people out – some as far as the road, and others I just pulled out of the bus,\" he said."
+        },
+        {
+          "type": "p",
+          "text": "One was the tour company owner, who had died, he said."
+        },
+        {
+          "type": "p",
+          "text": "\"The road was icy. The rescue teams responded immediately, but they arrived far too late,\" he said."
+        },
+        {
+          "type": "p",
+          "text": "Additional reporting by Richard Irvine-Brown, BBC Verify"
+        }
+      ],
+      "truncated": false,
+      "fx": 6,
+      "source_of_text": "page"
+    },
+    {
+      "id": "inq-1bifsir",
+      "source": "inq",
+      "title": "New Year tour bus crash in Turkey kills 23",
+      "summary": "DIYARBAKIR, Turkey — A coach carrying tourists from eastern Turkey to Georgia to celebrate New Year skidded off an icy mountainous highway early Thursday, killing 23 people and injuring 25 others.…",
+      "byline": "",
+      "section": "",
+      "published": "2026-12-31T11:06:12.000Z",
+      "firstSeen": "2026-12-31T11:31:10.317Z",
+      "url": "https://globalnation.inquirer.net/354307/new-year-tour-bus-crash-in-turkey-kills-23",
+      "image": {
+        "src": "https://globalnation.inquirer.net/files/2026/12/AFP__20261231__E3PK4T4__v2__HighRes__TurkeyAccident-620x366.jpg",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "DIYARBAKIR, Turkey — A coach carrying tourists from eastern Turkey to Georgia to celebrate New Year skidded off an icy mountainous highway early Thursday, killing 23 people and injuring 25 others. &#8220;Unfortunately, 23 people have lost their lives and 25 others have been injured,&#8221; Interior Minister Mustafa Ciftci wrote on X. It occurred in the early hours of Thursday about half an hour&#8217;s drive past the northeastern town of Erzurum, with the driver losing control due to ice, Erzurum governor Aydin Barus said at the scene. READ: 41 dead, 71 injured in truck crash in Nigeria &#8220;At around 2:24 a.m., a [&hellip;]... Keep on reading: New Year tour bus crash in Turkey kills 23"
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
+    },
+    {
+      "id": "cbc-1mwnhxk",
+      "source": "cbc",
+      "title": "Bus crash in eastern Turkey kills 23, state media reports",
+      "summary": "Turkish state media reported 23 people were killed and 26 injured after a tour bus fell off the shoulder of the Tortum highway near the city of Erzurum in northeastern Turkey early Thursday morning.",
+      "byline": "CBC",
+      "section": "News/World",
+      "published": "2026-12-31T11:05:56.000Z",
+      "firstSeen": "2026-12-31T11:31:12.304Z",
+      "url": "https://www.cbc.ca/news/world/fatal-bus-crash-turkey-9.7477855?cmp=rss",
+      "image": {
+        "src": "https://i.cbc.ca/ais/fe6bdf29-82c0-462a-810f-c6a531a2ad04,1798705175265/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C348%2C3712%2C2088%29%3BResize%3D620",
+        "caption": "All 49 people on the bus were either killed or injured and three were listed in critical condition, authorities said. (Ihlas News Agency/Reuters)"
+      },
+      "blocks": [
+        {
+          "type": "h",
+          "text": "Tourist bus was headed to the Georgian capital Tbilisi"
+        },
+        {
+          "type": "p",
+          "text": "Turkish state media reported 23 people were killed and 26 injured after a tour bus fell off the shoulder of the Tortum highway near the city of Erzurum in northeastern Turkey early Thursday morning."
+        },
+        {
+          "type": "p",
+          "text": "The bus was one of seven that left the southeastern city of Diyarbakir and were heading to the Georgian capital Tbilisi, according to the state-run TRT news channel, which said the accident was reported at 2:24 a.m. local time and emergency personnel arrived within 25 minutes."
+        },
+        {
+          "type": "p",
+          "text": "All 49 people on the bus were either killed or injured; three were listed in critical condition, authorities said."
+        },
+        {
+          "type": "p",
+          "text": "Authorities estimate the bus plunged about 50 metres into a ravine, according to Erzurum province Gov. Aydin Barus, who said 20 people were pronounced dead at the scene where the vehicle flipped multiple times."
+        },
+        {
+          "type": "p",
+          "text": "The bus rolled down a cliff and flipped several times. (Ihlas News Agency/Reuters)"
+        },
+        {
+          "type": "p",
+          "text": "Barus visited some of the injured at hospitals in Erzurum and said authorities cannot yet offer a definitive cause."
+        },
+        {
+          "type": "p",
+          "text": "\"But every accident involves human error,\" Barus said. \"We need to drive our vehicles taking into account for weather and road conditions.\""
+        },
+        {
+          "type": "p",
+          "text": "Authorities did not disclose whether any foreign nationals were on the bus. Three of the seven buses in the group returned to Diyarbakir following the accident."
+        },
+        {
+          "type": "p",
+          "text": "Erzurum province, one of the country's coldest regions, often experiences adverse winter weather. Photos and video footage from the crash site show the bus on its side in a snowy ravine with the roof torn off."
+        }
+      ],
+      "truncated": false,
+      "fx": 6,
+      "source_of_text": "page"
+    },
+    {
+      "id": "grd-1ge7e4t",
+      "source": "grd",
+      "title": "Hungarian police arrest man after nine-year-old Roma girl shot and killed",
+      "summary": "Prime minister, Péter Magyar, returns from holiday after attack by suspect believed to have made racist threats A 56-year-old man suspected of posting racist threats on social media shot and killed a…",
+      "byline": "Jon Henley",
+      "section": "Hungary",
+      "published": "2026-12-31T11:05:31.000Z",
+      "firstSeen": "2026-12-31T11:31:10.894Z",
+      "url": "https://www.theguardian.com/world/2026/dec/31/hungarian-police-arrest-man-roma-girl-shot-killed",
+      "image": {
+        "src": "https://i.guim.co.uk/img/media/88fa283cedb2e4c65ec397a5e5d3835f95796ecf/0_379_3862_3089/master/3862.jpg?width=140&quality=85&auto=format&fit=max&s=16cbdeb2a090c1b8b471d5641b605353",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "A 56-year-old man suspected of posting racist threats on social media shot and killed a nine-year-old Roma girl in Hungary, the country’s prime minister has said."
+        },
+        {
+          "type": "p",
+          "text": "The man walked to a neighbour’s house in the village of Zalaszentbalázs at about 6.30pm and shot the girl in the head with a shotgun that he possessed illegally, Péter Magyar said on social media late on Wednesday."
+        },
+        {
+          "type": "p",
+          "text": "Local media said the victim had been identified by her father, László Léránt, who posted: “Barbara is no more.” A primary school report seen by the Roma Press Centre showed she had recently won praise for excellent marks and exemplary conduct."
+        },
+        {
+          "type": "p",
+          "text": "Léránt named his neighbour as the perpetrator and local police said in a separate statement that the suspect had been arrested at the scene."
+        },
+        {
+          "type": "p",
+          "text": "Magyar, who took office in May after ending Viktor Orbán’s 16 years of illiberal rule, said on Thursday he was interrupting a skiing holiday in Austria and heading to Zalaszentbalázs, in south-western Hungary."
+        },
+        {
+          "type": "p",
+          "text": "The prime minister said on Facebook he was “deeply shaken” by the news, and appealed for calm. “The violent ⁠death of a child is incomprehensible,” he added. “Today, all Hungarians ​stand ​with the victim’s family.”"
+        },
+        {
+          "type": "p",
+          "text": "He said the victim died despite receiving prompt medical treatment. The suspect was believed to have published racist, threatening messages on Facebook a day before the attack, prompting one of the girl’s relatives to file a police report, he added."
+        },
+        {
+          "type": "p",
+          "text": "Neither the police nor the prime minister explicitly identified a racist motive for the shooting. The Roma are Hungary’s largest ethnic minority and have long suffered poverty, discrimination, hostility and sometimes extreme racist violence."
+        },
+        {
+          "type": "p",
+          "text": "In 2008 and 2009, a series of neo-Nazi attacks targeted Roma communities across Hungary, leaving six people dead – including a five-year-old boy – and spreading widespread terror. A court jailed four neo-Nazis ⁠for the killings in 2013."
+        },
+        {
+          "type": "p",
+          "text": "On Thursday, Hungary’s president, András Baka, expressed his shock and condolences to the family, and the local MP, Csaba Lovkó, called for a full investigation into the circumstances surrounding the killing."
+        },
+        {
+          "type": "p",
+          "text": "The leader of the far-right Mi Hazánk (Our Homeland) party, László Toroczkai, also offered his condolences, but accused Magyar of stirring controversy by highlighting the victim’s Roma heritage before the police investigation was complete."
+        },
+        {
+          "type": "p",
+          "text": "Hungary’s Roma community, estimated at between 700,000 and 900,000, or 7-9% of the population, faces disproportionate poverty and is largely trapped in run-down areas with high unemployment, poor housing and unequal education."
+        },
+        {
+          "type": "p",
+          "text": "after newsletter promotion"
+        },
+        {
+          "type": "p",
+          "text": "In the years after the 2008-2009 attacks – whose victims included a father and his young son shot as they fled their burning home – far-right paramilitary groups marched through predominantly Roma villages to intimidate residents."
+        },
+        {
+          "type": "p",
+          "text": "Under Orbán’s nationalist and authoritarian rule, rights advocates and EU observers said government policies and rhetoric – including defying court rulings to compensate segregated Roma schoolchildren – frequently exacerbated tensions."
+        },
+        {
+          "type": "image",
+          "src": "https://i.guim.co.uk/img/media/577e0a8d8da2e1963e525c36264484048a8cc68b/0_0_3984_2656/master/3984.jpg?width=445&dpr=1&s=none&crop=none",
+          "caption": "Roma children perform the Roma hymn earlier this year in the Hungarian parliament. Photograph: Bernadett Szabó/Reuters"
+        },
+        {
+          "type": "p",
+          "text": "While Magyar’s inauguration broke with that past, featuring Roma children performing the Roma hymn in parliament, campaigners have warned that undoing decades of institutionalised prejudice will be a “herculean task”."
+        }
+      ],
+      "truncated": false,
+      "fx": 6,
+      "source_of_text": "page"
+    },
+    {
+      "id": "abs-gazw8p",
+      "source": "abs",
+      "title": "Lechon shops see long lines as shoppers do last-minute media noche run",
+      "summary": "Several lechon or roast pig shops saw long lines on New Year's eve, as many Filipinos do last-minute media noche run.",
+      "byline": "",
+      "section": "",
+      "published": "2026-12-31T11:04:47.000Z",
+      "firstSeen": "2026-12-31T11:31:10.370Z",
+      "url": "https://www.abs-cbn.com/news/nation/2026/12/31/lechon-shops-see-long-lines-as-shoppers-do-last-minute-media-noche-run-1904",
+      "image": null,
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Several lechon or roast pig shops saw long lines on New Year's eve, as many Filipinos do last-minute media noche run."
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "headline only by design — this outlet blocks article pages"
+    },
+    {
+      "id": "grd-14thu1h",
+      "source": "grd",
+      "title": "Key planning committee holds ‘special meeting’ to discuss Trump’s pet projects",
+      "summary": "National Capital Planning Commission, made up of Trump-friendly members, to review proposals for Washington DC A federal commission that approves construction projects in and around Washington is…",
+      "byline": "Ariana Baio",
+      "section": "Donald Trump",
+      "published": "2026-12-31T11:00:48.000Z",
+      "firstSeen": "2026-12-31T11:31:21.121Z",
+      "url": "https://www.theguardian.com/us-news/2026/dec/31/trump-construction-projects-special-meeting",
+      "image": {
+        "src": "https://i.guim.co.uk/img/media/71163f8ab5bda5342a2f4cdee75e3a2733642a26/375_0_4164_3333/master/4164.jpg?width=140&quality=85&auto=format&fit=max&s=bb3d173410dbba5011221d9e219ab035",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "A federal commission that approves construction projects in and around Washington is meeting on New Year’s Eve to discuss several of Donald Trump’s pet projects, including the overhaul of the East Potomac golf course and beautification of the Eisenhower executive building."
+        },
+        {
+          "type": "p",
+          "text": "The National Capital Planning Commission (NCPC), a committee currently composed of mostly Trump-friendly members, is holding a “special meeting” via Zoom at 10am ET on Thursday to review, hear comments and approve several projects touted by the US president."
+        },
+        {
+          "type": "p",
+          "text": "The agenda includes reviewing and approving plans for the East Potomac Park Golf Links; approving comments on the proposed promenade to connect the Lincoln Memorial to the Potomac River; approving plans to beautify the Eisenhower executive office building; as well as approving a master plan for the development around the Tidal Basin."
+        },
+        {
+          "type": "p",
+          "text": "Usually, the National Capital Planning Commission meets once a month to consider federal construction projects. In the last year, they have approved Trump’s projects such as the 250ft triumphal arch."
+        },
+        {
+          "type": "p",
+          "text": "But they are convening the special hearing to discuss Trump’s projects just before the new year, when Democrats will take control of Congress and the makeup of the 12-person commission will change."
+        },
+        {
+          "type": "p",
+          "text": "Two positions on the commission are reserved for top lawmakers on the Senate homeland security and governmental affairs committee and the House oversight and accountability committee. After Democrats take control of Congress in January, those positions will switch from Republican to Democrat – giving Trump fewer votes in his favor."
+        },
+        {
+          "type": "p",
+          "text": "In his second term, Trump has directed much of his focus on beautifying and constructing parts of the nation’s capital in his preferred aesthetic without congressional approval and brushing off concerns from architects, historians and others."
+        },
+        {
+          "type": "p",
+          "text": "He has personally promoted his plans to overhaul the public East Potomac golf course, which he refers to as “Trash Island”, into a championship-level course. However, the construction has been temporarily halted by a federal judge."
+        },
+        {
+          "type": "p",
+          "text": "On Truth Social, he showed off renderings of the proposed promenade connecting the Lincoln Memorial to the Potomac River and called it the “Trump Promenade”."
+        },
+        {
+          "type": "p",
+          "text": "The US president has also promoted plans to repaint the gray granite on the Eisenhower Executive Building because he believes it is “ugly”. The DC attorney general is suing the administration to stop it."
+        },
+        {
+          "type": "p",
+          "text": "Additionally, the administration suggested changes to a long-drawn-out plan to revitalize the Tidal Basin, which some are worried would allow the US president to install statues of Americans for his proposed “garden of heroes”. The plan, as of now, does not mention the garden of heroes."
+        },
+        {
+          "type": "p",
+          "text": "But at Thursday’s meeting, concerns about the various projects are likely to come up as the National Capital Planning Commission hears from more than 100 people who have comments on the proposed projects."
+        },
+        {
+          "type": "p",
+          "text": "Trump’s construction projects have become a priority for him, and his administration has sought to get them approved and built as quickly as possible while fighting various lawsuits seeking to stop the projects from moving forward."
+        },
+        {
+          "type": "p",
+          "text": "Last year, Trump knocked down the historic East Wing of the White House to build a 90,000 sq ft addition, which will house a vast ballroom and an underground bunker."
+        },
+        {
+          "type": "p",
+          "text": "The administration has justified the quick build by stating the White House ballroom is necessary for national security purposes."
+        },
+        {
+          "type": "p",
+          "text": "Lawyers for the administration invoked similar justification in trying to obtain approval to build the arch in downtown DC, but a federal judge has temporarily blocked construction."
+        },
+        {
+          "type": "p",
+          "text": "Trump has also sought to close and renovate the Kennedy Center after a federal judge ruled his name had to be removed. He also has tried to fix problems with the Lincoln Memorial reflecting pool, which backfired."
+        },
+        {
+          "type": "p",
+          "text": "He has directed his administration to clean and refurbish more than 50 statues and monuments and has had the national guard assist in beautifying the area by cleaning graffiti and raking leaves, among other tasks."
+        },
+        {
+          "type": "p",
+          "text": "At the White House, Trump has redecorated the Oval Office with gilded accents, installed a Mar-a-Lago-like patio on the historic Rose Garden, installed large flagpoles on the South Lawn, installed granite black tiles on the West Wing Colonnade as well as a “Presidential Walk of Fame”."
+        }
+      ],
+      "truncated": false,
+      "fx": 6,
+      "source_of_text": "page"
+    },
+    {
+      "id": "grd-1mc32fh",
+      "source": "grd",
+      "title": "Conservationists optimistic Florida flamingos can flourish after long absence",
+      "summary": "Wildlife groups hopeful that return of birds almost hunted to extinction will be followed by evidence of breeding Wildlife groups in Florida are increasingly hopeful that the return of a stable…",
+      "byline": "Richard Luscombe in Miami",
+      "section": "Florida",
+      "published": "2026-12-31T11:00:48.000Z",
+      "firstSeen": "2026-12-31T11:31:21.145Z",
+      "url": "https://www.theguardian.com/us-news/2026/dec/31/flamingos-florida-breeding",
+      "image": {
+        "src": "https://i.guim.co.uk/img/media/01c7aeb7156ba4cc90266874ce6bd4fe309eade5/377_348_2065_1651/master/2065.jpg?width=140&quality=85&auto=format&fit=max&s=316b2997dc56ec0c4b80f2e133da1eb5",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Wildlife groups in Florida are increasingly hopeful that the return of a stable population of flamingos in the state – after an absence of many decades – will soon be followed by evidence that the birds are successfully breeding."
+        },
+        {
+          "type": "p",
+          "text": "Flamingos were hunted almost to extinction in Florida by the early part of the 20th century, mostly for their plumage, with their long pink feathers in great demand for women’s hats."
+        },
+        {
+          "type": "p",
+          "text": "At the start of this century, however, small pockets of the wading birds began reappearing in more remote parts of the Everglades wetlands, suggesting they were beginning to establish themselves back in the wild instead of just visiting from Cuba, Mexico or the Bahamas."
+        },
+        {
+          "type": "p",
+          "text": "In August 2023, swept in by the fierce winds of Hurricane Idalia, which struck the Florida Panhandle, a large flock of about 300 to 400 flamingos believed to be migrating between Cuba and the Yucatán peninsula was dispersed across the state, with many staying for good."
+        },
+        {
+          "type": "p",
+          "text": "A 2024 study organized by Audubon Florida found dozens of flamingos in numerous locations around the state, including a 62-bird flock in Florida Bay, with Jerry Lorenz, the group’s then-state director of research, calling the tally “the floor of this new population”."
+        },
+        {
+          "type": "p",
+          "text": "Julie Wraithmell, executive director of the Audubon Florida, said numbers had remained at least constant over the last two years, and was confident in calling the wild population “stable”."
+        },
+        {
+          "type": "p",
+          "text": "“We’ve not yet documented breeding, but we’re all kind of waiting with bated breath to see if they will,” she said."
+        },
+        {
+          "type": "p",
+          "text": "“Breeding’s a giant step because several things have to be in play to make that successful. Flamingos are colonial breeders. It’s not just a matter of two crazy kids giving it a go, and on the edge of Florida they nest with others on their mud flats, and so it would need to be kind of a splinter faction that would decide to give it a shot."
+        },
+        {
+          "type": "p",
+          "text": "“Our work on Everglades restoration really is critical, making sure we’re getting enough clean, fresh water at the right times and the right amounts all the way to Florida Bay, which is where they’ll give it a go, if they ever do."
+        },
+        {
+          "type": "p",
+          "text": "“The last part is making sure they can raise their young undisturbed. It’s hard when you see a giant pink bird to not feel magnetically attracted to it, and to want to get as big an eyeful as you can, but getting too close can disturb them, especially if they’re nesting.”"
+        },
+        {
+          "type": "p",
+          "text": "The renaissance in numbers coincides with renewed efforts to have flamingos recognized as Florida’s official state bird. Commissioners in Miami-Dade took a huge first step in July by naming the American flamingo the official county bird, with Natalie Milian Orbis, the move’s sponsor, noting its image had been “appearing in art, tourism, branding, and popular culture for decades”, even while the wild population was negligible."
+        },
+        {
+          "type": "p",
+          "text": "A Republican state congressman, Jim Mooney, has introduced a bill for consideration during the Florida legislative session that begins next month that seeks to persuade colleagues – for at least the ninth time – to knock the common mockingbird off its perch after a 100-year reign."
+        },
+        {
+          "type": "p",
+          "text": "Mooney and others have noted that flamingos have been synonymous with Florida for all that time, appearing on everything from lottery tickets to Christmas lawn decorations, and the opening credits from the 1980s detective series Miami Vice."
+        },
+        {
+          "type": "p",
+          "text": "“Who doesn’t love a giant, leggy, bright pink bird?” Wraithmell said."
+        },
+        {
+          "type": "p",
+          "text": "“[A] state bird is more of a symbolic, you know, figurehead type of crown they would be wearing, and people ask us: ‘Which do you advocate for?’"
+        },
+        {
+          "type": "p",
+          "text": "“We tell them we don’t choose between them. At Audubon we’re focused on the conservation side, so we tell people if you’re Team Flamingo, you better be advocating for Everglades restoration; if you’re Team Scrubjay you should really care about prescribed fires for conservation habitat; if you’re Team Mockingbird, you should be gardening in your community with native plants."
+        },
+        {
+          "type": "p",
+          "text": "“It’s an educational moment, translating it for people into what it actually means to support your bird of choice in more than just name.”"
+        },
+        {
+          "type": "p",
+          "text": "Wraithmell said that Audubon plans to repeat and expand the survey within the next two years for a more accurate count of flamingos in the wild – “capacity allowing” – and expects to find greater numbers, and hopefully evidence of breeding."
+        },
+        {
+          "type": "p",
+          "text": "“It’s kind of an exciting thing to think that we could actually get them back,” she said."
+        },
+        {
+          "type": "p",
+          "text": "In the meanwhile, she said, Florida’s thriving “birding underground” continues to report encouraging news."
+        },
+        {
+          "type": "p",
+          "text": "“It’s the interwebs and the sightings that get reported from bird watchers and visitors,” she said."
+        },
+        {
+          "type": "p",
+          "text": "“One of the the unstated benefits of working for Audubon is I end up getting lots of people’s ‘Hey, look what I saw’ or ‘What the heck is this thing?’ And so that’s kind of my unofficial survey.”"
+        }
+      ],
+      "truncated": false,
+      "fx": 6,
+      "source_of_text": "page"
     },
     {
       "id": "mb-sdgx7n",
@@ -175,7 +787,32 @@
       "truncated": true,
       "fx": 6,
       "source_of_text": "summary",
-      "why": "direct circuit open after repeated HTTP 403"
+      "why": "direct HTTP 403"
+    },
+    {
+      "id": "inq-mxpx6d",
+      "source": "inq",
+      "title": "Marcos vows livelihood boost, better life for Filipinos in 2027",
+      "summary": "MANILA, Philippines — President Ferdinand R. Marcos Jr. on New Year&#8217;s Eve called on Filipinos to carry the lessons of the past and hopes for a better future as they usher in 2027. In a video…",
+      "byline": "",
+      "section": "",
+      "published": "2026-12-31T10:55:52.000Z",
+      "firstSeen": "2026-12-31T11:31:10.369Z",
+      "url": "https://newsinfo.inquirer.net/2365960/marcos-vows-livelihood-boost-better-life-for-filipinos-in-2027",
+      "image": {
+        "src": "https://newsinfo.inquirer.net/files/2026/10/marcos-pax-silica-13oct2026-620x335.jpg",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "MANILA, Philippines — President Ferdinand R. Marcos Jr. on New Year&#8217;s Eve called on Filipinos to carry the lessons of the past and hopes for a better future as they usher in 2027. In a video message on New Year’s Eve, Marcos said the government would continue working to help more families earn a decent living, put food on the table, and enjoy a more comfortable life. &#8220;Sa pagsalubong natin ng 2027, baunin natin ang mga aral ng nakaraan at ang mga pag-asa na mas magandang kinabukasan,&#8221; he said. (As we welcome 2027, let us take with us the lessons of [&hellip;]... Keep on reading: Marcos vows livelihood boost, better life for Filipinos in 2027"
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
     },
     {
       "id": "abs-1dxkeo1",
@@ -432,13 +1069,96 @@
       "blocks": [
         {
           "type": "p",
-          "text": "Report also cites former housekeeper who said Andrew Mountbatten-Windsor stayed at Zorro ranch in 2000 or 2001 The late child sex offender Jeffrey Epstein allegedly trafficked a woman from Britain to his New Mexico ranch, according to an account in a report by US investigators. The report also cites a former housekeeper’s account that Andrew Mountbatten-Windsor spent about three days at the disgraced financier’s estate in 2000 or 2001. Continue reading..."
+          "text": "The late child sex offender Jeffrey Epstein allegedly trafficked a woman from Britain to his New Mexico ranch, according to an account in a report by US investigators."
+        },
+        {
+          "type": "p",
+          "text": "The report also cites a former housekeeper’s account that Andrew Mountbatten-Windsor spent about three days at the disgraced financier’s estate in 2000 or 2001."
+        },
+        {
+          "type": "p",
+          "text": "The depositions were among new information gathered by the New Mexico Survivors’ Truth Commission in a final report."
+        },
+        {
+          "type": "p",
+          "text": "The commission heard from an unidentified mother who alleged that her daughter, who is mostly non-verbal, had been trafficked by Epstein from the UK. When shown photographs and online searches, her daughter had recognised Zorro ranch as a location where she had been abused, the mother said."
+        },
+        {
+          "type": "p",
+          "text": "Epstein acquired the secluded desert estate featuring a mansion and outbuildings, about 35 miles south of Santa Fe, in 1993. According to the report, the earliest documented instance of alleged abuse at the ranch was in 1996. It was sold by Epstein’s estate in 2023."
+        },
+        {
+          "type": "p",
+          "text": "Separately, a former housekeeper, Deirdre Stratton, recalled that Mountbatten-Windsor stayed in a three-bedroom cottage on the estate while Epstein was absent, the report says."
+        },
+        {
+          "type": "p",
+          "text": "Another former staff member, Manolito Royal, remembered meeting the former duke and his bodyguard outside a bunkhouse at the ranch, although he could not specify when. The report does not accuse Mountbatten-Windsor of wrongdoing at the ranch."
+        },
+        {
+          "type": "p",
+          "text": "Barbara Richardson, the widow of the former New Mexico governor Bill Richardson, said she recalled Mountbatten-Windsor attending a dinner at the governor’s official residence, but did not specify a date, the report says. She said another guest had told her that Ghislaine Maxwell was also at the dinner."
+        },
+        {
+          "type": "p",
+          "text": "Mountbatten-Windsor attended a dinner at the governor’s mansion during an official visit to New Mexico in October 2003, the report notes."
+        },
+        {
+          "type": "p",
+          "text": "Virginia Giuffre alleged she had been sexually trafficked to Bill Richardson, whose widow said he had denied ever meeting her."
+        },
+        {
+          "type": "p",
+          "text": "Giuffre’s brother and sister-in-law, Sky and Amanda Roberts, issued a statement after the report’s release in which they called for other US states to launch similar investigations."
+        },
+        {
+          "type": "p",
+          "text": "after newsletter promotion"
+        },
+        {
+          "type": "p",
+          "text": "“We are very grateful to the New Mexico Truth Commission for its incredible work and its comprehensive report,” they said."
+        },
+        {
+          "type": "p",
+          "text": "“In just eight months, it has done what no other investigative body has done in 20 years: shown the depth and breadth of the abuse that took place at just one location, Zorro ranch, and was covered up for years.”"
+        },
+        {
+          "type": "p",
+          "text": "Giuffre alleged she was trafficked by Epstein and forced to have sex with Mountbatten-Windsor on three occasions, including when she was 17. Mountbatten-Windsor has consistently denied her allegations and settled her civil sexual assault case in 2022. Giuffre died by suicide in 2025."
+        },
+        {
+          "type": "p",
+          "text": "Epstein was found dead in his cell at a federal jail in Manhattan, New York, in August 2019 while awaiting trial on sex trafficking charges. His death was ruled a suicide."
+        },
+        {
+          "type": "p",
+          "text": "His former accomplice, Maxwell, is serving a 20-year prison sentence in the US for sex trafficking a girl, among other charges."
+        },
+        {
+          "type": "p",
+          "text": "The report also sets out that a massage therapist, Rachel Benavidez, told the FBI in 2019 that she recalled massaging three girls at the ranch, one of whom had a British accent. Benavidez was 25 and had recently qualified as a massage therapist when she began working at the estate in 2000."
+        },
+        {
+          "type": "p",
+          "text": "Over three years, she massaged Epstein and Maxwell. She has alleged in an interview with NBC News that she was sexually assaulted and raped by Epstein and was repeatedly pressured to return to the ranch."
+        },
+        {
+          "type": "p",
+          "text": "The report also details an email exchange between Epstein and the former Labour minister Peter Mandelson in September 2009, after the former’s conviction for sex offences in Florida, in which Epstein asked whether he had made contact with Bill Richardson."
+        },
+        {
+          "type": "p",
+          "text": "Mandelson replied: “Overlooked. Will do. Have u seen all uk press today?” Mandelson was dismissed as the British ambassador to Washington last year over his ties to Epstein. He has consistently denied any wrongdoing in relation to Epstein and has said he regrets his relationship with him."
+        },
+        {
+          "type": "p",
+          "text": "Mountbatten-Windsor stepped down from public duties in 2019 over his friendship with Epstein, and has since been stripped of his royal titles. He was arrested in February over allegations he shared sensitive information with Epstein during his time as the UK’s trade envoy. A misconduct in public office investigation is ongoing. He has denied wrongdoing."
         }
       ],
-      "truncated": true,
+      "truncated": false,
       "fx": 6,
-      "source_of_text": "summary",
-      "why": "direct circuit open after repeated HTTP 403"
+      "source_of_text": "page"
     },
     {
       "id": "grd-bwbzjy",
@@ -457,13 +1177,135 @@
       "blocks": [
         {
           "type": "p",
-          "text": "Early display paying tribute to First Nations history lights up city while 500,000 are expected in Melbourne Crowds have gathered around Sydney Harbour to see the early New Year’s Eve fireworks display ahead of the main event at midnight. A dazzling display lit up the Harbour Bridge as other wowns and cities across Australia counted down to their own celebrations. Continue reading..."
+          "text": "Crowds have gathered around Sydney Harbour to see the early New Year’s Eve fireworks display ahead of the main event at midnight."
+        },
+        {
+          "type": "p",
+          "text": "A dazzling display lit up the Harbour Bridge as other wowns and cities across Australia counted down to their own celebrations."
+        },
+        {
+          "type": "p",
+          "text": "The early display at 9pm AEDT held in tribute to First Nations history and knowledge kept up the spirits of thousands of people, many in ponchos, who braved the rain to descend on the harbour for the world-famous pyrotechnics at midnight."
+        },
+        {
+          "type": "image",
+          "src": "https://i.guim.co.uk/img/media/619458dc25e9a560ed7a09a838733764af31cba9/0_0_3000_2000/master/3000.jpg?width=445&dpr=1&s=none&crop=none",
+          "caption": "The Calling Country fireworks, also known as the \"family friendly\" fireworks, fill the sky over the Sydney Opera House. Photograph: George Chan/Getty Images"
+        },
+        {
+          "type": "p",
+          "text": "About one million people are expected to gather by the time the signature 12-minute fireworks display goes off at midnight."
+        },
+        {
+          "type": "p",
+          "text": "Friends Jula Evers, Cara Rosenbaum and Kamala Moll arrived at 5.30am with hopes of getting a spot on the Fleet Steps."
+        },
+        {
+          "type": "p",
+          "text": "But they said people charged ahead of them and pushed them out of the way before they had a chance to claim a spot."
+        },
+        {
+          "type": "image",
+          "src": "https://i.guim.co.uk/img/media/4e4bba131fb9dec0727c98f3c30e395959b9024f/533_0_4722_3778/master/4722.jpg?width=445&dpr=1&s=none&crop=none",
+          "caption": "Crowds gather at Mrs Macquarie’s Chair viewing location on Sydney Harbour.  Photograph: Izhar Khan/Reuters"
+        },
+        {
+          "type": "p",
+          "text": "Rosenbaum said it was a case for people to be kinder and more compassionate – something she wanted to see in 2027."
+        },
+        {
+          "type": "p",
+          "text": "“Some people are so stressed, and I think it’s important to be not that stressed and show more kindness,” she said."
+        },
+        {
+          "type": "p",
+          "text": "Nico Navascues arrived with his friends to get a spot at 11am."
+        },
+        {
+          "type": "p",
+          "text": "The Spaniard said he had heard about the New Year’s Eve fireworks and wanted to check them out for himself."
+        },
+        {
+          "type": "p",
+          "text": "Jirah Villajuan, from the US, has recently moved to Australia and came to Sydney especially for New Year’s Eve."
+        },
+        {
+          "type": "p",
+          "text": "She said she wanted to experience “all of Sydney”, including seeing the Opera House, “taking a ferry to Manly Beach, (and) walking around the CBD”."
+        },
+        {
+          "type": "image",
+          "src": "https://i.guim.co.uk/img/media/b6d086d3a0e89af76e6887b1480f36c7b95976fd/448_0_4703_3762/master/4703.jpg?width=445&dpr=1&s=none&crop=none",
+          "caption": "Tourists pose for a photo at Mrs Macquarie’s Chair ahead of Sydney’s New Year’s Eve fireworks. Photograph: Izhar Khan/Reuters"
+        },
+        {
+          "type": "p",
+          "text": "Conditions were drier but crowds were thinner in Melbourne’s prime-viewing spots, with plenty of space along the Yarra River for families, friends and couples to set up on picnic rugs and camping chairs."
+        },
+        {
+          "type": "p",
+          "text": "Afghan immigrant and aspiring restaurateur, Mohammed Harini, was enjoying delicacies from back home, including dried apricots and sunflower seeds, with family."
+        },
+        {
+          "type": "p",
+          "text": "Harini said Melbourne’s year-end fireworks, while less picturesque than Sydney’s, were a more comfortable, laid-back experience."
+        },
+        {
+          "type": "p",
+          "text": "“We went to Sydney about two years ago, we got there about 11am and it (was already) so packed,” he said."
+        },
+        {
+          "type": "p",
+          "text": "“I love this city. It’s the best city in the world.”"
+        },
+        {
+          "type": "p",
+          "text": "The 22-year-old has high hopes for 2027, the year in which he plans to become a millionaire and to open an Afghan restaurant with the help of his mother."
+        },
+        {
+          "type": "p",
+          "text": "“My mum’s the main chef,” he said with a smile."
+        },
+        {
+          "type": "p",
+          "text": "As many as 500,000 people are expected to flock to Melbourne’s city centre for an early 9.30pm fireworks display and the midnight mainstay."
+        },
+        {
+          "type": "p",
+          "text": "The earlier display will be visible only from three activation sites at Docklands, Kings Domain and Flagstaff Gardens, while the later show can be seen from anywhere with a clear view of the city skyline."
+        },
+        {
+          "type": "p",
+          "text": "Police, emergency service crews and security details were out in force, setting up for what Melbourne Lord Mayor Nick Reece promises will be the city’s grandest year-end celebration to date."
+        },
+        {
+          "type": "p",
+          "text": "German tourist Toni Roll, 23, flew in from Hannover on Wednesday to round out the year with her friend from back home, Jules Reckling."
+        },
+        {
+          "type": "p",
+          "text": "The pair, who met in karate classes some 17 years ago, were watching the sunset from the Yarra foreshore lawn before heading to the Sidney Myer Music Bowl for an annual music festival."
+        },
+        {
+          "type": "p",
+          "text": "“Last year I had thousands of plans, and it didn’t work out,” Roll said of her resolutions for the new year."
+        },
+        {
+          "type": "p",
+          "text": "“This year I’m a bit more calm, and yeah, just to be happier and enjoy life.”"
+        },
+        {
+          "type": "p",
+          "text": "In Brisbane, the pyrotechnics will get under way earlier, with a second 10-minute display at midnight."
+        },
+        {
+          "type": "p",
+          "text": "Canberra, Perth, Darwin, Adelaide and Hobart will also host two fireworks displays each, as will regional and rural towns nationwide."
         }
       ],
-      "truncated": true,
+      "truncated": false,
       "fx": 6,
-      "source_of_text": "summary",
-      "why": "direct circuit open after repeated HTTP 403"
+      "source_of_text": "page"
     },
     {
       "id": "cbc-1ltffag",
@@ -568,7 +1410,7 @@
       "truncated": true,
       "fx": 6,
       "source_of_text": "summary",
-      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
+      "why": "doorway circuit open after repeated HTTP 403; direct HTTP 403"
     },
     {
       "id": "abs-1hx1xpy",
@@ -777,7 +1619,7 @@
     {
       "id": "inq-1s7exvt",
       "source": "inq",
-      "title": "Abra Weaves withdraw from EASL, cite unpaid financial obligations",
+      "title": "Abra Weavers withdraw from EASL, cite unpaid financial obligations",
       "summary": "MANILA, Philippines — Abra Weavers have withdrawn from the ongoing East Asia Super League (EASL) 2026-27 season, citing alleged unpaid financial obligations by the league. The two-time Maharlika…",
       "byline": "",
       "section": "",
@@ -791,13 +1633,13 @@
       "blocks": [
         {
           "type": "p",
-          "text": "MANILA, Philippines — Abra Weavers have withdrawn from the ongoing East Asia Super League (EASL) 2026-27 season, citing alleged unpaid financial obligations by the league. The two-time Maharlika Pilipinas Basketball League champion did not take the floor against the Taoyuan Pauian Pilots on Wednesday in Taiwan and said it had notified EASL CEO Henry Yeats Kerins of its notice of breach, termination and withdrawal. READ: Abra Weavers now the new standard of MPBL excellence “This isn’t an impulsive walkout—it’s the end of a paper trail under our August 15, 2026 agreement with Asia League Limited,” wrote the Weavers in a statement. [&hellip;]... Keep on reading: Abra Weaves withdraw from EASL, cite unpaid financial obligations"
+          "text": "MANILA, Philippines — Abra Weavers have withdrawn from the ongoing East Asia Super League (EASL) 2026-27 season, citing alleged unpaid financial obligations by the league. The two-time Maharlika Pilipinas Basketball League champion did not take the floor against the Taoyuan Pauian Pilots on Wednesday in Taiwan and said it had notified EASL CEO Henry Yeats Kerins of its notice of breach, termination and withdrawal. READ: Abra Weavers now the new standard of MPBL excellence “This isn’t an impulsive walkout—it’s the end of a paper trail under our August 15, 2026 agreement with Asia League Limited,” wrote the Weavers in a statement. [&hellip;]... Keep on reading: Abra Weavers withdraw from EASL, cite unpaid financial obligations"
         }
       ],
       "truncated": true,
       "fx": 6,
       "source_of_text": "summary",
-      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
+      "why": "doorway HTTP 403; direct HTTP 403"
     },
     {
       "id": "dw-1p265so",
@@ -1448,7 +2290,7 @@
       "truncated": true,
       "fx": 6,
       "source_of_text": "summary",
-      "why": "doorway circuit open after repeated HTTP 403; direct HTTP 403"
+      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
     },
     {
       "id": "abs-iixbyo",
@@ -1471,6 +2313,164 @@
       "fx": 6,
       "source_of_text": "summary",
       "why": "headline only by design — this outlet blocks article pages"
+    },
+    {
+      "id": "cbc-16hqeg5",
+      "source": "cbc",
+      "title": "Butcher workshops aim to revive a disappearing skill",
+      "summary": "In a shed at Snowy River Farms near Truro, N.S., Katie Boswell and Jacquelyn Turnbull stand in front of a small group, demonstrating how to use a handsaw to take apart a side of beef.",
+      "byline": "Moira Donovan",
+      "section": "News/Canada/Nova Scotia",
+      "published": "2026-12-31T10:00:00.000Z",
+      "firstSeen": "2026-12-31T11:31:10.369Z",
+      "url": "https://www.cbc.ca/news/canada/nova-scotia/butcher-workshop-revives-disappearing-skill-9.7468554?cmp=rss",
+      "image": {
+        "src": "https://i.cbc.ca/ais/1.5104820,1555771940000/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C161%2C3289%2C1850%29%3BResize%3D620",
+        "caption": "Canada’s food processing industry has identified acute labour shortages in meat processing, especially for master butchers. (Submitted by Pine View Farms)"
+      },
+      "blocks": [
+        {
+          "type": "h",
+          "text": "Salt the Marrow teaches people to process their own meat"
+        },
+        {
+          "type": "p",
+          "text": "In a shed at Snowy River Farms near Truro, N.S., Katie Boswell and Jacquelyn Turnbull stand in front of a small group, demonstrating how to use a handsaw to take apart a side of beef."
+        },
+        {
+          "type": "p",
+          "text": "Turnbull catches the sawn-off piece and the pair carry the meat into the farm’s kitchen, where they begin to demonstrate different cuts."
+        },
+        {
+          "type": "p",
+          "text": "It’s part of a workshop designed to teach people how to butcher a whole cow using the space and tools they have at home. Boswell and Turnbull started offering it to preserve a disappearing skill and help people connect more closely with the meat they eat."
+        },
+        {
+          "type": "p",
+          "text": "“[It’s about] making it accessible for everyone and sharing that knowledge, because we don't want it to die, and we want it to be easier to access than it was for us and for a lot of other people,” said Boswell."
+        },
+        {
+          "type": "h",
+          "text": "A ‘secret’ craft"
+        },
+        {
+          "type": "p",
+          "text": "Butchery is in decline across Canada."
+        },
+        {
+          "type": "p",
+          "text": "The country’s food processing industry has identified acute labour shortages in meat processing, especially for master butchers. A 2019 report from Food Processing Skills Canada also noted a need for more training opportunities in the industry."
+        },
+        {
+          "type": "p",
+          "text": "For Turnbull, her entry point came in culinary school; Boswell entered butchery because she was fascinated by anatomy."
+        },
+        {
+          "type": "p",
+          "text": "They met while working at the St. Lawrence Market in Toronto, and both worked in the field for 15 years. After moving separately to Nova Scotia, they started looking for a way back in and landed on teaching."
+        },
+        {
+          "type": "p",
+          "text": "Turnbull and Boswell said that apart from working in a butcher shop, there are few ways to learn the skill. (Galen McRae/CBC)"
+        },
+        {
+          "type": "p",
+          "text": "“We would have loved to have had something like this available to us when we were 20 trying to figure this all out, and that's why we're doing it,” said Turnbull."
+        },
+        {
+          "type": "p",
+          "text": "Because butchery is not a recognized trade in Canada, Boswell noted, there are few ways to learn the craft outside of working in a butcher shop."
+        },
+        {
+          "type": "p",
+          "text": "“It's kind of like this secret backdoor craft that feels really unapproachable, so we wanted to make it accessible,” said Boswell."
+        },
+        {
+          "type": "p",
+          "text": "In 2024, the pair launched Salt the Marrow, offering workshops to teach people how to process beef, pork and chicken for their own consumption."
+        },
+        {
+          "type": "h",
+          "text": "Skills can support small-scale farming"
+        },
+        {
+          "type": "p",
+          "text": "Amy Hill, who owns Snowy River Farms, met Turnbull and Boswell through the small-scale farming community when Boswell offered to help process her livestock."
+        },
+        {
+          "type": "p",
+          "text": "The pair and Hill then decided to collaborate on offering workshops at Hill’s farm."
+        },
+        {
+          "type": "p",
+          "text": "Hill said she and her husband had already been processing their livestock for personal use, “and we did a fine job … but to have a professional come in and show us the cuts that we didn't know about and how to do things a lot easier than we were doing was really great.”"
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "More stories from Northern Nova Scotia"
+          ]
+        },
+        {
+          "type": "p",
+          "text": "She said the skill helps farmers who eat their own livestock save money, as those animals don’t have to be transported to a slaughterhouse, which also reduces their stress. She added that learning butchery can also help non-farmers save money by buying meat directly from producers."
+        },
+        {
+          "type": "p",
+          "text": "Meat sold to the public has to be processed at an inspected facility."
+        },
+        {
+          "type": "p",
+          "text": "Amy Hill, owner of Snowy River Farms, says learning butchery can also help non-farmers save money by buying meat directly from producers. (Galen McRae/CBC)"
+        },
+        {
+          "type": "p",
+          "text": "Turnbull's father, Trevor, attended the workshop. A lifelong hunter who has always prepared his own venison, he said watching the efficiency and minimal waste of professional butchery was a learning experience."
+        },
+        {
+          "type": "p",
+          "text": "He said giving people the skills to cut their own meat is a way for people to save money while supporting their local communities."
+        },
+        {
+          "type": "p",
+          "text": "“It’s a planet protection, it’s a lifestyle protection and it’s a health thing.”"
+        },
+        {
+          "type": "h",
+          "text": "Developing a closer relationship with food"
+        },
+        {
+          "type": "p",
+          "text": "Hill said the process also helps people understand that meat isn't just steaks, bacon or chicken breasts, but comes from animals that, like the cow butchered at the workshop, had a name (Bailey) and a personality."
+        },
+        {
+          "type": "p",
+          "text": "“It's really important for people to see that a cow isn't made of as many rib-eye as you want,” Hill said."
+        },
+        {
+          "type": "p",
+          "text": "“I truly believe that if we are going to take a life and consume that life … I am not going to waste any bit of that. Every part needs to be taken into consideration. And if you are doing something like processing or learning about processing, whether you mean to or not, you're likely to gain a greater deal of respect for that life.”"
+        },
+        {
+          "type": "p",
+          "text": "MORE TOP STORIES"
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "Here are 5 unforgettable Nova Scotians we met in 2026",
+            "What's happening New Year's Eve around Halifax",
+            "Looking back at some of CBC Nova Scotia's must-see videos of 2026",
+            "Actor Daniel Lillford, who played Pte. Leslie Dancer on Trailer Park Boys, dies",
+            "Nova Scotians report the lowest life satisfaction among all provinces. Why?"
+          ]
+        }
+      ],
+      "truncated": false,
+      "fx": 6,
+      "source_of_text": "page"
     },
     {
       "id": "inq-6qgwuq",
@@ -1895,7 +2895,7 @@
       "truncated": true,
       "fx": 6,
       "source_of_text": "summary",
-      "why": "doorway circuit open after repeated HTTP 403; direct HTTP 403"
+      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
     },
     {
       "id": "dw-btqjvf",
@@ -2102,62 +3102,6 @@
       "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
     },
     {
-      "id": "gma-1n3shas",
-      "source": "gma",
-      "title": "Office of the President: Public services to continue as Marcos reviews 2027 budget",
-      "summary": "The Office of the President (OP) on New Year\"s Eve vowed that public services will continue as President Ferdinand “Bongbong” Marcos Jr. reviews the 2027 General Appropriations Bill (GAB).",
-      "byline": "JEAN MANGALUZ, GMA News",
-      "section": "",
-      "published": "2026-12-31T09:14:28.000Z",
-      "firstSeen": "2026-12-31T09:31:07.842Z",
-      "url": "https://www.gmanetwork.com/news/topstories/nation/1014234/office-of-the-president-public-services-to-continue-as-marcos-reviews-2027-budget/story/",
-      "image": {
-        "src": "https://images.gmanews.tv/webpics/2026/12/Ferdinand_Marcos_Jr_2026_12_17_21_59_06.jpg",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "Published December 31, 2026 5:14pm"
-        },
-        {
-          "type": "p",
-          "text": "The Office of the President (OP) on New Year’s Eve vowed that public services will continue as President Ferdinand “Bongbong” Marcos Jr. reviews the 2027 General Appropriations Bill (GAB)."
-        },
-        {
-          "type": "p",
-          "text": "Executive Secretary Ralph Recto has previously stated that Marcos may sign the P7.2 trillion budget on January 4, 2027, which means that the government would operate on a reenacted budget for several days."
-        },
-        {
-          "type": "p",
-          "text": "The OP said that Marcos “is undertaking a careful and comprehensive review of the proposed 2027 national budget to ensure that public resources are responsibly allocated and directed toward programs that respond to the needs of every Filipino.”"
-        },
-        {
-          "type": "p",
-          "text": "“The Constitution provides a mechanism that ensures continuity in government funding under the existing appropriations law until the new national budget takes effect. This covers personnel salaries, operating expenses, and ongoing government programs, projects, and activities,” it added."
-        },
-        {
-          "type": "p",
-          "text": "The OP said that the GAB for 2027 was officially received on December 28, 2026."
-        },
-        {
-          "type": "p",
-          "text": "Marcos is focused on advancing his administration’s priorities, particularly in education, healthcare, food security, employment, social protection, and infrastructure development, according to the Office."
-        },
-        {
-          "type": "p",
-          "text": "“The Administration enters the new year with the same commitment to responsible governance, sound fiscal management, and sustained public service for the Filipino people,” the OP said."
-        },
-        {
-          "type": "p",
-          "text": "This is set to be the second year in the row that Marcos will sign the budget several days into the New Year. He previously signed the 2026 budget on January 5, 2026. —RF, GMA News"
-        }
-      ],
-      "truncated": false,
-      "fx": 6,
-      "source_of_text": "page"
-    },
-    {
       "id": "grd-1jgj082",
       "source": "grd",
       "title": "Households warned energy bills will not drop much in April due to cost of grid upgrades",
@@ -2174,13 +3118,60 @@
       "blocks": [
         {
           "type": "p",
-          "text": "Consultancy says millions in Great Britain facing steeper rises from 1 January may only see 1% fall in spring Business live – latest updates Millions of people who are already bracing for a steep rise in energy costs from New Year’s Day have been warned that bills will remain high until the summer due to the cost of upgrading Great Britain’s energy grid. Gas and electricity rates will rise by 26% from 1 January, after the steepest increase in wholesale prices since the winter that followed Russia’s invasion of Ukraine. Continue reading..."
+          "text": "Millions of people who are already bracing for a steep rise in energy costs from New Year’s Day have been warned that bills will remain high until the summer due to the cost of upgrading Great Britain’s energy grid."
+        },
+        {
+          "type": "p",
+          "text": "Gas and electricity rates will rise by 26% from 1 January, after the steepest increase in wholesale prices since the winter that followed Russia’s invasion of Ukraine."
+        },
+        {
+          "type": "p",
+          "text": "The market surge has caused the government’s energy price cap to climb to an average of £2,166 a year for the typical household, but industry experts have warned that bills will remain high for at least six months despite a recent fall in market prices because the cost of the country’s power grids is rising."
+        },
+        {
+          "type": "p",
+          "text": "Cornwall Insight, a consultancy known for its accurate forecasts of the energy price cap, said the upwards pressure on wholesale prices was starting to ease, with the portion of the bill linked to global markets down £130."
+        },
+        {
+          "type": "p",
+          "text": "However, it warned that bills for 22 million households are only expected to fall by 1% in April, having reached an average of £2,166 from 1 January under the cap, which is set by the energy regulator for Great Britain, Ofgem."
+        },
+        {
+          "type": "p",
+          "text": "Energy bills will remain high to cover the multibillion-pound cost of upgrading Britain’s grid infrastructure. The upgrades are designed to ease the electricity network bottlenecks that make the system more expensive to run."
+        },
+        {
+          "type": "p",
+          "text": "The Guardian reported this week that the grid operator was likely to spend a record £4.7bn in 2026 to cover the cost of firing up idle gas generators. This is needed when windfarms are paid to switch off to avoid overloading gridlocked areas of the electricity network."
+        },
+        {
+          "type": "p",
+          "text": "The bill for a typical household is forecast to fall to £2,148 in April. That would end a run of three consecutive rises but still leave bills close to their highest level since 2023. The forecast includes the government’s temporary removal of VAT from electricity bills, which is due to last until July."
+        },
+        {
+          "type": "p",
+          "text": "Cornwall Insight said any easing of wholesale costs would be “swallowed up by the rising cost of running and upgrading the energy network."
+        },
+        {
+          "type": "p",
+          "text": "“Part of the increase is to pay for upgrading the electricity grid, including the main lines that carry power across the country and the local cables that bring it into homes, while part reflects the cost of balancing supply and demand."
+        },
+        {
+          "type": "p",
+          "text": "after newsletter promotion"
+        },
+        {
+          "type": "p",
+          "text": "“The upgrades are needed to replace ageing equipment and meet growing demand for electricity, as well as to connect new sources of generation. The government’s 10-year plan, published this month, sets a goal of bringing energy costs in line with Europe by 2036, and a stronger grid will be part of getting there.”"
+        },
+        {
+          "type": "p",
+          "text": "The energy price cap, set by Ofgem, is a limit on how much energy suppliers can charge for a unit of electricity or gas, not a ceiling for how high bills can rise."
         }
       ],
-      "truncated": true,
+      "truncated": false,
       "fx": 6,
-      "source_of_text": "summary",
-      "why": "direct circuit open after repeated HTTP 403"
+      "source_of_text": "page"
     },
     {
       "id": "rap-1ebfwx3",
@@ -2356,31 +3347,6 @@
       "source_of_text": "page"
     },
     {
-      "id": "grd-17hdf9v",
-      "source": "grd",
-      "title": "About 60 feared dead in Kashmir avalanche amid heaviest snowfall in decades",
-      "summary": "Official says many houses in Indian Kashmiri village Gund Gul Sheikh, cut off for a week, likely to have been buried About 60 people are believed to have ⁠been killed in an avalanche in Indian…",
-      "byline": "Reuters in Srinagar",
-      "section": "Kashmir",
-      "published": "2026-12-31T09:08:50.000Z",
-      "firstSeen": "2026-12-31T09:31:07.847Z",
-      "url": "https://www.theguardian.com/world/2026/dec/31/people-dead-in-kashmir-avalanche-gg-sheikh-heaviest-snowfall-in-decades",
-      "image": {
-        "src": "https://i.guim.co.uk/img/media/4344a6fc0e789d7733731c3d00083cb81edab44a/197_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=ffb05a1a0657dfb531f09f3760a9e18d",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "Official says many houses in Indian Kashmiri village Gund Gul Sheikh, cut off for a week, likely to have been buried About 60 people are believed to have ⁠been killed in an avalanche in Indian Kashmir, a senior official said, as the heaviest snowfall in decades ⁠battered the Himalayan ⁠region where ​at least 25 people have already died in weather-related incidents. Many houses in the village of Gund Gul Sheikh, access ⁠to which has been cut off for a week after heavy snowfall, are likely to have been buried under the avalanche ⁠which struck early on Thursday. Continue reading..."
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "direct circuit open after repeated HTTP 403"
-    },
-    {
       "id": "inq-1ukkclk",
       "source": "inq",
       "title": "Former 'rebel leader' nabbed for multiple charges in Agusan del Sur",
@@ -2447,13 +3413,69 @@
       "blocks": [
         {
           "type": "p",
-          "text": "The market for spirits may be shrinking, but brands such Buzzballz, Au Vodka and Moth are flying off the shelves Making cocktails was once an expensive faff involving ebottles of spirits, syrups and fruit juices – but this New Year’s Eve, you are just as likely to hear the sound of cans popping as the rattle of a shaker. Sales of spirits such as vodka, gin and rum are falling, but canned cocktails and other premixed drinks are flying off supermarket shelves. Continue reading..."
+          "text": "Making cocktails was once an expensive faff involving ebottles of spirits, syrups and fruit juices – but this New Year’s Eve, you are just as likely to hear the sound of cans popping as the rattle of a shaker."
+        },
+        {
+          "type": "p",
+          "text": "Sales of spirits such as vodka, gin and rum are falling, but canned cocktails and other premixed drinks are flying off supermarket shelves."
+        },
+        {
+          "type": "p",
+          "text": "Sales leapt 28% to nearly £900m in 2026, making canned cocktails one the biggest consumer trends of the year, according to the food industry bible the Grocer."
+        },
+        {
+          "type": "p",
+          "text": "Rob Wallis, a co-founder of the Moth brand, said his spicy margaritas and decaf espresso martinis were popular because they “allow people to spend more time catching up with friends and family as opposed to in the kitchen making cocktails from scratch”."
+        },
+        {
+          "type": "p",
+          "text": "Marks & Spencer has been selling “gin-in-a-tin” for 40 years but demand for what the industry calls “ready-to-drink” products has exploded since the pandemic. It is a broad category that runs from sophisticated cocktails to sugary, fruit-flavoured alcopops, with the cocktail-in-a ball brand Buzzballz coming from nowhere to become the biggest seller in 2026."
+        },
+        {
+          "type": "p",
+          "text": "With flavours such as berry cherry limeade and “peachballz”, Buzzballz sales rose more than fivefold this year to £136.1m, up from £24.6m in 2025, according to NielsenIQ data.Sales of Moth, an acronym for Mix of Total Happiness, rose by 84% to £34.5m."
+        },
+        {
+          "type": "image",
+          "src": "https://i.guim.co.uk/img/media/bea76defcd21c81e51ad686a00150869bbd340ce/310_0_3333_2668/master/3333.jpg?width=445&dpr=1&s=none&crop=none",
+          "caption": "A BuzzBallz promotional pop-up in London. Its sales soared more than fivefold this year to £136.1m. Photograph: PA Images/Alamy Stock Photo/Alamy Live News."
+        },
+        {
+          "type": "p",
+          "text": "James Beeson, the Grocer’s drinks editor, said the big increase was partly down to a glut of product launches, but that consumers also regarded the drinks as offering value for money at a time when finances were under pressure."
+        },
+        {
+          "type": "p",
+          "text": "“Consumers are less willing to spend on individual bottles of spirits because the price has gone up so much,” he said."
+        },
+        {
+          "type": "p",
+          "text": "“Although canned cocktails can work out to be more expensive on a per-serve basis, people don’t really think about it that way. They think: ‘I’ve got X amount to spend and I can buy three or four quality canned cocktails … and that’s my drinks sorted for the night.’"
+        },
+        {
+          "type": "p",
+          "text": "“If you’re looking for something to get you going before a night out, that is where the BuzzBallz-type drink might sit. If you want one nice drink at home, but don’t how to make it or don’t want to buy all the ingredients, you might buy a Moth negroni or a Whitebox whiskey sour.”"
+        },
+        {
+          "type": "p",
+          "text": "after newsletter promotion"
+        },
+        {
+          "type": "p",
+          "text": "The meteoric rise of Buzzballz and the number two brand Au Vodka means they have become the “alcopops for a new generation”, said Beeson. Their colourful containers are “clearly aimed at the pre-drinking occasion” and at 15% alcohol by volume the £3-£4 drinks are also seen to offer “bang for your buck”."
+        },
+        {
+          "type": "p",
+          "text": "Emily Lyth, a ready-to-drink buyer at Waitrose, said sales of canned cocktails were “absolutely flying” at the supermarket."
+        },
+        {
+          "type": "p",
+          "text": "“Canned aperitifs and classics like negronis or margaritas give you that cocktail-bar feel at home without the hassle of buying six different syrups, fancy bitters and fresh juices,” she said. “You get perfect portion control and instant freshness the second you pop the tab, all without committing to a whole bottle.”"
         }
       ],
-      "truncated": true,
+      "truncated": false,
       "fx": 6,
-      "source_of_text": "summary",
-      "why": "direct circuit open after repeated HTTP 403"
+      "source_of_text": "page"
     },
     {
       "id": "cbc-tuomjs",
@@ -3121,6 +4143,142 @@
         {
           "type": "p",
           "text": "The rules will need to \"catch up with the reality,\" he said. \"I think this is only going to increase.\""
+        }
+      ],
+      "truncated": false,
+      "fx": 6,
+      "source_of_text": "page"
+    },
+    {
+      "id": "cbc-1bfvq76",
+      "source": "cbc",
+      "title": "Residents in this Quebec town hope to save their beloved ice rink from being dismantled",
+      "summary": "The municipality of Les Cèdres, west of Montreal, is closing one of its outdoor skating rinks over safety concerns. Hydro-Québec notified the municipality that the rink sits under power lines and was…",
+      "byline": "Chloë Ranaldi",
+      "section": "News/Canada/Montreal",
+      "published": "2026-12-31T09:00:00.000Z",
+      "firstSeen": "2026-12-31T11:31:10.440Z",
+      "url": "https://www.cbc.ca/news/canada/montreal/les-cedres-outdoor-rink-hydro-quebec-9.7477241?cmp=rss",
+      "image": {
+        "src": "https://i.cbc.ca/ais/66dfff95-372e-4395-ae44-70377cd7ffbb,1798652914971/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C217%2C2048%2C1152%29%3BResize%3D620",
+        "caption": "Twelve-year-old Tristan Blouin says he comes almost every day after school to the rink, and it gives him something to look forward to each winter. (Chloë Ranaldi/ CBC)"
+      },
+      "blocks": [
+        {
+          "type": "h",
+          "text": "Hydro-Québec notified municipality that rink was unsafe; it sits under high-voltage power lines"
+        },
+        {
+          "type": "p",
+          "text": "During the winter break, more than a dozen kids played ball hockey on the Parc des Colibris ice rink in Les Cèdres, Que., in the Vaudreuil-Soulanges region."
+        },
+        {
+          "type": "p",
+          "text": "Twelve-year-old Tristan Blouin says there's no better place to be."
+        },
+        {
+          "type": "p",
+          "text": "\"Every winter, I go. Every day when I woke up, I was happy because I knew I could go.\""
+        },
+        {
+          "type": "p",
+          "text": "But the future of the rink is on ice: the Municipality of Les Cèdres told residents the Parc des Colibris ice rink will be closed this winter, after it was notified by Hydro-Québec that it was unsafe because it's under high- voltage power lines."
+        },
+        {
+          "type": "p",
+          "text": "Still, many say this skating rink is the heart of the community. One such person is Véronique Bénard, who is one of the parents behind a petition to save it."
+        },
+        {
+          "type": "p",
+          "text": "\"I have two boys, 7 and 9 years old, and they play every night after school in the winter and all weekend long with their friends,\" said Bénard."
+        },
+        {
+          "type": "p",
+          "text": "Kids play ball hockey during their winter break on the Parc des Colibris ice rink — with or without ice. (Chloë Ranaldi/ CBC)"
+        },
+        {
+          "type": "p",
+          "text": "Les Cèdres parent Élise Deschênes says the rink allows kids to go outside and play, rather than being on their phones or tablets."
+        },
+        {
+          "type": "p",
+          "text": "\"We need something like this installation during the winter to make our kids go out and move. I think it's really important and it's a shame we will lose it.\""
+        },
+        {
+          "type": "p",
+          "text": "Hydro-Québec says in 2017 the municipality asked for permission to build a soccer field and a parking lot on the property — but the rink was never authorized to be built under its power lines."
+        },
+        {
+          "type": "p",
+          "text": "\"Unfortunately this is a new kind of use, and it's during the winter instead of the summer,\" said Hydro-Québec spokesperson Pascal Poinlane. \"There are some risks related to the falling ice that can be falling from the wires.\""
+        },
+        {
+          "type": "p",
+          "text": "Popular outdoor skating rink in Quebec’s Montérégie closes over safety concerns"
+        },
+        {
+          "type": "p",
+          "text": "Poinlane added that the rink also draws in parents and kids for long stretches, which adds to the safety concerns."
+        },
+        {
+          "type": "p",
+          "text": "But some parents say playing on the outdoor rink is one of the only winter activities in the area that their children can take part in."
+        },
+        {
+          "type": "p",
+          "text": "Bénard says she doesn't understand how the municipality would invest all that money without verifying with the correct officials first."
+        },
+        {
+          "type": "p",
+          "text": "\"The problem is why they did the installation of the skating rink under the lines. They should have had the answer from Hydro-Québec from that moment in 2018. Right now, we're in 2026, so the concern is, why right now?\" she said."
+        },
+        {
+          "type": "p",
+          "text": "Véronique Bénard says the ice rink draws kids from around the neighbourhood and gives them a chance to have fun and be outdoors. (Chloë Ranaldi/ CBC)"
+        },
+        {
+          "type": "p",
+          "text": "Hydro-Québec says it only found out about the rink in 2025, while workers were doing maintenance work."
+        },
+        {
+          "type": "p",
+          "text": "Poinlane says the utility has 34,000 kilometres of power lines all over the province, and they can't know what's going on under each line at all times. He says the responsibility falls on municipalities to get the correct authorizations."
+        },
+        {
+          "type": "p",
+          "text": "Les Cèdres Mayor Michel Proulx says the municipality's previous administration, which he was a councillor on, didn't realize there would be a problem."
+        },
+        {
+          "type": "p",
+          "text": "The Parc des Colibris ice rink sits under Hydro-Québec high- voltage lines. The rink, which was installed in 2018, has been a winter haven for kids to play ice sports. (Chloë Ranaldi/ CBC)"
+        },
+        {
+          "type": "p",
+          "text": "He says a meeting with the utility is planned soon, and he's hoping they'll be able to find solutions to keep the rink where it is."
+        },
+        {
+          "type": "p",
+          "text": "\"We're going to work hard, and the council is aware that young people need ice rinks. And we're going to do everything we can,\" said Proulx."
+        },
+        {
+          "type": "p",
+          "text": "Bénard is hoping they find a solution so her kids and others in the area can keep their favourite spot within their neighbourhood."
+        },
+        {
+          "type": "p",
+          "text": "Young Tristan Blouin is hoping they do too."
+        },
+        {
+          "type": "p",
+          "text": "If not, he said, \"I'm really going to miss all the memories I've made at this ice rink.\""
+        },
+        {
+          "type": "h",
+          "text": "ABOUT THE AUTHOR"
+        },
+        {
+          "type": "p",
+          "text": "Chloë Ranaldi is a journalist covering Montreal's off-island communities like Vaudreuil-Dorion, Hudson and Saint-Lazare. Chloë has an office space in Hudson."
         }
       ],
       "truncated": false,
@@ -3818,158 +4976,6 @@
       "source_of_text": "page"
     },
     {
-      "id": "inq-1c10wko",
-      "source": "inq",
-      "title": "Welcome 2027 peacefully and meaningfully, Army troops in Lanao told",
-      "summary": "ILIGAN CITY – Brig. Gen. Bernardo Taqueban, commander of the Army&#8217;s 2nd Mechanized Infantry&#8221; Magbalantay&#8221; Brigade based in here, enjoined troops to celebrate the coming of the New…",
-      "byline": "",
-      "section": "",
-      "published": "2026-12-31T08:28:52.000Z",
-      "firstSeen": "2026-12-31T09:01:15.848Z",
-      "url": "https://newsinfo.inquirer.net/2365909/welcome-2027-peacefully-and-meaningfully-army-troops-in-lanao-told",
-      "image": {
-        "src": "https://newsinfo.inquirer.net/files/2022/09/Lanao-del-Norte-map-filephoto-091422-300x171.jpg",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "ILIGAN CITY – Brig. Gen. Bernardo Taqueban, commander of the Army&#8217;s 2nd Mechanized Infantry&#8221; Magbalantay&#8221; Brigade based in here, enjoined troops to celebrate the coming of the New Year peacefully and meaningfully. Taqueban reminded troops to refrain from firing their guns and using illegal firecrackers to celebrate New Year’s Eve. “Let&#8217;s welcome the New Year with joy. For those who have gone home, let’s celebrate with our families,” he said in Filipino. The brigade focuses its New Year’s celebration on strict firearm discipline, heightened operational alertness, and public vigilance to ensure peaceful celebrations. /gsg... Keep on reading: Welcome 2027 peacefully and meaningfully, Army troops in Lanao told"
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
-    },
-    {
-      "id": "inq-ig2hzx",
-      "source": "inq",
-      "title": "In 2026, Filipinos resolved to save more money, be more healthy",
-      "summary": "Did you live up to your new year&#8217;s resolution this year? In November 2025, WR Numero asked 1,412 Filipinos to pick up to three resolutions for 2026. Saving money came out on top, though its…",
-      "byline": "Tech.INQ Editorial Team",
-      "section": "",
-      "published": "2026-12-31T08:22:42.000Z",
-      "firstSeen": "2026-12-31T08:31:08.743Z",
-      "url": "https://technology.inquirer.net/151282/in-2026-filipinos-resolved-to-save-more-money-be-more-healthy",
-      "image": {
-        "src": "https://www.inquirer.net/wp-content/uploads/2016/08/inquirer_def_img.jpg",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "Did you live up to your new year’s resolution this year? In November 2025, WR Numero asked 1,412 Filipinos to pick up to three resolutions for 2026. Saving money came out on top, though its lead over health was well within the ±3-point margin of error:"
-        },
-        {
-          "type": "list",
-          "ordered": true,
-          "items": [
-            "Save money: 38%",
-            "Take care of health: 37%",
-            "Find a better job or higher income: 28%",
-            "Spend more time with family: 27%",
-            "Start a new business: 24%"
-          ]
-        },
-        {
-          "type": "p",
-          "text": "We compiled data from Claude to gather new year resolution surveys across the globe, including the Philippines."
-        },
-        {
-          "type": "p",
-          "text": "Three of those five are about money. Working out, exercising or learning a sport drew only 4%, although there is an overlap between taking care of health and exercising."
-        },
-        {
-          "type": "image",
-          "src": "https://technology.inquirer.net/files/2026/12/pexels-arina-krasnikova-6218750-1200x740.jpg",
-          "caption": "new year resolution"
-        },
-        {
-          "type": "h",
-          "text": "Will saving money lead again in 2027?"
-        },
-        {
-          "type": "p",
-          "text": "The signs seem to point to similar findings. There are four key reasons:"
-        },
-        {
-          "type": "p",
-          "text": "The ongoing global conflicts that have affected the price of goods, especially oil, economic stagflation, the the AI boom that has made technology more expensive, and the same AI boom that has cost many Filipinos their jobs. The signs do point the same way."
-        },
-        {
-          "type": "p",
-          "text": "The Bangko Sentral ng Pilipinas surveyed households in October and found that 54.5% planned to set aside savings in the fourth quarter, up from 50.6% in the third. Those same households had grown more pessimistic about the economy and their own finances."
-        },
-        {
-          "type": "p",
-          "text": "In another October poll by WR Numero, 58.6% of Filipino adults said they struggle to meet basic household needs at least once a week. For many families, then, saving more may be less a fresh ambition than a carryover from last year’s list. Wanting to save and having something left to save are separate matters."
-        },
-        {
-          "type": "h",
-          "text": "What Americans put on their list"
-        },
-        {
-          "type": "p",
-          "text": "In the United States, 51% of adults don’t plan to make a New Year’s resolution for 2027, according to a YouGov poll of 1,071 citizens conducted December 16 to 18. Another 30% say they will make one. The remaining 18% aren’t sure, which may be the most honest answer of the three."
-        },
-        {
-          "type": "p",
-          "text": "YouGov asked those planning a resolution, or still undecided, to pick from 27 options. They could choose more than one. These came out on top:"
-        },
-        {
-          "type": "list",
-          "ordered": true,
-          "items": [
-            "Exercise more: 43%",
-            "Eat healthier: 40%",
-            "Improve physical health: 39%",
-            "Be happy: 38%",
-            "Save more money: 37%",
-            "Improve mental health: 33%",
-            "Lose weight: 32%",
-            "Make more money: 30%",
-            "Learn something new, tied with paying down debt: 26%"
-          ]
-        },
-        {
-          "type": "p",
-          "text": "The top five sit close enough to be a near tie, given the poll’s margin of error. I read them less as a ranking than as one long wish: a healthier body, a calmer mind and some money left at the end of the month."
-        },
-        {
-          "type": "p",
-          "text": "The picture shifts outside the US. In an Ipsos survey of 22,024 online adults in 30 countries, 82% said they plan to spend more time with family and friends in 2027, ahead of the 75% who plan to exercise more. The Philippines wasn’t one of the 30."
-        },
-        {
-          "type": "h",
-          "text": "Hope is the easy part"
-        },
-        {
-          "type": "p",
-          "text": "Filipinos can be gloomy about money and still hopeful about the year. Pulse Asia found that 85% of Filipinos are facing 2027 with hope, in a survey of 2,400 people held December 1 to 8."
-        },
-        {
-          "type": "p",
-          "text": "Hope and follow-through are different measurements, of course. When Social Weather Stations asked 1,200 Filipino adults about their resolutions for 2017, about 46% said they had made a list. Only 6% said they had fulfilled all or almost all of it. That survey is old, but anyone who has paid for a gym membership in January may find it familiar."
-        },
-        {
-          "type": "h",
-          "text": "The resolution we didn’t quite see"
-        },
-        {
-          "type": "p",
-          "text": "Across the 30 countries, 47% of respondents expect to use social media less in 2027, up 10 points from a year ago."
-        },
-        {
-          "type": "p",
-          "text": "It’s a reasonable goal. It will also be announced, in large part, on social media, by people who will then check back to see who liked it. There’s a fair chance that’s how you found this article, too."
-        }
-      ],
-      "truncated": false,
-      "fx": 6,
-      "source_of_text": "page"
-    },
-    {
       "id": "dw-oteg22",
       "source": "dw",
       "title": "US: Trump signs bill banning Chinese cars until 2042",
@@ -4084,13 +5090,60 @@
       "blocks": [
         {
           "type": "p",
-          "text": "Met Office issues yellow weather warnings for snow across large parts of England, Wales and Scotland A cold-health alert has come into force for all of England, as Storm Eric is forecast to bring snow and winds of more than 80mph to parts of the UK on New Year’s Day. The UK Health Security Agency issued the yellow health alert and said it would be in place until 8am on Monday. Continue reading..."
+          "text": "A cold-health alert has come into force for all of England, as Storm Eric is forecast to bring snow and winds of more than 80mph to parts of the UK on New Year’s Day."
+        },
+        {
+          "type": "p",
+          "text": "The UK Health Security Agency issued the yellow health alert and said it would be in place until 8am on Monday."
+        },
+        {
+          "type": "p",
+          "text": "Dr Agostinho Moreira Sousa, the head of extreme events and health protection at the UKHSA, said forecast temperatures could “rapidly deteriorate” the health of over-65s and people with pre-existing health conditions, elevating the risk of heart attacks, strokes and chest infections."
+        },
+        {
+          "type": "p",
+          "text": "The Met Office issued yellow weather warnings for snow across large parts of England and Wales, and for gales in south-west England."
+        },
+        {
+          "type": "p",
+          "text": "A warning for snow and ice was in place, from midnight on Wednesday until midday on New Year’s Eve, for nearly all of Scotland and part of northern England, with up to 5cm of snow likely above 200m and 15cm at 400m and higher in Scotland."
+        },
+        {
+          "type": "p",
+          "text": "Another warning for snow is active from 3am to 3pm on New Year’s Day for parts of southern, central and eastern England, including London, as well as much of southern and mid-Wales."
+        },
+        {
+          "type": "p",
+          "text": "It predicts up to 10cm accumulations above 300m and possible transport disruption, though it will probably fall as rain or sleet in many places."
+        },
+        {
+          "type": "p",
+          "text": "A yellow warning for wind is in place for the far south-west of England from 3am to midday on New Year’s Day, anticipating morning gales and gusts peaking at 70mph (113km/h) in exposed areas, with a small chance of winds exceeding 80mph."
+        },
+        {
+          "type": "p",
+          "text": "Named Storm Eric by Meteo France, the weather front is tracking to the south of England, bringing widespread rain, which could turn to with snow as it meets colder air."
+        },
+        {
+          "type": "p",
+          "text": "after newsletter promotion"
+        },
+        {
+          "type": "p",
+          "text": "Harriet Hernando, from the RAC motoring services company, said: “With snow and strong winds forecast on New Year’s Day, drivers in the worst-affected areas – such as rural areas where the roads may not have been gritted – should consider whether their journeys are necessary."
+        },
+        {
+          "type": "p",
+          "text": "“Those returning from New Year’s Eve celebrations should be mindful of the conditions depending on where they are.”"
+        },
+        {
+          "type": "p",
+          "text": "The UK experienced one of the mildest Christmases on record, with temperatures now falling as the country prepares to welcome in the new year."
         }
       ],
-      "truncated": true,
+      "truncated": false,
       "fx": 6,
-      "source_of_text": "summary",
-      "why": "direct circuit open after repeated HTTP 403"
+      "source_of_text": "page"
     },
     {
       "id": "rap-zahbb9",
@@ -4243,13 +5296,148 @@
       "blocks": [
         {
           "type": "p",
-          "text": "Search for extraterrestrial life has largely relied on scanning for radio signals but experts now look for unusual events Staring at a tree stump surrounded by litter, a small boy and his stuffed tiger contemplate the possibility of alien beings. “Sometimes I think the surest sign that intelligent life exists elsewhere in the universe is that none of it has tried to contact us,” the boy says. Continue reading..."
+          "text": "Staring at a tree stump surrounded by litter, a small boy and his stuffed tiger contemplate the possibility of alien beings."
+        },
+        {
+          "type": "p",
+          "text": "“Sometimes I think the surest sign that intelligent life exists elsewhere in the universe is that none of it has tried to contact us,” the boy says."
+        },
+        {
+          "type": "p",
+          "text": "The witty take on one of science’s greatest paradoxes – why we have yet to find life beyond Earth despite the vastness of the universe – first appeared in Bill Watterson’s Calvin and Hobbes comic strip in 1989."
+        },
+        {
+          "type": "p",
+          "text": "Yet while myriad space missions, radio telescopes and analytical advances have since been made, the paradox remains: at present Earth is the only place we know of in the entire universe that life calls home."
+        },
+        {
+          "type": "p",
+          "text": "Now experts are taking ingenious approaches in the hope they might finally reveal if we have company – whether the aliens like it or not."
+        },
+        {
+          "type": "p",
+          "text": "Prof Chris Lintott – an astrophysicist at the University of Oxford and presenter of The Sky at Night – is among those for whom a silence is far from discouraging."
+        },
+        {
+          "type": "p",
+          "text": "“The amount of the [universe] that we’ve searched is about the same as searching the Pacific Ocean by pulling up one bathtub’s worth of water and if you’re a bit more optimistic, it’s a swimming pool,” he said."
+        },
+        {
+          "type": "p",
+          "text": "What’s more, the search for extraterrestrial life – alien hunting – has largely relied on looking for unusual radio signals."
+        },
+        {
+          "type": "p",
+          "text": "“If you have aliens that have chosen to communicate by lasers or use airport radar or who are sitting there silently but are affecting their planet, we wouldn’t necessarily have found any of those things yet either,” said Lintott."
+        },
+        {
+          "type": "p",
+          "text": "“So not only have we not really searched much of the galaxy, we’ve only really been looking for one particular thing, basically astronomers looking for other astronomers and assuming that they want to talk to us.”"
+        },
+        {
+          "type": "p",
+          "text": "For Lintott, the way forward is to look for unusual and interesting events in the universe."
+        },
+        {
+          "type": "p",
+          "text": "“Either you’ve discovered some new astrophysics or you’ve found aliens,” he said."
+        },
+        {
+          "type": "p",
+          "text": "Key to such endeavours is Breakthrough Listen, a scientific research programme to discover signs of extraterrestrial civilisations that was launched in 2015 with $100m in funding from the Russian internet billionaire Yuri Milner."
+        },
+        {
+          "type": "p",
+          "text": "Now headquartered at Oxford, the programme is funding some of Lintott’s graduate students to search data collected by the Vera C Rubin Observatory in Chile – the biggest survey of the southern sky ever done. Every three or four nights the entire southern sky is observed – a process that will continue for 10 years."
+        },
+        {
+          "type": "p",
+          "text": "“I’ve had in my mind, and in my research group, for a long while, that our task is to find interesting stuff in that pile of data, and Breakthrough has helped us do that,” said Lintott, noting the team was currently writing code to enable them to use a type of AI called machine learning to sift the data and spot unusual signals."
+        },
+        {
+          "type": "p",
+          "text": "“It will find about 5 million new asteroids in the solar system. So from a breakthrough point of view, what if one of them is an alien spaceship, how would we tell?” Lintott said, adding another possible avenue of interest was rapidly changing points of light. “There might be laser communication or something like that,” he said."
+        },
+        {
+          "type": "p",
+          "text": "Lintott added that while the search for extraterrestrial life had drawn a blank so far, there had been progress."
+        },
+        {
+          "type": "p",
+          "text": "“If we were having this conversation 20 years ago, the question would be: are there places for life to exist?” he said."
+        },
+        {
+          "type": "p",
+          "text": "But, with the discovery of exoplanets, that conundrum has been solved. “We know that the answer is unequivocally, yes, there are hundreds of billions of the things in the universe and millions, if not billions of them, in the Milky Way,” Lintott said. “Now the question is: if you have places where life could exist, does it?”"
+        },
+        {
+          "type": "p",
+          "text": "To answer that scientists have broadly split into two camps – those such as Lintott who are focusing on finding techno-signatures that could hint at an advanced civilisation, and those who are exploring possible bio-signatures that could suggest the presence of any form of life."
+        },
+        {
+          "type": "p",
+          "text": "The latter, said Lintott, might seem a better bet, but there were challenges."
+        },
+        {
+          "type": "p",
+          "text": "“I think when we look at even these nearby planets, even if we saw oxygen or something like that, it’s going to be very hard to be sure that there isn’t some natural non-Earth, non-terrestrial process [to explain it],” he said. “We may not have very good odds of finding a spaceship, but hopefully it’s at least less ambiguous.”"
+        },
+        {
+          "type": "p",
+          "text": "Downstairs from Lintott’s office Dr David DeBoer, a senior researcher with Breakthrough Listen, is also pinning his hopes on techno-signatures. An expert in radio telescopes, DeBoer has worked on the Allen Telescope Array in northern California and the Australian Square Kilometre Array Pathfinder, among other projects."
+        },
+        {
+          "type": "p",
+          "text": "But there is a problem: interference from our own radio-based technology."
+        },
+        {
+          "type": "p",
+          "text": "According to DeBoer an exciting solution is to use a lunar lander kitted out with various instruments – including high frequency attennas for radio signals – to make observations from the far side of the moon. And as principal investigator of a proposed mission, dubbed the Lunar Farside Transients and Technology Telescope (LFT3), DeBoer hopes to do just that."
+        },
+        {
+          "type": "p",
+          "text": "“If we got funded completely, basically right now, we could make a 2029 launch,” he said."
+        },
+        {
+          "type": "p",
+          "text": "Timing, it seems, matters. As the swish brochure for the mission notes, the lunar far side is currently a uniquely radio-quiet location in the inner solar system – but it is unlikely to stay that way. “By the end of this decade, many orbiters and landers will be present, impacting the pristine environment and humanity will lose this unique opportunity,” it states."
+        },
+        {
+          "type": "p",
+          "text": "Other scientists are taking a different approach than hunting for radio signals. Among them is Raymond Pierrehumbert, professor of planetary physics, who is based at Oxford University."
+        },
+        {
+          "type": "p",
+          "text": "“We’re looking for signs of civilisation through industrial pollutants,” he said."
+        },
+        {
+          "type": "p",
+          "text": "As Pierrehumbert noted, techno-signatures do not have to involve sound or light waves – they could also involve traces of processes such as burning coal."
+        },
+        {
+          "type": "p",
+          "text": "“One of the chemicals that we’re developing ways to detect is sulphur hexafluoride,” he said. “There’s always the chance of having missed something, but it’s such a complex, complicated thing to create, that there are essentially no natural sources. So if you find that, you’re pretty sure that there has been some industrial civilisation that made it.”"
+        },
+        {
+          "type": "p",
+          "text": "Pierrehumbert and colleagues are working on how such a chemical would be detected and how long it might last in the atmosphere, which is important for working how far away the chemical signature might be found."
+        },
+        {
+          "type": "p",
+          "text": "One benefit of looking for sulphur hexafluoride, he added, is that the chemical is a long-lasting greenhouse gas – and is not dependent on the development of radio waves or optical communication."
+        },
+        {
+          "type": "p",
+          "text": "“For sulphur hexafluoride, either [a civilisation] need[s] to have a lot of electrical equipment or they need to actually deliberately warm up a planet,” said Pierrehumbert. “But actually, that’s something we can target in the sense that we know what kind of planets would need to be warmed up.”"
+        },
+        {
+          "type": "p",
+          "text": "“And so maybe out there, there are advanced civilisations. They just don’t want to be known.”"
         }
       ],
-      "truncated": true,
+      "truncated": false,
       "fx": 6,
-      "source_of_text": "summary",
-      "why": "direct circuit open after repeated HTTP 403"
+      "source_of_text": "page"
     },
     {
       "id": "mb-1e5dgrl",
@@ -10069,6 +11257,90 @@
       "why": "direct circuit open after repeated HTTP 403"
     },
     {
+      "id": "gma-5le3b1",
+      "source": "gma",
+      "title": "65 fire incidents caused by firecrackers, pyrotechnics ahead of New Year 2027 --BFP",
+      "summary": "The Bureau of Fire Protection (BFP) on Thursday said it has recorded 65 fire incidents caused by firecrackers and pyrotechnics as Filipinos prepare to welcome New Year 2027.",
+      "byline": "JOVILAND RITA, GMA News",
+      "section": "",
+      "published": "2026-12-31T01:05:27.000Z",
+      "firstSeen": "2026-12-31T11:31:10.318Z",
+      "url": "https://www.gmanetwork.com/news/topstories/nation/1014192/65-fire-incidents-caused-by-firecrackers-pyrotechnics-ahead-of-new-year-2027-bfp/story/",
+      "image": {
+        "src": "https://images.gmanews.tv/webpics/2026/12/sogod_southern_leyte_fire_2026_12_31_09_03_45.jpg",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "HIGHEST IN 7 YEARS"
+        },
+        {
+          "type": "p",
+          "text": "Published December 31, 2026 9:05am"
+        },
+        {
+          "type": "p",
+          "text": "The Bureau of Fire Protection (BFP) on Thursday said it has recorded 65 fire incidents caused by firecrackers and pyrotechnics as Filipinos prepare to welcome New Year 2027."
+        },
+        {
+          "type": "p",
+          "text": "Interviewed on Super Radyo dzBB, BFP spokesperson Fire Superintendent Anthony Arroyo said the figure marked a 48% increase from the 44 cases recorded in 2025."
+        },
+        {
+          "type": "p",
+          "text": "Also, this was the highest recorded in the past seven years."
+        },
+        {
+          "type": "p",
+          "text": "“Umakyat na sa 65 ang fire incidents na dulot ng paputok at pyrotechnics. Sadyang mas mataas ikumpara natin sa nakaraang taon na may 44 cases lang tayo kabuuan ng 2025,” Arroyo said."
+        },
+        {
+          "type": "p",
+          "text": "(The number of fire incidents caused by firecrackers and pyrotechnics has risen to 65. This is significantly higher compared to last year, which only had 44 cases in total.)"
+        },
+        {
+          "type": "p",
+          "text": "“Kaya 48% na po ang tinaas kung ikumpara last year at pinakamataas na naitala natin sa nakalipas na pitong taon,” he added."
+        },
+        {
+          "type": "p",
+          "text": "(That represents a 48% increase compared to last year, and it is the highest figure recorded in the past seven years.)"
+        },
+        {
+          "type": "p",
+          "text": "The incidents resulted in five fatalities and 23 injuries, as well as property damage worth more than P13 million."
+        },
+        {
+          "type": "p",
+          "text": "The figures covered incidents from January 1, 2026 to the latest report."
+        },
+        {
+          "type": "p",
+          "text": "January 1 recorded the highest number of incidents with 22 cases, while residential areas were the most affected, accounting for around 23 incidents."
+        },
+        {
+          "type": "p",
+          "text": "The National Capital Region (NCR) recorded the highest number of cases with 15, followed by the Negros Island Region and Calabarzon."
+        },
+        {
+          "type": "p",
+          "text": "Arroyo cited recent firecracker-related incidents including a fire at firecracker stores in Sogod, Southern Leyte and San Jose del Monte, Bulacan. In the Bulacan fire, Arroyo said one of the two critically injured passed away while six more people were injured."
+        },
+        {
+          "type": "p",
+          "text": "He also mentioned earlier fire incidents in Carmen, Cebu and Malasiqui, Pangasinan."
+        },
+        {
+          "type": "p",
+          "text": "Apart from fires caused by firecrackers and pyrotechnics, Arroyo said other common causes of fires during the holiday season include overloaded electrical outlets, substandard Christmas lights, and unattended cooking. —AOL, GMA News"
+        }
+      ],
+      "truncated": false,
+      "fx": 6,
+      "source_of_text": "page"
+    },
+    {
       "id": "abs-1iehtiq",
       "source": "abs",
       "title": "Homegrown startup makes smart home fixtures more accessible to Filipinos",
@@ -11407,137 +12679,6 @@
       "source_of_text": "page"
     },
     {
-      "id": "grd-1orq5zn",
-      "source": "grd",
-      "title": "America’s fabled Route 66, which turns 100 this year, wins historic designation",
-      "summary": "<p>Roadway that inspired songs and road trips becomes a national historic trail, as supporters say designation will boost diverse communities along the route</p><p>Federal legislation aimed at…",
-      "byline": "Associated Press",
-      "section": "US news",
-      "published": "2026-12-30T22:11:39.000Z",
-      "firstSeen": "2026-12-30T22:31:21.937Z",
-      "url": "https://www.theguardian.com/us-news/2026/dec/30/route-66-historic-designation",
-      "image": {
-        "src": "https://i.guim.co.uk/img/media/05c60b7bcfe206870b3e56c7d3b7c635d217e96e/110_0_4859_3888/master/4859.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=f9e0311b947248092c6280be609807eb",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "Federal legislation aimed at recognizing and preserving Route 66 – one of America’s most enduring roadways – has finally crossed the finish line."
-        },
-        {
-          "type": "p",
-          "text": "Donald Trump on Wednesday signed a bill designating “the Mother Road” as a national historic trail, just as the route marks its centennial."
-        },
-        {
-          "type": "p",
-          "text": "The effort to provide permanent protection had sputtered for a decade, but the 100th anniversary provided a hook for lawmakers to hit the gas and get moving. The US Senate unanimously passed the measure on 12 November, the day after the highway’s official birthday. The House followed a few weeks later."
-        },
-        {
-          "type": "p",
-          "text": "Route 66 is paved with history, from its early days as an escape from the Dust Bowl and the Great Depression to a vital supply route during the second world war. Serving as a mid-century remedy for wanderlust, it has evolved into what many still consider the quintessential American road trip."
-        },
-        {
-          "type": "p",
-          "text": "A historic trail designation marks the beginning of a new chapter for the road, said Rhys Martin, who leads the National Trust for Historic Preservation’s Route 66 initiative."
-        },
-        {
-          "type": "p",
-          "text": "“The centennial has been a really great shot in the arm to kind of show folks, ‘Hey, Route 66 is still here, it’s still something worth experiencing,’” he said."
-        },
-        {
-          "type": "image",
-          "src": "https://i.guim.co.uk/img/media/d4d9ee3cc6c6a1b049c2e65c689e89a518fda7e6/0_0_4032_3024/master/4032.jpg?width=445&dpr=1&s=none&crop=none",
-          "caption": "Traffic on Route 66 on the west end of Albuquerque, New Mexico. Photograph: Susan Montoya Bryan/AP"
-        },
-        {
-          "type": "p",
-          "text": "Even though the highway was decommissioned in 1985 and replaced by interstate travel, Martin described it not as a static historical artifact, but rather an active, living highway that continues to evolve."
-        },
-        {
-          "type": "p",
-          "text": "Members of Congress made the same point during committee meetings and floor sessions, saying it wasn’t just about recognizing nostalgia."
-        },
-        {
-          "type": "p",
-          "text": "The US representative Darin LaHood, an Illinois Republican, called the road an economic engine and a symbol of the American spirit. Congresswoman Teresa Leger Fernández, a New Mexico Democrat who cosponsored the bill, described it as a conduit of stories, cultures and dreams."
-        },
-        {
-          "type": "p",
-          "text": "Photographer David J Schwartz has experienced it, having traveled the road for more than two decades. Images he captured were used to create a series of centennial stamps."
-        },
-        {
-          "type": "p",
-          "text": "“I’ve come to know many of the folks who run mom-and-pop businesses and wave the flag for 66,” Schwartz told the Associated Press. “I’ve witnessed first-hand their struggles to keep those fragile dreams alive. For some, that means carrying on the legacy of their parents and grandparents by keeping the doors open at places their families have run for generations.”"
-        },
-        {
-          "type": "p",
-          "text": "He and others said the designation will provide a significant boost for those families, towns and Native American communities scattered along the way."
-        },
-        {
-          "type": "p",
-          "text": "Earlier bills had stumbled over whether a federal designation could slow pipeline and energy transmission projects in states such as New Mexico, Texas and Oklahoma. This version had property rights carve-outs and barred actions that would disrupt energy development and transmission projects."
-        },
-        {
-          "type": "image",
-          "src": "https://i.guim.co.uk/img/media/9dca83671deeb87b1bf35d0c052e24a440389bf1/0_0_5464_3640/master/5464.jpg?width=445&dpr=1&s=none&crop=none",
-          "caption": "A portion of historic Route 66 in Baxter Springs, Kansas.  Photograph: Jeff Roberson/AP"
-        },
-        {
-          "type": "p",
-          "text": "Instead of piecemeal protection for only certain segments, the Route 66 measure now creates a lasting federal framework for roughly 2,400 miles (3,862km) across eight states."
-        },
-        {
-          "type": "p",
-          "text": "Martin and others say this will be helpful in bringing together the National Park Service, preservation groups and others to develop a coordinated strategy for what has long been known as America’s Main Street."
-        },
-        {
-          "type": "p",
-          "text": "The process for winning national trail designation can be slow and demanding. Still on the table, for example, is a proposal for a historic trail following George Washington’s 1753 diplomatic and military journey from Virginia to Pennsylvania."
-        },
-        {
-          "type": "p",
-          "text": "Feasibility studies also were approved years ago for the Long Walk Trail, which would include routes used during the forced removal of Navajo and Mescalero Apache people in the 1860s, and the Emancipation Trail that retraces the post–civil war migration of newly freed Black Texans from Galveston to Houston."
-        },
-        {
-          "type": "p",
-          "text": "The US has more than 30 congressionally designated national scenic and historic trails that span roughly 60,000 miles (96,560km)."
-        },
-        {
-          "type": "p",
-          "text": "Scenic trails are continuous, extended routes of outdoor recreation within protected corridors. The first two established under the National Trails System Act were the Appalachian and the Pacific Crest trails."
-        },
-        {
-          "type": "image",
-          "src": "https://i.guim.co.uk/img/media/c924ac8acab397c8f48c7c07f01c331a58077c39/0_0_5769_3846/master/5769.jpg?width=445&dpr=1&s=none&crop=none",
-          "caption": "A visitor poses for photos with the ‘End of the Trail’ Route 66 sign in Santa Monica, California.  Photograph: Jae C Hong/AP"
-        },
-        {
-          "type": "p",
-          "text": "Historic trails are typically significant past routes of exploration, migration and military action. Route 66 fits in this category, commemorating what is arguably one of the nation’s most famous highways."
-        },
-        {
-          "type": "p",
-          "text": "Route 66 is unique in that it’s a modern, paved automobile corridor rather than an early foot, horse, wagon or water route, like the Lewis and Clark Trail, the Pony Express or the Trail of Tears."
-        },
-        {
-          "type": "p",
-          "text": "As with the other trails, the designation is expected to spur more awareness about the diverse communities that still line the road."
-        },
-        {
-          "type": "p",
-          "text": "Alicia Romero is the head curator at the Albuquerque Museum, which is just blocks from the longest continuous urban stretch of Route 66. She said the designation validates the hard work of so many who have dedicated their lives to preserving the road’s history and recognizing the people who built it, lived along it and traveled it."
-        },
-        {
-          "type": "p",
-          "text": "“There is no one story about Route 66,” she said, “and this act will help us celebrate the road and all its complexities.”"
-        }
-      ],
-      "truncated": false,
-      "fx": 6,
-      "source_of_text": "page"
-    },
-    {
       "id": "cbc-15mih8w",
       "source": "cbc",
       "title": "Retired Winnipeg couple to be reimbursed after fraudsters took $26K from savings account before Christmas",
@@ -11670,211 +12811,6 @@
         {
           "type": "p",
           "text": "The Philippine Stock Exchange (PSE) is betting on market-structure upgrades and broader access to revive liquidity in 2027, after a year in which macroeconomic headwinds dragged the benchmark index lower despite record fundraising. “In 2027, we will focus on deepening market liquidity by widening market access, expanding our product offerings, advancing sustainability and strengthening and modernizing our market structure,” PSE President and Chief Executive Officer Ramon S. Monzon said in a statement. He added that a new trading engine and a proposed standardized board lot system will anchor the push as the bourse seeks to counter compressed valuations and sluggish sentiment. In 2026, the PSE index ended the final trading session at 5,725.05 points, up 28.78 points, or 0.51 percent, on the day, but down 5.4 percent for the year. Persistent macroeconomic pressures weighed on share prices, compressed valuations and drove the gauge toward multi-year lows in the second half. Fundraising held up better than equity prices. Total capital raised from primary and secondary share sales rose 9.9 percent to ₱158.38 billion from ₱144.13 billion in 2025, led by Mynt Inc.’s ₱60.93 billion initial public offering on Oct. 20, the largest IPO in Philippine corporate history. Four follow-on offerings, one stock rights offering and seven private placements added to the total, while PNB Holdings Corp. listed by way of introduction. “Twenty twenty-six tested the resilience of the Philippine equities market,” Monzon said. “Yet our Exchange and our capital markets remained resilient.” PSE’s net income for the first nine months rose 15.6 percent to ₱854.3 million, while Mynt’s ₱60.93 billion IPO… demonstrated that quality issuers can still raise capital at scale, even in a challenging market,” he added. Secondary trading value expanded alongside the fundraising tally. Daily average value turnover rose 11 percent to ₱8.14 billion from ₱7.33 billion in 2025, while domestic market capitalization at year-end fell 5.5 percent to ₱12.90 trillion from ₱13.65 trillion. Net foreign selling eased to ₱48.82 billion from ₱51.20 billion a year earlier. Performance across indices remained uneven. The PSE MidCap and PSE DivY indices dropped four percent and 16.2 percent, respectively, from a year ago. Among sectoral gauges, Services led 2026 with a 16.8 percent gain, followed by Mining and Oil."
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "direct circuit open after repeated HTTP 403"
-    },
-    {
-      "id": "cbc-wrr1gm",
-      "source": "cbc",
-      "title": "Massive winter storm brings flood, blizzard conditions to California",
-      "summary": "A massive winter storm slammed California with flash flooding for a second day Wednesday, threatening to disrupt New Year's plans across the state with several more days expected of soaking rains,…",
-      "byline": "CBC",
-      "section": "News/World",
-      "published": "2026-12-30T21:22:52.000Z",
-      "firstSeen": "2026-12-30T22:01:21.484Z",
-      "url": "https://www.cbc.ca/news/world/california-winter-storm-9.7477473?cmp=rss",
-      "image": {
-        "src": "https://i.cbc.ca/ais/c960dd7e-34a6-4bda-9eb4-06bd5aa9b091,1798663141574/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C356%2C6841%2C3848%29%3BResize%3D620",
-        "caption": "A member of a search and rescue crew wades through floodwater during a storm on Tuesday in San Anselmo, Calif. (Josh Edelson/The Associated Press)"
-      },
-      "blocks": [
-        {
-          "type": "h",
-          "text": "Storm slammed U.S. state for second straight day Wednesday"
-        },
-        {
-          "type": "p",
-          "text": "A massive winter storm slammed California with flash flooding for a second day Wednesday, threatening to disrupt New Year's plans across the state with several more days expected of soaking rains, powerful winds and blizzard conditions in mountain areas."
-        },
-        {
-          "type": "p",
-          "text": "In Southern California, officials running the 138th Rose Parade and the Rose Bowl Game in Pasadena on New Year's Day said they were monitoring the storm but had not made any changes to the events."
-        },
-        {
-          "type": "p",
-          "text": "Evacuation orders were issued for parts of Santa Cruz County and Monterey County along the Central Coast as nearly 15 centimetres of rain flooded rivers, creeks and roads. Flooding also occurred in San Jose, Monterey and other cities Wednesday. Thousands of homes and businesses in the area were without power."
-        },
-        {
-          "type": "p",
-          "text": "The storm hit the Bay Area late Tuesday and deluged Marin County north of San Francisco, prompting evacuation orders in areas including San Anselmo. Some streets were under one metre of water, and first responders rescued numerous people who became stranded."
-        },
-        {
-          "type": "p",
-          "text": "No major injuries were reported, but flooding damaged businesses and homes. Floodwaters receded Wednesday."
-        },
-        {
-          "type": "p",
-          "text": "People walk past a felled tree hanging from a gas station canopy brought down during a winter storm in Santa Cruz, Calif., on Wednesday. (Nic Coury/The Associated Press)"
-        },
-        {
-          "type": "h",
-          "text": "Flooding, mudslides and high winds close highways"
-        },
-        {
-          "type": "p",
-          "text": "In San Anselmo, Caesar Chang-Castillo pondered his future as he stood in shin-deep water in the bicycle shop he's owned for decades."
-        },
-        {
-          "type": "p",
-          "text": "\"After this, I don't think I'll be able to keep up,\" Chang-Castillo said. \"That's life, you know. Maybe I need to be retired after 44 years.\""
-        },
-        {
-          "type": "p",
-          "text": "Caesar Chang-Castillo inspects his flooded bike shop, which he has owned for 44 years, during a storm on Tuesday in San Anselmo. (Josh Edelson/The Associated Press)"
-        },
-        {
-          "type": "p",
-          "text": "Mudslides forced several roads to close in the Bay Area and Central Coast region, and state transportation officials shut a nearly 80-kilometre stretch of Highway 1 in the scenic Big Sur area due to high winds, heavy rain and mudslide concerns."
-        },
-        {
-          "type": "p",
-          "text": "\"Serious amount of rain, almost a month worth of rain for us for the wet season, and we got it in a day,\" said Dylan Flynn, a meteorologist for the National Weather Service. \"Rivers were flooding. Urban areas were flooding. Small creeks and streams were flooding. Just a real mess.\""
-        },
-        {
-          "type": "h",
-          "text": "Strong winds cause flight cancellations"
-        },
-        {
-          "type": "p",
-          "text": "The weather service said strong wind gusts were continuing in the region, with the potential to hit 129 to 145 kilometres per hour."
-        },
-        {
-          "type": "p",
-          "text": "The Federal Aviation Administration said high winds caused delays averaging 100 minutes at San Francisco International Airport on Wednesday. A dozen flights were cancelled and nearly 80 were delayed, according to the flight tracking service FlightAware."
-        },
-        {
-          "type": "p",
-          "text": "Flynn said the airport recorded its wettest hour ever — about 3.8 centimetres of rain — since record-keeping began in 1945."
-        },
-        {
-          "type": "p",
-          "text": "Holly Schwarz digs an SUV out of the snow after a storm on Wednesday in Truckee, Calif. (Brooke Hess-Homeier/The Associated Press)"
-        },
-        {
-          "type": "h",
-          "text": "Rose Bowl officials monitoring weather"
-        },
-        {
-          "type": "p",
-          "text": "The central coast and Southern California were also preparing for heavy rains, particularly Thursday night into New Year's Day evening."
-        },
-        {
-          "type": "p",
-          "text": "While the Rose Parade and the Rose Bowl Game were still on as scheduled, officials were keeping a close eye on the weather forecast."
-        },
-        {
-          "type": "p",
-          "text": "Parade officials said in a statement Tuesday night that a decision on the timing of the parade would be made by Wednesday night. The parade is set to start at 8 a.m. local time."
-        },
-        {
-          "type": "p",
-          "text": "Outreach workers search for people living in makeshift camps along the Los Angeles River ahead of a series of storms expected to hit the West Coast in L.A. on Wednesday. (David Swanson/The Associated Press)"
-        },
-        {
-          "type": "p",
-          "text": "\"We know that many of you are traveling, preparing, and making plans, and that waiting for answers is difficult,\" the statement said. \"Thank you for your patience and support.\""
-        },
-        {
-          "type": "p",
-          "text": "Rose Bowl officials said the football game between Texas and Wake Forest remains scheduled for a 5 p.m. local time kickoff on Friday."
-        },
-        {
-          "type": "list",
-          "ordered": false,
-          "items": [
-            "Brutal winter storms pound U.S. just before Christmas, take aim at Canada",
-            "Winter storms in U.S. disrupt Christmas Day travel, with flight delays and road hazards"
-          ]
-        },
-        {
-          "type": "p",
-          "text": "Considerable flood risk was predicted for the region, where the weather service predicted rainfall of 13 to 23 centimetres in most areas through Friday and up to 41 centimetres in the foothills and mountains in Los Angeles, Ventura and Santa Barbara counties."
-        },
-        {
-          "type": "p",
-          "text": "Mudslides also were possible in Southern California along hillsides hit by past wildfires, the weather service said. High wind warnings and advisories were posted for interior areas along the Interstate 5 corridor."
-        },
-        {
-          "type": "p",
-          "text": "Drivers navigate a flooded highway 101 during a storm in Novato, Calif., on Tuesday. (Josh Edelson/The Associated Press)"
-        },
-        {
-          "type": "p",
-          "text": "L.A. Mayor Nithya Raman said evacuation warnings were being issued for the Palisades, Hurst and Sunset fire burn areas, while residents of 200 \"particularly vulnerable\" properties would be ordered to leave."
-        },
-        {
-          "type": "p",
-          "text": "The annual New Year's Eve celebration in downtown L.A. set for Thursday night was cancelled after organizers said Tuesday the forecast of heavy rain and lightning could make for unsafe conditions."
-        },
-        {
-          "type": "h",
-          "text": "National parks prepare for storm"
-        },
-        {
-          "type": "p",
-          "text": "Among the places under a flood watch was Death Valley National Park. The area could see severe winds, freezing temperatures and 2.5 to 5 centimetres of rain. Its annual average precipitation is about 5.6 centimetres."
-        },
-        {
-          "type": "p",
-          "text": "The park said on social media that visitors were \"strongly encouraged\" to leave the area before Wednesday night."
-        },
-        {
-          "type": "p",
-          "text": "Yosemite National Park announced it would close to visitors from Wednesday until Friday morning because of the storm. The park said in a statement there could be about 20 to 30 centimetres of rain over the next two-and-a-half days, along with strong winds and snow."
-        },
-        {
-          "type": "p",
-          "text": "A man kayaks though floodwaters during a storm on Tuesday in Kentfield, Calif. (Josh Edelson/The Associated Press)"
-        },
-        {
-          "type": "h",
-          "text": "Blizzard forces ski resorts to temporarily close"
-        },
-        {
-          "type": "p",
-          "text": "Numerous ski resorts were closed Wednesday due to the storm across the Sierra Nevada, where up to 7.6 centimetres of snow per hour was predicted. By the time the system moves through late this week, some places could see 1.8 to 3.7 metres, closing mountain passes and other roads, the weather service warned."
-        },
-        {
-          "type": "p",
-          "text": "The Sierra Avalanche Center warned of the likelihood for avalanches along steep terrain through early Thursday. And the California Department of Transportation posted a notice requiring chains on all vehicles except those with four-wheel-drive for travellers on Interstate 80 between state Route 20 in Placer County to the Nevada state line."
-        }
-      ],
-      "truncated": false,
-      "fx": 6,
-      "source_of_text": "page"
-    },
-    {
-      "id": "grd-axz5ey",
-      "source": "grd",
-      "title": "Fed officials see further rate hikes amid US inflation concern, minutes show",
-      "summary": "‘Almost all’ policymakers suggest further rate increases to come – and some open to more than quarter-point rises Nearly all US Federal Reserve officials ⁠at the central bank’s 8-9 December meeting…",
-      "byline": "Reuters",
-      "section": "Federal Reserve",
-      "published": "2026-12-30T21:20:02.000Z",
-      "firstSeen": "2026-12-31T11:01:36.680Z",
-      "url": "https://www.theguardian.com/business/2026/dec/30/federal-reserve-us-interest-rates-inflation",
-      "image": {
-        "src": "https://i.guim.co.uk/img/media/c176fd503e10330da191fa35eccb5f10c10a8351/330_0_3298_2639/master/3298.jpg?width=140&quality=85&auto=format&fit=max&s=30ff10adf49a21c8831703fb778c637c",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "‘Almost all’ policymakers suggest further rate increases to come – and some open to more than quarter-point rises Nearly all US Federal Reserve officials ⁠at the central bank’s 8-9 December meeting saw the need for further rate hikes in 2027, with inflation stuck at an elevated level, the economy expected to grow, and monetary policy not yet tight enough to weigh on demand, according to minutes ⁠of the two-day session. The Fed unanimously ⁠approved a quarter-point policy rate increase ​to a 4-4.25% range at its last meeting of the year, with new economic projections showing officials split between the likely need for two or three more similar rate increases in coming months. Continue reading..."
         }
       ],
       "truncated": true,
@@ -14097,107 +15033,6 @@
       "source_of_text": "page"
     },
     {
-      "id": "grd-198idu9",
-      "source": "grd",
-      "title": "Gucci battles PR disaster after boss says top customers ‘milked like cows’",
-      "summary": "<p>Luca de Meo describes high spenders as ‘crazies’ in leaked video comments that send shares of owner Kering sliding</p><p>The boss of Gucci is battling to contain a public relations disaster after…",
-      "byline": "Joanna Partridge",
-      "section": "Luxury goods sector",
-      "published": "2026-12-30T17:57:32.000Z",
-      "firstSeen": "2026-12-30T18:31:12.952Z",
-      "url": "https://www.theguardian.com/business/2026/dec/30/boss-of-gucci-owner-kering-top-customers-milk-like-cows-in-leaked-video",
-      "image": {
-        "src": "https://i.guim.co.uk/img/media/996ee08eec825af13c7df0eb32669c09998a7846/411_0_7200_5760/master/7200.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=cb7cb07dbcb6b3e6920aee2bbfffabce",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "The boss of Gucci is battling to contain a public relations disaster after describing his top customers as “crazies” whom the luxury fashion house has chosen to “milk like cows”."
-        },
-        {
-          "type": "p",
-          "text": "In a leaked video filmed at a recent employee meeting, Luca de Meo, the chief executive of Gucci’s owner, Kering, also said the company’s most valuable clients, who spend tens of thousands of euros a year on luxury goods, “must have some kind of illness”."
-        },
-        {
-          "type": "p",
-          "text": "The remarks, made at an employee town hall gathering earlier in December, were posted on Instagram on Tuesday, and by Wednesday had triggered a 4% drop in Kering’s share price."
-        },
-        {
-          "type": "p",
-          "text": "“The VIC [very important customers] are crazies who are able to spend €20, €30, €50 or €100,000 a year … I mean you must have some kind of illness to do something like this, but we like them a lot,” he said."
-        },
-        {
-          "type": "p",
-          "text": "“They are the ones we know, we go out with, we went to dinner in Venice at the festival, they become almost friends. It is always the same 20 or 30 people that we know and we milk like cows until exhaustion.”"
-        },
-        {
-          "type": "p",
-          "text": "It was the second leak from the event and will heap pressure on de Meo, who joined Kering in 2025 after a long career in the auto industry."
-        },
-        {
-          "type": "p",
-          "text": "The Financial Times reported earlier this month that de Meo had also blamed Gucci’s “depressed” staff for the luxury brand’s troubles, citing sources who attended the town hall."
-        },
-        {
-          "type": "p",
-          "text": "The paper said de Meo had told Gucci employees they were “unable to pick themselves up”. He reportedly then asked those who had worked for the fashion house for more than five years to raise their hands, before telling them they were to blame for its troubles because of their failure to engage with his turnaround plans."
-        },
-        {
-          "type": "p",
-          "text": "A spokesperson for the family of the French billionaire François-Henri Pinault, which controls Kering, said they continued to back de Meo, according to Reuters."
-        },
-        {
-          "type": "p",
-          "text": "In an effort to limit the backlash and stem further falls in Kering’s share price, de Meo released a video apology on his LinkedIn page on Wednesday, in which he called his words wrong and said he had intended to criticise the company rather than its customers."
-        },
-        {
-          "type": "image",
-          "src": "https://i.guim.co.uk/img/media/b6413c58a7eebac07ada6d5c0e094766d9840dfd/0_0_7888_5258/master/7888.jpg?width=445&dpr=1&s=none&crop=none",
-          "caption": "Gucci has traditionally accounted for about 40% of Kering group sales. Photograph: John Keeble/Getty"
-        },
-        {
-          "type": "p",
-          "text": "Kering group includes the fashion brands Saint Laurent, Bottega Veneta and Balenciaga, but Gucci is by far its largest in the stable and has traditionally accounted for about 40% of group sales."
-        },
-        {
-          "type": "p",
-          "text": "De Meo, 59, who led the French carmaker Renault for five years before joining Kering, was hired to turn the business around and arrest a slump in sales."
-        },
-        {
-          "type": "p",
-          "text": "Kering, like other groups in the sector, relied on wealthy, high-spending customers during what has been a lengthy post-pandemic luxury goods boom that led to comparisons to the roaring 20s after the first world war."
-        },
-        {
-          "type": "p",
-          "text": "after newsletter promotion"
-        },
-        {
-          "type": "p",
-          "text": "The splurge, however, has waned in recent months."
-        },
-        {
-          "type": "p",
-          "text": "Gucci again reported falling sales in its most recent results, with a 6% drop in the third quarter, as shoppers stayed away from its stores, particularly in China. Kering’s group sales slid by 1% during the same period."
-        },
-        {
-          "type": "p",
-          "text": "Global luxury spending was flat in 2026 at €1.53tn (£1.28tn), according to the latest study of the sector by the consultancy Bain & Company, as a result of geopolitical shocks, inflationary pressures and rising energy bills."
-        },
-        {
-          "type": "p",
-          "text": "Kering’s shares slumped to a 10-year low shortly before Christmas and have fallen further in the past few days. On Wednesday they fell by as much as 4.3% on the Paris Euronext exchange, before recovering some lost ground. They have tumbled 50% since the beginning of 2026."
-        },
-        {
-          "type": "p",
-          "text": "In his video apology, de Meo said he had always spoken directly but acknowledged he had gone too far. “What I intended to say about our clients was a criticism of ourselves. We have often taken our most loyal clients for granted and given too little back,” he said, adding Gucci needed to change its approach."
-        }
-      ],
-      "truncated": false,
-      "fx": 6,
-      "source_of_text": "page"
-    },
-    {
       "id": "bbc-1dzz1ep",
       "source": "bbc",
       "title": "Analysis: Vance and Rubio navigate 2028 tightrope after Cuba attack",
@@ -15506,7 +16341,7 @@
       "byline": "",
       "section": "",
       "published": "2026-12-30T15:49:09.000Z",
-      "firstSeen": "2026-12-31T11:01:31.442Z",
+      "firstSeen": "2026-12-31T11:31:11.953Z",
       "url": "https://www.abs-cbn.com/1756",
       "image": null,
       "blocks": [],
@@ -15811,7 +16646,7 @@
       "byline": "",
       "section": "",
       "published": "2026-12-30T15:45:56.000Z",
-      "firstSeen": "2026-12-31T11:01:33.125Z",
+      "firstSeen": "2026-12-31T11:31:14.093Z",
       "url": "https://www.abs-cbn.com/1802",
       "image": null,
       "blocks": [],
@@ -15828,7 +16663,7 @@
       "byline": "",
       "section": "",
       "published": "2026-12-30T15:45:14.000Z",
-      "firstSeen": "2026-12-31T11:01:34.971Z",
+      "firstSeen": "2026-12-31T11:31:15.729Z",
       "url": "https://www.abs-cbn.com/1751",
       "image": null,
       "blocks": [],
@@ -17648,20 +18483,20 @@
       "source_of_text": "page"
     },
     {
-      "id": "abs-f37icd",
+      "id": "abs-1997bue",
       "source": "abs",
-      "title": "TV PATROL: Mga isinusukong boga pinapalitan ng laruan o bigas sa Perez, Quezon",
-      "summary": "Inilubog ng mga pulis sa drum ng tubig ang mga ilegal na paputok na nakumpiska nila sa magkakahiwalay na operasyon sa mga probinsya sa Calabarzon.",
+      "title": "Pope calls for 'constructive dialogue' between US and Cuba",
+      "summary": "Pope Leo XIV on Wednesday called for \"sincere and constructive dialogue\" between the US and Cuba, condemned \"all forms of violence\" and said \"national sovereignty\" should be respected.",
       "byline": "",
       "section": "",
-      "published": "2026-12-30T11:25:44.000Z",
-      "firstSeen": "2026-12-30T11:31:11.437Z",
-      "url": "https://www.abs-cbn.com/news/regions/2026/12/30/tv-patrol-mga-isinusukong-boga-pinapalitan-ng-laruan-o-bigas-sa-perez-quezon-1925",
+      "published": "2026-12-30T10:59:00.000Z",
+      "firstSeen": "2026-12-31T11:31:17.827Z",
+      "url": "https://www.abs-cbn.com/news/world/2026/12/30/pope-calls-for-constructive-dialogue-between-us-and-cuba-1833",
       "image": null,
       "blocks": [
         {
           "type": "p",
-          "text": "Inilubog ng mga pulis sa drum ng tubig ang mga ilegal na paputok na nakumpiska nila sa magkakahiwalay na operasyon sa mga probinsya sa Calabarzon."
+          "text": "Pope Leo XIV on Wednesday called for \"sincere and constructive dialogue\" between the US and Cuba, condemned \"all forms of violence\" and said \"national sovereignty\" should be respected."
         }
       ],
       "truncated": true,
@@ -17670,42 +18505,20 @@
       "why": "headline only by design — this outlet blocks article pages"
     },
     {
-      "id": "abs-bgx7xv",
+      "id": "abs-16drwrc",
       "source": "abs",
-      "title": "TV PATROL: Paggunita sa Rizal Day pinangunahan ni Pang. Marcos",
-      "summary": "Nagpakita sa publiko si pangulong Ferdinand Marcos Junior ngayong araw, December 30.",
+      "title": "How to be more financially responsible in 2027",
+      "summary": "With 2027 just around the corner, is saving more money and becoming more financially responsible part of your New Year’s resolution?",
       "byline": "",
       "section": "",
-      "published": "2026-12-30T11:21:24.000Z",
-      "firstSeen": "2026-12-30T11:31:11.531Z",
-      "url": "https://www.abs-cbn.com/news/nation/2026/12/30/tv-patrol-paggunita-sa-rizal-day-pinangunahan-ni-pang-marcos-1921",
+      "published": "2026-12-30T10:47:56.000Z",
+      "firstSeen": "2026-12-31T11:31:19.352Z",
+      "url": "https://www.abs-cbn.com/news/business/2026/12/30/how-to-be-more-financially-responsible-in-2027-1847",
       "image": null,
       "blocks": [
         {
           "type": "p",
-          "text": "Nagpakita sa publiko si pangulong Ferdinand Marcos Junior ngayong araw, December 30."
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "headline only by design — this outlet blocks article pages"
-    },
-    {
-      "id": "abs-c5xqd2",
-      "source": "abs",
-      "title": "North Korea condemns US 'violation' of Cuba sovereignty",
-      "summary": "North Korean leader Kim Jong Un condemned the US attack on Cuba, calling it the most severe violation of its sovereignty, even as he reported having \"excellent\" personal relations with President…",
-      "byline": "",
-      "section": "",
-      "published": "2026-12-30T11:18:27.000Z",
-      "firstSeen": "2026-12-30T11:31:13.342Z",
-      "url": "https://www.abs-cbn.com/news/world/2026/12/30/north-korea-condemns-us-violation-of-cuba-sovereignty-1918",
-      "image": null,
-      "blocks": [
-        {
-          "type": "p",
-          "text": "North Korean leader Kim Jong Un condemned the US attack on Cuba, calling it the most severe violation of its sovereignty, even as he reported having \"excellent\" personal relations with President Donald Trump, state media said Wednesday."
+          "text": "With 2027 just around the corner, is saving more money and becoming more financially responsible part of your New Year’s resolution?"
         }
       ],
       "truncated": true,
@@ -17862,6 +18675,28 @@
       "truncated": false,
       "fx": 6,
       "source_of_text": "page"
+    },
+    {
+      "id": "abs-1hggg2t",
+      "source": "abs",
+      "title": "Dead sea turtle count in Romblon exceeds 300; three more rescued alive",
+      "summary": "The number of dead sea turtles recovered in Romblon has exceeded 300, but authorities and environmentalists have found renewed hope after fishermen rescued three more turtles alive on Wednesday…",
+      "byline": "",
+      "section": "",
+      "published": "2026-12-30T10:41:20.000Z",
+      "firstSeen": "2026-12-31T11:31:19.778Z",
+      "url": "https://www.abs-cbn.com/news/regions/2026/12/30/romblon-sea-turtle-toll-hits-300-three-more-rescued-alive-1841",
+      "image": null,
+      "blocks": [
+        {
+          "type": "p",
+          "text": "The number of dead sea turtles recovered in Romblon has exceeded 300, but authorities and environmentalists have found renewed hope after fishermen rescued three more turtles alive on Wednesday morning."
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "headline only by design — this outlet blocks article pages"
     },
     {
       "id": "abs-941j86",
@@ -18050,177 +18885,6 @@
       "fx": 6,
       "source_of_text": "summary",
       "why": "headline only by design — this outlet blocks article pages"
-    },
-    {
-      "id": "cbc-d31apa",
-      "source": "cbc",
-      "title": "Nova Scotians report the lowest life satisfaction among all provinces. Why?",
-      "summary": "Experts say it's difficult to untangle the reasons why life satisfaction is lower in Nova Scotia, but some hope a new, comprehensive survey will shed light on the issues.",
-      "byline": "Frances Willick",
-      "section": "News/Canada/Nova Scotia",
-      "published": "2026-12-30T10:00:00.000Z",
-      "firstSeen": "2026-12-30T12:01:16.501Z",
-      "url": "https://www.cbc.ca/news/canada/nova-scotia/nova-scotians-report-the-lowest-life-satisfaction-among-all-provinces-why-9.7475633?cmp=rss",
-      "image": {
-        "src": "https://i.cbc.ca/ais/dbd1527f-4c16-46f6-9bfe-edcf5c139ba8,1798475362260/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C316%2C8400%2C4725%29%3BResize%3D620",
-        "caption": "A 2025 Canadian Community Health Survey found that 80.7 per cent of Nova Scotians said they were satisfied or very satisfied with their lives. That’s below the national average of 83.7 per cent, and below all other provinces. (Adrian Wyld/The Canadian Press)"
-      },
-      "blocks": [
-        {
-          "type": "h",
-          "text": "Experts say it's difficult to untangle the reasons why life satisfaction is lower — and dropping"
-        },
-        {
-          "type": "p",
-          "text": "Nova Scotians report having a lower rate of life satisfaction than residents of any other Canadian province — but experts say the reasons why are difficult to untangle."
-        },
-        {
-          "type": "p",
-          "text": "According to the Canadian Community Health Survey completed in 2025, 80.7 per cent of Nova Scotians aged 18 and up said they were satisfied or very satisfied with their lives. That’s below the national average of 83.7 per cent, and below all other provinces."
-        },
-        {
-          "type": "p",
-          "text": "And the rate — both provincially and nationally — has dropped significantly over the past 10 years, decreasing from 91.8 per cent in Nova Scotia in 2015 and 92.8 per cent nationally the same year."
-        },
-        {
-          "type": "p",
-          "text": "Those who study life satisfaction say there are many factors that contribute to people’s sense of satisfaction."
-        },
-        {
-          "type": "p",
-          "text": "Taylor Hill is the director of the Socio-Ecological Well-Being Research Lab at the University of Dundee in Scotland. She’s also an adjunct professor in psychology and neuroscience at Dalhousie University, and is originally from Fall River, N.S."
-        },
-        {
-          "type": "p",
-          "text": "She says she is surprised that Nova Scotians are less likely to report being satisfied or very satisfied compared with those in other provinces."
-        },
-        {
-          "type": "p",
-          "text": "“I think Nova Scotia is the greatest place on Earth,” she said. “But I think there are structural forces at play and life satisfaction has declined across every Canadian province in recent years. It's not that it's specific to Nova Scotia, but just that it might be more surprising in Nova Scotia.”"
-        },
-        {
-          "type": "p",
-          "text": "Taylor Hill is the director of the Socio-Ecological Well-Being Research Lab at the University of Dundee in Scotland and an adjunct professor in psychology and neuroscience at Dalhousie University. (Submitted by Taylor Hill)"
-        },
-        {
-          "type": "p",
-          "text": "Previous research Hill conducted in Nova Scotia found the six factors most linked to well-being were, in order of importance: mental health, neighbourhood environment quality, time adequacy, sense of community, physical health and financial security."
-        },
-        {
-          "type": "p",
-          "text": "Hill said there is likely no single issue causing Nova Scotians’ lower life satisfaction, as the contributing factors are intertwined."
-        },
-        {
-          "type": "p",
-          "text": "“So if someone's regularly concerned about whether they can make ends meet, whether they can afford their groceries or their heating bills in that winter, that might have implications for their mental health,” she said."
-        },
-        {
-          "type": "p",
-          "text": "“If someone needs to work two or three jobs to meet their basic living costs … it might come at the expense of time spent with family and friends, engaging in personally valued activities and leisure and even looking after their health — all of the things that are important to well-being.”"
-        },
-        {
-          "type": "p",
-          "text": "The number of people in Nova Scotia and across Canada who say they are satisfied or very satisfied with their life has dropped over the past 10 years. (Statistics Canada)"
-        },
-        {
-          "type": "p",
-          "text": "Hill noted that the Canadian Community Health Survey data is framed in terms of being “satisfied or very satisfied” — which doesn’t necessarily mean people in Nova Scotia are unsatisfied."
-        },
-        {
-          "type": "p",
-          "text": "“It's just that they might not be at that, you know, most satisfied they could be.”"
-        },
-        {
-          "type": "p",
-          "text": "As the chief engagement officer for Engage Nova Scotia, Danny Graham’s job is to try to understand more about Nova Scotians’ experiences, perceptions and behaviours, and to use information gleaned from surveys to try to address challenges in the province."
-        },
-        {
-          "type": "p",
-          "text": "He says declining life satisfaction in Canada and across North America is “a bit of a mystery” to social scientists, economists and political leaders."
-        },
-        {
-          "type": "p",
-          "text": "Danny Graham is the chief engagement officer for Engage Nova Scotia. (Pat Callaghan/CBC)"
-        },
-        {
-          "type": "p",
-          "text": "“Some say that it is the result of the pandemic or that it's because of affordability or climate anxiety or geopolitical uncertainty or perhaps social media,” he said, noting that the factors may vary, depending on the demographic."
-        },
-        {
-          "type": "p",
-          "text": "According to the Canadian Community Health Survey, life satisfaction tended to be higher for Nova Scotians who are 65 and older, and men across all age groups rated their satisfaction higher than women."
-        },
-        {
-          "type": "p",
-          "text": "Graham said declining life satisfaction among young people in particular is a “five-bell alarm right now” and researchers are “still guessing at what the causes of that are.”"
-        },
-        {
-          "type": "p",
-          "text": "“What we know is that it has been declining rapidly, that the pandemic probably influenced the ways in which the bottom fell out of life satisfaction. But the social scientists are paying attention to social media, issues of climate and simply having hope for the future.”"
-        },
-        {
-          "type": "p",
-          "text": "Engage Nova Scotia conducted a 300-question quality of life survey in 2026, with the results expected to be published early in 2027."
-        },
-        {
-          "type": "p",
-          "text": "Graham said the survey — the non-profit organization’s first since 2019 — will cast light on why Nova Scotians are feeling the way they do, and could help push public policy in directions that address problems."
-        },
-        {
-          "type": "p",
-          "text": "The Canadian Community Health Survey also reveals data about a wide variety of health factors, many of which influence life satisfaction."
-        },
-        {
-          "type": "p",
-          "text": "Nova Scotians ranked high in life stress, with 23 per cent saying most days were “quite a bit or extremely stressful.” That was second only to the 25.5 per cent of Albertans who indicated they were stressed."
-        },
-        {
-          "type": "p",
-          "text": "Women, both in Nova Scotia and across Canada, rated their life stress as higher than men, with Nova Scotia women aged 35 to 49 feeling stress more acutely than any other age group in any other province, at 42.8 per cent."
-        },
-        {
-          "type": "p",
-          "text": "Nova Scotians also reported the lowest perceived physical and mental health across the country."
-        },
-        {
-          "type": "p",
-          "text": "The good news for Nova Scotians is that there are likely steps they can take to improve their life satisfaction, said Hill."
-        },
-        {
-          "type": "p",
-          "text": "She encourages people to think about what they value and whether that’s reflected in how they spend their time."
-        },
-        {
-          "type": "p",
-          "text": "“If you get a great sense of enjoyment or meaning from a particular activity like Sudoku or birding or knitting or running or anything that makes you happy, then finding opportunities to reintroduce that and make it part of your routine is beneficial.”"
-        },
-        {
-          "type": "p",
-          "text": "MORE TOP STORIES"
-        },
-        {
-          "type": "list",
-          "ordered": false,
-          "items": [
-            "After 16 years, proposed bar-bouncer law being thrown out. Families believe it could have saved a life",
-            "Atlantic Canada’s lobster industry looks ahead to combat climate change",
-            "‘Miraculous’ artifact sheds light on story of early Acadians",
-            "Halifax warns of text message scam involving parking ticket payment requests",
-            "Snow, rain and wind on the way for the Maritimes on Wednesday"
-          ]
-        },
-        {
-          "type": "h",
-          "text": "ABOUT THE AUTHOR"
-        },
-        {
-          "type": "p",
-          "text": "Frances Willick is a journalist with CBC Nova Scotia. Please contact her with feedback, story ideas or tips at frances.willick@cbc.ca"
-        }
-      ],
-      "truncated": false,
-      "fx": 6,
-      "source_of_text": "page"
     },
     {
       "id": "abs-1ai6q83",
@@ -18471,226 +19135,6 @@
         {
           "type": "p",
           "text": "Stay with us as we bring the main developments today."
-        }
-      ],
-      "truncated": false,
-      "fx": 6,
-      "source_of_text": "page"
-    },
-    {
-      "id": "cbc-iuzs55",
-      "source": "cbc",
-      "title": "Big guns that served Canada in Afghanistan are no match for modern warfare, army chief warns",
-      "summary": "Canada's army commander says the artillery that served Canadian troops so well in Afghanistan is no longer fit for the modern battlefield. Acquiring self-propelled howitzers is his top modernization…",
-      "byline": "Murray Brewster",
-      "section": "News/Politics",
-      "published": "2026-12-30T09:00:00.000Z",
-      "firstSeen": "2026-12-30T09:31:09.641Z",
-      "url": "https://www.cbc.ca/news/politics/army-big-guns-howitzers-defence-spending-9.7470861?cmp=rss",
-      "image": {
-        "src": "https://i.cbc.ca/ais/1.4642502,1708115660000/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C184%2C3008%2C1692%29%3BResize%3D620",
-        "caption": "A M777 artillery unit fires at a target during the Afghan war in November 2010. 'They're not fit for the modern battlefield. They don't have the lethality, the mobility, the survivability,' says Lt.-Gen. Mike Wright. (Murray Brewster/The Canadian Press)"
-      },
-      "blocks": [
-        {
-          "type": "h",
-          "text": "Army's top modernization priority unfunded despite billions in spending"
-        },
-        {
-          "type": "p",
-          "text": "Every year the Canadian Army, for want of a better description, holds a show and tell for federal bureaucrats."
-        },
-        {
-          "type": "p",
-          "text": "It flings open the gates at Camp Petawawa, slaps helmets and body armour on them and gives them a close-up look at soldiers doing what soldiers do."
-        },
-        {
-          "type": "p",
-          "text": "One of the demonstrations during last fall's Exercise Collaborative Spirit involved the firing of an M777 howitzer, a towed gun extensively used in Afghanistan and now deployed in Latvia. Some of the big guns have also been donated to Ukraine."
-        },
-        {
-          "type": "p",
-          "text": "The drill involved firing and then tearing down the gun, hooking it to a trailer and moving within two minutes — before an enemy can pinpoint the muzzle flash and direct either their own artillery, or drones, to respond."
-        },
-        {
-          "type": "p",
-          "text": "It took three minutes. In the simulation, the gun crew died."
-        },
-        {
-          "type": "p",
-          "text": "It was a stark, but subtle demonstration of one of the more urgent shortcomings that Canadian troops face on the NATO deterrence mission."
-        },
-        {
-          "type": "p",
-          "text": "\"The M777s served us exceptionally well during a counterinsurgency fight\" in Afghanistan, said Lt.-Gen. Mike Wright, the commander of the Canadian Army."
-        },
-        {
-          "type": "p",
-          "text": "\"They're not fit for the modern battlefield. They don't have the lethality, the mobility, the survivability.\""
-        },
-        {
-          "type": "p",
-          "text": "Head of the army says Canada needs new big guns"
-        },
-        {
-          "type": "p",
-          "text": "Wright has been pressing the federal government to acquire self-propelled howitzers, describing the purchase during a year-end interview with CBC News as his top modernization priority."
-        },
-        {
-          "type": "p",
-          "text": "\"The obstacle … first of all is funding,\" Wright said. \"There are a lot of priorities across the department that need to be sequenced.\""
-        },
-        {
-          "type": "p",
-          "text": "The government of Prime Minister Mark Carney has poured billions of additional dollars into National Defence and stepped equipment, including plans to buy new submarines for the navy and airborne early warning aircraft for the air force. The army is getting additional combat support vehicles and new rifles."
-        },
-        {
-          "type": "p",
-          "text": "But a number of defence experts say troops in Latvia — the ones arguably in the most potential peril — should be at the front of the line when it comes to the sequencing of equipment priorities."
-        },
-        {
-          "type": "list",
-          "ordered": false,
-          "items": [
-            "Canada fast-tracks army rifle upgrade with $307M initial order",
-            "Ottawa to buy 190 Canadian-made armoured vehicles"
-          ]
-        },
-        {
-          "type": "p",
-          "text": "The federal government has spent a little over $300 million to purchase short-range air defence, counter-drone systems, portable anti-armour missiles and light tactical vehicles for troops guarding the Baltic. The purchases were fast-tracked as urgent operational requirements."
-        },
-        {
-          "type": "p",
-          "text": "Recently before a House of Commons committee, Vice-Admiral Angus Topshee, the second-in-command of the military, testified that the Defence Department is drawing up a list of what equipment is needed across the Forces."
-        },
-        {
-          "type": "p",
-          "text": "\"There's urgent need in lots of different places,\" said Dave Perry, president of the Canadian Global Affairs Institute."
-        },
-        {
-          "type": "p",
-          "text": "\"I think there's a lot of political resonance on some of the equipment of the Arctic, but there's a more pressing operational requirement because troops are actually within firing range of the Russians in some circumstances in Latvia today. So those folks need to be able to be equipped to fight tonight if called upon.\""
-        },
-        {
-          "type": "list",
-          "ordered": false,
-          "items": [
-            "Canada scrambles to fill equipment gaps as it extends Latvia mission",
-            "Carney extends Canadian military mission in Latvia to 2029"
-          ]
-        },
-        {
-          "type": "p",
-          "text": "Another gap that troops in Latvia face involves medium-range air defence, the kind of systems needed to protect them against incoming ballistic missiles. The absence of such equipment has plagued the army for 14 years."
-        },
-        {
-          "type": "p",
-          "text": "Earlier this year, the French military moved one of its air defence protection units into Latvia to compensate for the absence of a Canadian system."
-        },
-        {
-          "type": "p",
-          "text": "Both mobile artillery and air defence capabilities have taken on greater significance amid increasingly urgent warnings from European allies about Russia's military ambitions and a series of unsettling security incidents along NATO's eastern flank."
-        },
-        {
-          "type": "p",
-          "text": "Wright said he was hopeful there would be a clearer path toward acquiring replacement artillery in 2027."
-        },
-        {
-          "type": "p",
-          "text": "There is, however, a growing sense of urgency in Eastern Europe that doesn't necessarily conform to the timelines of Canada's military procurement system."
-        },
-        {
-          "type": "p",
-          "text": "Earlier this month, at a meeting of NATO foreign ministers in Brussels, Latvia's foreign minister, Ģirts Jaunzems, singled out long-range weapons, air defence and counter-drone technology as priorities for strengthening the alliance's eastern flank."
-        },
-        {
-          "type": "p",
-          "text": "Latvia's Foreign Minister Ģirts Jaunzems says long-range artillery is one of the urgent needs on NATO's eastern flank. (Virginia Mayo/The Associated Press)"
-        },
-        {
-          "type": "p",
-          "text": "They are essentially the same capabilities Wright is advocating for within the Department of National Defence."
-        },
-        {
-          "type": "p",
-          "text": "Defence Minister David McGuinty was asked in a recent year-end interview why mobile artillery and medium-range air defence has not been made an urgent operational requirement."
-        },
-        {
-          "type": "p",
-          "text": "\"We haven't gotten to it yet. We're in the middle of assessing everything,\" McGuinty said, adding that the passage of Bill C-40 and the establishment of the Canadian Corporation for Defence Investment will speed up the process."
-        },
-        {
-          "type": "p",
-          "text": "\"We are extremely aware of what's going on in Latvia right now. We are extremely aware of the fact we've got 2,200 or slightly more personnel on the front lines. We are extremely aware of what role they may be called upon to play, heading up a 14-nation multinational brigade, if the Russians decide to do something else outside of Ukraine towards the Baltics.\""
-        },
-        {
-          "type": "p",
-          "text": "The recent federal budget mandated the Defence Department get rid of equipment that was no longer relevant — something McGuinty pointed to with an important caveat: \"Of course it'll be contingent on how much money we have to spend.\""
-        },
-        {
-          "type": "list",
-          "ordered": false,
-          "items": [
-            "Canada is spending billions on defence. But is it getting ready for war?",
-            "Canada's new national security strategy will shield economy, modernize military"
-          ]
-        },
-        {
-          "type": "p",
-          "text": "Wright, who recently returned from Latvia, insisted the Canadian-led multinational brigade is prepared to fight should it be called upon to defend NATO territory."
-        },
-        {
-          "type": "p",
-          "text": "\"They're ready to fight tonight,\" Wright said, echoing the assessment of the brigade's commander, Col. Dave Brassard."
-        },
-        {
-          "type": "p",
-          "text": "Wright invoked his British counterpart, Gen. Sir Roly Walker, who has spoken about not simply wanting his soldiers to be ready to fight, but having the advantage of an unfair fight."
-        },
-        {
-          "type": "p",
-          "text": "When Canada acquired the M777 lightweight howitzer during the Afghanistan war, it was something of a technological leap for the army's artillery regiments."
-        },
-        {
-          "type": "p",
-          "text": "The guns, which could fire precision-guided ammunition, gave Canadian troops the ability to deliver accurate and devastating firepower in support of infantry soldiers fighting the Taliban."
-        },
-        {
-          "type": "p",
-          "text": "They were relatively light, could be transported by helicopter and the biggest advantage was that the Taliban had no artillery of their own."
-        },
-        {
-          "type": "p",
-          "text": "The war in Ukraine — with its proliferation of surveillance drones, electronic warfare systems and increasingly sophisticated weapons — has made the modern battlefield a far less forgiving place for artillery crews."
-        },
-        {
-          "type": "p",
-          "text": "Ukraine's drone interceptors show CBC News how they target Russian threats"
-        },
-        {
-          "type": "p",
-          "text": "The ability to move quickly, protect soldiers and operate under persistent observation has become as important as the ability to deliver accurate fire."
-        },
-        {
-          "type": "p",
-          "text": "Research published last year by Britain's Royal United Services Institute, based on fieldwork with the Ukrainian military, documented the extent to which both Russian and Ukrainian forces have been compelled to rethink their employment of artillery and adapt to the proliferation of uncrewed aircraft."
-        },
-        {
-          "type": "p",
-          "text": "Federal procurement officials went to industry in February 2025 with a request for information on what mobile artillery systems may be out there. It provided a glimpse of what re-equipping the entire army — not just the brigade in Latvia — would look like."
-        },
-        {
-          "type": "p",
-          "text": "The preliminary requirements, reported at the time by defence trade publication Defense Archives, included as many as 98 self-propelled howitzers, along with vehicle-mounted mortars, ammunition, communications and fire-control equipment."
-        },
-        {
-          "type": "p",
-          "text": "A presentation by Canadian military officials at an international artillery conference in London last year suggested the army was also contemplating substantially increasing the number of guns in its artillery battalions."
-        },
-        {
-          "type": "p",
-          "text": "The figures were indicative of what the army believed it needed, rather than what the federal government had agreed to buy."
         }
       ],
       "truncated": false,
@@ -19062,50 +19506,6 @@
       "fx": 6,
       "source_of_text": "summary",
       "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
-    },
-    {
-      "id": "abs-miuk92",
-      "source": "abs",
-      "title": "Calabarzon police destroy thousands of illegal firecrackers, boga",
-      "summary": "Calabarzon authorities on Wednesday destroyed thousands of illegal firecrackers and pyrotechnic devices confiscated in operations across the region’s five provinces as part of efforts to ensure…",
-      "byline": "",
-      "section": "",
-      "published": "2026-12-30T08:18:51.000Z",
-      "firstSeen": "2026-12-31T09:01:21.146Z",
-      "url": "https://www.abs-cbn.com/news/regions/2026/12/30/calabarzon-police-destroy-thousands-of-illegal-firecrackers-boga-1618",
-      "image": null,
-      "blocks": [
-        {
-          "type": "p",
-          "text": "Calabarzon authorities on Wednesday destroyed thousands of illegal firecrackers and pyrotechnic devices confiscated in operations across the region’s five provinces as part of efforts to ensure public safety during the New Year celebrations."
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "headline only by design — this outlet blocks article pages"
-    },
-    {
-      "id": "abs-1r9lkhu",
-      "source": "abs",
-      "title": "From murders, school shootings to oil schemes: Top crime stories that shocked the nation in 2026",
-      "summary": "From murders to alleged hazing, extortion and oil schemes, several crime stories have dominated the year 2026 and tested the Philippine justice system. Here are ABS-CBN News’ top crime stories in…",
-      "byline": "",
-      "section": "",
-      "published": "2026-12-30T08:05:39.000Z",
-      "firstSeen": "2026-12-31T09:01:21.291Z",
-      "url": "https://www.abs-cbn.com/news/nation/2026/12/30/yearender-top-crime-stories-of-2026-1605",
-      "image": null,
-      "blocks": [
-        {
-          "type": "p",
-          "text": "From murders to alleged hazing, extortion and oil schemes, several crime stories have dominated the year 2026 and tested the Philippine justice system. Here are ABS-CBN News’ top crime stories in 2026."
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "headline only by design — this outlet blocks article pages"
     },
     {
       "id": "dw-e92jgm",
@@ -19501,31 +19901,6 @@
       "truncated": false,
       "fx": 6,
       "source_of_text": "page"
-    },
-    {
-      "id": "inqg-17zhubw",
-      "source": "inqg",
-      "title": "‘Habemus canem’: Papal household has a chow chow",
-      "summary": "ROME—There is a new four-legged member of Pope Leo XIV’s household. The Vatican confirmed on Tuesday that Max, a fluffy, white chow chow puppy, was given to Leo as a gift and is being cared for by…",
-      "byline": "jvicente",
-      "section": "Europe",
-      "published": "2026-12-30T05:00:07.000Z",
-      "firstSeen": "2026-12-30T21:01:31.155Z",
-      "url": "https://globalnation.inquirer.net/354179/habemus-canem-papal-household-has-a-chow-chow",
-      "image": {
-        "src": "https://globalnation.inquirer.net/files/2026/12/personal-pet-of-Pope-Leo-XIV-30December2026.jpg",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "ROME—There is a new four-legged member of Pope Leo XIV’s household. The Vatican confirmed on Tuesday that Max, a fluffy, white chow chow puppy, was given to Leo as a gift and is being cared for by members of the papal household. RAI state television showed footage of Max in a car in the Pope’s"
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
     },
     {
       "id": "grd-1jlvzjq",
@@ -20901,13 +21276,102 @@
       "blocks": [
         {
           "type": "p",
-          "text": "Former leader attempts to return from India despite facing death sentence, as fresh political violence erupts in Bangladesh Bangladesh’s ousted prime minister Sheikh Hasina has been turned back at the country’s border with India, thwarting an attempt to return after more than two years in exile. A senior political aide to Bangladesh’s prime minister, Tarique Rahman, told the Guardian on Monday that Hasina had attempted to cross the border after completing departure formalities on the Indian side but had not entered Bangladeshi territory. Continue reading..."
+          "text": "Bangladesh’s ousted prime minister Sheikh Hasina has been turned back at the country’s border with India, thwarting an attempt to return after more than two years in exile."
+        },
+        {
+          "type": "p",
+          "text": "A senior political aide to Bangladesh’s prime minister, Tarique Rahman, told the Guardian on Monday that Hasina had attempted to cross the border after completing departure formalities on the Indian side but had not entered Bangladeshi territory."
+        },
+        {
+          "type": "p",
+          "text": "The aide said the Bangladesh National party (BNP) government maintained its position that Hasina must be returned through formal extradition proceedings under its bilateral treaty with India, and that the government was not prepared to facilitate her voluntary return."
+        },
+        {
+          "type": "p",
+          "text": "Hasina, 79, fled to India after being ousted in a popular uprising in August 2024 and was sentenced to death in absentia for crimes against humanity in November 2025."
+        },
+        {
+          "type": "p",
+          "text": "She vowed to try again next month to return to Bangladesh."
+        },
+        {
+          "type": "image",
+          "src": "https://i.guim.co.uk/img/media/1f929bb85831113e8dc0d2e7d9881d55424f7e72/0_0_8256_5504/master/8256.jpg?width=445&dpr=1&s=none&crop=none",
+          "caption": "Supporters of the Jamaat-e-Islami party protest in Dhaka on 27 December against Hasina’s planned return. Photograph: Jewel Samad/AFP/Getty Images"
+        },
+        {
+          "type": "p",
+          "text": "Rahman’s political affairs assistant, Rashed Khan, issued a stark threat to Hasina or any of her allies trying to enter the country. “Taking advantage of our leniency and weakness, they want to come back again. Is returning really that easy? Can you come back after fleeing?” he said."
+        },
+        {
+          "type": "p",
+          "text": "“Hasina will never return. Even after Hasina dies, her body won’t be allowed to be buried on the soil of Bengal. Doesn’t this send a message?”"
+        },
+        {
+          "type": "p",
+          "text": "Had Hasina crossed into Bangladesh, the authorities were prepared to arrest her and take steps to enforce the court’s verdict."
+        },
+        {
+          "type": "p",
+          "text": "Speaking to reporters at the Petrapole border post in India, Hasina accused the Dhaka government of chaining shut the border gates and barricading the road with containers and trucks. She drew parallels with her previous exile in India after the assassination of her father, Bangladesh’s founding leader, Sheikh Mujibur Rahman, in 1975. She spent six years in exile before returning to Bangladesh in 1981."
+        },
+        {
+          "type": "p",
+          "text": "“I could not return to my own country, the country my father made independent,” she said. “I will try again. And definitely I will go back. They cannot stop me. This is my country.”"
+        },
+        {
+          "type": "p",
+          "text": "Hasina questioned why she was being denied entry despite her willingness to return and face punishment. “They have filed cases against me. They have tried me. They have sentenced me,” she said. “They have sentenced me to death. Even then, they will not let me return to my country. What kind of farce is this?”"
+        },
+        {
+          "type": "image",
+          "src": "https://i.guim.co.uk/img/media/4312fcb6b48add998d07a5022ea7dff14749f829/0_0_5667_3778/master/5667.jpg?width=445&dpr=1&s=none&crop=none",
+          "caption": "A Bangladesh Nationalist party activist holds a machete during a demonstration near the Benapole-Petrapole border crossing between Bangladesh and India. Photograph: Salahuddin Ahmed/AFP/Getty Images"
+        },
+        {
+          "type": "p",
+          "text": "Hasina announced a 48-hour shutdown by her Awami League party, whose political activities are banned in Bangladesh, starting on Tuesday and pledged to continue its political programmes."
+        },
+        {
+          "type": "p",
+          "text": "She accused Rahman’s government of targeting her supporters and demanded those responsible for the recent killings be brought to justice. “I cannot bear the fact that so many lives have been taken. They will have to answer for this,” she said."
+        },
+        {
+          "type": "p",
+          "text": "after newsletter promotion"
+        },
+        {
+          "type": "p",
+          "text": "Shortly after the attempted crossing, the Border Guard Bangladesh (BGB) force said in a brief text message to journalists that no unauthorised entry had taken place at the Benapole border crossing owing to its stringent security measures."
+        },
+        {
+          "type": "p",
+          "text": "Meanwhile, at least three people were reportedly killed and dozens injured on Monday in clashes between security forces and Awami League supporters near a bridge linking the districts of Gopalganj and Narail."
+        },
+        {
+          "type": "p",
+          "text": "Hasina’s repeated announcements of her intended return have coincided with weeks of political violence, arson attacks and road blockades across Bangladesh."
+        },
+        {
+          "type": "p",
+          "text": "In Dhaka, Rahman held emergency talks on Monday with leaders of political parties that supported the uprising that toppled Hasina, including the main opposition party, Jamaat-e-Islami, and the student-led National Citizen party."
+        },
+        {
+          "type": "p",
+          "text": "A member of one of the parties who attended the meeting told the Guardian that the participating parties had agreed to maintain a united political front against the Awami League and issue a joint statement."
+        },
+        {
+          "type": "p",
+          "text": "Rahman has in recent weeks sharpened his criticism of the Awami League and its alleged foreign backers. Speaking at a rally in northern Bangladesh last month, he accused the party’s exiled leaders of conspiring to please their “masters across the border”, in an apparent reference to India."
+        },
+        {
+          "type": "p",
+          "text": "Bangladesh’s foreign ministry subsequently rejected reports that Rahman had directly blamed India for the violence, noting that he had not named any country."
         }
       ],
-      "truncated": true,
+      "truncated": false,
       "fx": 6,
-      "source_of_text": "summary",
-      "why": "direct circuit open after repeated HTTP 403"
+      "source_of_text": "page"
     },
     {
       "id": "grd-rs5txq",
