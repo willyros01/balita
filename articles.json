@@ -1,6 +1,6 @@
 {
   "version": "0.17.20",
-  "updated": "2026-12-31T05:01:26.993Z",
+  "updated": "2026-12-31T05:31:27.992Z",
   "sources": [
     {
       "id": "inq",
@@ -59,7 +59,7 @@
       "summary": "Blizzard conditions and flooding hit California while southern areas prepare for heavy rain",
       "byline": "chitoDLV",
       "section": "Latest Global Nation Stories",
-      "published": "2026-12-31T05:01:09.079Z",
+      "published": "2026-12-31T05:31:15.443Z",
       "firstSeen": "2026-12-30T22:45:28.440Z",
       "url": "https://globalnation.inquirer.net/354255/blizzard-conditions-and-flooding-hit-california",
       "image": {
@@ -84,7 +84,7 @@
       "summary": "Pentagon says China has advanced its military capabilities as concerns grow over Taiwan",
       "byline": "chitoDLV",
       "section": "Asia & Pacific",
-      "published": "2026-12-31T05:01:07.242Z",
+      "published": "2026-12-31T05:31:13.644Z",
       "firstSeen": "2026-12-30T23:31:10.210Z",
       "url": "https://globalnation.inquirer.net/354263/pentagon-says-china-has-advanced-its-military-capabilities",
       "image": {
@@ -109,7 +109,7 @@
       "summary": "Social media ban for children under 15 goes into effect in Greece on New Year's Day",
       "byline": "chitoDLV",
       "section": "Europe",
-      "published": "2026-12-31T05:01:07.236Z",
+      "published": "2026-12-31T05:31:10.789Z",
       "firstSeen": "2026-12-31T00:01:15.495Z",
       "url": "https://globalnation.inquirer.net/354271/social-media-ban-for-children-under-15-goes-into-effect-in-greece",
       "image": {
@@ -134,7 +134,7 @@
       "summary": "SYDNEY, Australia — Revellers worldwide will bid farewell Thursday to 2026, a year in which war in the Middle East sent energy prices soaring, AI became ubiquitous in our lives and climate-linked…",
       "byline": "Dona Policar",
       "section": "World",
-      "published": "2026-12-31T05:01:07.183Z",
+      "published": "2026-12-31T05:31:10.051Z",
       "firstSeen": "2026-12-31T01:01:10.905Z",
       "url": "https://globalnation.inquirer.net/354285/world-bids-farewell-to-year-of-war-ai-fears-climate-devastation",
       "image": {
@@ -150,7 +150,643 @@
       "truncated": true,
       "fx": 6,
       "source_of_text": "summary",
-      "why": "doorway HTTP 403; direct HTTP 403"
+      "why": "doorway circuit open after repeated HTTP 403; direct HTTP 403"
+    },
+    {
+      "id": "inqg-2gxahd",
+      "source": "inqg",
+      "title": "Magnitude 6.0 earthquake strikes off Indonesia’s Java island",
+      "summary": "TULUNGAGUNG, Indonesia — A strong earthquake struck off Indonesia’s East Java coast on Thursday, damaging buildings but no casualties have been reported, the local disaster agency said. The US…",
+      "byline": "Dona Policar",
+      "section": "Asia",
+      "published": "2026-12-31T05:31:09.982Z",
+      "firstSeen": "2026-12-31T05:31:09.982Z",
+      "url": "https://globalnation.inquirer.net/354292/magnitude-6-0-earthquake-strikes-off-indonesias-java-island",
+      "image": {
+        "src": "https://globalnation.inquirer.net/files/2026/11/earthquake-stock-05022025.jpg",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "TULUNGAGUNG, Indonesia — A strong earthquake struck off Indonesia’s East Java coast on Thursday, damaging buildings but no casualties have been reported, the local disaster agency said. The US Geological Survey initially reported a magnitude of 6.1 before revising it down to 6.0 at a depth of 67 kilometres. “I was sitting in the living"
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
+    },
+    {
+      "id": "bbc-vczzyg",
+      "source": "bbc",
+      "title": "Trump signs legislation to ban Chinese cars from US market",
+      "summary": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
+      "byline": "Peter Hoskins",
+      "section": "",
+      "published": "2026-12-31T05:26:06.000Z",
+      "firstSeen": "2026-12-31T05:31:10.043Z",
+      "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+      "image": {
+        "src": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/99bf/live/746fb2e0-04d1-11f2-955a-b9e0d271b841.jpg",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "US President Donald Trump has signed legislation to ban Chinese cars from being sold in America until at least 2042, the White House has said."
+        },
+        {
+          "type": "p",
+          "text": "It comes after lawmakers raised concerns about national security and jobs despite existing high tariffs on Chinese cars already effectively blocking its cars from the US market."
+        },
+        {
+          "type": "p",
+          "text": "The measure, one of the most significant motor industry actions by Washington in decades, will allow the Commerce Department to extend the ban indefinitely."
+        },
+        {
+          "type": "p",
+          "text": "Also on Wednesday, Trump signed a proclamation to impose tariffs on copper imports to the US. From 1 January imports of refined copper, including copper alloys, will be subject to tariffs of 15%, doubling to 30% a year later."
+        },
+        {
+          "type": "p",
+          "text": "The bill targeting car imports, known as the Connected Vehicle Security Act and backed by both Republicans and Democrats, was passed by lawmakers on 17 December."
+        },
+        {
+          "type": "p",
+          "text": "The legislation bans the import, manufacture and sale of Chinese motor vehicles and related technology. It also extends the prohibitions on Chinese heavy-duty trucks and buses to 2032."
+        },
+        {
+          "type": "p",
+          "text": "The law also applies to cars from North Korea, Iran and Russia, though China's car industry is by far the largest."
+        },
+        {
+          "type": "p",
+          "text": "The move risks increasing tensions between Washington and Beijing as both Trump and his Chinese counterpart Xi Jinping have made public expressions of cooperation between the world's two biggest economies in recent months."
+        },
+        {
+          "type": "p",
+          "text": "After the measure was passed by lawmakers, a spokesperson for the Chinese embassy in Washington DC told the BBC that China opposed the measures."
+        },
+        {
+          "type": "p",
+          "text": "The ban \"violates the principles of a market economy and fair competition, and is typical protectionism and economic coercion,\" the spokesperson said."
+        },
+        {
+          "type": "p",
+          "text": "In a separate move, Trump signed a proclamation to impose tariffs on copper imports to \"address the national security threat posed by refined copper imports into the United States and to boost the production of refined copper in the United States.\""
+        },
+        {
+          "type": "p",
+          "text": "It came after the president launched a national security probe in February 2025 into copper imports."
+        },
+        {
+          "type": "p",
+          "text": "US Commerce Secretary Howard Lutnick was tasked with reporting to the White House on copper refining capacity and markets by the end of June to determine whether additional duties should be imposed."
+        },
+        {
+          "type": "p",
+          "text": "\"I also determine that it is necessary and appropriate to enter into negotiations with trading partners to adjust imports of copper articles,\" Trump said in the proclamation."
+        },
+        {
+          "type": "p",
+          "text": "The announcement added that \"the Commerce Department will propose additional inclusions to the tariffs on copper derivatives in the coming weeks.\""
+        },
+        {
+          "type": "p",
+          "text": "On Thursday morning in Asia, copper prices surged with the most-traded copper contract on the Shanghai Futures Exchange rising by nearly 9%."
+        },
+        {
+          "type": "p",
+          "text": "Tariffs have been central to Trump's foreign and trade policies despite concerns that they could push up prices for consumers, while judges have also ruled against some of his actions."
+        },
+        {
+          "type": "p",
+          "text": "On 2 April 2025, he announced sweeping tariffs on goods from countries across the world, on what he called \"Liberation Day\" ."
+        },
+        {
+          "type": "p",
+          "text": "After months of legal wrangling, the US Supreme Court struck down the levies in February 2026."
+        },
+        {
+          "type": "p",
+          "text": "The following day Trump announced that the US would raise global tariffs to 15%."
+        }
+      ],
+      "truncated": false,
+      "fx": 6,
+      "source_of_text": "page"
+    },
+    {
+      "id": "inq-1vdxnzm",
+      "source": "inq",
+      "title": "UP law prof sees ‘problems’ in quo warranto bid to oust VP Sotto",
+      "summary": "MANILA, Philippines — A legal expert flagged several “problems” on Wednesday with filing a quo warranto petition before the Supreme Court to remove newly installed Vice President Vicente “Tito” Sotto…",
+      "byline": "nnasol",
+      "section": "",
+      "published": "2026-12-31T05:25:00.000Z",
+      "firstSeen": "2026-12-31T05:31:09.982Z",
+      "url": "https://cebudailynews.inquirer.net/798751/up-law-prof-sees-problems-in-quo-warranto-bid-to-oust-vp-sotto",
+      "image": {
+        "src": "https://cebudailynews.inquirer.net/files/2026/12/Sotto-Paolo-Tamase-30December2026-2048x1262-1-620x382.jpg",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "MANILA, Philippines — A legal expert flagged several “problems” on Wednesday with filing a quo warranto petition before the Supreme Court to remove newly installed Vice President Vicente “Tito” Sotto III."
+        },
+        {
+          "type": "p",
+          "text": "In an interview with the Inquirer, University of the Philippines (UP) law professor Paolo Tamase pointed out several difficulties in removing Sotto via the method proposed by lawyer Jimmy Bondoc, a known ally of former Vice President Sara Duterte, who was removed from office after the Senate Impeachment Court found her guilty."
+        },
+        {
+          "type": "p",
+          "text": "Bondoc said in a Facebook post last Monday that said Sotto may be removed from office through a quo warranto petition based on two possible grounds — the supposed “defective” confirmation as vice president because of the “lack of quorum” at the Senate, and his alleged failure to declare all his financial interests in his statement of assets, liabilities and net worth (SALN)."
+        },
+        {
+          "type": "p",
+          "text": "But Tamase said one problem with Bondoc’s proposal is that a quo warranto petition may not be the “proper” remedy to file before the Supreme Court in order to unseat Sotto."
+        },
+        {
+          "type": "p",
+          "text": "“There is still a strong belief, especially among academics who are critical of the 2018 Sereno decision, that the mode for removing an impeachable officer is only through impeachment, and a quo warranto would unconstitutionally circumvent it,” he said."
+        },
+        {
+          "type": "p",
+          "text": "Tamase was referring to the ouster of Chief Justice Maria Lourdes Sereno in 2018 after the Office of the Solicitor General during the time of Duterte’s father, former President Rodrigo Duterte, filed a quo warranto petition to disqualify her as she was supposedly unqualified for the position."
+        },
+        {
+          "type": "h",
+          "text": "More problems in quo warranto vs Sotto"
+        },
+        {
+          "type": "p",
+          "text": "And assuming that a quo warranto petition is the proper remedy to remove Sotto, Tamase said it also cannot be filed by persons with no interest in the case. This means it would have to be filed either by Duterte or the Office of the Solicitor General, acting on behalf of the government."
+        },
+        {
+          "type": "p",
+          "text": "The UP professor also poked holes in Bondoc’s argument that there was no Senate quorum when Sotto was confirmed as vice president."
+        },
+        {
+          "type": "p",
+          "text": "Sen. Francis “Kiko” Pangilinan earlier explained that the Senate proceeded with the session despite only nine senators present under the parliamentary rule of “continuing quorum.” This was because the session on Dec. 14 was only suspended, not adjourned."
+        },
+        {
+          "type": "p",
+          "text": "Tamase said the Supreme Court, based on a “long line of jurisprudence,” also respects the Senate’s method of counting days and how it observes its own rules, making it difficult for a quo warranto petition to prosper."
+        },
+        {
+          "type": "p",
+          "text": "On top of this, he noted that a lack of quorum is “easily curable” since the 14 majority senators could simply meet on a later date to conduct Sotto’s confirmation."
+        },
+        {
+          "type": "p",
+          "text": "Bondoc also proposed that Sotto could be removed because he allegedly made an omission in his SALN."
+        },
+        {
+          "type": "p",
+          "text": "While acknowledging that the allegations still need to be verified, Bondoc noted that Sotto’s SALN as of June 30, 2025 only declares TVJ Productions and VST Productions as his business interests."
+        },
+        {
+          "type": "p",
+          "text": "He recalled that Sotto announced that he would be stepping down as chair of Aerospace AirTaxi, which Bondoc said was under Asian Aerospace Corp., after his confirmation as vice president. Bondoc alleged that Asian Aerospace Corp. was not in Sotto’s SALN."
+        },
+        {
+          "type": "p",
+          "text": "Tamase, however, said an alleged omission in the SALN is not a proper ground for the filing of a quo warranto petition against a Vice President. This is because such a petition is filed to question whether a public official has the necessary qualifications for his or her position."
+        },
+        {
+          "type": "p",
+          "text": "Under the Constitution, Tamase noted that the qualifications for the position of the Vice President does not contain any requirements related to SALNs."
+        },
+        {
+          "type": "p",
+          "text": "Asked whether an impeachment complaint, instead of a quo warranto petition, could be filed against Sotto over his alleged SALN omission, Tamase said this may also not prosper."
+        },
+        {
+          "type": "p",
+          "text": "This is because Sotto was not yet an impeachable official when he filed the questioned SALNs."
+        },
+        {
+          "type": "p",
+          "text": "“(Former) Vice President Duterte’s camp has itself argued that impeachment should only cover grounds related to the office holding of the impeachable officer,” said Tamase."
+        },
+        {
+          "type": "p",
+          "text": "“If anything, Atty. Bondoc sort of reminded Sotto to make sure to include this corporation in your vice presidential SALN,” he added. /das"
+        }
+      ],
+      "truncated": false,
+      "fx": 6,
+      "source_of_text": "page"
+    },
+    {
+      "id": "inq-4tphph",
+      "source": "inq",
+      "title": "NBA: RJ Barrett scores season-high to lead Raptors past Wizards",
+      "summary": "READ: NBA Scores, News, Schedules TORONTO— RJ Barrett scored a season-high 35 points, Jamal Shead had 17 points and 10 assists and the Toronto Raptors beat the short-handed Washington Wizards 113-100…",
+      "byline": "",
+      "section": "",
+      "published": "2026-12-31T05:22:01.000Z",
+      "firstSeen": "2026-12-31T05:31:10.051Z",
+      "url": "https://sports.inquirer.net/713297/nba-rj-barrett-scores-season-high-to-lead-raptors-past-wizards",
+      "image": {
+        "src": "https://sports.inquirer.net/files/2026/12/AP26365034428564-620x413.jpg",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "READ: NBA Scores, News, Schedules TORONTO— RJ Barrett scored a season-high 35 points, Jamal Shead had 17 points and 10 assists and the Toronto Raptors beat the short-handed Washington Wizards 113-100 in the NBA on Wednesday night. Jakob Poeltl scored 19 points and Collin Murray-Boyles added 16 as the Raptors won consecutive games for the fifth time this season. Toronto has yet to win three straight. Barrett topped 25 points for the third straight game, extending his longest such streak of the season. He shot 12 for 20, making 2 of 7 from 3-point range, and went 9 for 13 at [&hellip;]... Keep on reading: NBA: RJ Barrett scores season-high to lead Raptors past Wizards"
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
+    },
+    {
+      "id": "inq-lh5qtg",
+      "source": "inq",
+      "title": "DOH: 214 firecracker-related cases, one fatality logged",
+      "summary": "MANILA, Philippines — The number of firecracker-related cases has reached 214, with one death recorded as New Year’s Eve approaches, according to the Department of Health (DOH). In its latest…",
+      "byline": "",
+      "section": "",
+      "published": "2026-12-31T05:21:51.000Z",
+      "firstSeen": "2026-12-31T05:31:10.080Z",
+      "url": "https://newsinfo.inquirer.net/2365829/doh-214-firecracker-related-cases-one-fatality-logged",
+      "image": {
+        "src": "https://newsinfo.inquirer.net/files/2026/12/20261228GCM-7-620x414.jpg",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "MANILA, Philippines — The number of firecracker-related cases has reached 214, with one death recorded as New Year’s Eve approaches, according to the Department of Health (DOH). In its latest monitoring covering Dec. 21 to early Dec. 31, the DOH said 132 of the 214 victims were 18 years old and younger, including 63 children ages 10 to 14. “That is why the guidance and supervision of every parent are important,” the agency stressed. Among the reported injuries, 23 resulted in amputations, while one victim died. READ: Six injured in Bulacan firecracker explosion On Christmas Eve, an explosion occurred at a [&hellip;]... Keep on reading: DOH: 214 firecracker-related cases, one fatality logged"
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
+    },
+    {
+      "id": "mb-9xl6xe",
+      "source": "mb",
+      "title": "Speaker Dy banks on ‘Bagong Kongreso’ to deliver reforms, put public welfare first in 2027",
+      "summary": "Speaker Faustino “Bojie” Dy III wants the House of Representatives to make 2027 count as a year of concrete legislative changes, saying the chamber must translate the promise of a “Bagong Kongreso”…",
+      "byline": "",
+      "section": "",
+      "published": "2026-12-31T05:20:00.000Z",
+      "firstSeen": "2026-12-31T05:31:09.983Z",
+      "url": "https://mb.com.ph/article/10950347/philippines/national/speaker-dy-banks-on-bagong-kongreso-to-deliver-reforms-put-public-welfare-first-in-2027",
+      "image": {
+        "src": "https://mb.com.ph/manilabulletin/uploads/images/2026/12/31/157439.webp",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Speaker Faustino “Bojie” Dy III wants the House of Representatives to make 2027 count as a year of concrete legislative changes, saying the chamber must translate the promise of a “Bagong Kongreso” into reforms that directly benefit Filipinos. In his New Year’s message, Dy said the start of another year should not only be about looking forward with hope, but also about drawing lessons from the past and turning collective aspirations into action. “Ang Bagong Taon ay panibagong pagkakataon upang mangarap, magsimula, at sama-samang kumilos para sa mas magandang kinabukasan,” the Isabela 6th district representative said. (The New Year is another opportunity to dream, make a fresh start, and work together for a better future.) “Dala natin ang mga aral ng nakaraan, ang lakas ng pagkakaisa, at ang pag-asang marami pang magandang bagay ang naghihintay sa ating bayan,” added the House leader. (We carry with us the lessons of the past, the strength of unity, and the hope that many more good things await our nation.) Dy stressed that the House would remain focused on pushing meaningful reforms and making the welfare of ordinary Filipinos the central consideration in its legislative work. “Sa diwa ng Bagong Kongreso, patuloy nating isusulong ang makabuluhang pagbabago, tapat na paglilingkod, at mga repormang tunay na nagtataguyod sa kapakanan ng bawat Pilipino sa puso ng ating mga adhikain,” he said. (In the spirit of the New Congress, we will continue to advance meaningful change, honest service, and reforms that genuinely promote the welfare of every Filipino at the heart of our aspirations.) The Speaker also made a pitch for unity and collective action, saying these would be crucial in overcoming the country's challenges and pursuing its goals in the year ahead. “Salubungin natin ang bagong taon nang may panibagong sigla, mas matibay na pagkakaisa, at walang sawang pag-asa,” Dy said. (Let us welcome the New Year with renewed vigor, stronger unity, and unceasing hope.) He closed his message with a New Year greeting on behalf of the 300-plus strong House: “Mula po sa Bagong Kongreso, isang masaya, masagana, at mapagpalang Bagong Taon sa ating lahat!” (From the New Congress, a happy, prosperous, and blessed New Year to everyone!)"
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "direct circuit open after repeated HTTP 403"
+    },
+    {
+      "id": "mb-1jss0zr",
+      "source": "mb",
+      "title": "Rizal Memorial Football Stadium eyes rebirth without erasing history",
+      "summary": "For more than nine decades, Rizal Memorial Stadium has stood as a monument to Philippine sporting history, witnessing legendary athletic performances and unforgettable moments that helped shape the…",
+      "byline": "",
+      "section": "",
+      "published": "2026-12-31T05:19:00.000Z",
+      "firstSeen": "2026-12-31T05:31:10.051Z",
+      "url": "https://mb.com.ph/article/10950346/sports/span-stylecolor-rgb0-0-0-font-family-gilroy-font-size-15px-font-weight-400-text-align-start-white-space-normal-display-inline-importantrizal-memorial-football-stadium-eyes-rebirth-without-erasing-historyspan",
+      "image": {
+        "src": "https://mb.com.ph/manilabulletin/uploads/images/2026/12/31/157440.webp",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "For more than nine decades, Rizal Memorial Stadium has stood as a monument to Philippine sporting history, witnessing legendary athletic performances and unforgettable moments that helped shape the nation's sporting identity. Now, the iconic stadium in Manila is preparing for its most ambitious transformation since opening in 1934 at no cost to the Philippine government. Under a landmark redevelopment initiative supported by FIFA, the Philippine Sports Commission (PSC), and the Philippine Football Federation (PFF), Rizal Memorial is set to become a modern, football-specific stadium, with its historic athletics track giving way to grandstands closer to the playing field and facilities designed for international football competitions. An article published by SportsRender, titled From Athletics Tracks to Pure Football: 10 Stadiums That Changed Completely, illustrates how several prominent stadiums successfully transitioned from multipurpose arenas into football-specific venues while preserving its legacy, offering valuable lessons for Rizal Memorial's planned transformation. Far from being an isolated undertaking, the transformation follows a worldwide trend in stadium redevelopment, where aging multipurpose sporting venues have been converted into world-class football arenas while maintaining connections to their historical identities. From Budapest and Turin to Marseille and Warsaw, some of football's most recognizable stadiums have undergone dramatic reinventions. For decades, athletics tracks were standard features of major stadiums, allowing venues to accommodate multiple sports. But as football evolved into a global spectator industry, stadium designers increasingly recognized that running tracks created considerable distance between supporters and the action, diminishing visibility, atmosphere, and the overall matchday experience. The experiences of these countries demonstrate that stadium modernization does not necessarily require abandoning history. Although some projects involved replacing old structures entirely, others preserved architectural elements, historical locations, and cultural connections, allowing sporting landmarks to evolve while continuing to represent the communities they serve. For the Philippines, Rizal Memorial's redevelopment presents a comparable opportunity. The FIFA-supported initiative, formalized in November 2026, includes the stadium's modernization and the construction of three regional football training centers in Luzon, Bacolod, and Cagayan de Oro, potentially strengthening football development beyond Metro Manila. Approximately US$13 million has been earmarked for the stadium redevelopment, part of a broader FIFA investment package reported at US$20 million to US$25 million. The proposed improvements include a natural-grass pitch, modern grandstands, upgraded spectator facilities, and a seating capacity of approximately 20,000 to 25,000, with construction targeted to begin in 2027. The redevelopment will also address one of the major concerns surrounding Rizal Memorial Stadium: parking and accessibility. Under the proposed world-class master plan, nearby SM Harrison will provide parking spaces for stadium spectators, while an elevated pedestrian walkway from Taft Avenue will offer convenient and safer access to the venue. SM has allocated a total of 3,772 parking slots, with provisions for future expansion as SMDC developments rise in the surrounding area. These improvements are envisioned to ease traffic congestion, improve crowd movement, and create a more seamless matchday experience, ensuring that the transformation extends beyond the football pitch to the surrounding urban infrastructure. The urgency of developing a world-class football stadium has become even more compelling following the Philippine women's national football team's historic qualification for the FIFA Women's World Cup for the second consecutive time. After their groundbreaking debut in 2023, the Filipinas secured their place in the 2027 tournament in Brazil, cementing what is arguably the greatest achievement in Philippine football history. Their back-to-back World Cup qualifications represent an unprecedented milestone for a country long considered an emerging football nation, proving that Filipino footballers can compete on the world's biggest stage. This remarkable accomplishment makes the transformation of Rizal Memorial all the more significant, providing a fitting home for a national football program that has already achieved what previous generations could only dream of."
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "direct circuit open after repeated HTTP 403"
+    },
+    {
+      "id": "grd-12bfeal",
+      "source": "grd",
+      "title": "Trump signs bill banning Chinese car sales in US until at least 2042",
+      "summary": "<p>Lawmakers and automotive giants had sounded ​the alarm over national security and job concerns</p><p>President Donald Trump has signed legislation to ban Chinese ⁠cars sales in the US until at…",
+      "byline": "Guardian staff and Reuters",
+      "section": "China",
+      "published": "2026-12-31T05:15:51.000Z",
+      "firstSeen": "2026-12-31T05:31:16.372Z",
+      "url": "https://www.theguardian.com/world/2026/dec/31/us-bans-chinese-car-sales-until-at-least-2042-trump-signs-bill",
+      "image": {
+        "src": "https://i.guim.co.uk/img/media/649017674dde6c3c77f41a9ed93d31886236e3a3/657_0_6876_5504/master/6876.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=5848ae8438abccb118bd9069299fb847",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "<p>Lawmakers and automotive giants had sounded ​the alarm over national security and job concerns</p><p>President Donald Trump has signed legislation to ban Chinese ⁠cars sales in the US until at least 2042 after ⁠lawmakers <a href=\"https://www.theguardian.com/world/2026/dec/18/us-to-ban-chinese-car-sales-2042-trump-bill-connected-vehicle-security-act\">sounded ​the alarm on national security</a> and job concerns, a White House official told Reuters.</p><p>The legislation bans the import, manufacture and sale of vehicles and certain automotive software and hardware <a href=\"https://www.theguardian.com/world/2026/dec/18/us-to-ban-chinese-car-sales-2042-trump-bill-connected-vehicle-security-act\">linked to China, Russia, Iran or North Korea</a>, but its focus has been China.</p> <a href=\"https://www.theguardian.com/world/2026/dec/31/us-bans-chinese-car-sales-until-at-least-2042-trump-signs-bill\">Continue reading...</a>"
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "direct circuit open after repeated HTTP 403"
+    },
+    {
+      "id": "inq-5wgm2e",
+      "source": "inq",
+      "title": "Magnitude 6.0 earthquake strikes off Indonesia’s Java island",
+      "summary": "TULUNGAGUNG, Indonesia — A strong earthquake struck off Indonesia’s East Java coast on Thursday, damaging buildings but no casualties have been reported, the local disaster agency said. The US…",
+      "byline": "",
+      "section": "",
+      "published": "2026-12-31T05:10:30.000Z",
+      "firstSeen": "2026-12-31T05:31:11.915Z",
+      "url": "https://globalnation.inquirer.net/354292/magnitude-6-0-earthquake-strikes-off-indonesias-java-island",
+      "image": {
+        "src": "https://globalnation.inquirer.net/files/2026/11/earthquake-stock-05022025-620x341.jpg",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "TULUNGAGUNG, Indonesia — A strong earthquake struck off Indonesia’s East Java coast on Thursday, damaging buildings but no casualties have been reported, the local disaster agency said. The US Geological Survey initially reported a magnitude of 6.1 before revising it down to 6.0 at a depth of 67 kilometres. “I was sitting in the living room having coffee when suddenly I felt something like a shaking. Then the shaking got stronger and stronger. In the end, everyone ran out of the house,” said 39-year-old Norma Widayati, a resident of Tulungagung in East Java. READ: Earthquake in numbers: Magnitude vs Intensity The [&hellip;]... Keep on reading: Magnitude 6.0 earthquake strikes off Indonesia’s Java island"
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
+    },
+    {
+      "id": "inq-1ssjk2b",
+      "source": "inq",
+      "title": "Tacloban police seize P6.94-million illicit drugs from suspect",
+      "summary": "Tacloban police seize P6.94-million illicit drugs from suspect... Keep on reading: Tacloban police seize P6.94-million illicit drugs from suspect",
+      "byline": "",
+      "section": "",
+      "published": "2026-12-31T05:09:05.000Z",
+      "firstSeen": "2026-12-31T05:31:13.842Z",
+      "url": "https://newsinfo.inquirer.net/2365769/tacloban-police-seize-p6-94-million-illicit-drugs-from-suspect",
+      "image": {
+        "src": "https://newsinfo.inquirer.net/files/2026/12/Police-seize-P6.94-million-worth-of-illicit-drugs-from-suspect-arrested-in-Tacloban--620x465.jpg",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Tacloban police seize P6.94-million illicit drugs from suspect... Keep on reading: Tacloban police seize P6.94-million illicit drugs from suspect"
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
+    },
+    {
+      "id": "inq-1i4hf0p",
+      "source": "inq",
+      "title": "LTFRB steps up crackdown on erring PUVs as holiday travelers return",
+      "summary": "MANILA, Philippines —The Land Transportation Franchising and Regulatory Board (LTFRB) is intensifying inspections of public utility vehicles (PUVs) at transport terminals and major roads as millions…",
+      "byline": "",
+      "section": "",
+      "published": "2026-12-31T05:01:17.000Z",
+      "firstSeen": "2026-12-31T05:31:16.376Z",
+      "url": "https://newsinfo.inquirer.net/2365820/ltfrb-steps-up-crackdown-on-erring-puvs-as-holiday-travelers-return",
+      "image": {
+        "src": "https://newsinfo.inquirer.net/files/2025/12/1148141-620x413.jpeg",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "MANILA, Philippines —The Land Transportation Franchising and Regulatory Board (LTFRB) is intensifying inspections of public utility vehicles (PUVs) at transport terminals and major roads as millions of Filipinos are expected to return to Metro Manila and other destinations after the holidays. LTFRB Chair Greg Pua said the agency&#8217;s Law Enforcement Unit had been directed to step up monitoring and ensure that PUVs are roadworthy before being allowed to operate. “We will sustain these monitoring and enforcement efforts as travelers make their way back to Metro Manila and other destinations after the holidays,” Pua said. READ: LTFRB probes bus breakdown that inconvenienced [&hellip;]... Keep on reading: LTFRB steps up crackdown on erring PUVs as holiday travelers return"
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
+    },
+    {
+      "id": "grd-p5h29b",
+      "source": "grd",
+      "title": "Chinese engines are powering new wave of Russian drones, experts say",
+      "summary": "<p>Many of latest jet-powered drones wreaking havoc in Ukraine appear to include Chinese dual-use technologies</p><p>A new generation of jet-powered drones wreaking havoc on Ukraine are powered by…",
+      "byline": "Amy Hawkins in Beijing",
+      "section": "Russia",
+      "published": "2026-12-31T05:00:43.000Z",
+      "firstSeen": "2026-12-31T05:31:10.070Z",
+      "url": "https://www.theguardian.com/world/2026/dec/31/russia-drones-engines-made-china-ukraine",
+      "image": {
+        "src": "https://i.guim.co.uk/img/media/3a3ca0a6e8e047c963d9ec4f00441a38d8a4029b/330_0_5000_4000/master/5000.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=045ed3fa2f8fe0633b2c2de5b2fa8a30",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "<p>Many of latest jet-powered drones wreaking havoc in Ukraine appear to include Chinese dual-use technologies</p><p>A new generation of jet-powered drones wreaking havoc on Ukraine are powered by engines that mostly come from China, according to experts.</p><p>Russia’s latest model of <a href=\"https://www.theguardian.com/world/2026/sep/24/ukraine-russia-war-long-range-air-war-arms-race\">attack drone</a> can reach speeds of up to 370mph (600km/h), making it <a href=\"https://www.theguardian.com/world/2026/sep/11/russia-kyiv-petrol-stations-jet-powered-drones-ukraine\">extremely difficult</a> for <a href=\"https://www.theguardian.com/world/2026/oct/11/volunteers-protecting-kyiv-new-jet-powered-drones\">Ukraine’s air defences</a> to intercept.</p> <a href=\"https://www.theguardian.com/world/2026/dec/31/russia-drones-engines-made-china-ukraine\">Continue reading...</a>"
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "direct circuit open after repeated HTTP 403"
+    },
+    {
+      "id": "grd-sde0zj",
+      "source": "grd",
+      "title": "Tens of thousands of minority Arabs flee Niger ahead of mass expulsion order",
+      "summary": "<p>Ruling junta’s ‘unlawful’ order could leave Mahamid nomads stateless, say rights groups</p><p>Tens of thousands of Arab nomads have fled Niger ahead of a 31 December deadline for them to leave the…",
+      "byline": "Eromo Egbejule West African correspondent",
+      "section": "Niger",
+      "published": "2026-12-31T05:00:42.000Z",
+      "firstSeen": "2026-12-31T05:31:10.043Z",
+      "url": "https://www.theguardian.com/world/2026/dec/31/minority-arabs-flee-niger-ahead-of-expulsion-order",
+      "image": {
+        "src": "https://i.guim.co.uk/img/media/e5a02bbd981efb3341f5118a2a28c6c0ebc7fe54/531_0_4000_3200/master/4000.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=ddec56efea9053165e814176b1e55e29",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "<p>Ruling junta’s ‘unlawful’ order could leave Mahamid nomads stateless, say rights groups</p><p>Tens of thousands of Arab nomads have fled Niger ahead of a 31 December deadline for them to leave the country over alleged support for jihadists.</p><p>The interior minister, Gen Mohamed Toumba, announced the expulsion of the Mahamid Arabs in April, alleging that some of them were supporting armed groups operating in the Lake Chad basin.</p> <a href=\"https://www.theguardian.com/world/2026/dec/31/minority-arabs-flee-niger-ahead-of-expulsion-order\">Continue reading...</a>"
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "direct circuit open after repeated HTTP 403"
+    },
+    {
+      "id": "grd-qonwbj",
+      "source": "grd",
+      "title": "‘51 years’ of US-Iran tension: why Trump’s timeline has shifted",
+      "summary": "<p>President believes hostility stretches back before Islamic revolution – and oil appears to have much to do with it</p><p>At face value, it’s just a number.</p><p>But the discrepancy between 47 and…",
+      "byline": "Robert Tait in Washington",
+      "section": "Iran",
+      "published": "2026-12-31T05:00:40.000Z",
+      "firstSeen": "2026-12-31T05:31:11.910Z",
+      "url": "https://www.theguardian.com/world/2026/dec/31/trump-iran-us-president-timeline",
+      "image": {
+        "src": "https://i.guim.co.uk/img/media/a8c6de618a3c84958f9963900f8189b9b50e365c/682_0_6442_5152/master/6442.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=932a75d3968d69942f2904d4d640fcd1",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "<p>President believes hostility stretches back before Islamic revolution – and oil appears to have much to do with it</p><p>At face value, it’s just a number.</p><p>But the discrepancy between 47 and 51 may reveal something important about Donald Trump’s attitude towards Iran, and the nature and roots of his antagonism towards its rulers.</p> <a href=\"https://www.theguardian.com/world/2026/dec/31/trump-iran-us-president-timeline\">Continue reading...</a>"
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "direct circuit open after repeated HTTP 403"
+    },
+    {
+      "id": "inq-b150jl",
+      "source": "inq",
+      "title": "Cebu City vaccinates over 38,000 dogs, cats against rabies in 2026",
+      "summary": "CEBU CITY, Philippines — More than 38,000 dogs and cats in Cebu City were vaccinated against rabies from January to November 2026 as the city government continued its animal health and population…",
+      "byline": "landales",
+      "section": "",
+      "published": "2026-12-31T05:00:00.000Z",
+      "firstSeen": "2026-12-31T05:31:19.028Z",
+      "url": "https://cebudailynews.inquirer.net/798682/cebu-city-vaccinates-over-38000-dogs-cats-against-rabies-in-2026",
+      "image": {
+        "src": "https://cebudailynews.inquirer.net/files/2026/08/Pet-adoption-1-620x349.jpg",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "CEBU CITY, Philippines — More than 38,000 dogs and cats in Cebu City were vaccinated against rabies from January to November 2026 as the city government continued its animal health and population control programs."
+        },
+        {
+          "type": "p",
+          "text": "The Department of Veterinary Medicine and Fisheries (DVMF) reported that it administered anti-rabies vaccines to 38,449 pets during the 11-month period, comprising 24,505 dogs and 13,944 cats."
+        },
+        {
+          "type": "p",
+          "text": "Rabies is fatal once symptoms develop, making vaccination an important preventive measure for animals and people who may come into contact with them."
+        },
+        {
+          "type": "p",
+          "text": "The department urged pet owners to have their animals vaccinated annually, keep them within their property and ensure they are registered."
+        },
+        {
+          "type": "h",
+          "text": "More animals adopted, vaccinated"
+        },
+        {
+          "type": "p",
+          "text": "Aside from vaccination, the DVMF also reported an increase in the number of animals adopted from its care."
+        },
+        {
+          "type": "p",
+          "text": "Adoptions reached 208 as of November 2026, four times the 52 recorded in 2025. The department attributed the increase partly to posts featuring animals available for adoption on the social media page of Mayor Nestor D. Archival."
+        },
+        {
+          "type": "p",
+          "text": "The department also conducted spaying and neutering procedures on 8,894 dogs and cats to help manage the animal population."
+        },
+        {
+          "type": "p",
+          "text": "Of this number, 8,527 procedures were conducted in barangays, allowing pet owners to access the service within their communities."
+        },
+        {
+          "type": "p",
+          "text": "Another 1,187 stray animals underwent a catch-neuter-vaccinate-release program, in which animals are captured, sterilized, vaccinated and returned to their original locations."
+        },
+        {
+          "type": "p",
+          "text": "The DVMF also registered 17,353 pets during the year."
+        },
+        {
+          "type": "p",
+          "text": "The department continued providing treatment through its animal clinic and responding to reports involving animal welfare. From January to October 2026, it acted on 82 animal welfare complaints."
+        },
+        {
+          "type": "h",
+          "text": "Meat, seafood inspections"
+        },
+        {
+          "type": "p",
+          "text": "The DVMF also conducted inspections of meat and seafood from slaughterhouses, markets and suppliers to monitor the safety of food products sold to consumers."
+        },
+        {
+          "type": "p",
+          "text": "In private slaughterhouses, inspectors checked 103,915 hogs and 722,364 chickens."
+        },
+        {
+          "type": "p",
+          "text": "The department also inspected more than 27.5 million kilograms of fish."
+        },
+        {
+          "type": "p",
+          "text": "These inspections form part of the city’s monitoring of meat and fish products entering markets and other food establishments."
+        },
+        {
+          "type": "p",
+          "text": "The DVMF also allows meat dealers, stallholders and handlers to register online. Applicants with complete documentary requirements can reportedly complete the registration process in 30 minutes or less."
+        },
+        {
+          "type": "h",
+          "text": "Livestock health in mountain barangays"
+        },
+        {
+          "type": "p",
+          "text": "In Cebu City’s mountain barangays, the department provided livestock raisers with veterinary services, including vaccination, deworming and vitamin supplementation for cattle, goats, carabaos and poultry."
+        },
+        {
+          "type": "p",
+          "text": "The services are intended to help prevent animal diseases and support livestock production among farming households."
+        },
+        {
+          "type": "p",
+          "text": "The department also continued monitoring for African swine fever and avian influenza, commonly known as bird flu."
+        },
+        {
+          "type": "p",
+          "text": "The Bureau of Animal Industry recognized the DVMF’s work in bird flu surveillance, according to the department."
+        },
+        {
+          "type": "h",
+          "text": "Rabies prevention"
+        },
+        {
+          "type": "p",
+          "text": "For 2027, the DVMF aims to vaccinate at least 80 percent of dogs in its target areas."
+        },
+        {
+          "type": "p",
+          "text": "Pet owners are encouraged to have their dogs vaccinated annually, keep their animals within their property and register them with the appropriate authorities."
+        },
+        {
+          "type": "p",
+          "text": "People bitten or scratched by an animal are advised to immediately wash the affected area with soap and water and seek medical attention at a health facility."
+        },
+        {
+          "type": "p",
+          "text": "Rabies prevention requires both animal vaccination and prompt medical attention after possible exposure."
+        }
+      ],
+      "truncated": false,
+      "fx": 6,
+      "source_of_text": "page"
     },
     {
       "id": "inq-1j6xhw1",
@@ -178,6 +814,31 @@
       "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
     },
     {
+      "id": "mb-12mlm",
+      "source": "mb",
+      "title": "Philippines urged to tap South Korea to address costly logistics, weak supply chains",
+      "summary": "High logistics and power costs, underperforming ports, as well as weak linkages between foreign investors and local suppliers underscore the need for stronger industrial and trade cooperation between…",
+      "byline": "",
+      "section": "",
+      "published": "2026-12-31T04:54:00.000Z",
+      "firstSeen": "2026-12-31T05:31:11.899Z",
+      "url": "https://mb.com.ph/article/10950345/business/trade-industry/philippines-urged-to-tap-south-korea-to-address-costly-logistics-weak-supply-chains",
+      "image": {
+        "src": "https://mb.com.ph/manilabulletin/uploads/images/2026/12/31/157438.webp",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "High logistics and power costs, underperforming ports, as well as weak linkages between foreign investors and local suppliers underscore the need for stronger industrial and trade cooperation between the Philippines and South Korea, according to state-run policy think tank Philippine Institute for Development Studies (PIDS). In a discussion paper titled “Bridging Supply Chains and Centrality: The Philippines and the Republic of Korea in Advancing ASEAN Connectivity” published last Dec. 23, PIDS senior research fellow Francis Mark A. Quimba and supervising research specialist Mark Anthony A. Barral found that despite the Philippines’ steady economic growth and expanded trade activities, its industrial base remained relatively weak. The country’s gross domestic product (GDP) nearly doubled to $462 billion in 2024 from $234 billion in 2011, reflecting average annual growth of around six percent in current United States (US) dollar terms. However, the services sector’s share of GDP increased to 62.9 percent from 57.3 percent during the same period, while that of agriculture, forestry, and fishing declined to 7.99 percent from 13.35 percent, with industry maintaining a roughly 30-percent share. PIDS noted that the country’s participation in global value chains (GVCs) remained predominantly backward-linked, meaning that Philippine exports rely heavily on imported inputs, limiting domestic value creation. In 2019, foreign value added accounted for 64.1 percent of the country’s electrical and optical equipment exports. According to the study, logistics costs account for roughly four percent of Philippine GDP, while Manila ranked 307th in the World Bank’s 2023 Container Port Performance Index (CPPI). Meanwhile, despite foreign direct investment (FDI) inflows increasing to $8.8 billion in 2023 from around $2 billion in 2011, foreign companies continued to source relatively little from domestic suppliers. While Philippine trade with South Korea remained relatively strong, the bilateral trade intensity index declined to around 1.3 in 2024 from a peak of 2.75 in 2013, indicating weakening momentum. Despite these constraints, the authors highlighted the Philippines’ strategic location along major Asia-Pacific trade routes, large and young workforce, established electronics industry, as well as extensive network of economic zones among its competitive advantages. Given that other Association of Southeast Asian Nations (ASEAN) members face similar challenges, bilateral initiatives between the Philippines and South Korea could eventually be replicated across Southeast Asia, strengthening ASEAN centrality. The authors identified four priority areas for bilateral cooperation, namely digital trade, supplier development and certification, smart ports and cold-chain corridors, as well as workforce skills development. The proposed digital trade corridor would test the interoperability of electronic invoices, electronic signatures, and cross-border data flows, supporting the implementation of ASEAN’s Digital Economy Framework Agreement (DEFA). Meanwhile, a supplier development and certification facility would connect Philippine micro, small, and medium enterprises (MSMEs) with South Korean manufacturers to strengthen domestic industrial linkages. PIDS also cited a potential partnership between the Philippine Ports Authority (PPA) and Busan Port Authority to establish smart logistics systems featuring automation and refrigerated container monitoring. Developing cold-chain corridors could likewise help address postharvest losses among Philippine agricultural producers, which range from 20 to 30 percent for perishable goods. The proposed skills development partnership would cover semiconductor packaging, electric vehicle (EV) technologies, logistics, and digital services. Other potential areas of cooperation include tapping South Korean renewable energy (RE) technologies and financing to decarbonize Philippine economic zones through solar power and battery energy storage systems (BESS). The authors stressed that bilateral cooperation “is worth pursuing insofar as it is aimed at those constraints rather than at trade volumes. It is worth something to ASEAN insofar as what is proved bilaterally is built from the start to be shared.” (John Exekiel De Guzman)"
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "direct circuit open after repeated HTTP 403"
+    },
+    {
       "id": "inq-166zy5h",
       "source": "inq",
       "title": "Nadine Lustre, Paulo Avelino find love as con artists in ‘Scammers’ trailer",
@@ -200,7 +861,7 @@
       "truncated": true,
       "fx": 6,
       "source_of_text": "summary",
-      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
+      "why": "doorway HTTP 403; direct HTTP 403"
     },
     {
       "id": "rap-1xlwtm2",
@@ -1242,7 +1903,7 @@
       "truncated": true,
       "fx": 6,
       "source_of_text": "summary",
-      "why": "doorway circuit open after repeated HTTP 403; direct HTTP 403"
+      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
     },
     {
       "id": "mb-izthj9",
@@ -1396,158 +2057,6 @@
       "why": "headline only by design — this outlet blocks article pages"
     },
     {
-      "id": "inq-lu2n4",
-      "source": "inq",
-      "title": "Remembering Fr. Ruel Marigomen: 15 years in ministry in Cebu",
-      "summary": "LAPU-LAPU CITY, Cebu — For 15 years, Rev. Fr. Ruel Gallardo Marigomen dedicated his life to serving the Catholic Church, bringing his ministry to different communities across Cebu. His sudden death…",
-      "byline": "amlimatog",
-      "section": "",
-      "published": "2026-12-31T03:45:00.000Z",
-      "firstSeen": "2026-12-31T04:01:14.465Z",
-      "url": "https://cebudailynews.inquirer.net/798671/remembering-fr-ruel-marigomen-15-years-in-ministry-in-cebu",
-      "image": {
-        "src": "https://cebudailynews.inquirer.net/files/2026/12/984566605_1220522213970244_5556416656829672231_n-620x620.jpeg",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "LAPU-LAPU CITY, Cebu — For 15 years, Rev. Fr. Ruel Gallardo Marigomen dedicated his life to serving the Catholic Church, bringing his ministry to different communities across Cebu."
-        },
-        {
-          "type": "p",
-          "text": "His sudden death at 48 left fellow priests, parishioners, and other members of the Catholic community mourning a priest remembered for his dedication, compassion, and commitment to service."
-        },
-        {
-          "type": "p",
-          "text": "Marigomen died of cardiac arrest early Sunday, Dec. 27, 2026, while serving as parish priest of San Pedro Calungsod Parish in Toledo City."
-        },
-        {
-          "type": "h",
-          "text": "A calling that took Ruel Marigomen across Cebu"
-        },
-        {
-          "type": "p",
-          "text": "Marigomen began his priestly ministry after his ordination by then-Cebu Archbishop Jose Palma on June 21, 2011."
-        },
-        {
-          "type": "p",
-          "text": "Over the years, his pastoral assignments brought him closer to different communities."
-        },
-        {
-          "type": "p",
-          "text": "He was assigned as a parish priest at San Pedro Calungsod Parish in Brgy. Pulangbato, Cebu City, where he also served as Youth Director of Metro Cebu North District 1 from 2020 to 2022."
-        },
-        {
-          "type": "p",
-          "text": "He then became parish priest of Our Lady of Lourdes Parish in Brgy. Ocaña, Carcar City."
-        },
-        {
-          "type": "p",
-          "text": "In August 2025, he was installed as parish priest of San Pedro Calungsod Parish in Brgy. Cantabaco, Toledo City, where he continued his ministry until his death."
-        },
-        {
-          "type": "p",
-          "text": "Marigomen also served as a priest-partner of the Spiritual Pastoral Formation Year (SPFY) Formation House, extending his involvement in the formation and spiritual development of others."
-        },
-        {
-          "type": "h",
-          "text": "Remembered for putting others first"
-        },
-        {
-          "type": "p",
-          "text": "For former Cebu Archbishop Jose Palma, Marigomen was more than a fellow member of the clergy."
-        },
-        {
-          "type": "p",
-          "text": "As one of the first priests he ordained in 2011, Marigomen was among those he regarded as his spiritual children."
-        },
-        {
-          "type": "p",
-          "text": "“I feel not only a bishop, but I feel like a father to them,” Palma said during the wake Mass on Tuesday, Dec. 29."
-        },
-        {
-          "type": "p",
-          "text": "Recalling their relationship, Palma encouraged those grieving to acknowledge their sadness rather than suppress it."
-        },
-        {
-          "type": "p",
-          "text": "He cited the advice of the late Pope Francis to a bishop who had lost several young priests: “Own that sadness, and bring it to the Lord.”"
-        },
-        {
-          "type": "p",
-          "text": "Palma also remembered Marigomen’s dedication to his parish responsibilities, particularly his efforts to improve church facilities, organize community activities, and establish ministries."
-        },
-        {
-          "type": "p",
-          "text": "“Efficient, kugihan, ug daghang maayong mga nahimo (He was efficient, hardworking, and made many meaningful contributions),” Palma said."
-        },
-        {
-          "type": "h",
-          "text": "A reminder to care for one another"
-        },
-        {
-          "type": "p",
-          "text": "Moreover, Marigomen’s death prompted Cebu Archbishop Alberto “Abet” Uy to remind priests of the importance of looking after their physical and emotional well-being."
-        },
-        {
-          "type": "p",
-          "text": "Speaking after the Requiem Mass on Wednesday, Dec. 30, Uy said the exact circumstances behind Marigomen’s death remained unclear."
-        },
-        {
-          "type": "p",
-          "text": "He noted that fatigue could be among several factors affecting priests, particularly during the demanding nine-day Misa de Gallo season."
-        },
-        {
-          "type": "p",
-          "text": "However, Uy did not establish fatigue as the cause of Marigomen’s cardiac arrest. Instead, he stressed that priests have a responsibility to care for themselves and support one another amid the demands of their ministry."
-        },
-        {
-          "type": "p",
-          "text": "“I reminded our priests that we have an obligation to ourselves to take good care of ourselves and our health. This is also a great responsibility that we must answer for before God,” Uy said."
-        },
-        {
-          "type": "p",
-          "text": "The archbishop also recalled playing basketball with Marigomen during a tournament in the Diocese of Talibon in Bohol, where the Archdiocese of Cebu’s team emerged as champion."
-        },
-        {
-          "type": "p",
-          "text": "Marigomen’s performance during the competition made his sudden passing even more difficult to accept."
-        },
-        {
-          "type": "p",
-          "text": "“I was really shocked and deeply saddened because we are losing young priests. We did not expect this because Father Ruel was healthy,” Uy said."
-        },
-        {
-          "type": "p",
-          "text": "Uy also appealed to Marigomen’s family, particularly his mother, Teresa, and other grieving loved ones, to remember the priest’s life and contributions."
-        },
-        {
-          "type": "h",
-          "text": "Ruel Marigomen’s legacy of faith and service"
-        },
-        {
-          "type": "p",
-          "text": "The Roman Catholic Archdiocese of Cebu likewise honored Marigomen’s years of priestly service, joining the wider Catholic community in mourning his passing."
-        },
-        {
-          "type": "p",
-          "text": "His remains were initially brought to San Pedro Calungsod Parish in Cantabaco, before being transferred to the Archdiocesan Shrine and Parish of Our Lady of Guadalupe de Cebu for his wake."
-        },
-        {
-          "type": "p",
-          "text": "Archbishop Uy presided over his Requiem Mass at the same shrine, where family, fellow clergy, and mourners gathered to pay their final respects."
-        },
-        {
-          "type": "p",
-          "text": "Marigomen was later laid to rest at El Campo Santo de Presbiteros, the common burial ground for deceased priests of the Archdiocese, in Cebu City. / with a report by Pia Piquero"
-        }
-      ],
-      "truncated": false,
-      "fx": 6,
-      "source_of_text": "page"
-    },
-    {
       "id": "dw-160dbz3",
       "source": "dw",
       "title": "'Wallace & Gromit' creator Nick Park knighted by King Charles",
@@ -1628,31 +2137,6 @@
       "source_of_text": "page"
     },
     {
-      "id": "inq-pnhnd4",
-      "source": "inq",
-      "title": "Mimaropa police boosts security ahead of New Year festivities",
-      "summary": "Mimaropa police boosts security ahead of New Year festivities... Keep on reading: Mimaropa police boosts security ahead of New Year festivities",
-      "byline": "",
-      "section": "",
-      "published": "2026-12-31T03:37:19.000Z",
-      "firstSeen": "2026-12-31T04:01:14.479Z",
-      "url": "https://newsinfo.inquirer.net/2365733/mimaropa-police-boosts-security-ahead-of-new-year-festivities",
-      "image": {
-        "src": "https://newsinfo.inquirer.net/files/2026/12/mimaropa-police-regional-office-31dec26-620x349.png",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "Mimaropa police boosts security ahead of New Year festivities... Keep on reading: Mimaropa police boosts security ahead of New Year festivities"
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
-    },
-    {
       "id": "abs-seza50",
       "source": "abs",
       "title": "Fastest ever: 2026 Jesus Nazareno Thanksgiving procession finishes in record 1 hour, 36 minutes",
@@ -1723,31 +2207,6 @@
       "fx": 6,
       "source_of_text": "summary",
       "why": "direct circuit open after repeated HTTP 403"
-    },
-    {
-      "id": "inq-bv5aq6",
-      "source": "inq",
-      "title": "BINI to expand into acting, Star Magic confirms",
-      "summary": "Star Magic confirmed that BINI members will begin exploring acting opportunities in 2027, as the group prepares to expand its members’ careers outside music. During a recent conversation with the…",
-      "byline": "",
-      "section": "",
-      "published": "2026-12-31T03:26:13.000Z",
-      "firstSeen": "2026-12-31T03:31:07.486Z",
-      "url": "https://entertainment.inquirer.net/696065/bini-to-expand-into-acting-star-magic-confirms",
-      "image": {
-        "src": "https://entertainment.inquirer.net/files/2026/12/Screenshot-2026-12-31-at-10.35.49-AM-700x412.png",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "Star Magic confirmed that BINI members will begin exploring acting opportunities in 2027, as the group prepares to expand its members’ careers outside music. During a recent conversation with the eight-member P-pop group for the “BINI Diaries: 2026 Year-End Edition,” released on Weverse, Star Magic head Lauren Dyogi revealed that they would gradually be introduced to the world of acting while continuing their commitments as BINI. “Mag-iistart na ’yung pagpasok niyo sa acting era niyo. Hindi ko alam kung magugustuhan niyo ’yan o hindi, but at least unti-unti pinaparamdam na sa inyo how it is to be in that world also,” [&hellip;]... Keep on reading: BINI to expand into acting, Star Magic confirms"
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
     },
     {
       "id": "rap-1pbzwie",
@@ -1843,276 +2302,6 @@
         {
           "type": "p",
           "text": "The office of California Attorney General Rob Bonta, which defended the state law, said: “Our office remains committed to defending California’s laws to protect kids from legal challenge by the very industry seeking to profit from children.” – Rappler.com"
-        }
-      ],
-      "truncated": false,
-      "fx": 6,
-      "source_of_text": "page"
-    },
-    {
-      "id": "inq-3md637",
-      "source": "inq",
-      "title": "Hands on: The best creator camera for 2026?",
-      "summary": "When the DJI Osmo Pocket 4P launched here in July, I called it a two-step upgrade from the Osmo Pocket 3 based on what DJI had announced. I have now used one, and as someone coming from the Pocket 3,…",
-      "byline": "Jayvee Fernandez",
-      "section": "",
-      "published": "2026-12-31T03:20:16.000Z",
-      "firstSeen": "2026-12-31T03:31:07.558Z",
-      "url": "https://technology.inquirer.net/151276/hands-on-the-best-creator-camera-for-2026",
-      "image": {
-        "src": "https://technology.inquirer.net/files/2026/12/osmo-pocket-4p-with-mic-470x353.jpg",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "When the DJI Osmo Pocket 4P launched here in July, I called it a two-step upgrade from the Osmo Pocket 3 based on what DJI had announced. I have now used one, and as someone coming from the Pocket 3, the learning curve was close to zero. The controls feel great, and most of what I knew from the old camera carried over."
-        },
-        {
-          "type": "p",
-          "text": "With the rising prices for RAM and SSD storage, focusing away from phones may be the way to get your money’s worth for gadgets this 2026, and even way into next year. For content creation, perhaps ditch the phone and grab this gimbal camera instead?"
-        },
-        {
-          "type": "h",
-          "text": "Zoom wins the b-roll"
-        },
-        {
-          "type": "p",
-          "text": "The biggest difference in actual shooting is the zoom. The 4P pairs its 20mm main camera with a 60mm telephoto, which gives you 3x optical zoom. For b-roll, that means you can get a wide shot and a tight detail shot from the same spot, without walking up to your subject. If you shoot a lot of b-roll, this feature is the winner."
-        },
-        {
-          "type": "image",
-          "src": "https://technology.inquirer.net/files/2026/12/osmo-pocket-4p.jpg",
-          "caption": "Osmo Pocket 4P creator package"
-        },
-        {
-          "type": "h",
-          "text": "Built-in memory, with a caveat"
-        },
-        {
-          "type": "p",
-          "text": "I tend to forget my SD card, so the 103GB of built-in storage is a huge boon. The camera is still usable on the days the card stays home."
-        },
-        {
-          "type": "p",
-          "text": "I would not rely on it as my main way of shooting, though. Getting files out means connecting the camera over USB or going through the DJI Mimo app, and both are more of a hassle than they should be. DJI rates wired transfers at up to 800MB/s, but speed isn’t my issue. Popping out a card and putting it in a reader is still the better process. Treat the internal storage as your backup and keep a microSD card in the slot."
-        },
-        {
-          "type": "h",
-          "text": "The magnets moved"
-        },
-        {
-          "type": "p",
-          "text": "On the Pocket 3, magnetic filters snapped right onto the lens. On the 4P, the magnets are for accessories like the clip-on fill light. The light is a welcome addition, but I wish we could have had the best of both worlds. I’ll miss the snap-on filters, less for the look than for the protection they gave the lens."
-        },
-        {
-          "type": "p",
-          "text": "You can still put filters on the 4P. DJI’s own ND filters now twist into place once you remove the front cover. Your Pocket 3 filters won’t fit, so budget for a new set if you use them."
-        },
-        {
-          "type": "p",
-          "text": "One thing that does carry over is the battery handle. The ones for the Pocket 3 and the 4P are interchangeable, so you can keep using your old one to charge the new camera."
-        },
-        {
-          "type": "h",
-          "text": "A second screen for awkward angles"
-        },
-        {
-          "type": "p",
-          "text": "The remote, which DJI calls the FrameTap, has its own touchscreen that shows what the camera sees. It’s great for weird angles where you can’t see the camera’s own screen, and for shots where I’m standing far from the camera and still want to check the framing."
-        },
-        {
-          "type": "p",
-          "text": "The FrameTap comes with the Vlog Combo and not the Standard Combo, so factor that in when you compare prices."
-        },
-        {
-          "type": "p",
-          "text": "Local pricing:"
-        },
-        {
-          "type": "list",
-          "ordered": false,
-          "items": [
-            "P42,290 for the Vlog Combo",
-            "P37,790 for the Standard Combo"
-          ]
-        },
-        {
-          "type": "h",
-          "text": "The verdict"
-        },
-        {
-          "type": "p",
-          "text": "The Osmo Pocket 4P is the new standard for portable content creation with a built-in gimbal, because it adds exactly what was missing from the Pocket 3. You get a versatile zoom, a remote screen and a fill light. The light is small, but any light is good light."
-        },
-        {
-          "type": "image",
-          "src": "https://technology.inquirer.net/files/2026/12/osmo-pocket-4p-case.jpg",
-          "caption": "A custom 3D printed Osmo Pocket 4P carrying case"
-        },
-        {
-          "type": "p",
-          "text": "You also get 10-bit D-Log 2 on the main camera, and it’s amazing. Just know that it only works on the main lens, so you have to switch to regular D-Log before you can zoom. Plan your shots around that if you grade your footage."
-        },
-        {
-          "type": "p",
-          "text": "If the remote is one of your reasons for upgrading, get the Vlog Combo. And buy a microSD card while you’re at it, even if you’re the type who forgets to bring it."
-        }
-      ],
-      "truncated": false,
-      "fx": 6,
-      "source_of_text": "page"
-    },
-    {
-      "id": "inq-fcyg56",
-      "source": "inq",
-      "title": "Archival eyes better council ties as Cebu City enters 2027",
-      "summary": "CEBU CITY, Philippines — Disagreements between Mayor Nestor Archival and City Council members over major city projects and policies will remain among the challenges his administration must address in…",
-      "byline": "nnasol",
-      "section": "",
-      "published": "2026-12-31T03:14:15.000Z",
-      "firstSeen": "2026-12-31T03:31:07.619Z",
-      "url": "https://cebudailynews.inquirer.net/798708/mayor-archival-eyes-better-council-ties-as-cebu-city-enters-2027",
-      "image": {
-        "src": "https://cebudailynews.inquirer.net/files/2026/12/osmena-vs-archival-1200x740-1-620x382.jpg",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "CEBU CITY, Philippines — Disagreements between Mayor Nestor Archival and City Council members over major city projects and policies will remain among the challenges his administration must address in 2027."
-        },
-        {
-          "type": "p",
-          "text": "The mayor acknowledged that differences in decisions and priorities marked his first full year in office."
-        },
-        {
-          "type": "p",
-          "text": "Archival identified disputes involving the Carbon Market redevelopment, Monterrazas de Cebu and the Colon Street Night Market as some of the more significant disagreements he encountered in 2026."
-        },
-        {
-          "type": "p",
-          "text": "In an interview on Wednesday, December 30, Archival said the city government managed to overcome several differences throughout the year but acknowledged that some concerns would continue into the next."
-        },
-        {
-          "type": "p",
-          "text": "“Well, the greatest challenges are these small disagreements, I would say, on items concerning how to run the city,” he said."
-        },
-        {
-          "type": "p",
-          "text": "He hopes that the city government will become more united in resolving concerns and implementing projects in the coming year."
-        },
-        {
-          "type": "h",
-          "text": "Major points of disagreement"
-        },
-        {
-          "type": "p",
-          "text": "Asked which disagreements left the strongest impression on him, Archival cited the Carbon Market redevelopment, the Monterrazas project in Barangay Guadalupe, and the Colon Street Night Market."
-        },
-        {
-          "type": "p",
-          "text": "The redevelopment of Carbon Public Market remains contentious amid disputes over its 50-year Joint Venture Agreement (JVA) with Megawide Construction Corp., rising market fees, and stallholder relocation."
-        },
-        {
-          "type": "p",
-          "text": "Archival, who opposed the 2021 deal as a city councilor, now faces backlash from vendor groups accusing him of breaking a 2025 campaign covenant to protect their livelihoods, particularly after the City Council reclassified the market from an institutional to a commercial zone."
-        },
-        {
-          "type": "p",
-          "text": "Despite the friction, Archival blocked Megawide subsidiary Cebu2World Development Inc. from taking over market fee collections in February 2026, keeping collections under the City Treasurer."
-        },
-        {
-          "type": "p",
-          "text": "Ahead of transfers to the newly topped-off Main Building (B2) in November 2026, he also urged the developer to shield vendors from additional relocation expenses."
-        },
-        {
-          "type": "p",
-          "text": "In 2026, the council moved to review the JVA, while Archival’s administration also took steps to address concerns involving market fees and vendor operations."
-        },
-        {
-          "type": "p",
-          "text": "The Monterrazas controversy, meanwhile, intensified following flooding in Cebu City and questions over the development’s possible environmental impact."
-        },
-        {
-          "type": "p",
-          "text": "Although the council initially sought a cease-and-desist order against the project, it later backed away from pursuing the measure after considering technical findings that identified several contributing factors to flooding in Guadalupe."
-        },
-        {
-          "type": "p",
-          "text": "Archival maintained there was no “sufficient” legal basis to stop the development."
-        },
-        {
-          "type": "p",
-          "text": "However, his position has since faced formal scrutiny following a complaint filed before the Office of the Ombudsman-Visayas over alleged conflict of interest involving his property in the development."
-        },
-        {
-          "type": "p",
-          "text": "The Colon Street Night Market also figured in the mayor’s list of disagreements after questions emerged over the management of the market, the collection of vendor fees, and the use of a public road for commercial activities."
-        },
-        {
-          "type": "p",
-          "text": "In October 2026, the Ombudsman found Archival administratively liable for simple neglect of duty over the night market operations and ordered him to pay a fine equivalent to one month’s basic salary."
-        },
-        {
-          "type": "p",
-          "text": "The office dismissed the more serious charges against him."
-        },
-        {
-          "type": "p",
-          "text": "Archival acknowledged that disagreements involving Vice Mayor Tomas “Tommy” Osmeña and Councilor Pastor Jun Alcover Jr. were also part of the tensions within the local government."
-        },
-        {
-          "type": "p",
-          "text": "Despite these differences, he maintained that the city government continued delivering services to its constituents."
-        },
-        {
-          "type": "h",
-          "text": "Continuing concerns in 2027"
-        },
-        {
-          "type": "p",
-          "text": "Beyond disagreements within the local government, Archival identified traffic congestion, garbage management, and the delivery of hospital services, particularly at the Cebu City Medical Center (CCMC), as concerns that would continue to demand attention in 2027."
-        },
-        {
-          "type": "p",
-          "text": "He also pointed to the anticipated effects of the El Niño phenomenon, which could pose additional challenges to the city in the first half of the year."
-        },
-        {
-          "type": "p",
-          "text": "“These are concerns that we faced in 2026 and will continue to face,” Archival said."
-        },
-        {
-          "type": "p",
-          "text": "He said the city would work to alleviate these problems while preparing for the effects of El Niño in the next six months."
-        },
-        {
-          "type": "h",
-          "text": "Communication as 2027 resolution"
-        },
-        {
-          "type": "p",
-          "text": "To address the disagreements, Archival said his New Year’s resolution would involve strengthening communication with the City Council and the community."
-        },
-        {
-          "type": "p",
-          "text": "He said it is crucial to reach an understanding between the executive and legislative branches of the local government to ensure more effective governance."
-        },
-        {
-          "type": "p",
-          "text": "“The New Year’s resolution is to continue reaching out to the council and the community because the most important thing is communication. We need to understand one another,” he said."
-        },
-        {
-          "type": "p",
-          "text": "Archival also reiterated his goal of making Cebu City cleaner, citing its potential as a tourism destination because of its cultural and historical heritage."
-        },
-        {
-          "type": "p",
-          "text": "He said maintaining cleanliness and improving peace and order would help make the city more welcoming to both local and foreign visitors."
-        },
-        {
-          "type": "p",
-          "text": "The mayor is confident that the city’s situation would improve in the next 12 months, with better coordination among government offices and stronger cooperation from the police. ###"
         }
       ],
       "truncated": false,
@@ -2509,31 +2698,6 @@
       "truncated": false,
       "fx": 6,
       "source_of_text": "page"
-    },
-    {
-      "id": "inq-1vkjssp",
-      "source": "inq",
-      "title": "LOOK: Devotees join Jesus Nazareno year-end thanksgiving procession",
-      "summary": "MANILA, Philippines — Devotees gathered near the Minor Basilica and National Shrine of the Black Nazarene, or Quiapo Church, for the midnight Thanksgiving Procession on Dec. 31, 2026, to mark the end…",
-      "byline": "",
-      "section": "",
-      "published": "2026-12-31T02:23:34.000Z",
-      "firstSeen": "2026-12-31T02:31:26.505Z",
-      "url": "https://newsinfo.inquirer.net/2365745/look-devotees-join-jesus-nazareno-year-end-thanksgiving-procession",
-      "image": {
-        "src": "https://newsinfo.inquirer.net/files/2026/12/98f6a852-1034-4a18-9168-ffe8e62fb08e-620x400.jpeg",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "MANILA, Philippines — Devotees gathered near the Minor Basilica and National Shrine of the Black Nazarene, or Quiapo Church, for the midnight Thanksgiving Procession on Dec. 31, 2026, to mark the end of the year with prayers and expressions of gratitude. The gathering, which began on the night of Dec. 30, served as an occasion for devotees to give thanks for prayers answered and blessings received throughout 2026. The procession also marked the start of preparations for the annual Feast of the Jesus Nazareno, highlighted by the Traslacion on Jan. 9, 2027. /dp READ: LIST: What&#8217;s new in Nazareno, Traslacion 2027... Keep on reading: LOOK: Devotees join Jesus Nazareno year-end thanksgiving procession"
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
     },
     {
       "id": "abs-18djiwj",
@@ -3173,142 +3337,6 @@
         {
           "type": "p",
           "text": "Australian Home Affairs Minister Tony Burke warned on 9 December that cyber-attacks that were previously two and a half years in the making could now take just 31 minutes due to hackers having access to tools that were \"previously unheard of\"."
-        }
-      ],
-      "truncated": false,
-      "fx": 6,
-      "source_of_text": "page"
-    },
-    {
-      "id": "inq-1tuesiu",
-      "source": "inq",
-      "title": "Residents urged: Ditch firecrackers, use safer alternatives for New Year",
-      "summary": "CEBU CITY, Philippines — As residents prepare to usher in 2027, authorities are urging the public to avoid dangerous firecrackers and explosives and instead choose safer ways to celebrate the New…",
-      "byline": "landales",
-      "section": "",
-      "published": "2026-12-31T01:52:16.000Z",
-      "firstSeen": "2026-12-31T02:01:13.852Z",
-      "url": "https://cebudailynews.inquirer.net/798673/residents-urged-ditch-firecrackers-use-safer-alternatives-for-new-year",
-      "image": {
-        "src": "https://cebudailynews.inquirer.net/files/2026/12/ipEWCadFX1VNrJWijvUcMTuz34KIp0fNzHcdWc9c-620x389.jpg",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "CEBU CITY, Philippines — As residents prepare to usher in 2027, authorities are urging the public to avoid dangerous firecrackers and explosives and instead choose safer ways to celebrate the New Year."
-        },
-        {
-          "type": "p",
-          "text": "The reminder comes as law enforcement personnel continue their campaign against prohibited pyrotechnic devices, with the Police Regional Office in Central Visayas (PRO-7) recently destroying more than 11,000 confiscated firecrackers and pyrotechnic devices."
-        },
-        {
-          "type": "p",
-          "text": "Meanwhile, the Department of Health (DOH) has recorded 176 fireworks-related injuries nationwide from Dec. 21 to 29, with children accounting for more than six out of every 10 victims."
-        },
-        {
-          "type": "h",
-          "text": "New Year safety tips"
-        },
-        {
-          "type": "p",
-          "text": "In its public safety advisory, the Philippine National Police (PNP) encouraged residents to use horns, torotot and other safe noisemakers during the countdown instead of setting off firecrackers."
-        },
-        {
-          "type": "p",
-          "text": "Families may also decorate their homes with LED lights and glow sticks or spend the occasion through family activities and gatherings. Those who want to watch fireworks may attend organized community displays and remain within designated safe viewing areas."
-        },
-        {
-          "type": "p",
-          "text": "For households that will still use legally permitted fireworks, the police reminded the public to observe safety precautions and keep children away from firecrackers and other pyrotechnic devices. Minors should never be allowed to handle or play with these items."
-        },
-        {
-          "type": "p",
-          "text": "Residents were also advised to avoid prohibited, homemade and improvised firecrackers and never hold a lighted firecracker. They should maintain a safe distance from burning fireworks and avoid picking up unexploded devices or attempting to relight them, as these may still detonate."
-        },
-        {
-          "type": "p",
-          "text": "The PNP also advised households to prepare a bucket of water or a fire extinguisher in case of fire and keep fireworks away from houses, vehicles, dry leaves and other flammable materials."
-        },
-        {
-          "type": "p",
-          "text": "People attending fireworks displays should maintain a safe viewing distance and protect their eyes and ears from possible exposure to explosions and flying debris."
-        },
-        {
-          "type": "p",
-          "text": "Pet owners, meanwhile, were reminded to keep animals indoors to protect them from loud blasts and debris."
-        },
-        {
-          "type": "p",
-          "text": "The police also urged the public to report the manufacture, sale or use of prohibited firecrackers to authorities."
-        },
-        {
-          "type": "p",
-          "text": "For emergencies, residents may call the national emergency hotline 911."
-        },
-        {
-          "type": "h",
-          "text": "Confiscated firecrackers destroyed"
-        },
-        {
-          "type": "p",
-          "text": "The PRO-7 disposed of 11,385 confiscated firecrackers and pyrotechnic devices valued at P189,495 during an activity on December 30 at the PRO-7 Parade Grounds, Camp Sergio Osmeña Sr., Cebu City."
-        },
-        {
-          "type": "p",
-          "text": "The items had been recovered through police operations in Cebu and Bohol provinces, as well as in the tri-cities of Cebu, Mandaue and Lapu-Lapu."
-        },
-        {
-          "type": "p",
-          "text": "Among those destroyed were prohibited firecrackers such as piccolo, pop-pop, Big Five Star, pla-pla, Lolo Thunder, Atomic Bomb, Giant Bawang, Giant Whistle Bomb, Atomic Triangle, Judas Belt, Super Yolanda, mother rockets, kwiton and boga."
-        },
-        {
-          "type": "p",
-          "text": "PRO-7 Regional Director Police Brigadier General Rogelio Z. Raymundo Jr. said the police recognized the public’s desire to celebrate the New Year but stressed that festivities should be conducted responsibly and in accordance with existing laws."
-        },
-        {
-          "type": "p",
-          "text": "He urged residents to cooperate with authorities and refrain from using dangerous and prohibited pyrotechnic devices. He also reminded the public to purchase firecrackers only from legitimate and authorized sellers."
-        },
-        {
-          "type": "h",
-          "text": "Children account for most injuries"
-        },
-        {
-          "type": "p",
-          "text": "The DOH recorded 176 fireworks-related injury cases from 3 a.m. on Dec. 21, 2026, to 2:59 a.m. on Dec. 29, based on reports from 53 of its 62 sentinel hospitals nationwide."
-        },
-        {
-          "type": "p",
-          "text": "The figure was 43.09% higher than the 123 cases recorded during the same period in 2025."
-        },
-        {
-          "type": "p",
-          "text": "Of the reported victims, 107, or 60.80%, were children below 18 years old. Those aged 10 to 14 accounted for the largest number of cases among the reported age groups, with 51 injuries."
-        },
-        {
-          "type": "p",
-          "text": "The DOH also recorded 19 cases involving amputations, or the loss of a body part due to fireworks-related injuries."
-        },
-        {
-          "type": "p",
-          "text": "Another 65 cases involved people who were not directly handling or lighting firecrackers but were still injured. These were classified as passive cases."
-        },
-        {
-          "type": "p",
-          "text": "The most commonly involved firecrackers were 5-Star, with 32 cases; Whistle Bomb, with 22; and Kwitis, with 17."
-        },
-        {
-          "type": "p",
-          "text": "The reported injuries included 110 cases of blast and burn injuries and 65 cases involving eye injuries, which could result in serious damage and long-term effects on vision."
-        },
-        {
-          "type": "p",
-          "text": "The National Capital Region recorded the highest number of cases with 67, followed by Region I with 20 and Region III with 15."
-        },
-        {
-          "type": "p",
-          "text": "The DOH urged the public to avoid using firecrackers at home and instead join safe community fireworks displays or choose safer alternatives to welcome the New Year."
         }
       ],
       "truncated": false,
@@ -6655,70 +6683,6 @@
         {
           "type": "p",
           "text": "The Sierra Avalanche Center warned of the likelihood for avalanches along steep terrain through early Thursday. And the California Department of Transportation posted a notice requiring chains on all vehicles except those with four-wheel-drive for travellers on Interstate 80 between state Route 20 in Placer County to the Nevada state line."
-        }
-      ],
-      "truncated": false,
-      "fx": 6,
-      "source_of_text": "page"
-    },
-    {
-      "id": "grd-axz5ey",
-      "source": "grd",
-      "title": "Fed officials see further rate hikes amid US inflation concern, minutes show",
-      "summary": "<p>‘Almost all’ policymakers suggest further rate increases to come – and some open to more than quarter-point rises</p><p>Nearly all US Federal Reserve officials ⁠at the central bank’s 8-9 December…",
-      "byline": "Reuters",
-      "section": "Federal Reserve",
-      "published": "2026-12-30T21:20:02.000Z",
-      "firstSeen": "2026-12-31T00:01:15.620Z",
-      "url": "https://www.theguardian.com/business/2026/dec/30/federal-reserve-us-interest-rates-inflation",
-      "image": {
-        "src": "https://i.guim.co.uk/img/media/c176fd503e10330da191fa35eccb5f10c10a8351/330_0_3298_2639/master/3298.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=30ff10adf49a21c8831703fb778c637c",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "Nearly all US Federal Reserve officials ⁠at the central bank’s 8-9 December meeting saw the need for further rate hikes in 2027, with inflation stuck at an elevated level, the economy expected to grow, and monetary policy not yet tight enough to weigh on demand, according to minutes ⁠of the two-day session."
-        },
-        {
-          "type": "p",
-          "text": "The Fed unanimously ⁠approved a quarter-point policy rate increase ​to a 4-4.25% range at its last meeting of the year, with new economic projections showing officials split between the likely need for two or three more similar rate increases in coming months."
-        },
-        {
-          "type": "p",
-          "text": "“Almost all participants judged that further increases in the ⁠target range for the federal funds rate would likely be appropriate under their baseline outlooks,” the minutes said, reflecting a developing consensus among US policymakers that inflation was increasingly due to the strength of the economy, particularly the huge business investment in artificial intelligence technology, and less ⁠the result of passing oil or tariff shocks."
-        },
-        {
-          "type": "p",
-          "text": "“A couple” of participants at the meeting, the minutes said, were ready to move in more than quarter-point increments “if inflation failed to show convincing ​progress toward 2%”."
-        },
-        {
-          "type": "p",
-          "text": "The minutes reinforced the relatively hawkish interpretation of the December meeting ‌given by investors, who expect the Fed ‌to raise interest rates again at the upcoming 26-27 January meeting, and again in March or April."
-        },
-        {
-          "type": "p",
-          "text": "Stocks held losses after the minutes were released, with the benchmark S&P 500 down almost a percentage point. Interest-rate futures reflected an uptick in bets on a second rate hike by March. The yield on the 10-year treasury note was down slightly, at 5.06%."
-        },
-        {
-          "type": "p",
-          "text": "The most recent employment data has shown weak jobs growth – firms actually shed 6,000 jobs in November – but the unemployment rate has remained low due to limited growth in the number of people looking for work. The situation has complicated the Fed’s analysis of the labor market, but with the jobless rate remaining at about 4% officials have focused on inflation as the greater risk."
-        },
-        {
-          "type": "p",
-          "text": "Prices have been increasing at a rate well above the Fed’s 2% target, with the personal consumption expenditures price index, ‌excluding volatile food and energy prices, rising at a 3.4% annual rate as of November."
-        },
-        {
-          "type": "p",
-          "text": "“Most participants assessed that progress on lowering inflation toward the committee’s 2% goal had stalled,” the minutes said. While Fed rate hikes this year were tightening financial conditions, monetary balance was at ​this point “not restraining aggregate demand”."
-        },
-        {
-          "type": "p",
-          "text": "“Price pressures had remained persistent, and several participants also noted that recent price pressures had become more widespread across sectors.”"
-        },
-        {
-          "type": "p",
-          "text": "The meeting also included broader discussions about the underlying economy, with “several” participants seeing it likely that the economy is shifting to a faster pace of growth that may on average require higher interest rates to keep inflation under control."
         }
       ],
       "truncated": false,
@@ -10552,31 +10516,6 @@
       "why": "headline only by design — this outlet blocks article pages"
     },
     {
-      "id": "mb-1p4b4qm",
-      "source": "mb",
-      "title": "Epstein, Cuba, the Philippines, and another senseless war",
-      "summary": "OFF THE BEATEN PATH Just recently, the US Congress passed the Epstein Transparency Act II. It passed the House with a vote margin of 419-4, while the Senate approved it by unanimous consent. The bill…",
-      "byline": "",
-      "section": "",
-      "published": "2026-12-30T16:05:00.000Z",
-      "firstSeen": "2026-12-30T16:31:29.346Z",
-      "url": "https://mb.com.ph/article/10950320/opinion/epstein-cuba-the-philippines-and-another-senseless-war",
-      "image": {
-        "src": "https://mb.com.ph/manilabulletin/uploads/images/2026/12/30/157384.webp",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "OFF THE BEATEN PATH Just recently, the US Congress passed the Epstein Transparency Act II. It passed the House with a vote margin of 419-4, while the Senate approved it by unanimous consent. The bill passed because of allegations that the US Department of Justice was withholding millions of Jeffrey Epstein pages/records or overly redacting released documents. President Trump vetoed the bill on Dec. 16, 2026. Congress immediately overrode the veto. The House voted 415-5, while the Senate voted 98-1. This marks the first vote of Trump’s second term. The vote is the largest modern vote override margin. What makes it more glaring is that Republicans control BOTH Houses of Congress. Just like clockwork, and as some pundits pointed out, President Trump looks to have created a distraction to divert the public’s attention from Epstein. Which is why analysts say we saw a few days ago the US bomb Cuba. To create a distraction. Aside from creating a distraction, the bombing of Cuba marks another unfortunate milestone in the US. President Trump is now credited with ordering the bombing of eight countries in four continents in a single year: Venezuela, Syria, Iran, Ecuador, Iraq, Nigeria, Somalia, and the latest, Cuba. There is some dispute with Ecuador, after some reports claim it was Ecuador’s army that did the bombing. Nevertheless, that’s one more than the number of countries he approved or ordered bombed during his first year in office. Based on news reports, here's what supposedly happened in Cuba: Trump demanded they hand over their ports and other industries so he could auction them off to private companies. Cuba said no. So he ordered the bombing, coincidentally timed shortly after the passing of the Epstein Transparency Act II. It’s curious that President Trump, in a press conference after the bombing, said Cuba posed a threat to US national security. He posted pictures of drones on his social media accounts. Notably, the picture shows a commercially available drone that costs about $300. My drones are more expensive than those in the picture. Many security analysts have said that there was no credible threat to US national security. Members of the Gang of 8 of the US Congress have publicly stated that there was no justification for the bombing. I never thought I’d see this happen, but this is probably the first time that Sen. Bernie Sanders and former Congresswoman Marjorie Taylor Greene, normally at the extreme ends of the political spectrum, have both agreed on something: Condemning the bombing. While emphasizing the alleged atrocities committed by the Cuban government against its civilian population, several Republican officials have broken rank and condemned the bombing, saying it’s the wrong direction to take. My concern is: could the US bombing of Cuba affect the Philippines? In an interview shortly after the US bombed Havana, former US ambassador to the UN Susan Rice said this: “This was an illegal, reckless, unnecessary use of force that had no justification.” She further said, with reference to China and Russia, “It seems that people in the US have a 19th-century view on the use of power. The United States is meant to be a throwback, as we like to hear Donald Trump refer to the Monroe Doctrine just to dominate and manipulate the Western Hemisphere as much as we choose to. To impose our will, whether justified or unjustified. To extract resources and pillage countries, as we’re doing with Venezuela. To threaten countries, as we did with Greenland and Denmark. As we do with Canada and Mexico. And now to drop bombs on Cuba for no apparent justifiable reason. It is a use of force in a 19th-century sphere-of-influence mode, and I guess this makes these people feel powerful and major powers.” “The danger of it is, Nicole (the interviewer), that if the United States can on a whim assert it’s a sphere of influence in the 21st century in this hemisphere then the message we’re sending to China is that it can do its will in Asia, and Russia can do its will in Europe.” And that, unfortunately, is an extremely dangerous message to send, and what worries me most about this operation today is far less what happened in Cuba, but far more the lawlessness and the message that it sends to other powers that are autocratic and have no interest in abiding by international law that whatever they might do is fine; it seems with this administration. And that’s exceedingly dangerous. This is where, despite Cuba being halfway across the globe, it may have a direct impact on the Philippines. By effectively disregarding international law, China can say that the US loses its moral authority to tell China to stop its activities in our EEZ. China can now simply point to what the US did in Cuba."
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "direct circuit open after repeated HTTP 403"
-    },
-    {
       "id": "mb-1nay8zd",
       "source": "mb",
       "title": "Fashion and farce: How Rizal used fashion to make fun of the colonial elite",
@@ -10602,23 +10541,23 @@
       "why": "direct circuit open after repeated HTTP 403"
     },
     {
-      "id": "mb-6xsalu",
+      "id": "mb-1p4b4qm",
       "source": "mb",
-      "title": "Four wishes for the Philippines in 2027",
-      "summary": "DRIVING THOUGHTS As we gather tonight to welcome another year, many of us will wish for good health, financial security, happiness, and more opportunities for our families. But what about our…",
+      "title": "Epstein, Cuba, the Philippines, and another senseless war",
+      "summary": "OFF THE BEATEN PATH Just recently, the US Congress passed the Epstein Transparency Act II. It passed the House with a vote margin of 419-4, while the Senate approved it by unanimous consent. The bill…",
       "byline": "",
       "section": "",
       "published": "2026-12-30T16:05:00.000Z",
-      "firstSeen": "2026-12-30T16:31:26.318Z",
-      "url": "https://mb.com.ph/article/10950321/opinion/four-wishes-for-the-philippines-in-2027",
+      "firstSeen": "2026-12-30T16:31:29.346Z",
+      "url": "https://mb.com.ph/article/10950320/opinion/epstein-cuba-the-philippines-and-another-senseless-war",
       "image": {
-        "src": "https://mb.com.ph/manilabulletin/uploads/images/2026/12/30/157386.webp",
+        "src": "https://mb.com.ph/manilabulletin/uploads/images/2026/12/30/157384.webp",
         "caption": ""
       },
       "blocks": [
         {
           "type": "p",
-          "text": "DRIVING THOUGHTS As we gather tonight to welcome another year, many of us will wish for good health, financial security, happiness, and more opportunities for our families. But what about our collective wishes as Filipinos? What changes would we like to see in our country in 2027? Some of these wishes have been on our list for decades. Perhaps it is time to ask ourselves why they remain there — and what we can do to make them happen. Wish No. 1: That no parent will lose a child to fraternity hazing. The recent death of a University of the Philippines student in a suspected hazing incident has again brought the issue of fraternity traditions and accountability into public discussion. The Senate has begun an inquiry. Republic Act No. 11053, or the Anti-Hazing Act of 2018, prohibits all forms of hazing and imposes severe penalties. Fraternity initiation activities are allowed only if they do not constitute hazing and comply with regulatory requirements. The promise of lifelong connections with influential fraternity members continues to attract young people. And, of course, there is the sense of belonging that comes with membership. But does a young person need to endure pain or humiliation to earn the privilege of belonging? Surely, distinguished fraternity alumni can lead the way in ending this senseless tradition. Wish No. 2: That fewer Filipino families will go to bed hungry. Tonight, many of us will welcome the new year with an abundance of food. Yet, for millions of Filipinos, putting food on the table remains a daily struggle. The September 2026 Social Weather Stations survey found that 22.6 percent of Filipino families had experienced involuntary hunger at least once during the preceding three months, up from 20.3 percent in June. In Metro Manila, the figure was 27 percent. More than 512,000 households used food credits under the government's Walang Gutom Program in 2026. The sixth Walang Gutom Kitchen opened in Caloocan City on Dec. 16, with the government aiming to establish 12 kitchens nationwide by 2027. Then there is the school-based feeding program of the Department of Education, whose guidelines for school year 2026–2027 provide for 200 feeding days for targeted learners, subject to funding. Businesses, civic organizations, communities, and even individual families can initiate or support programs to fight hunger. Wish No. 3: That Filipino workers will find relief from high fuel prices. The year is ending with another increase in fuel prices. High fuel prices have taken a toll on household budgets, particularly those of salaried workers. Even those who do not own cars feel the effects through transportation costs and higher prices of goods. It is so easy to suggest — leave the car at home and take public transportation. But our public transportation system does not always offer a convenient or comfortable alternative. Buses and trains are crowded, and long lines snake around terminals. Then there is Metro Manila's choking traffic, which consumes productive time and takes a toll on one's well-being. Ultimately, we need an efficient, reliable, and affordable public transportation system. Wish No. 4: That road safety will become part of Filipino culture — starting with our children. The World Health Organization identifies road traffic injuries as the leading cause of death worldwide among children and young people aged five to 29. An estimated 1.16 million people died in road crashes in 2025. The Philippine Road Safety Action Plan 2023–2028 aims to reduce road traffic fatalities by 35 percent by 2028. Many organizations have made road safety education part of their corporate social responsibility (CSR) programs. It is time to integrate it into the basic education curriculum. While teachers devote time to that, attention should also be given to making roads around schools safe. Sidewalks occupied by vendors, parked motorcycles, and school shuttle vehicles force children to walk alongside moving vehicles. Need we emphasize the important role of government in road safety? Consistent enforcement of traffic regulations is a must! Children should be taught not only how to cross a street safely but also the values behind road safety — patience, courtesy, discipline, respect for rules, and respect for human life. We need not wait until a child is old enough to apply for a driver's license to start teaching road discipline. If we want a generation of disciplined motorists, we must raise a generation of responsible road users today. We may not see the fulfillment of all these wishes in 2027. But we can certainly see progress if we start acting on them. Tonight, as we raise our glasses to welcome another year, let us remember that a better country is not simply something we wish for. It is something we help build. Happy New Year!"
+          "text": "OFF THE BEATEN PATH Just recently, the US Congress passed the Epstein Transparency Act II. It passed the House with a vote margin of 419-4, while the Senate approved it by unanimous consent. The bill passed because of allegations that the US Department of Justice was withholding millions of Jeffrey Epstein pages/records or overly redacting released documents. President Trump vetoed the bill on Dec. 16, 2026. Congress immediately overrode the veto. The House voted 415-5, while the Senate voted 98-1. This marks the first vote of Trump’s second term. The vote is the largest modern vote override margin. What makes it more glaring is that Republicans control BOTH Houses of Congress. Just like clockwork, and as some pundits pointed out, President Trump looks to have created a distraction to divert the public’s attention from Epstein. Which is why analysts say we saw a few days ago the US bomb Cuba. To create a distraction. Aside from creating a distraction, the bombing of Cuba marks another unfortunate milestone in the US. President Trump is now credited with ordering the bombing of eight countries in four continents in a single year: Venezuela, Syria, Iran, Ecuador, Iraq, Nigeria, Somalia, and the latest, Cuba. There is some dispute with Ecuador, after some reports claim it was Ecuador’s army that did the bombing. Nevertheless, that’s one more than the number of countries he approved or ordered bombed during his first year in office. Based on news reports, here's what supposedly happened in Cuba: Trump demanded they hand over their ports and other industries so he could auction them off to private companies. Cuba said no. So he ordered the bombing, coincidentally timed shortly after the passing of the Epstein Transparency Act II. It’s curious that President Trump, in a press conference after the bombing, said Cuba posed a threat to US national security. He posted pictures of drones on his social media accounts. Notably, the picture shows a commercially available drone that costs about $300. My drones are more expensive than those in the picture. Many security analysts have said that there was no credible threat to US national security. Members of the Gang of 8 of the US Congress have publicly stated that there was no justification for the bombing. I never thought I’d see this happen, but this is probably the first time that Sen. Bernie Sanders and former Congresswoman Marjorie Taylor Greene, normally at the extreme ends of the political spectrum, have both agreed on something: Condemning the bombing. While emphasizing the alleged atrocities committed by the Cuban government against its civilian population, several Republican officials have broken rank and condemned the bombing, saying it’s the wrong direction to take. My concern is: could the US bombing of Cuba affect the Philippines? In an interview shortly after the US bombed Havana, former US ambassador to the UN Susan Rice said this: “This was an illegal, reckless, unnecessary use of force that had no justification.” She further said, with reference to China and Russia, “It seems that people in the US have a 19th-century view on the use of power. The United States is meant to be a throwback, as we like to hear Donald Trump refer to the Monroe Doctrine just to dominate and manipulate the Western Hemisphere as much as we choose to. To impose our will, whether justified or unjustified. To extract resources and pillage countries, as we’re doing with Venezuela. To threaten countries, as we did with Greenland and Denmark. As we do with Canada and Mexico. And now to drop bombs on Cuba for no apparent justifiable reason. It is a use of force in a 19th-century sphere-of-influence mode, and I guess this makes these people feel powerful and major powers.” “The danger of it is, Nicole (the interviewer), that if the United States can on a whim assert it’s a sphere of influence in the 21st century in this hemisphere then the message we’re sending to China is that it can do its will in Asia, and Russia can do its will in Europe.” And that, unfortunately, is an extremely dangerous message to send, and what worries me most about this operation today is far less what happened in Cuba, but far more the lawlessness and the message that it sends to other powers that are autocratic and have no interest in abiding by international law that whatever they might do is fine; it seems with this administration. And that’s exceedingly dangerous. This is where, despite Cuba being halfway across the globe, it may have a direct impact on the Philippines. By effectively disregarding international law, China can say that the US loses its moral authority to tell China to stop its activities in our EEZ. China can now simply point to what the US did in Cuba."
         }
       ],
       "truncated": true,
@@ -10644,6 +10583,31 @@
         {
           "type": "p",
           "text": "ENDEAVOR As another year draws to a close, I find myself looking back with gratitude. The passing of 12 months offers an occasion not merely to recall events and personalities that made headlines, but also to reflect on the experiences that have shaped our lives, the people who have inspired us, and the opportunities we have had to make a difference. 2026 gave us much to think about. We witnessed commendable examples of leadership, courage, professional excellence, and service. Some newsmakers distinguished themselves through public accomplishments; others earned our admiration by standing firm on principle, defending institutions, advancing education, promoting social justice, or quietly serving communities. Their contributions remind us that public recognition is most meaningful when it is anchored on integrity and the common good. We should celebrate those who make our country better, often without fanfare. At a time when public discourse can be dominated by controversy, political rivalries, and competing personal interests, it is refreshing to recognize individuals whose achievements transcend self-interest. They deserve our appreciation, encouragement, and emulation. This season of reflection also brings back memories of my own journey. My formative years at Don Bosco taught me the value of discipline, hard work, technical competence, and respect for others. The Salesian tradition instilled lessons that extend beyond the classroom: that education must prepare young people not only to earn a living but also to become responsible members of society. I am particularly grateful to our rector, Fr. Felix Glowicki, SDB, who was our teacher in the bigger campus that was our school, and in our world as teenagers struggling to discover ourselves during our adolescent years. He sowed the seeds of faith in our youthful hearts by teaching us to appreciate plants and greenery and enjoy life’s beauty. He was kind and fatherly, a modern-day re-creation of Don Bosco himself, in the mold of our jolly Polish pope, his compatriot St. John Paul II. At the University of the Philippines, I encountered a wider world of ideas, intellectual inquiry, social engagement, and civic responsibility. UP challenged me to think critically, question assumptions, and appreciate the obligations that come with being educated. Its enduring influence lies in its insistence that learning must have a purpose beyond personal advancement. In my senior year, martial law was declared. I was among the first to be arrested; I was detained at the Camp Crame gymnasium for 47 days. At age 19, I experienced how it was to be deprived of personal liberty. The Asian Institute of Management further enriched this foundation. AIM sharpened my appreciation of leadership, strategic thinking, management excellence, and the importance of developing people and institutions. Its alumni community continues to demonstrate how professional competence can be harnessed for nation-building. My professional journey—from Far East Bank to AIM, and subsequently through various responsibilities in government—provided opportunities to translate these lessons into practice. Each institution and assignment presented distinct challenges and rewards. Business taught me the importance of efficiency and results. Academia reinforced the value of knowledge-sharing and developing future leaders. Government service brought me face to face with the complexities of public administration and the profound responsibility of serving citizens. My years in government, particularly in the administrations of Presidents Cory Aquino, Joseph Estrada, and Benigno Aquino III, remain an important part of this journey. They strengthened my conviction that public office is a trust, leadership must be accountable, and institutions must always be bigger than the individuals who temporarily lead them. Today, my responsibilities at the Manila Bulletin provide another meaningful platform for service. Journalism must inform, inspire, and empower. In an age of misinformation and rapidly changing technology, the obligation to uphold truth, credibility, and responsible public discourse has never been greater. As we welcome 2027, I carry forward the lessons of these experiences with humility and hope. We cannot change yesterday, but we can learn from it. We cannot predict tomorrow, but we can help shape it. Ultimately, a year well spent is not measured simply by what we have accomplished for ourselves. It is measured by what we have contributed to others. For all the people who have been part of this journey, I offer my heartfelt gratitude. May the coming year find us more discerning in our choices, more generous in our service, and more determined in making life better for every Juan and Juana de la Cruz. Happy New Year! Comments may be sent to sonnycoloma@gmail.com"
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "direct circuit open after repeated HTTP 403"
+    },
+    {
+      "id": "mb-un4yqy",
+      "source": "mb",
+      "title": "In the beginning was the word",
+      "summary": "REFLECTIONS TODAY As we stand at the threshold of a new year, the profound words of John 1:1-18 invite us to reflect on the nature of Christ and our journey of faith. “In the beginning was the Word”…",
+      "byline": "",
+      "section": "",
+      "published": "2026-12-30T16:05:00.000Z",
+      "firstSeen": "2026-12-30T16:31:31.155Z",
+      "url": "https://mb.com.ph/article/10950318/opinion/in-the-beginning-was-the-word",
+      "image": {
+        "src": "https://mb.com.ph/manilabulletin/uploads/images/2026/12/30/157380.webp",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "REFLECTIONS TODAY As we stand at the threshold of a new year, the profound words of John 1:1-18 invite us to reflect on the nature of Christ and our journey of faith. “In the beginning was the Word” (v 1). These opening words remind us that Christ is the eternal foundation of all creation—the Word made flesh, the Light that shines in darkness, and the embodiment of grace and truth. We give thanks to the Lord for the many blessings we have received this year. As we look back, we may recall joys, challenges, and moments of growth. This year may have also brought difficulties, uncertainties, and struggles. However, the promise of light remains a source of hope. As we face the unknowns of the upcoming year, let us hold fast to the truth that Christ’s light is always present, guiding us through the shadows. As we step into the new year, we are invited to anchor ourselves in the Word-made-flesh—his teachings, his love, and his promises. “From his fullness we have all received, grace in place of grace” (v. 16). As we close one chapter and begin another, let us reflect on the grace we have received in the past year—moments of kindness, forgiveness, and love. These gifts prepare us for the year ahead. We are encouraged to extend that same grace to others, serving as bearers of this light and sharing hope and love with those around us. First Reading • 1 Jn 2:18-21 Children, it is the last hour; and just as you heard that the antichrist was coming, so now many antichrists have appeared. Thus we know this is the last hour. They went out from us, but they were not really of our number; if they had been, they would have remained with us. Their desertion shows that none of them was of our number. But you have the anointing that comes from the Holy One, and you all have knowledge. I write to you not because you do not know the truth but because you do, and because every lie is alien to the truth. Responsorial Psalm • Ps 96 “Let the heavens be glad and the earth rejoice!” Gospel • Jn 1:1-18 In the beginning was the Word, and the Word was with God, and the Word was God. He was in the beginning with God. All things came to be through him, and without him nothing came to be. What came to be through him was life, and this life was the light of the human race; the light shines in the darkness, and the darkness has not overcome it (…) The true light, which enlightens everyone, was coming into the world. He was in the world, and the world came to be through him, but the world did not know him. He came to what was his own, but his own people did not accept him. But to those who did accept him he gave power to become children of God, to those who believe in his name, who were born not by natural generation nor by human choice nor by a man’s decision but of God. And the Word became flesh and made his dwelling among us, and we saw his glory, the glory as of the Father’s only-begotten Son, full of grace and truth. John testified to him and cried out, saying, “This was he of whom I said, ‘The one who is coming after me ranks ahead of me because he existed before me.’” From his fullness we have all received, grace in place of grace, because while the law was given through Moses, grace and truth came through Jesus Christ. No one has ever seen God. The only-begotten Son, God, who is at the Father’s side, has revealed him. Source: “365 Days with the Lord 2026,” St. Paul’s, 7708 St. Paul Rd., SAV, Makati City (Phils.); Tel.: 632-895-9701; E-mail: publishing@stpauls.ph; Website: http://www.stpauls.ph."
         }
       ],
       "truncated": true,
@@ -10702,23 +10666,23 @@
       "why": "direct circuit open after repeated HTTP 403"
     },
     {
-      "id": "mb-un4yqy",
+      "id": "mb-6xsalu",
       "source": "mb",
-      "title": "In the beginning was the word",
-      "summary": "REFLECTIONS TODAY As we stand at the threshold of a new year, the profound words of John 1:1-18 invite us to reflect on the nature of Christ and our journey of faith. “In the beginning was the Word”…",
+      "title": "Four wishes for the Philippines in 2027",
+      "summary": "DRIVING THOUGHTS As we gather tonight to welcome another year, many of us will wish for good health, financial security, happiness, and more opportunities for our families. But what about our…",
       "byline": "",
       "section": "",
       "published": "2026-12-30T16:05:00.000Z",
-      "firstSeen": "2026-12-30T16:31:31.155Z",
-      "url": "https://mb.com.ph/article/10950318/opinion/in-the-beginning-was-the-word",
+      "firstSeen": "2026-12-30T16:31:26.318Z",
+      "url": "https://mb.com.ph/article/10950321/opinion/four-wishes-for-the-philippines-in-2027",
       "image": {
-        "src": "https://mb.com.ph/manilabulletin/uploads/images/2026/12/30/157380.webp",
+        "src": "https://mb.com.ph/manilabulletin/uploads/images/2026/12/30/157386.webp",
         "caption": ""
       },
       "blocks": [
         {
           "type": "p",
-          "text": "REFLECTIONS TODAY As we stand at the threshold of a new year, the profound words of John 1:1-18 invite us to reflect on the nature of Christ and our journey of faith. “In the beginning was the Word” (v 1). These opening words remind us that Christ is the eternal foundation of all creation—the Word made flesh, the Light that shines in darkness, and the embodiment of grace and truth. We give thanks to the Lord for the many blessings we have received this year. As we look back, we may recall joys, challenges, and moments of growth. This year may have also brought difficulties, uncertainties, and struggles. However, the promise of light remains a source of hope. As we face the unknowns of the upcoming year, let us hold fast to the truth that Christ’s light is always present, guiding us through the shadows. As we step into the new year, we are invited to anchor ourselves in the Word-made-flesh—his teachings, his love, and his promises. “From his fullness we have all received, grace in place of grace” (v. 16). As we close one chapter and begin another, let us reflect on the grace we have received in the past year—moments of kindness, forgiveness, and love. These gifts prepare us for the year ahead. We are encouraged to extend that same grace to others, serving as bearers of this light and sharing hope and love with those around us. First Reading • 1 Jn 2:18-21 Children, it is the last hour; and just as you heard that the antichrist was coming, so now many antichrists have appeared. Thus we know this is the last hour. They went out from us, but they were not really of our number; if they had been, they would have remained with us. Their desertion shows that none of them was of our number. But you have the anointing that comes from the Holy One, and you all have knowledge. I write to you not because you do not know the truth but because you do, and because every lie is alien to the truth. Responsorial Psalm • Ps 96 “Let the heavens be glad and the earth rejoice!” Gospel • Jn 1:1-18 In the beginning was the Word, and the Word was with God, and the Word was God. He was in the beginning with God. All things came to be through him, and without him nothing came to be. What came to be through him was life, and this life was the light of the human race; the light shines in the darkness, and the darkness has not overcome it (…) The true light, which enlightens everyone, was coming into the world. He was in the world, and the world came to be through him, but the world did not know him. He came to what was his own, but his own people did not accept him. But to those who did accept him he gave power to become children of God, to those who believe in his name, who were born not by natural generation nor by human choice nor by a man’s decision but of God. And the Word became flesh and made his dwelling among us, and we saw his glory, the glory as of the Father’s only-begotten Son, full of grace and truth. John testified to him and cried out, saying, “This was he of whom I said, ‘The one who is coming after me ranks ahead of me because he existed before me.’” From his fullness we have all received, grace in place of grace, because while the law was given through Moses, grace and truth came through Jesus Christ. No one has ever seen God. The only-begotten Son, God, who is at the Father’s side, has revealed him. Source: “365 Days with the Lord 2026,” St. Paul’s, 7708 St. Paul Rd., SAV, Makati City (Phils.); Tel.: 632-895-9701; E-mail: publishing@stpauls.ph; Website: http://www.stpauls.ph."
+          "text": "DRIVING THOUGHTS As we gather tonight to welcome another year, many of us will wish for good health, financial security, happiness, and more opportunities for our families. But what about our collective wishes as Filipinos? What changes would we like to see in our country in 2027? Some of these wishes have been on our list for decades. Perhaps it is time to ask ourselves why they remain there — and what we can do to make them happen. Wish No. 1: That no parent will lose a child to fraternity hazing. The recent death of a University of the Philippines student in a suspected hazing incident has again brought the issue of fraternity traditions and accountability into public discussion. The Senate has begun an inquiry. Republic Act No. 11053, or the Anti-Hazing Act of 2018, prohibits all forms of hazing and imposes severe penalties. Fraternity initiation activities are allowed only if they do not constitute hazing and comply with regulatory requirements. The promise of lifelong connections with influential fraternity members continues to attract young people. And, of course, there is the sense of belonging that comes with membership. But does a young person need to endure pain or humiliation to earn the privilege of belonging? Surely, distinguished fraternity alumni can lead the way in ending this senseless tradition. Wish No. 2: That fewer Filipino families will go to bed hungry. Tonight, many of us will welcome the new year with an abundance of food. Yet, for millions of Filipinos, putting food on the table remains a daily struggle. The September 2026 Social Weather Stations survey found that 22.6 percent of Filipino families had experienced involuntary hunger at least once during the preceding three months, up from 20.3 percent in June. In Metro Manila, the figure was 27 percent. More than 512,000 households used food credits under the government's Walang Gutom Program in 2026. The sixth Walang Gutom Kitchen opened in Caloocan City on Dec. 16, with the government aiming to establish 12 kitchens nationwide by 2027. Then there is the school-based feeding program of the Department of Education, whose guidelines for school year 2026–2027 provide for 200 feeding days for targeted learners, subject to funding. Businesses, civic organizations, communities, and even individual families can initiate or support programs to fight hunger. Wish No. 3: That Filipino workers will find relief from high fuel prices. The year is ending with another increase in fuel prices. High fuel prices have taken a toll on household budgets, particularly those of salaried workers. Even those who do not own cars feel the effects through transportation costs and higher prices of goods. It is so easy to suggest — leave the car at home and take public transportation. But our public transportation system does not always offer a convenient or comfortable alternative. Buses and trains are crowded, and long lines snake around terminals. Then there is Metro Manila's choking traffic, which consumes productive time and takes a toll on one's well-being. Ultimately, we need an efficient, reliable, and affordable public transportation system. Wish No. 4: That road safety will become part of Filipino culture — starting with our children. The World Health Organization identifies road traffic injuries as the leading cause of death worldwide among children and young people aged five to 29. An estimated 1.16 million people died in road crashes in 2025. The Philippine Road Safety Action Plan 2023–2028 aims to reduce road traffic fatalities by 35 percent by 2028. Many organizations have made road safety education part of their corporate social responsibility (CSR) programs. It is time to integrate it into the basic education curriculum. While teachers devote time to that, attention should also be given to making roads around schools safe. Sidewalks occupied by vendors, parked motorcycles, and school shuttle vehicles force children to walk alongside moving vehicles. Need we emphasize the important role of government in road safety? Consistent enforcement of traffic regulations is a must! Children should be taught not only how to cross a street safely but also the values behind road safety — patience, courtesy, discipline, respect for rules, and respect for human life. We need not wait until a child is old enough to apply for a driver's license to start teaching road discipline. If we want a generation of disciplined motorists, we must raise a generation of responsible road users today. We may not see the fulfillment of all these wishes in 2027. But we can certainly see progress if we start acting on them. Tonight, as we raise our glasses to welcome another year, let us remember that a better country is not simply something we wish for. It is something we help build. Happy New Year!"
         }
       ],
       "truncated": true,
@@ -11718,7 +11682,7 @@
       "byline": "",
       "section": "",
       "published": "2026-12-30T16:00:00.000Z",
-      "firstSeen": "2026-12-31T05:01:16.678Z",
+      "firstSeen": "2026-12-31T05:31:19.870Z",
       "url": "https://mb.com.ph/article/10950324/business/pldt",
       "image": null,
       "blocks": [],
@@ -11735,7 +11699,7 @@
       "byline": "",
       "section": "",
       "published": "2026-12-30T15:49:09.000Z",
-      "firstSeen": "2026-12-31T05:01:07.244Z",
+      "firstSeen": "2026-12-31T05:31:09.983Z",
       "url": "https://www.abs-cbn.com/1756",
       "image": null,
       "blocks": [],
@@ -12040,7 +12004,7 @@
       "byline": "",
       "section": "",
       "published": "2026-12-30T15:45:56.000Z",
-      "firstSeen": "2026-12-31T05:01:10.836Z",
+      "firstSeen": "2026-12-31T05:31:10.051Z",
       "url": "https://www.abs-cbn.com/1802",
       "image": null,
       "blocks": [],
@@ -12057,7 +12021,7 @@
       "byline": "",
       "section": "",
       "published": "2026-12-30T15:45:14.000Z",
-      "firstSeen": "2026-12-31T05:01:12.637Z",
+      "firstSeen": "2026-12-31T05:31:11.899Z",
       "url": "https://www.abs-cbn.com/1751",
       "image": null,
       "blocks": [],
@@ -18471,56 +18435,6 @@
       "why": "headline only by design — this outlet blocks article pages"
     },
     {
-      "id": "mb-13jx3vb",
-      "source": "mb",
-      "title": "Parañaque mayor orders tighter security, strict firecracker watch for New Year",
-      "summary": "Parañaque City Mayor Edwin Olivarez has ordered heightened security, stricter enforcement of firecracker regulations, and intensified emergency preparations to ensure a safe, peaceful, and clean New…",
-      "byline": "",
-      "section": "",
-      "published": "2026-12-30T06:22:00.000Z",
-      "firstSeen": "2026-12-30T07:31:27.325Z",
-      "url": "https://mb.com.ph/article/10950297/philippines/metro-manila/paranaque-mayor-orders-tighter-security-strict-firecracker-watch-for-new-year",
-      "image": {
-        "src": "https://mb.com.ph/manilabulletin/uploads/images/2026/12/30/157353.webp",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "Parañaque City Mayor Edwin Olivarez has ordered heightened security, stricter enforcement of firecracker regulations, and intensified emergency preparations to ensure a safe, peaceful, and clean New Year celebration. Under the directive, the Parañaque City Police and barangay officials will conduct joint operations to strictly enforce firecracker regulations, particularly in areas previously identified as hotspots for illegal firecracker activities. Authorities were also instructed to respond immediately to reports of illegal firecracker use and indiscriminate firing of guns to prevent injuries and other incidents during the festivities. The Bureau of Fire Protection (BFP) has identified 31 types of illegal firecrackers, including oversized and overweight firecrackers containing more than 0.2 grams, or one-third of a teaspoon, of explosive materials. Also prohibited are firecrackers with fuses that burn for less than three seconds or more than six seconds, as well as those containing prohibited mixtures of phosphorus or chlorates. To strengthen fire prevention and emergency response, fire trucks will be deployed across the city's 16 barangays, particularly in designated firecracker zones, to ensure a swift response to fires and other emergencies. Olivarez also directed the Public Information Office and other concerned departments to intensify public awareness campaigns by releasing the locations and photographs of designated firecracker zones to guide residents and help prevent accidents. Meanwhile, the police will lead the campaign against indiscriminate firing of guns, with advisories reminding residents of its dangers and legal consequences. The City Health Office and Ospital ng Parañaque I and II were also ordered to place their medical personnel and facilities on heightened alert for possible emergencies, including firecracker-related injuries. The three health institutions were further instructed to promptly report injuries and other incidents recorded during the holiday celebrations. The City Environment and Natural Resources Office (CENRO) will oversee the safe and systematic collection of garbage and firecracker debris, particularly after the New Year festivities. Olivarez likewise ordered all frontline service offices to maintain heightened readiness throughout the holiday period to address residents' needs. These include the police, Barangay Peace and Order units, CENRO, Traffic and Parking Management Office, Tricycle Regulatory Office, Disaster Risk Reduction and Management Office, and city health services. Olivarez said the coordinated measures aim to protect lives, maintain peace and order, and ensure that residents welcome 2027 in a safe and orderly environment."
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "direct circuit open after repeated HTTP 403"
-    },
-    {
-      "id": "mb-d7dm1a",
-      "source": "mb",
-      "title": "LeBron's triple-double powers 76ers past Kings for third straight win",
-      "summary": "SACRAMENTO, California (AP) — LeBron James had a triple-double in his final game as a 41-year-old and the Philadelphia 76ers rolled to a 128-85 victory over the struggling Sacramento Kings on Tuesday…",
-      "byline": "",
-      "section": "",
-      "published": "2026-12-30T06:21:00.000Z",
-      "firstSeen": "2026-12-30T06:31:11.035Z",
-      "url": "https://mb.com.ph/article/10950293/sports/basketball/lebrons-triple-double-powers-76ers-past-kings-for-third-straight-win",
-      "image": {
-        "src": "https://mb.com.ph/manilabulletin/uploads/images/2026/12/30/157355.webp",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "SACRAMENTO, California (AP) — LeBron James had a triple-double in his final game as a 41-year-old and the Philadelphia 76ers rolled to a 128-85 victory over the struggling Sacramento Kings on Tuesday night, Dec. 29. James had 16 points, 10 rebounds and 11 assists to break his own record as the oldest player with a triple-double from Nov. 25 against Miami. Dominick Barlow scored a team-high 22 points as the Sixers took a 20-point lead in the first quarter and were never threatened, expanding the lead to 51 points in the fourth quarter. Philadelphia is 3-0 to start this five-game road trip. Darius Acuff Jr. and Malik Monk each scored 14 points to lead the Kings, who lost their fifth straight game and fell to 2-16 at home this season. James was in the lineup on the front end of a back to back on the night before his 42nd birthday after sitting out Sunday against the Los Angeles Clippers. Joel Embiid also played while Jaylen Brown sat out with a left hamstring injury. James even scored on a reverse alley-oop in the third quarter that drew cheers from the visiting crowd. There wasn't much drama in this game as the Sixers broke out to a 33-11 lead after one quarter. The biggest excitement came when James was hit in the head by Zach LaVine just 16 seconds into the game, prompting a review for a flagrant. It was ruled a common foul and James missed both free throws, delighting the fans who won free chicken. VJ Edgecombe then missed a breakaway windmill dunk attempt in the second quarter with Philadelphia up by 23, leading to James holding his nose in disgust and coach Nick Nurse calling a timeout. The Sixers led 62-32 at the half as the Kings matched their lowest scoring first half in 11 seasons at this arena. Meanwhile, Victor Wembanyama had 25 points, nine rebounds and seven blocks as the San Antonio Spurs built a big first-half lead and coasted to their sixth straight victory with a 123-104 win over the Memphis Grizzlies. Wembanyama sat out the Spurs win Sunday over Atlanta with a left ankle sprain. His blocks and presence in the middle led to a poor shooting night for the Grizzlies, who made 35% for the game, including just 22% in the first half. Dylan Harper had 20 points and six assists, while Stephon Castle finished with 19 points and eight assists. Carter Bryant had 18 points. Cedric Coward led Memphis with 19 points, and Isaiah Stewart added 16. Jaylen Wells scored 15 points and grabbed seven rebounds. San Antonio built its advantage to 30 in the first half, and Memphis got within 94-76 after three quarters. The Spurs scored 10 straight points early in the fourth to eliminate any Grizzlies threat. The Spurs, who sit atop of the Western Conference standings, defeated the Grizzlies 109-91 on Dec. 8. Wembanyama had 35 points, 14 rebounds and three blocks in the victory. While Memphis has been one of the league's surprises this season, it has struggled against the league's elite teams, going 2-8 against the top four teams in each conference. San Antonio's defense led to poor first-half for Memphis as the Grizzlies made only two of their first 22 shots. Meanwhile, San Antonio's shooting was hovering at 50%, helping the Spurs build a 22-point lead. The lead eventually would reach 65-35 at the break, a season-low for Memphis points in a half. In Los Angeles, Luka Doncic had 40 points and 10 assists in his dynamic return from a two-game injury absence, leading the Lakers to a 131-113 victory over the Houston Rockets. Doncic missed the Lakers’ showcase Christmas game with a bruised right quad and an illness, but the Slovenian superstar dropped an 18-point first quarter on the Rockets in his first appearance in six days. Doncic hit six 3-pointers and eventually topped 40 points for the league-best 11th time this season in just 26 appearances, becoming the first NBA player to get that many 40-point games in his first 26 games since James Harden in the 2019-20 season. Quentin Grimes scored 21 points while hitting seven 3-pointers without a miss, and Austin Reaves added 19 points in the Lakers' seventh win in nine games. At 25-8, Los Angeles solidified its hold on second place in the Western Conference after wrapping up a five-game holiday homestand by finishing off the third-place Rockets, who beat the Lakers in Houston last month. Alperen Sengun had 30 points and eight rebounds while Reed Sheppard scored a season-high 23 points for the Rockets, who have lost two straight since Christmas and five of eight overall. Kevin Durant scored 16 points, missing all five of his 3-point attempts. One game after Reaves dropped 40 points while playing through an illness, Doncic immediately resumed his dominance. The Lakers led by 12 in the first half, and they made a 9-0 run out of halftime to take a lead that dipped below double digits for only 21 seconds during the second half. Another 9-0 run put Los Angeles up by 19 with 10 minutes to play. Rockets forward Tari Eason sat out after injuring his thigh Sunday against Oklahoma City on a fourth-quarter play under the basket."
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "direct circuit open after repeated HTTP 403"
-    },
-    {
       "id": "abs-qxwtys",
       "source": "abs",
       "title": "Pamilihan ng paputok nasunog sa Carmen, Cebu",
@@ -18541,31 +18455,6 @@
       "fx": 6,
       "source_of_text": "summary",
       "why": "headline only by design — this outlet blocks article pages"
-    },
-    {
-      "id": "mb-q6utfl",
-      "source": "mb",
-      "title": "Another year to remember for Philippine sports",
-      "summary": "From Alex Eala’s rise in international tennis to Carlos Yulo’s golden campaign at the Asian Games, 2026 was another memorable year for Philippine sports as Filipino athletes continued to shine and…",
-      "byline": "",
-      "section": "",
-      "published": "2026-12-30T06:13:00.000Z",
-      "firstSeen": "2026-12-30T06:31:11.056Z",
-      "url": "https://mb.com.ph/article/10950291/sports/span-stylecolor-rgb0-0-0-font-family-gilroy-font-size-15px-font-weight-400-text-align-start-white-space-normal-display-inline-importantanother-year-to-remember-for-philippine-sportsspan",
-      "image": {
-        "src": "https://mb.com.ph/manilabulletin/uploads/images/2026/12/30/157351.webp",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "From Alex Eala’s rise in international tennis to Carlos Yulo’s golden campaign at the Asian Games, 2026 was another memorable year for Philippine sports as Filipino athletes continued to shine and bring pride to the country on the global stage. Eala’s breakthrough season stood out as she captured her maiden WTA 500 title at the Mubadala DC Open and made history as the first Filipina to reach the fourth round of Wimbledon. Starting the year at No. 53, she proved that she was a cut above the rest by climbing to a career-high No. 15 at the end of the season. Multiple world champion and Paris Olympics double gold medalist Carlos Yulo also took the spotlight this year, having finally conquered the Asian Games by winning gold medals in the men’s floor exercise and vault at Aichi-Nagoya, Japan to complete his major hardware collection. Not to be outdone, Chezka Centeno secured her third world title after capturing the WPA Women’s World 9-Ball Championship after defeating Kelly Fisher, while also securing the WPA World Teams Championship alongside Carlo Biado, Rubilen Amit and Jefrey Roda. Like Yulo, she also completed her collection of major titles after previously winning the world 9-ball and 10-ball crowns. The Philippine women’s football team also showed that its first World Cup appearance was no fluke by qualifying for the second time in the 2027 FIFA Women’s World Cup. They are bracketed with four-time champions United States, European powerhouse Sweden and world No. 17 Ireland. The year also saw the Philippine team collecting its biggest Asian Games medal haul in six decades. Led by Yulo, pole vaulter EJ Obiena and taekwondo jin Jeus Yape, the team amassed four gold, nine silver and 16 bronze medals for a total of 29 medals. Their younger counterparts also made waves in the Youth Olympics in Dakar, Senegal, with tracksters Naomi Cesar winning silver and Pi Durden Wangkay bagging the bronze for the country’s best-ever feat in the said event. Collegiate basketball and volleyball also remained one of the country’s biggest attractions, with University of the Philippines and Jose Rizal University reigning supreme in the UAAP and NCAA. It was the Maroons first title since winning it in 2024, while the Heavy Bombers finally snapped a 54-year title drought. Creamline, for its part, cemented its dynasty with a record 12th PVL title. Various sports also got its spotlight with the country’s hosting of several tournaments that include the East Asia Baseball Cup at the newly-renovated Rizal Memorial Ballpark, the World Surfing League in Siargao, the Philippine Women’s Tennis Open, the Asian Track Cycling Championships, and the AVC Women’s Nations Cup, to name a few."
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "direct circuit open after repeated HTTP 403"
     },
     {
       "id": "bbc-a5bwlz",
@@ -18899,28 +18788,6 @@
       "fx": 6,
       "source_of_text": "summary",
       "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
-    },
-    {
-      "id": "abs-ntpqej",
-      "source": "abs",
-      "title": "Sara Duterte: ‘Ako pa rin naman talaga ang vice president’",
-      "summary": "Former Vice President Sara Duterte on Tuesday said that she is still the second-highest official of the Philippines despite her conviction in her impeachment trial and her replacement by Vice…",
-      "byline": "",
-      "section": "",
-      "published": "2026-12-30T05:21:45.000Z",
-      "firstSeen": "2026-12-30T05:31:09.662Z",
-      "url": "https://www.abs-cbn.com/news/nation/2026/12/30/sara-duterte-ako-pa-rin-naman-talaga-ang-vice-president-1308",
-      "image": null,
-      "blocks": [
-        {
-          "type": "p",
-          "text": "Former Vice President Sara Duterte on Tuesday said that she is still the second-highest official of the Philippines despite her conviction in her impeachment trial and her replacement by Vice President Vicente Sotto III."
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "headline only by design — this outlet blocks article pages"
     },
     {
       "id": "grd-9uuvyy",
@@ -20014,31 +19881,6 @@
       "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
     },
     {
-      "id": "inqg-va2457",
-      "source": "inqg",
-      "title": "Taiwan rejects Trump’s claims that island is part of China",
-      "summary": "TAIPEI, Taiwan — Taiwan pushed back against U.S. President Donald Trump’s repeated suggestions that the self-ruled island is part of China, calling his comments “wrongful remarks” that don’t help…",
-      "byline": "dsanchez",
-      "section": "Asia & Pacific",
-      "published": "2026-12-29T20:04:35.000Z",
-      "firstSeen": "2026-12-30T12:31:24.601Z",
-      "url": "https://globalnation.inquirer.net/354163/taiwan-rejects-trumps-claims-that-island-is-part-of-china",
-      "image": {
-        "src": "https://globalnation.inquirer.net/files/2026/12/AP26363304833398.jpg",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "TAIPEI, Taiwan — Taiwan pushed back against U.S. President Donald Trump’s repeated suggestions that the self-ruled island is part of China, calling his comments “wrongful remarks” that don’t help them maintain global leadership in the semiconductor supply chain. Foreign Ministry spokesperson Hsiao Kuang-wei said Tuesday that Taiwan is capable of and committed to maintaining a"
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
-    },
-    {
       "id": "dw-civvkm",
       "source": "dw",
       "title": "After sweeping victories, Serbia's Student List must now get to work",
@@ -20311,143 +20153,6 @@
         {
           "type": "p",
           "text": "This article originally appeared in German."
-        }
-      ],
-      "truncated": false,
-      "fx": 6,
-      "source_of_text": "page"
-    },
-    {
-      "id": "grd-j8h9bi",
-      "source": "grd",
-      "title": "Number of Palestinians killed in Gaza passes 75,000 as girl, 10, is latest victim",
-      "summary": "<p>Death toll still rising since Gadi Eisenkot took power, with about 85 killed in airstrikes and shootings since 10 December</p><p>More than 75,000 Palestinians have been killed in Gaza since 2023,…",
-      "byline": "Jason Burke in Jerusalem and Seham Tantesh in Gaza",
-      "section": "Gaza",
-      "published": "2026-12-29T16:58:14.000Z",
-      "firstSeen": "2026-12-29T17:31:11.257Z",
-      "url": "https://www.theguardian.com/world/2026/dec/29/death-toll-rising-gaza-despite-change-israel-change-of-government",
-      "image": {
-        "src": "https://i.guim.co.uk/img/media/3ac05992266094b0bfba72bcf7d0f70607a9051b/480_0_4800_3840/master/4800.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=3e75ba2b629aae60e6b1509fa2a96fce",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "More than 75,000 Palestinians have been killed in Gaza since 2023, with about 85 people dying in airstrikes, bombardments and shootings since Israel’s new prime minister, Gadi Eisenkot, took power on 10 December."
-        },
-        {
-          "type": "p",
-          "text": "The latest victim was a 10-year-old girl killed by gunfire in northern Gaza, health officials said on Tuesday."
-        },
-        {
-          "type": "p",
-          "text": "Staff at al-Shifa hospital in Gaza City, which received her body, said the child, identified by the Palestinian news agency Wafa as Rawan al-Marnakh, died of wounds after Israeli troops shot her in the northern town of Beit Lahia. The Israeli military said it was not aware of her death."
-        },
-        {
-          "type": "p",
-          "text": "Other recent casualties include Anwar Abu Riyala, a 43-year-old nurse who was killed close to the “yellow line” that demarcates the roughly two-thirds of Gaza held by Israeli troops. About 2.3 million Palestinians live in harsh and overcrowded conditions in the remaining territory."
-        },
-        {
-          "type": "p",
-          "text": "Israel’s military said Riyala was shot when “troops operating in the northern Gaza Strip identified a suspect who crossed the yellow line and was engaging in suspicious activity”."
-        },
-        {
-          "type": "image",
-          "src": "https://i.guim.co.uk/img/media/6dfbb02886f3ff8e4dffa9bcb05f92013a2c130b/534_411_5352_4284/master/5352.jpg?width=445&dpr=1&s=none&crop=none",
-          "caption": "Mourners carry the shrouded body of 10-year-old Rawan al-Marnakh, who was reportedly shot in the head by Israeli forces west of Beit Lahia on Monday. Photograph: Omar Ashtawy/HL/Getty Images"
-        },
-        {
-          "type": "p",
-          "text": "Since the start of a ceasefire brokered by Donald Trump in October 2025, daily violence in Gaza has continued – albeit at lower intensity than during the two-year conflict."
-        },
-        {
-          "type": "p",
-          "text": "More than 1,700 Palestinians have been killed since the ceasefire came into force and, according to the conflict-monitoring organisation Acled, there have been almost 2,000 violent incidents in Gaza."
-        },
-        {
-          "type": "p",
-          "text": "The vast majority of the incidents involved Israeli forces although some were attacks by Hamas militants on gangs and other competitors in the territory or clashes with Israel-backed Palestinian militia. Ten Palestinians were killed in a spate of attacks on Saturday, officials in Gaza reported."
-        },
-        {
-          "type": "p",
-          "text": "Adnan Asliya, 32, who lives in a tent in a camp west of Gaza City because his home was destroyed during the war, was badly injured in an Israeli attack on 23 November."
-        },
-        {
-          "type": "p",
-          "text": "“I was on my way to the bakery when a car passing beside me was targeted. The explosion threw my face against a concrete block,” he said."
-        },
-        {
-          "type": "p",
-          "text": "“My family was told I had been killed, but God saved me. I lost my right eye and suffered fractures to my skull and jaw with shrapnel all over my body. I have three young children and feel responsible for them, especially as I still have a long treatment journey ahead of me.”"
-        },
-        {
-          "type": "p",
-          "text": "The attack in which Asliya was injured targeted a “terror operative”, Israeli military officials said at the time. It was part of a series of operations they claim killed dozens of Hamas militants, including some who took part in the Islamist organisation’s 2023 surprise attack on southern Israel. About 1,200 people were killed, mostly civilians, and 250 abducted in the 7 October attack, which triggered the latest conflict in Gaza."
-        },
-        {
-          "type": "p",
-          "text": "Analysts said the Israeli operations appeared to focus on individuals involved in Hamas’s financial operations in Gaza."
-        },
-        {
-          "type": "p",
-          "text": "Ahmed Majed Abu Salmiya, 22, from al-Shati refugee camp west of Gaza City, lost his brother, Odai, to injuries sustained in an explosion on 21 December."
-        },
-        {
-          "type": "p",
-          "text": "He said: “We were working inside our destroyed home, which had been struck earlier in 2025. We were cleaning it and clearing away the rubble. I was with my three sisters and my brother."
-        },
-        {
-          "type": "p",
-          "text": "“At first, I did not understand what had happened. There was an explosion and all I could see was dust rising around us. Lots of people were injured. Then people began arriving to rescue us, and ambulances came and took us to al-Shifa hospital. My brother died later from his wounds. His death was a terrible shock.”"
-        },
-        {
-          "type": "p",
-          "text": "Local officials and witnesses reported seven deaths in what they said were multiple Israeli strikes in Gaza that day, although there is no independent confirmation that all were directly caused by Israeli attacks. The number of Palestinians killed by unexploded ordnance hidden in rubble reached 1,000 in April and has risen steeply since."
-        },
-        {
-          "type": "p",
-          "text": "Along with daily airstrikes, residents and aid workers in Gaza continue to report shortages of basic items, including food, fuel, medicines and materials for shelter. Market prices for basic essentials, including cooking gas, are too high for most ordinary Palestinians."
-        },
-        {
-          "type": "p",
-          "text": "Storms and heavy rains have damaged or destroyed thousands of shelters, flooding the displacement camps where many Palestinians now live. Coastal areas such as al-Mawasi have suffered most, but many locations inland have also been affected."
-        },
-        {
-          "type": "p",
-          "text": "Gaza health authorities have reported at least four deaths from hypothermia, including those of newborns, after temperatures started dropping."
-        },
-        {
-          "type": "p",
-          "text": "Israel’s new government appeared to promise at least some humanitarian relief when it took power this month. The foreign minister, Yair Lapid, described the suffering of Palestinians in Gaza as “a human tragedy” that did not contribute to Israeli security."
-        },
-        {
-          "type": "p",
-          "text": "But there has been no loosening of Israeli restrictions on aid shipments into the territory, according to Ramiz Alakbarov, the UN’s top humanitarian envoy for Palestine."
-        },
-        {
-          "type": "p",
-          "text": "“We need them to open more crossings into Gaza, speed up clearances and allow enough supplies [to enter], including materials needed to repair water networks and provide mobile shelter,” he told journalists last week."
-        },
-        {
-          "type": "p",
-          "text": "Israel routinely stops or limits many essential goods entering Gaza on the grounds that they could be repurposed for military use. Targeted items range from vehicle parts and fuel oil to tent poles – which Israel claims could be used in tunnel construction by militants."
-        },
-        {
-          "type": "p",
-          "text": "Cogat, the Israeli defence ministry unit that controls access to Gaza, says it has “actively facilitated the humanitarian response” to the territory, with shipments of winter supplies including more than 126,000 tents."
-        },
-        {
-          "type": "p",
-          "text": "Broader progress on President Trump’s ceasefire deal has been stalled for months, with Israel saying it will not withdraw from territory in Gaza until Hamas disarms and Hamas in turn refusing to give up weapons until Israel withdraws."
-        },
-        {
-          "type": "p",
-          "text": "Israeli officials say the airstrikes aim to degrade Hamas’s military and administrative capabilities, forcing the organisation to make concessions and preventing efforts to rebuild."
-        },
-        {
-          "type": "p",
-          "text": "A fresh round of talks is scheduled for next month."
         }
       ],
       "truncated": false,
@@ -20881,6 +20586,31 @@
       "truncated": false,
       "fx": 6,
       "source_of_text": "page"
+    },
+    {
+      "id": "grd-b30ft3",
+      "source": "grd",
+      "title": "Choking fires, deadly heat and devastating floods: 2026 in extreme weather",
+      "summary": "<p>People around the world have contended with unprecedented weather events and their fatal effects caused by the climate catastrophe</p><p>After the world’s hottest summer since records began in…",
+      "byline": "Jonathan Watts; graphics by Sara Fiorillo",
+      "section": "Extreme weather",
+      "published": "2026-12-28T09:56:40.000Z",
+      "firstSeen": "2026-12-31T05:31:13.837Z",
+      "url": "https://www.theguardian.com/world/2026/nov/14/fires-heat-floods-extreme-weather-2026",
+      "image": {
+        "src": "https://i.guim.co.uk/img/media/91a483d5ba6d8f592762c799125eb6366c710585/407_0_2877_2302/master/2877.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=32a2aa31dd6ea4bdbb54046bfd1d6540",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "<p>People around the world have contended with unprecedented weather events and their fatal effects caused by the climate catastrophe</p><p>After the world’s hottest summer since records began in 1850, the death toll from extreme weather in 2026 is already in the high tens of thousands. That is a conservative estimate and is certain to rise much higher.</p><p>As <a href=\"https://www.theguardian.com/environment/2026/dec/10/truly-alarming-met-office-forecasts-2027-will-be-hottest-year-on-record\">scientists predict</a> 2027 will be even hotter, the Guardian looks back at a year of droughts, fires and floods as a reminder that unless the world takes urgent action to cut emissions, this disastrous year will be one of the best of the rest of our lives.</p> <a href=\"https://www.theguardian.com/world/2026/nov/14/fires-heat-floods-extreme-weather-2026\">Continue reading...</a>"
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "direct circuit open after repeated HTTP 403"
     },
     {
       "id": "grd-2il3vc",
