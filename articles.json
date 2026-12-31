@@ -1,6 +1,6 @@
 {
   "version": "0.17.20",
-  "updated": "2026-12-31T03:31:25.497Z",
+  "updated": "2026-12-31T03:40:31.532Z",
   "sources": [
     {
       "id": "inq",
@@ -59,7 +59,7 @@
       "summary": "MANILA, Philippines – The Registry of the International Criminal Court (ICC) has informed the Trial Chamber III of the appointment of two legal advisers for witnesses against former President Rodrigo…",
       "byline": "jvicente",
       "section": "Latest Global Nation Stories",
-      "published": "2026-12-31T03:31:11.259Z",
+      "published": "2026-12-31T03:40:17.185Z",
       "firstSeen": "2026-12-30T21:01:18.490Z",
       "url": "https://globalnation.inquirer.net/354251/duterte-case-2-witnesses-get-lawyers-against-self-incrimination",
       "image": {
@@ -84,7 +84,7 @@
       "summary": "Blizzard conditions and flooding hit California while southern areas prepare for heavy rain",
       "byline": "chitoDLV",
       "section": "Latest Global Nation Stories",
-      "published": "2026-12-31T03:31:09.399Z",
+      "published": "2026-12-31T03:40:15.355Z",
       "firstSeen": "2026-12-30T22:45:28.440Z",
       "url": "https://globalnation.inquirer.net/354255/blizzard-conditions-and-flooding-hit-california",
       "image": {
@@ -109,7 +109,7 @@
       "summary": "Pentagon says China has advanced its military capabilities as concerns grow over Taiwan",
       "byline": "chitoDLV",
       "section": "Asia & Pacific",
-      "published": "2026-12-31T03:31:07.908Z",
+      "published": "2026-12-31T03:40:13.599Z",
       "firstSeen": "2026-12-30T23:31:10.210Z",
       "url": "https://globalnation.inquirer.net/354263/pentagon-says-china-has-advanced-its-military-capabilities",
       "image": {
@@ -134,7 +134,7 @@
       "summary": "Social media ban for children under 15 goes into effect in Greece on New Year's Day",
       "byline": "chitoDLV",
       "section": "Europe",
-      "published": "2026-12-31T03:31:07.558Z",
+      "published": "2026-12-31T03:40:13.584Z",
       "firstSeen": "2026-12-31T00:01:15.495Z",
       "url": "https://globalnation.inquirer.net/354271/social-media-ban-for-children-under-15-goes-into-effect-in-greece",
       "image": {
@@ -159,7 +159,7 @@
       "summary": "SYDNEY, Australia — Revellers worldwide will bid farewell Thursday to 2026, a year in which war in the Middle East sent energy prices soaring, AI became ubiquitous in our lives and climate-linked…",
       "byline": "Dona Policar",
       "section": "World",
-      "published": "2026-12-31T03:31:07.486Z",
+      "published": "2026-12-31T03:40:13.521Z",
       "firstSeen": "2026-12-31T01:01:10.905Z",
       "url": "https://globalnation.inquirer.net/354285/world-bids-farewell-to-year-of-war-ai-fears-climate-devastation",
       "image": {
@@ -176,6 +176,28 @@
       "fx": 6,
       "source_of_text": "summary",
       "why": "doorway HTTP 403; direct HTTP 403"
+    },
+    {
+      "id": "abs-seza50",
+      "source": "abs",
+      "title": "Fastest ever: 2026 Jesus Nazareno Thanksgiving procession finishes in record 1 hour, 36 minutes",
+      "summary": "According to Quiapo Church, the andas carrying the image of Jesus Nazareno left the shrine at 11:35 p.m. on December 30 and returned at 1:12 a.m. on December 31.",
+      "byline": "",
+      "section": "",
+      "published": "2026-12-31T03:34:53.000Z",
+      "firstSeen": "2026-12-31T03:40:13.521Z",
+      "url": "https://www.abs-cbn.com/news/nation/2026/12/31/nazareno-thanksgiving-procession-finishes-in-record-1-hour-36-minutes-1134",
+      "image": null,
+      "blocks": [
+        {
+          "type": "p",
+          "text": "According to Quiapo Church, the andas carrying the image of Jesus Nazareno left the shrine at 11:35 p.m. on December 30 and returned at 1:12 a.m. on December 31."
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "headline only by design — this outlet blocks article pages"
     },
     {
       "id": "inq-bv5aq6",
@@ -200,7 +222,7 @@
       "truncated": true,
       "fx": 6,
       "source_of_text": "summary",
-      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
+      "why": "doorway HTTP 403; direct HTTP 403"
     },
     {
       "id": "rap-1pbzwie",
@@ -595,7 +617,7 @@
       "truncated": true,
       "fx": 6,
       "source_of_text": "summary",
-      "why": "direct circuit open after repeated HTTP 403"
+      "why": "direct HTTP 403"
     },
     {
       "id": "gma-1jk3dkf",
@@ -863,13 +885,80 @@
       "blocks": [
         {
           "type": "p",
-          "text": "Trump administration said to be frustrated by 10-month conflict and may act before Democrats seize control of Congress next week Donald Trump is considering new military strikes against Iran, several US media outlets reported on Wednesday, just days after ordering airstrikes on Cuba. The New York Times, Axios and Reuters reported that Trump was convening a meeting on Iran with his national security team on Wednesday at his Mar-a-Lago residence in Florida, a day after US officials led by Vice-president JD Vance met in Ohio with an Israeli national security delegation. Continue reading..."
+          "text": "Donald Trump is considering new military strikes against Iran, several US media outlets reported on Wednesday, just days after ordering airstrikes on Cuba."
+        },
+        {
+          "type": "p",
+          "text": "The New York Times, Axios and Reuters reported that Trump was convening a meeting on Iran with his national security team on Wednesday at his Mar-a-Lago residence in Florida, a day after US officials led by Vice-president JD Vance met in Ohio with an Israeli national security delegation."
+        },
+        {
+          "type": "p",
+          "text": "According to the Times, US administration officials have grown frustrated in recent weeks over Iranian attacks in the strait of Hormuz and a lack of a response from Tehran over negotiations about ending the simmering 10-month conflict. Citing unnamed Israeli defence officials, the Times reported that Israel has received updates indicating the US could launch a major attack."
+        },
+        {
+          "type": "p",
+          "text": "Axios quoted an unnamed US official as saying: “The president is weighing whether to launch new strikes in order to try and get the Iranians back to the negotiating table,” adding that “he hasn’t made a decision yet”."
+        },
+        {
+          "type": "p",
+          "text": "Trump has warned repeatedly that he could renew military operations against Iran ⁠after weeks of efforts to tighten economic pressure on Tehran."
+        },
+        {
+          "type": "p",
+          "text": "One person familiar with the National Security Council meeting, ⁠who spoke on condition of anonymity, told Reuters the officials were set ​to discuss the next ‌steps on Iran, ‌including potential military action. A second person, who also requested anonymity, said Cuba ‌could also be on the agenda."
+        },
+        {
+          "type": "p",
+          "text": "The developments come after Israel’s new prime minister, Gadi Eisenkot, met Trump last week at Mar-a-Lago, with the US president saying there were no plans to resume the war against Iran."
+        },
+        {
+          "type": "p",
+          "text": "Trump launched his ‌war against Iran in February, aiming to deny Tehran the ability to develop a nuclear weapon. Any ​action he orders now would face scrutiny by Democrats, who take control of the US Congress next week."
+        },
+        {
+          "type": "p",
+          "text": "Trump won a second term in 2024 after pledging to avoid new foreign wars, but ⁠launched the Iran campaign just over a year after resuming ​power."
+        },
+        {
+          "type": "p",
+          "text": "The war, ​which drove up US petrol ​prices, became a political liability for Republicans and ​contributed to their loss ‌of control ​of Congress ​in November’s midterm elections."
+        },
+        {
+          "type": "p",
+          "text": "Democratic lawmakers have criticised Trump’s use of force against Iran and now Cuba without their input and have promised investigations."
+        },
+        {
+          "type": "p",
+          "text": "Democrat Hakeem Jeffries, poised to be elected the first Black speaker of the House of Representatives, has promised a vote next week to restrict further military action, with US media reporting it could come as early as Tuesday."
+        },
+        {
+          "type": "p",
+          "text": "“The House can and will take action to stop the reckless and costly military adventurism,” Jeffries said."
+        },
+        {
+          "type": "p",
+          "text": "But any binding legislation curbing Trump’s military powers could face a presidential veto, requiring substantial Republican support to override."
+        },
+        {
+          "type": "p",
+          "text": "Major combat operations against Iran have been paused for a few months but multiple recent incidents have been recorded in the region, including a tanker docked at a Saudi refinery being struck by two drones."
+        },
+        {
+          "type": "p",
+          "text": "On Monday a drone attack on a vessel in the strait of Hormuz killed an Indian sailor, officials in New Delhi said."
+        },
+        {
+          "type": "p",
+          "text": "Trump’s consideration of new combat operations comes the same week that he launched airstrikes against a military facility in Havana, claiming Cuba was developing drones and other weapons that posed a security threat to the US."
+        },
+        {
+          "type": "p",
+          "text": "With Agence France-Presse and Reuters"
         }
       ],
-      "truncated": true,
+      "truncated": false,
       "fx": 6,
-      "source_of_text": "summary",
-      "why": "direct circuit open after repeated HTTP 403"
+      "source_of_text": "page"
     },
     {
       "id": "inq-1vkjssp",
@@ -1076,13 +1165,112 @@
       "blocks": [
         {
           "type": "p",
-          "text": "Customers of credit checking company, Equifax, also receive email about potentially fraudulent activity Get our breaking news email , free app or daily news podcast Woolworths says its two recent cyber-attacks have cost the company about $1bn in sales between 8 and 30 December. The Woolworths announcement to the ASX on New Year’s eve came as embattled retailer David Jones confirmed on Thursday it had temporarily paused gift card and reward point redemption after “suspected fraudulent activity”. Continue reading..."
+          "text": "Woolworths says its two recent cyber-attacks have cost the company about $1bn in sales between 8 and 30 December."
+        },
+        {
+          "type": "p",
+          "text": "The Woolworths announcement to the ASX on New Year’s eve came as embattled retailer David Jones confirmed on Thursday it had temporarily paused gift card and reward point redemption after “suspected fraudulent activity”."
+        },
+        {
+          "type": "p",
+          "text": "In its update to the ASX, Woolworths said of its losses, “approximately $860m relates to Australian Food, NZ$90m to New Zealand Food and $80m to Big W”."
+        },
+        {
+          "type": "p",
+          "text": "“The largest impact was in the pre-Christmas week as customer demand peaked and availability was most constrained. Since then, the daily sales impact has moderated slightly as availability has started to improve,” the statement read."
+        },
+        {
+          "type": "p",
+          "text": "Woolworths first told the public on 4 December that cybercriminals had hacked its customer database, compromising the personal details of up to 14 million Australian customers, including Everyday Rewards members."
+        },
+        {
+          "type": "p",
+          "text": "Days later, on 7 December, a Woolworths spokesperson said the company had “identified that a sample of data claimed to relate to our customers has been published online”, and that the data had not been verified. The next day, Woolworths shut down its online shopping services after a second cyber-attack."
+        },
+        {
+          "type": "p",
+          "text": "Hackers forced the company to take its website offline, and many internal systems were also hit, affecting everything from CCTV and labelling to distribution and temperature recording of hot chickens."
+        },
+        {
+          "type": "p",
+          "text": "The attacks also led Woolworths to pause its facial recognition trial while it restored its central systems. The company has said it intends to resume the trial as soon as possible."
+        },
+        {
+          "type": "p",
+          "text": "In another New Year’s Eve update, David Jones said in an email to customers it had temporarily paused gift card and reward point redemption after “suspected fraudulent activity”."
+        },
+        {
+          "type": "p",
+          "text": "The pause applied to all customers trying to cash out on gift cards, returns cards and David Jones Rewards, both online and in-store. The retailer said it did not “have a confirmed date for when redemptions will resume”, and balances on the cards would remain unaffected."
+        },
+        {
+          "type": "p",
+          "text": "In a statement to Guardian Australia, David Jones said it had launched an investigation."
+        },
+        {
+          "type": "p",
+          "text": "“We have recently identified a number of fraudulent David Jones gift cards that have been sold by an unauthorised third party. These cards have been placed on hold, and we are investigating how they were purchased and on-sold,” the statement said."
+        },
+        {
+          "type": "p",
+          "text": "“We are contacting customers whose orders were paid for with these cards, and our teams have been briefed to support any customers who try to use them.”"
+        },
+        {
+          "type": "p",
+          "text": "Customers who believe they may have bought one of these cards from a third party have been urged to contact the store."
+        },
+        {
+          "type": "p",
+          "text": "“We apologise for any inconvenience to our customers and thank them for their patience while we investigate,” the statement read."
+        },
+        {
+          "type": "p",
+          "text": "after newsletter promotion"
+        },
+        {
+          "type": "p",
+          "text": "The freeze came about almost two months after the 188-year-old retailer collapsed into voluntary administration on 5 November. Receivers FTI Consulting then did not adopt the loyalty program, which halted new sign-ups and the earning of points. Qantas Points also could no longer be earned at David Jones from 30 November."
+        },
+        {
+          "type": "p",
+          "text": "Customers of credit checking company, Equifax, have also received an email of fraudulent activity in relation to their accounts."
+        },
+        {
+          "type": "p",
+          "text": "In a statement, Equifax Australia said it was “aware that an unauthorised third party used credentials assigned to an Equifax Australia lending customer to access a number of individual credit files over a three-day period”."
+        },
+        {
+          "type": "p",
+          "text": "The ABC reported that at least 10 people were alerted that someone had tried to take out a $1,000 loan in their name with Pepper Money, a non-bank lender."
+        },
+        {
+          "type": "p",
+          "text": "In a statement to Guardian Australia, Pepper Money CEO Mario Rehayem said it “has not requested these credit checks and has no known relationship with these individuals”."
+        },
+        {
+          "type": "p",
+          "text": "“Importantly, no related Pepper Money loan applications have been received or submitted in relation to these credit enquiries, and there is no evidence that Pepper Money’s systems and customer database have been compromised,” Rehayem said."
+        },
+        {
+          "type": "p",
+          "text": "Equifax said it is investigating the incident and is working with customers to address further concerns."
+        },
+        {
+          "type": "p",
+          "text": "“The access credentials in question have been disabled and we are working with the relevant customer to understand how those credentials came to be used without authorisation,” its statement read."
+        },
+        {
+          "type": "p",
+          "text": "“Consumers whose credit information was accessed will be notified via mail, with blocks placed on their credit reports.”"
+        },
+        {
+          "type": "p",
+          "text": "The company said its internal investigations had “not revealed anything to suggest that the security of Equifax’s systems has been compromised”."
         }
       ],
-      "truncated": true,
+      "truncated": false,
       "fx": 6,
-      "source_of_text": "summary",
-      "why": "direct HTTP 403"
+      "source_of_text": "page"
     },
     {
       "id": "mb-4jshv9",
@@ -10803,7 +10991,7 @@
       "byline": "",
       "section": "",
       "published": "2026-12-30T16:00:00.000Z",
-      "firstSeen": "2026-12-31T03:31:16.702Z",
+      "firstSeen": "2026-12-31T03:40:24.379Z",
       "url": "https://mb.com.ph/article/10950324/business/pldt",
       "image": null,
       "blocks": [],
@@ -10820,7 +11008,7 @@
       "byline": "",
       "section": "",
       "published": "2026-12-30T15:49:09.000Z",
-      "firstSeen": "2026-12-31T03:31:07.486Z",
+      "firstSeen": "2026-12-31T03:40:13.584Z",
       "url": "https://www.abs-cbn.com/1756",
       "image": null,
       "blocks": [],
@@ -11125,7 +11313,7 @@
       "byline": "",
       "section": "",
       "published": "2026-12-30T15:45:56.000Z",
-      "firstSeen": "2026-12-31T03:31:07.558Z",
+      "firstSeen": "2026-12-31T03:40:13.620Z",
       "url": "https://www.abs-cbn.com/1802",
       "image": null,
       "blocks": [],
@@ -11142,7 +11330,7 @@
       "byline": "",
       "section": "",
       "published": "2026-12-30T15:45:14.000Z",
-      "firstSeen": "2026-12-31T03:31:08.344Z",
+      "firstSeen": "2026-12-31T03:40:15.624Z",
       "url": "https://www.abs-cbn.com/1751",
       "image": null,
       "blocks": [],
@@ -18709,28 +18897,6 @@
         {
           "type": "p",
           "text": "After making history on the international pageant scene, Miss Charm 2026 Apriel Smith is back home in Cebu. And the beauty queen, who won for the country its first Miss Charm title, got a grand homecoming she truly deserved."
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "headline only by design — this outlet blocks article pages"
-    },
-    {
-      "id": "abs-19tefgz",
-      "source": "abs",
-      "title": "Bambu Lab opens first authorized premium 3D printing store in the Philippines",
-      "summary": "Bambu Lab has opened its first Authorized Premium Store in the Philippines at SM North EDSA, bringing its desktop 3D printing technology closer to Filipino businesses, creators and hobbyists.",
-      "byline": "",
-      "section": "",
-      "published": "2026-12-30T05:11:34.000Z",
-      "firstSeen": "2026-12-30T05:31:13.604Z",
-      "url": "https://www.abs-cbn.com/lifestyle/2026/12/30/bambu-lab-opens-first-authorized-premium-3d-printing-store-in-the-philippines-1311",
-      "image": null,
-      "blocks": [
-        {
-          "type": "p",
-          "text": "Bambu Lab has opened its first Authorized Premium Store in the Philippines at SM North EDSA, bringing its desktop 3D printing technology closer to Filipino businesses, creators and hobbyists."
         }
       ],
       "truncated": true,
