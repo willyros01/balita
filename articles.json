@@ -1,6 +1,6 @@
 {
   "version": "0.17.20",
-  "updated": "2027-01-01T08:01:34.294Z",
+  "updated": "2027-01-01T08:31:18.923Z",
   "sources": [
     {
       "id": "inq",
@@ -59,7 +59,7 @@
       "summary": "HAVANA, Cuba — Cubans celebrated the New Year with anti-aircraft guns positioned in central Havana on Thursday, nervously wondering what 2027 will hold after US warplanes bombed the city. Weary from…",
       "byline": "Dona Policar",
       "section": "Americas",
-      "published": "2027-01-01T08:01:09.163Z",
+      "published": "2027-01-01T08:31:07.765Z",
       "firstSeen": "2027-01-01T01:31:21.686Z",
       "url": "https://globalnation.inquirer.net/354389/nervous-after-us-strikes-cubans-celebrate-new-year-with-guns-and-cakes",
       "image": {
@@ -84,7 +84,7 @@
       "summary": "TAIPEI, Taiwan — Taiwan&#8217;s President Lai Ching-te called for peace with China and preservation of the status quo on Friday in his annual New Year&#8217;s address, even as China&#8217;s President…",
       "byline": "dsanchez",
       "section": "Asia",
-      "published": "2027-01-01T08:01:07.370Z",
+      "published": "2027-01-01T08:31:06.120Z",
       "firstSeen": "2027-01-01T07:01:24.073Z",
       "url": "https://globalnation.inquirer.net/354394/taiwans-lai-calls-for-peace-with-china-as-xi-urges-reunification",
       "image": {
@@ -109,7 +109,7 @@
       "summary": "BEIJING — China vowed Friday to retaliate after Washington banned the sale of Chinese vehicles in the United States, denouncing the move as &#8220;vile.&#8221; President Donald Trump signed the…",
       "byline": "dsanchez",
       "section": "Latest Global Nation Stories",
-      "published": "2027-01-01T08:01:07.354Z",
+      "published": "2027-01-01T08:31:04.212Z",
       "firstSeen": "2027-01-01T07:31:06.285Z",
       "url": "https://globalnation.inquirer.net/354403/beijing-vows-countermeasures-after-us-bans-chinese-car-sales",
       "image": {
@@ -125,7 +125,7 @@
       "truncated": true,
       "fx": 6,
       "source_of_text": "summary",
-      "why": "doorway circuit open after repeated HTTP 403; direct HTTP 403"
+      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
     },
     {
       "id": "inqg-19jhdas",
@@ -134,7 +134,7 @@
       "summary": "HAVANA — Cuban Deputy Foreign Minister Carlos Fernández de Cossío on Thursday said “there’s the possibility of a structured, serious and responsible dialogue,” days after U.S. President Donald Trump…",
       "byline": "dsanchez",
       "section": "Americas",
-      "published": "2027-01-01T08:01:07.281Z",
+      "published": "2027-01-01T08:31:04.133Z",
       "firstSeen": "2027-01-01T08:01:07.281Z",
       "url": "https://globalnation.inquirer.net/354406/cuba-signals-potential-for-dialogue-after-us-strikes",
       "image": {
@@ -150,7 +150,480 @@
       "truncated": true,
       "fx": 6,
       "source_of_text": "summary",
+      "why": "doorway HTTP 403; direct HTTP 403"
+    },
+    {
+      "id": "inq-1e6jprp",
+      "source": "inq",
+      "title": "NBA: Devin Booker continues scoring spree as Suns beat Knicks",
+      "summary": "PHOENIX — Devin Booker continued his scoring spree with 37 points, Jamaree Bouyea added a season-high 16 off the bench and the Phoenix Suns beat the short-handed New York Knicks 121-102 in the NBA on…",
+      "byline": "",
+      "section": "",
+      "published": "2027-01-01T08:19:08.000Z",
+      "firstSeen": "2027-01-01T08:31:04.133Z",
+      "url": "https://sports.inquirer.net/713391/nba-devin-booker-continues-scoring-spree-as-suns-beat-knicks",
+      "image": {
+        "src": "https://sports.inquirer.net/files/2027/01/AP27001116345212-620x413.jpg",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "PHOENIX — Devin Booker continued his scoring spree with 37 points, Jamaree Bouyea added a season-high 16 off the bench and the Phoenix Suns beat the short-handed New York Knicks 121-102 in the NBA on Thursday night. The Suns have won eight of their last 10 games, including three in a row. The Knicks have lost five of seven. READ: NBA: Devin Booker helps Suns hold off Steph Curry-less Warriors Booker — who added nine assists — has been at his best over the past few weeks, averaging 34.1 points over a nine-game span coming into Thursday’s game. The five-time All-Star [&hellip;]... Keep on reading: NBA: Devin Booker continues scoring spree as Suns beat Knicks"
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
       "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
+    },
+    {
+      "id": "abs-ri5vx5",
+      "source": "abs",
+      "title": "Mother, son killed after truck hits motorcycle in Oriental Mindoro",
+      "summary": "A woman and her son were killed after a closed van truck rammed their motorcycle in Barangay Biga, Calapan City, Oriental Mindoro early Thursday morning, December 31.",
+      "byline": "",
+      "section": "",
+      "published": "2027-01-01T08:18:33.000Z",
+      "firstSeen": "2027-01-01T08:31:04.133Z",
+      "url": "https://www.abs-cbn.com/news/regions/2027/1/1/mother-son-killed-after-truck-hits-motorcycle-in-oriental-mindoro-1617",
+      "image": null,
+      "blocks": [
+        {
+          "type": "p",
+          "text": "A woman and her son were killed after a closed van truck rammed their motorcycle in Barangay Biga, Calapan City, Oriental Mindoro early Thursday morning, December 31."
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "headline only by design — this outlet blocks article pages"
+    },
+    {
+      "id": "inq-15f5dig",
+      "source": "inq",
+      "title": "Tarriela rejects China’s claim over coast guard patrols at Panatag Shoal",
+      "summary": "MANILA, Philippines — Philippine Coast Guard (PCG) spokesperson for the West Philippine Sea Rear Admiral Jay Tarriela on Friday disputed China’s justification for its latest coast guard patrols at…",
+      "byline": "dsanchez",
+      "section": "",
+      "published": "2027-01-01T08:13:14.000Z",
+      "firstSeen": "2027-01-01T08:31:04.212Z",
+      "url": "https://www.inquirer.net/500526/tarriela-rejects-chinas-claim-over-coast-guard-patrols-at-panatag-shoal/",
+      "image": {
+        "src": "https://www.inquirer.net/wp-content/uploads/2027/01/tarriela-01jan2027-620x413.jpg",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "MANILA, Philippines — Philippine Coast Guard (PCG) spokesperson for the West Philippine Sea Rear Admiral Jay Tarriela on Friday disputed China’s justification for its latest coast guard patrols at Panatag (Scarborough) Shoal, rejecting Beijing’s claim of territorial waters around the feature."
+        },
+        {
+          "type": "p",
+          "text": "In a New Year’s message addressed to Chinese Ambassador to the Philippines Jing Quan, Tarriela urged Beijing to stop making false maritime claims, violating international law and interfering with Filipino fishers."
+        },
+        {
+          "type": "p",
+          "text": "“Stop the lies. There is no ‘territorial sea of China’ at Bajo de Masinloc,” Tarriela said in a Facebook post."
+        },
+        {
+          "type": "p",
+          "text": "His remarks came after the Chinese Embassy in Manila on Thursday said the China Coast Guard (CCG) conducted law enforcement patrols around Panatag Shoal on Dec. 30."
+        },
+        {
+          "type": "p",
+          "text": "The embassy claimed that the patrols were conducted in accordance with Chinese domestic laws and that the CCG had taken measures against vessels engaged in what it described as illegitimate activities."
+        },
+        {
+          "type": "p",
+          "text": "China also announced separate combat readiness patrols by its naval and air forces around the shoal on the same day."
+        },
+        {
+          "type": "p",
+          "text": "China’s People’s Liberation Army (PLA) Southern Theater Command said it had intensified such patrols since December to strengthen its control over the surrounding waters and airspace."
+        },
+        {
+          "type": "p",
+          "text": "The Armed Forces of the Philippines (AFP), however, said on Wednesday that it had not monitored such military activity around Panatag Shoal on Dec. 29 and 30."
+        },
+        {
+          "type": "h",
+          "text": "Maritime claims"
+        },
+        {
+          "type": "p",
+          "text": "Tarriela pointed out that Panatag Shoal, also known locally as Bajo de Masinloc, lies about 230 kilometers off Zambales, within the Philippines’ exclusive economic zone (EEZ), and nearly 926 km from China’s Hainan province."
+        },
+        {
+          "type": "p",
+          "text": "“Calling it ‘Huangyan Dao’ does not make it yours,” he said, referring to Beijing’s name for the shoal."
+        },
+        {
+          "type": "p",
+          "text": "Tarriela also urged China to comply with the United Nations Convention on the Law of the Sea (Unclos), which Beijing ratified in 1996."
+        },
+        {
+          "type": "p",
+          "text": "“Your domestic laws cannot override international law,” he said."
+        },
+        {
+          "type": "p",
+          "text": "The 2016 arbitral award invalidated China’s claims to historic rights over resources within its nine-dash line insofar as they exceeded maritime entitlements under Unclos."
+        },
+        {
+          "type": "p",
+          "text": "The tribunal also found that China had unlawfully prevented Filipino fishers from exercising their traditional fishing rights at Panatag Shoal, although it did not rule on territorial sovereignty over the feature."
+        },
+        {
+          "type": "p",
+          "text": "Beijing continues to reject the legally binding ruling."
+        },
+        {
+          "type": "p",
+          "text": "Tarriela accused the CCG and Chinese maritime militia of carrying out unlawful activities against Filipino fishers who had relied on the shoal for generations."
+        },
+        {
+          "type": "p",
+          "text": "“A new year is a good time to start telling the truth,” he said. /das"
+        },
+        {
+          "type": "p",
+          "text": "For comprehensive coverage, in-depth analysis, visit our special page for West Philippine Sea updates. Stay informed with articles, videos, and expert opinions."
+        }
+      ],
+      "truncated": false,
+      "fx": 6,
+      "source_of_text": "page"
+    },
+    {
+      "id": "inq-1b9rnl6",
+      "source": "inq",
+      "title": "Reymart Gaballo beats Kazuto Ioka by first-round stoppage",
+      "summary": "MANILA, Philippines — Filipino boxer Reymart Gaballo welcomed the New Year with a bang. Gaballo scored a first-round technical knockout victory over Japan&#8217;s Kazuto Ioka on New Year&#8217;s Eve…",
+      "byline": "",
+      "section": "",
+      "published": "2027-01-01T08:13:11.000Z",
+      "firstSeen": "2027-01-01T08:31:05.210Z",
+      "url": "https://sports.inquirer.net/713386/reymart-gaballo-beats-kazuto-ioka-by-first-round-stoppage",
+      "image": {
+        "src": "https://sports.inquirer.net/files/2027/01/981579879_1206977498349126_4568691636080389674_n-e1798790982807-620x464.jpeg",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "MANILA, Philippines — Filipino boxer Reymart Gaballo welcomed the New Year with a bang. Gaballo scored a first-round technical knockout victory over Japan&#8217;s Kazuto Ioka on New Year&#8217;s Eve in their International Boxing Federation bantamweight title eliminator in Tokyo. READ: Reymart Gaballo savors close victory amid criticisms Gaballo showed his aggressiveness right from the get-go and knocked down the Japanese twice in the first round. Ioka&#8217;s corner opted to stop the fight after the first round, handing Gaballo the victory. Gaballo’s record improved to 32-2 with 27 knockouts and is set to claim the No. 2 spot in the IBF bantamweight [&hellip;]... Keep on reading: Reymart Gaballo beats Kazuto Ioka by first-round stoppage"
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
+    },
+    {
+      "id": "mb-1a52u5y",
+      "source": "mb",
+      "title": "Man missing since Christmas Day found dead, killed by brother-in-law, body tossed in dumpsite in Quezon",
+      "summary": "PANUKULAN, Quezon – A man reported missing on Christmas Day was allegedly killed by brother-in-law and his body was thrown in a dumpsite, covered with discarded diapers and other waste materials, in…",
+      "byline": "",
+      "section": "",
+      "published": "2027-01-01T08:12:00.000Z",
+      "firstSeen": "2027-01-01T08:31:04.199Z",
+      "url": "https://mb.com.ph/article/10950425/philippines/national/man-missing-since-christmas-day-found-dead-killed-by-brother-in-law-body-tossed-in-dumpsite-in-quezon",
+      "image": {
+        "src": "https://mb.com.ph/manilabulletin/uploads/images/2027/01/01/157600.webp",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "PANUKULAN, Quezon – A man reported missing on Christmas Day was allegedly killed by brother-in-law and his body was thrown in a dumpsite, covered with discarded diapers and other waste materials, in Purok 6, Barangay Calasumanga, here, on New Year’s Eve. Police identified the victim as Lito, a resident of the barangay. The victim’s sister reported him missing to police on Dec. 25. Investigation said Lito expressed intention to leave their residence due to frequent disagreements with the suspect John, the victim’s brother-in-law. Ofelia, the victim's live-in partner and sister of the suspect, said John confessed to their family that he killed Lito and threw and concealed his body in a dumpsite. The family discovered the body of the victim with 16 stab wounds at about 4:30 p.m. The suspect fled and a follow-up investigation is ongoing. He faces appropriate charges."
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "direct circuit open after repeated HTTP 403"
+    },
+    {
+      "id": "rap-15v62wy",
+      "source": "rap",
+      "title": "Rizal Memorial Football Stadium eyes rebirth without erasing history",
+      "summary": "Stadium modernization doesn’t have to erase history — many projects preserve architectural details, historic sites, and cultural ties so landmarks can evolve while still representing their communities",
+      "byline": "Rappler.com",
+      "section": "Human Interest",
+      "published": "2027-01-01T08:10:11.000Z",
+      "firstSeen": "2027-01-01T08:31:04.133Z",
+      "url": "https://www.rappler.com/people/human-interest/rizal-memorial-football-stadium-renovation-history/",
+      "image": {
+        "src": "https://www.rappler.com/tachyon/2026/11/Rizal-Memorial-Stadium-footnall-track-oval.jpeg",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "LANDMARK. An aerial view of the Rizal Memorial Stadium in Manila."
+        },
+        {
+          "type": "p",
+          "text": "WIKIMEDIA COMMONS"
+        },
+        {
+          "type": "p",
+          "text": "Stadium modernization doesn’t have to erase history — many projects preserve architectural details, historic sites, and cultural ties so landmarks can evolve while still representing their communities"
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "Rizal Memorial Stadium, a historic venue in the Philippines, is set for a major transformation into a modern football-specific stadium, supported by FIFA and local sports organizations, with no cost to the government.",
+            "The redevelopment, which includes a natural-grass pitch and improved facilities, aims to enhance the matchday experience and address accessibility issues, with construction expected to begin in 2027.",
+            "This transformation is particularly significant following the Philippine women's national football team's consecutive qualifications for the FIFA Women's World Cup, highlighting the growing prominence of football in the country."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "This is AI-generated. Read the article for full context. Report any errors."
+        },
+        {
+          "type": "p",
+          "text": "For more than nine decades, Rizal Memorial Stadium has stood as a monument to Philippine sporting history, witnessing legendary athletic performances and unforgettable moments that helped shape the nation’s sporting identity."
+        },
+        {
+          "type": "p",
+          "text": "Now, the iconic stadium in Manila, is preparing for its most ambitious transformation since opening in 1934 at no cost to the Philippine government."
+        },
+        {
+          "type": "p",
+          "text": "Under a landmark redevelopment initiative supported by FIFA, the Philippine Sports Commission (PSC), and the Philippine Football Federation (PFF), Rizal Memorial is set to become a modern, football-specific stadium, with its historic athletics track giving way to grandstands closer to the playing field and facilities designed for international football competitions."
+        },
+        {
+          "type": "p",
+          "text": "An article published by SportsRender, titled “From Athletics Tracks to Pure Football: 10 Stadiums That Changed Completely,” illustrates how several prominent stadiums successfully transitioned from multipurpose arenas into football-specific venues while preserving its legacy, offering valuable lessons for Rizal Memorial’s planned transformation."
+        },
+        {
+          "type": "p",
+          "text": "Far from being an isolated undertaking, the transformation follows a worldwide trend in stadium redevelopment, where aging multipurpose sporting venues have been converted into world-class football arenas while maintaining connections to their historical identities."
+        },
+        {
+          "type": "p",
+          "text": "From Budapest and Turin to Marseille and Warsaw, some of football’s most recognizable stadiums have undergone dramatic reinventions."
+        },
+        {
+          "type": "p",
+          "text": "For decades, athletics tracks were standard features of major stadiums, allowing venues to accommodate multiple sports. But as football evolved into a global spectator industry, stadium designers increasingly recognized that running tracks created considerable distance between supporters and the action, diminishing visibility, atmosphere, and the overall matchday experience."
+        },
+        {
+          "type": "p",
+          "text": "The experiences of these countries demonstrate that stadium modernization does not necessarily require abandoning history. Although some projects involved replacing old structures entirely, others preserved architectural elements, historical locations, and cultural connections, allowing sporting landmarks to evolve while continuing to represent the communities they serve."
+        },
+        {
+          "type": "image",
+          "src": "https://www.rappler.com/tachyon/2026/11/Rizal-Memorial-Stadium-footnall-track-oval.jpeg?fit=449%2C449",
+          "caption": "Is the Rizal Memorial track oval worth sacrificing for a modern football stadium?"
+        },
+        {
+          "type": "p",
+          "text": "For the Philippines, Rizal Memorial’s redevelopment presents a comparable opportunity. The FIFA-supported initiative, formalized in November 2026, includes the stadium’s modernization and the construction of three regional football training centers in Luzon, Bacolod, and Cagayan de Oro, potentially strengthening football development beyond Metro Manila."
+        },
+        {
+          "type": "p",
+          "text": "Approximately US$13 million has been earmarked for the stadium redevelopment, part of a broader FIFA investment package reported at US$20 million to US$25 million. The proposed improvements include a natural-grass pitch, modern grandstands, upgraded spectator facilities, and a seating capacity of approximately 20,000 to 25,000, with construction targeted to begin in 2027."
+        },
+        {
+          "type": "p",
+          "text": "The redevelopment will also address one of the major concerns surrounding Rizal Memorial Stadium: parking and accessibility."
+        },
+        {
+          "type": "p",
+          "text": "Under the proposed world-class master plan, nearby SM Harrison will provide parking spaces for stadium spectators, while an elevated pedestrian walkway from Taft Avenue will offer convenient and safer access to the venue."
+        },
+        {
+          "type": "p",
+          "text": "SM has allocated a total of 3,772 parking slots, with provisions for future expansion as SMDC developments rise in the surrounding area."
+        },
+        {
+          "type": "p",
+          "text": "These improvements are envisioned to ease traffic congestion, improve crowd movement, and create a more seamless matchday experience, ensuring that the transformation extends beyond the football pitch to the surrounding urban infrastructure."
+        },
+        {
+          "type": "p",
+          "text": "The urgency of developing a world-class football stadium has become even more compelling following the Philippine women’s national football team’s historic qualification for the FIFA Women’s World Cup for the second consecutive time."
+        },
+        {
+          "type": "p",
+          "text": "After their groundbreaking debut in 2023, the Filipinas secured their place in the 2027 tournament in Brazil, cementing what is arguably the greatest achievement in Philippine football history."
+        },
+        {
+          "type": "p",
+          "text": "Their back-to-back World Cup qualifications represent an unprecedented milestone for a country long considered an emerging football nation, proving that Filipino footballers can compete on the world’s biggest stage."
+        },
+        {
+          "type": "p",
+          "text": "This remarkable accomplishment makes the transformation of Rizal Memorial all the more significant, providing a fitting home for a national football program that has already achieved what previous generations could only dream of. – Rappler.com"
+        }
+      ],
+      "truncated": false,
+      "fx": 6,
+      "source_of_text": "page"
+    },
+    {
+      "id": "inq-byhmy0",
+      "source": "inq",
+      "title": "Baguio City: Only 1 fireworks-related injury during New Year celebration",
+      "summary": "BAGUIO CITY &#8211; Only one fireworks-related injury was recorded here during the New Year&#8217;s Day celebration. As of 8:13 am on Friday (January 1), four Baguio residents were listed in the…",
+      "byline": "",
+      "section": "",
+      "published": "2027-01-01T08:08:06.000Z",
+      "firstSeen": "2027-01-01T08:31:06.160Z",
+      "url": "https://newsinfo.inquirer.net/2366205/baguio-city-only-1-fireworks-related-injury-during-new-year-celebration",
+      "image": {
+        "src": "https://newsinfo.inquirer.net/files/2022/09/Benguet-map-filephoto-091122-300x171.jpg",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "BAGUIO CITY &#8211; Only one fireworks-related injury was recorded here during the New Year&#8217;s Day celebration. As of 8:13 am on Friday (January 1), four Baguio residents were listed in the city&#8217;s fireworks injury surveillance report. However, only one of the incidents occurred in Baguio, while the other three took place in the provinces of La Union and Benguet. The fireworks-related case in Baguio involved a 26-year-old man from Barangay Camp 7, along Kennon Road, whose arms and legs were struck by kwitis (skyrocket). He sought medical attention at 12:54 a.m.on January 1. Outside Baguio, a 19-year-old man from Barangay Guisad [&hellip;]... Keep on reading: Baguio City: Only 1 fireworks-related injury during New Year celebration"
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
+    },
+    {
+      "id": "inq-rfiav8",
+      "source": "inq",
+      "title": "Gov’t workers’ pay hike: Final tranche takes effect Jan. 1, 2027",
+      "summary": "CEBU CITY, Philippines — Civilian government employees nationwide are set to receive higher pay starting today, Jan. 1, 2027, as the fourth and final tranche of the government’s updated salary…",
+      "byline": "jleyson",
+      "section": "",
+      "published": "2027-01-01T08:05:04.000Z",
+      "firstSeen": "2027-01-01T08:31:07.812Z",
+      "url": "https://cebudailynews.inquirer.net/798985/govt-workers-pay-hike-final-tranche-takes-effect-jan-1-2027",
+      "image": {
+        "src": "https://cebudailynews.inquirer.net/files/2027/01/towfiqu-barbhuiya-jpqyfK7GB4w-unsplash-1-620x414.jpg",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "CEBU CITY, Philippines — Civilian government employees nationwide are set to receive higher pay starting today, Jan. 1, 2027, as the fourth and final tranche of the government’s updated salary schedule takes effect."
+        },
+        {
+          "type": "p",
+          "text": "The adjustment completes the four-year compensation hike mandated under Executive Order (EO) No. 64, series of 2024, signed by President Ferdinand Marcos Jr. in August 2024."
+        },
+        {
+          "type": "p",
+          "text": "Rolled out annually every January from 2024 to 2027, the order aims to keep government compensation competitive and help public servants cope with inflation and rising costs of living."
+        },
+        {
+          "type": "h",
+          "text": "Updated monthly rates"
+        },
+        {
+          "type": "p",
+          "text": "Under the fourth tranche schedule released for 2027, monthly basic salaries are determined by an employee’s Salary Grade (SG) and Step. Key rates include:"
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "Salary Grade 1 (lowest tier): P15,208 (Step 1) to P16,030 (Step 8)",
+            "Salary Grade 11: P33,387 (Step 1) to P35,292 (Step 8)",
+            "Salary Grade 15: P44,148 (Step 1) to P47,172 (Step 8)",
+            "Salary Grade 33 (highest tier): P459,469 (Step 1) to P472,641 (Step 2)"
+          ]
+        },
+        {
+          "type": "h",
+          "text": "Who are covered?"
+        },
+        {
+          "type": "p",
+          "text": "The increase applies to all civilian government personnel, including regular, casual, contractual, appointive, elective, full-time, or part-time, across the executive, legislative, and judicial branches, as well as constitutional commissions, state universities and colleges (SUCs), and local government units (LGUs). Certain government-owned or -controlled corporations (GOCCs) not covered by separate pay laws are also included."
+        },
+        {
+          "type": "p",
+          "text": "For LGU employees, actual implementation depends on each local government’s class and financial capability under the Local Government Code."
+        },
+        {
+          "type": "p",
+          "text": "Excluded from EO No. 64 are:"
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "Military and uniformed personnel, who follow a separate base pay schedule",
+            "GOCCs already covered by the separate Compensation and Position Classification System (CPCS) approved by the Governance Commission for GOCCs",
+            "Job Order, Contract of Service workers, and consultants, as they do not have an employer-employee relationship with the government"
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Following the 2027 tranche taking effect, all four scheduled increases under EO No. 64 have been fulfilled. Any future across-the-board salary hike for government workers will require a new law from Congress or a new executive order."
+        },
+        {
+          "type": "p",
+          "text": "Government employees are advised to check their latest payslip or appointment papers to confirm their Salary Grade and Step, and coordinate with their agency’s human resources or budget office regarding payroll implementation timelines."
+        }
+      ],
+      "truncated": false,
+      "fx": 6,
+      "source_of_text": "page"
+    },
+    {
+      "id": "grd-le46am",
+      "source": "grd",
+      "title": "‘I’ve completely stopped using the oven’: how British households cope with ever-higher energy bills",
+      "summary": "<p>Even before the 26% Ofgem price cap rise some people were finding normal activities such as cooking and putting on the heating out of reach</p><p>Energy bills for millions of British households…",
+      "byline": "Jane Clinton",
+      "section": "Energy bills",
+      "published": "2027-01-01T08:00:14.000Z",
+      "firstSeen": "2027-01-01T08:31:04.226Z",
+      "url": "https://www.theguardian.com/money/2027/jan/01/how-readers-cope-with-ever-higher-energy-bills",
+      "image": {
+        "src": "https://i.guim.co.uk/img/media/3538c16a1da34a9eecac3a188917c025d7a29d4b/642_23_6172_4940/master/6172.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=6806490dc8241918efc4bea7c9aa8381",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "<p>Even before the 26% Ofgem price cap rise some people were finding normal activities such as cooking and putting on the heating out of reach</p><p>Energy bills for millions of British households are due to leap from Friday, as the Ofgem price cap <a href=\"https://www.theguardian.com/business/2026/dec/31/uk-rise-energy-bills-gas-electricity-price-cap\">rises by 26%</a> to the equivalent of £2,166 for a typical household’s annual use of gas and electricity.</p><p>Many have been left worrying about how they are going to afford to heat and light their homes, while others have fixed their tariff to try to reduce the hit. Here are responses from some of those who got in touch via an online callout asking about preparations for the impending rise.</p> <a href=\"https://www.theguardian.com/money/2027/jan/01/how-readers-cope-with-ever-higher-energy-bills\">Continue reading...</a>"
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "direct circuit open after repeated HTTP 403"
+    },
+    {
+      "id": "grd-1yyj4dy",
+      "source": "grd",
+      "title": "UK launches tariffs on high-carbon imports to level playing field for domestic firms",
+      "summary": "<p>Green levies will initially cover aluminium, cement, fertiliser, hydrogen, iron and steel</p><p>High-carbon goods imported into the UK are to face financial penalties for the first time, based on…",
+      "byline": "Fiona Harvey Environment editor",
+      "section": "Greenhouse gas emissions",
+      "published": "2027-01-01T08:00:13.000Z",
+      "firstSeen": "2027-01-01T08:31:06.157Z",
+      "url": "https://www.theguardian.com/environment/2027/jan/01/uk-launches-tariffs-on-high-carbon-imports",
+      "image": {
+        "src": "https://i.guim.co.uk/img/media/990c6efcbd756384530aa2d46fdff72bd1edc1b7/960_0_4566_3656/master/4566.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=67544d45da4d09bf2b736b95b7c69be9",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "<p>Green levies will initially cover aluminium, cement, fertiliser, hydrogen, iron and steel</p><p>High-carbon goods imported into the UK are to face financial penalties for the first time, based on their impact on the climate.</p><p>However, some experts have warned that developing countries could be placed at a disadvantage by the UK’s new system of green tariffs and say it should be adjusted.</p> <a href=\"https://www.theguardian.com/environment/2027/jan/01/uk-launches-tariffs-on-high-carbon-imports\">Continue reading...</a>"
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "direct circuit open after repeated HTTP 403"
     },
     {
       "id": "inqg-au4t81",
@@ -200,7 +673,57 @@
       "truncated": true,
       "fx": 6,
       "source_of_text": "summary",
-      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
+      "why": "doorway HTTP 403; direct HTTP 403"
+    },
+    {
+      "id": "grd-4jib5z",
+      "source": "grd",
+      "title": "‘Significant’ operation under way in WA as police hunt for allegedly armed man after person dies",
+      "summary": "<p>Western Australian police are searching for Tristan Lemuel Archer, 37, in Wagin and Dumbleyung south of Perth</p><ul><li><p>Get our <a…",
+      "byline": "Australian Associated Press",
+      "section": "Western Australia",
+      "published": "2027-01-01T07:48:50.000Z",
+      "firstSeen": "2027-01-01T08:31:04.206Z",
+      "url": "https://www.theguardian.com/australia-news/2027/jan/01/significant-police-operation-in-hunt-for-allegedly-armed-man-after-person-dies-ntwnfb",
+      "image": {
+        "src": "https://i.guim.co.uk/img/media/8b6daa46d8e37d5233b03f8087f131537ff640e0/92_0_765_612/master/765.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=7afd0df5b68e03bb33f2dc224e221252",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "<p>Western Australian police are searching for Tristan Lemuel Archer, 37, in Wagin and Dumbleyung south of Perth</p><ul><li><p>Get our <a href=\"https://www.theguardian.com/email-newsletters?CMP=cvau_sfl\">breaking news email</a>, <a href=\"https://app.adjust.com/w4u7jx3\">free app</a> or <a href=\"https://www.theguardian.com/australia-news/series/full-story?CMP=cvau_sfl\">daily news podcast</a></p></li></ul><p>An urgent police operation is under way to find an armed man suspected of assaulting two people, leaving one dead.</p><p>Significant police resources are being sent to the regional Western Australian towns of Wagin and Dumbleyung, about 230km south-east of Perth.</p> <a href=\"https://www.theguardian.com/australia-news/2027/jan/01/significant-police-operation-in-hunt-for-allegedly-armed-man-after-person-dies-ntwnfb\">Continue reading...</a>"
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "direct circuit open after repeated HTTP 403"
+    },
+    {
+      "id": "mb-lwpqm8",
+      "source": "mb",
+      "title": "The Council of the Hong Kong Laureate Forum announces new chairman",
+      "summary": "The Council of the Hong Kong Laureate Forum (the HKLF) is pleased to announce the appointment of Prof Dennis Lo Yuk-ming as Chairman of the HKLF, effective Jan. 1, 2027. An internationally renowned…",
+      "byline": "",
+      "section": "",
+      "published": "2027-01-01T07:48:00.000Z",
+      "firstSeen": "2027-01-01T08:31:04.214Z",
+      "url": "https://mb.com.ph/article/10950423/technews/the-council-of-the-hong-kong-laureate-forum-announces-new-chairman",
+      "image": {
+        "src": "https://mb.com.ph/manilabulletin/uploads/images/2027/01/01/157593.webp",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "The Council of the Hong Kong Laureate Forum (the HKLF) is pleased to announce the appointment of Prof Dennis Lo Yuk-ming as Chairman of the HKLF, effective Jan. 1, 2027. An internationally renowned physician-scientist and currently Vice-Chancellor and President of The Chinese University of Hong Kong, Prof Lo is widely recognized for his pioneering work in non-invasive prenatal testing. Building on his distinguished achievements in scientific research, higher education, and institutional leadership, he will lead the HKLF into its next chapter. The Board of the HKLF also extends its heartfelt appreciation to Prof Timothy Tong Wai-cheung, Founding Chairman, for his visionary leadership and invaluable contributions since the HKLF's inception. Under Prof Lo's leadership, the Forum will continue its mission of promoting scientific exchange, nurturing young talent and strengthening international collaboration. Getting ready for Hong Kong Laureate Forum 2027 Hong Kong Laureate Forum 2027 is well underway. Taking place from Oct. 13 to 16, 2027, the Forum will once again bring together outstanding young scientists and leading researchers from around the world to exchange ideas, share research achievements, and foster international collaboration. Several world-renowned scientists, including Shaw Laureates, have already confirmed their participation, with further announcements to be made in the coming months. Applications for the Hong Kong Laureate Forum 2027 will open on Jan. 7, 2027. We encourage young scientists worldwide to seize this unique opportunity to engage with distinguished researchers, broaden their perspectives, and become part of a vibrant global scientific community. For further details about Hong Kong Laureate Forum 2027, please visit their website and social media channels. The HKLF will present Hong Kong's Next Chapter in Science from March 11 to 12, 2027, at The University of Hong Kong. As an important lead-up event to the Hong Kong Laureate Forum 2027, the seminar will bring together leaders and experts from science, education, innovation, and industry to explore opportunities and future directions for Hong Kong's scientific development and discuss how to nurture the next generation of scientific talent. The program will feature an Opening Dialogue with distinguished leaders from the research and innovation communities, alongside thematic sessions on health science, future scientific talent, and space science. A dedicated Youth Engagement Program will also offer students opportunities to interact directly with scientists and gain insights into their research and scientific journeys. Exploring New Horizons 2027 will provide secondary school students with opportunities to visit leading laboratories and research facilities across Hong Kong, offering first-hand exposure to scientific research and innovation. The program will feature 19 visits covering a wide range of scientific disciplines and research environments. Through direct interaction with researchers and exposure to real-world scientific work, participants will be encouraged to explore future pathways in science and research."
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "direct circuit open after repeated HTTP 403"
     },
     {
       "id": "inq-1yo18o1",
@@ -225,7 +748,32 @@
       "truncated": true,
       "fx": 6,
       "source_of_text": "summary",
-      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
+      "why": "doorway HTTP 403; direct HTTP 403"
+    },
+    {
+      "id": "mb-1un8x6f",
+      "source": "mb",
+      "title": "Man dies, 8 hurt in Taguig fire",
+      "summary": "A man died while eight people were injured in a New Year’s Day fire in Barangay Ususan in Taguig. The Taguig City Fire Station said the fire started at about 7:08 a.m. on Jan. 1 from a house on MP…",
+      "byline": "",
+      "section": "",
+      "published": "2027-01-01T07:46:00.000Z",
+      "firstSeen": "2027-01-01T08:31:06.144Z",
+      "url": "https://mb.com.ph/article/10950426/philippines/metro-manila/span-stylecolor-rgb0-0-0-font-family-arial-sans-serif-font-size-146667px-font-weight-400-text-align-start-display-inline-importantman-dies-8-hurt-in-taguig-fire-span",
+      "image": {
+        "src": "https://mb.com.ph/manilabulletin/uploads/images/2027/01/01/157595.webp",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "A man died while eight people were injured in a New Year’s Day fire in Barangay Ususan in Taguig. The Taguig City Fire Station said the fire started at about 7:08 a.m. on Jan. 1 from a house on MP Cruz Ibayo in the barangay. Firefighters raised the first alarm at 7:18 a.m. with the third alarm at 7:40 a.m. The blaze was put out more than four hours later at 11:42 a.m. The fatality was a man in his 20s while the injured were five women and three men. The fire station said the fire damaged P1.12 million worth of properties and destroyed about 50 homes, affecting about 100 families or 300 individuals. The cause of the fire is under investigation."
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "direct circuit open after repeated HTTP 403"
     },
     {
       "id": "inq-iuybyr",
@@ -372,7 +920,7 @@
       "truncated": true,
       "fx": 6,
       "source_of_text": "summary",
-      "why": "doorway HTTP 403; direct HTTP 403"
+      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
     },
     {
       "id": "mb-j3givp",
@@ -682,15 +1230,15 @@
       "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
     },
     {
-      "id": "star-2dslmo",
+      "id": "star-gg6hw7",
       "source": "star",
-      "title": "Gasoline prices seen rising by P2 a liter, diesel falling next week",
-      "summary": "Motorists face mixed fuel price adjustments in the first week of 2027.",
+      "title": "Gasoline prices seen rising by P2 a liter, diesel falling in first week of 2027",
+      "summary": "Motorists face mixed fuel price adjustments next week.",
       "byline": "Philstar.com",
       "section": "",
       "published": "2027-01-01T07:02:00.000Z",
-      "firstSeen": "2027-01-01T07:31:06.285Z",
-      "url": "https://www.philstar.com/business/2027/01/01/2580360/gasoline-prices-seen-rising-p2-liter-diesel-falling-next-week",
+      "firstSeen": "2027-01-01T08:31:04.133Z",
+      "url": "https://www.philstar.com/business/2027/01/01/2580360/gasoline-prices-seen-rising-p2-liter-diesel-falling-first-week-2027",
       "image": {
         "src": "https://media.philstar.com/photos/2027/01/01/new-years-day-motorist_2027-01-01_14-48-08.jpg",
         "caption": ""
@@ -772,7 +1320,7 @@
       "truncated": true,
       "fx": 6,
       "source_of_text": "summary",
-      "why": "direct HTTP 403"
+      "why": "direct circuit open after repeated HTTP 403"
     },
     {
       "id": "mb-monrcd",
@@ -1037,6 +1585,31 @@
       "fx": 6,
       "source_of_text": "summary",
       "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
+    },
+    {
+      "id": "mb-67fepq",
+      "source": "mb",
+      "title": "Year-end bust: ₱1.09-M shabu seized in Marikina, suspect arrested",
+      "summary": "The District Drug Enforcement Unit (DDEU-EPD) of the Eastern Police District (EPD) arrested a drug personality and seized over ₱1 million worth of suspected shabu in a buy-bust operation in Brgy.…",
+      "byline": "",
+      "section": "",
+      "published": "2027-01-01T06:31:00.000Z",
+      "firstSeen": "2027-01-01T08:31:11.480Z",
+      "url": "https://mb.com.ph/article/10950424/philippines/metro-manila/year-end-bust-109-m-shabu-seized-in-marikina-suspect-arrested",
+      "image": {
+        "src": "https://mb.com.ph/manilabulletin/uploads/images/2027/01/01/157568.webp",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "The District Drug Enforcement Unit (DDEU-EPD) of the Eastern Police District (EPD) arrested a drug personality and seized over ₱1 million worth of suspected shabu in a buy-bust operation in Brgy. Tumana, Marikina City, on Sunday, Dec. 27. The DDEU-EPD restrained the suspect, alias \"Junkang,\" at around 9:30 p.m. through a sting operation with reinforcements from the Marikina City Police Station (CPS). Three transparent plastic sachets containing white substances, a gray pouch, and buy-bust money were recovered from the suspect. The substance has an estimated weight of 160.4 grams, equivalent to the Standard Drug Price (SDP) of ₱1,090,720. The drug evidence was turned over to the EPD Forensic Team in Mandaluyong City for further laboratory examination. “Every gram of illegal drugs we take off the streets represents lives and families protected from harm. Team EPD will never ease up on its anti-drug campaign, ensuring that every operation is conducted decisively, transparently, and within the bounds of the law,” EPD District Director PBGen Roman Arugay said. Meanwhile, the suspect underwent physical and medical examination at the Amang Rodriguez Memorial Medical Center and was later temporarily detained at the Marikina CPS Custodial Facility. (Janssen Romero)"
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "direct circuit open after repeated HTTP 403"
     },
     {
       "id": "abs-nrwuy",
@@ -1434,7 +2007,7 @@
       "truncated": true,
       "fx": 6,
       "source_of_text": "summary",
-      "why": "doorway HTTP 403; direct HTTP 403"
+      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
     },
     {
       "id": "inq-gso0sb",
@@ -1896,145 +2469,6 @@
       "source_of_text": "page"
     },
     {
-      "id": "inq-1jfc1uz",
-      "source": "inq",
-      "title": "GSIS Ginhawa Loan: How to apply for El Niño relief assistance",
-      "summary": "CEBU CITY, Philippines — Government employees and pensioners who need additional funds for essential household expenses amid the expected effects of El Niño can apply for a special Government Service…",
-      "byline": "ppiquero",
-      "section": "",
-      "published": "2027-01-01T06:00:00.000Z",
-      "firstSeen": "2027-01-01T06:31:12.076Z",
-      "url": "https://cebudailynews.inquirer.net/798948/gsis-ginhawa-loan-how-to-apply-for-el-nino-relief-assistance",
-      "image": {
-        "src": "https://cebudailynews.inquirer.net/files/2026/12/GSIS-El-Nino-620x349.png",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "CEBU CITY, Philippines — Government employees and pensioners who need additional funds for essential household expenses amid the expected effects of El Niño can apply for a special Government Service Insurance System (GSIS) loan through its mobile application starting Jan. 1, 2027."
-        },
-        {
-          "type": "p",
-          "text": "The GSIS El Niño Relief and Emergency Assistance Delivered to You (READY) Ginhawa Loan Program provides qualified borrowers with additional funds for necessities such as water, food, health care, and sanitation."
-        },
-        {
-          "type": "p",
-          "text": "Applications are accepted exclusively through the GSIS Touch mobile application, with approved loan proceeds credited directly to the borrower’s registered GSIS servicing bank account."
-        },
-        {
-          "type": "h",
-          "text": "Who can apply for the GSIS El Niño relief loan?"
-        },
-        {
-          "type": "p",
-          "text": "The READY Ginhawa Loan covers qualified active GSIS members and eligible old-age, disability, and portability pensioners."
-        },
-        {
-          "type": "p",
-          "text": "The loanable amount depends on the applicant’s membership status:"
-        },
-        {
-          "type": "list",
-          "ordered": false,
-          "items": [
-            "Active GSIS members: May borrow an amount equivalent to one month’s basic salary",
-            "Eligible pensioners: May borrow one basic monthly pension or P10,000, whichever is higher"
-          ]
-        },
-        {
-          "type": "p",
-          "text": "Each qualified borrower may avail of the loan only once."
-        },
-        {
-          "type": "p",
-          "text": "GSIS advises members and pensioners to check its official website at www.gsis.gov.ph or its official Facebook page for the detailed eligibility requirements."
-        },
-        {
-          "type": "h",
-          "text": "How to apply for the READY Ginhawa Loan"
-        },
-        {
-          "type": "p",
-          "text": "GSIS accepts applications exclusively through the GSIS Touch mobile application. Members and pensioners do not need to visit a GSIS branch to submit their applications."
-        },
-        {
-          "type": "p",
-          "text": "To apply:"
-        },
-        {
-          "type": "list",
-          "ordered": true,
-          "items": [
-            "Open the GSIS Touch app. Download the official application if it is not yet installed on your mobile device.",
-            "Log in to your registered account. Use the account associated with your GSIS membership or pension.",
-            "Look for the READY Ginhawa Loan service. Check the available loan services in the application.",
-            "Follow the application instructions. Complete the required information and submit your application through the app.",
-            "Wait for approval and crediting. Once approved, the loan proceeds will go directly to your registered GSIS servicing bank account."
-          ]
-        },
-        {
-          "type": "p",
-          "text": "GSIS has not publicly specified additional documentary requirements or released a detailed screen-by-screen application guide for the program. Applicants should check official GSIS announcements for further instructions."
-        },
-        {
-          "type": "h",
-          "text": "How much can borrowers receive?"
-        },
-        {
-          "type": "p",
-          "text": "The loanable amount varies according to the applicant’s status."
-        },
-        {
-          "type": "p",
-          "text": "Active members may borrow an amount equivalent to one month’s basic salary. Meanwhile, eligible pensioners may borrow one basic monthly pension or P10,000, whichever is higher."
-        },
-        {
-          "type": "p",
-          "text": "The program carries an annual interest rate of 5 percent, computed in advance. Borrowers must repay the loan over five years through 60 equal monthly installments."
-        },
-        {
-          "type": "p",
-          "text": "GSIS will not charge a service fee. However, loan redemption insurance is included in the monthly amortization."
-        },
-        {
-          "type": "p",
-          "text": "Here is a summary of the loan terms:"
-        },
-        {
-          "type": "h",
-          "text": "What can the loan be used for?"
-        },
-        {
-          "type": "p",
-          "text": "The READY Ginhawa Loan aims to help members and pensioners manage additional expenses associated with the expected effects of El Niño."
-        },
-        {
-          "type": "p",
-          "text": "GSIS said the loan covers essential needs, including:"
-        },
-        {
-          "type": "list",
-          "ordered": false,
-          "items": [
-            "Water supply and management",
-            "Alternative energy",
-            "Health and sanitation",
-            "Agricultural assistance",
-            "Food and household necessities",
-            "Emergency preparedness"
-          ]
-        },
-        {
-          "type": "p",
-          "text": "Members and pensioners may visit the GSIS official website or its official Facebook page for announcements and detailed eligibility requirements."
-        }
-      ],
-      "truncated": false,
-      "fx": 6,
-      "source_of_text": "page"
-    },
-    {
       "id": "dw-14b3933",
       "source": "dw",
       "title": "Turkey: LGBTQ+ community under pressure expects worse in 2027",
@@ -2238,31 +2672,6 @@
       "source_of_text": "page"
     },
     {
-      "id": "inq-ljy6lb",
-      "source": "inq",
-      "title": "NBA: Desmond Bane leads Magic past Pacers",
-      "summary": "READ: NBA Scores, News, Schedules INDIANAPOLIS — Desmond Bane scored 22 points to lead six Orlando players in double figures as the Magic beat the Indiana Pacers 135-110 in the NBA on Thursday.…",
-      "byline": "",
-      "section": "",
-      "published": "2027-01-01T05:54:35.000Z",
-      "firstSeen": "2027-01-01T06:31:13.261Z",
-      "url": "https://sports.inquirer.net/713369/nba-desmond-bane-leads-magic-past-pacers",
-      "image": {
-        "src": "https://sports.inquirer.net/files/2027/01/AP26364199716770-620x349.jpg",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "READ: NBA Scores, News, Schedules INDIANAPOLIS — Desmond Bane scored 22 points to lead six Orlando players in double figures as the Magic beat the Indiana Pacers 135-110 in the NBA on Thursday. Wendall Carter Jr. and Jamal Cain each added 16 points for the Magic, who were 20-for-42 from behind the 3-point line. Orlando got off to a strong start and opened up a 20-point lead with more than 8 minutes left in the second quarter. The Magic were up 15 at the half and put the game away in the third quarter. Four different starters made at least three [&hellip;]... Keep on reading: NBA: Desmond Bane leads Magic past Pacers"
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
-    },
-    {
       "id": "mb-1sqrctc",
       "source": "mb",
       "title": "Elderly woman found dead beside creek on New Year's Day",
@@ -2288,56 +2697,6 @@
       "why": "direct circuit open after repeated HTTP 403"
     },
     {
-      "id": "inq-2wt212",
-      "source": "inq",
-      "title": "NBA: Red-hot scoring Hawks send Bucks to 12th straight loss",
-      "summary": "READ: NBA Scores, News, Schedules ATLANTA— Nickeil Alexander-Walker shot 6 for 7 from 3-point distance and led eight Hawks in double figures with 32 points as Atlanta beat the Milwaukee Bucks 128-111…",
-      "byline": "",
-      "section": "",
-      "published": "2027-01-01T05:51:57.000Z",
-      "firstSeen": "2027-01-01T06:01:08.016Z",
-      "url": "https://sports.inquirer.net/713366/nba-red-hot-scoring-hawks-send-bucks-to-12th-straight-loss",
-      "image": {
-        "src": "https://sports.inquirer.net/files/2027/01/AP26365813356713-620x413.jpg",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "READ: NBA Scores, News, Schedules ATLANTA— Nickeil Alexander-Walker shot 6 for 7 from 3-point distance and led eight Hawks in double figures with 32 points as Atlanta beat the Milwaukee Bucks 128-111 in the NBA on Thursday. Dyson Daniels had 10 points, 11 rebounds, seven steals and four assists for the Hawks, who led for the final three quarters. Daniels leads the league in steals with 102. He also had an emphatic slam off Corey Kispert&#8217;s 3-point miss to open the fourth quarter, giving the Hawks a 95-80 lead. READ: NBA: Nickeil Alexander-Walker score 17 in 4th as Hawks beat Bulls [&hellip;]... Keep on reading: NBA: Red-hot scoring Hawks send Bucks to 12th straight loss"
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
-    },
-    {
-      "id": "inq-161gb56",
-      "source": "inq",
-      "title": "Taal Volcano emits 1,000-meter steam plumes as SO2 emissions drop",
-      "summary": "LUCENA CITY — Steam-laden plumes from the main crater of Taal Volcano rose to 1,000 meters above Taal Volcano Island (TVI) over the past 24 hours, the Philippine Institute of Volcanology and…",
-      "byline": "",
-      "section": "",
-      "published": "2027-01-01T05:45:52.000Z",
-      "firstSeen": "2027-01-01T06:01:08.070Z",
-      "url": "https://newsinfo.inquirer.net/2366173/taal-volcano-emits-1000-meter-steam-plumes-as-so2-emissions-drop",
-      "image": {
-        "src": "https://newsinfo.inquirer.net/files/2027/01/taal-01jan2027-620x386.png",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "LUCENA CITY — Steam-laden plumes from the main crater of Taal Volcano rose to 1,000 meters above Taal Volcano Island (TVI) over the past 24 hours, the Philippine Institute of Volcanology and Seismology (Phivolcs) reported on Friday, Jan. 1. Phivolcs said sulfur dioxide (SO₂) emissions from the volcano dropped sharply, although Taal continued to exhibit seismic activity. State volcanologists recorded 169 metric tons (MT) of sulfur dioxide emissions from the volcano&#8217;s main crater on TVI during the monitoring period, classifying the level as weak. READ: Taal Volcano’s sulfur dioxide emissions rise as quakes continue The latest reading was significantly lower than [&hellip;]... Keep on reading: Taal Volcano emits 1,000-meter steam plumes as SO2 emissions drop"
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
-    },
-    {
       "id": "mb-gy2ql4",
       "source": "mb",
       "title": "PNP sustains top alert status as millions head back to cities after holidays",
@@ -2361,31 +2720,6 @@
       "fx": 6,
       "source_of_text": "summary",
       "why": "direct circuit open after repeated HTTP 403"
-    },
-    {
-      "id": "inq-bmnptq",
-      "source": "inq",
-      "title": "NBA: Donovan Mitchell has season-high as Cavaliers beat Clippers",
-      "summary": "READ: NBA Scores, News, Schedules CLEVELAND— Donovan Mitchell scored a season-high 42 points and added nine assists, and the Cleveland Cavaliers beat the Los Angeles Clippers 135-123 in the NBA on…",
-      "byline": "",
-      "section": "",
-      "published": "2027-01-01T05:44:57.000Z",
-      "firstSeen": "2027-01-01T06:01:08.085Z",
-      "url": "https://sports.inquirer.net/713363/nba-donovan-mitchell-has-season-high-as-cavaliers-beat-clippers",
-      "image": {
-        "src": "https://sports.inquirer.net/files/2027/01/AP26365821306033-620x413.jpg",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "READ: NBA Scores, News, Schedules CLEVELAND— Donovan Mitchell scored a season-high 42 points and added nine assists, and the Cleveland Cavaliers beat the Los Angeles Clippers 135-123 in the NBA on Thursday. Evan Mobley added 21 points and 10 rebounds, and James Harden scored 19 points against his most recent team. The Clippers dealt the veteran guard to the Cavaliers in February. Mitchell shot 16 for 26 from the field as Cleveland rebounded from its loss to Boston on Monday to win for the fifth time in six games. The Cavaliers shot 57%. Darius Garland scored 23 points in his return [&hellip;]... Keep on reading: NBA: Donovan Mitchell has season-high as Cavaliers beat Clippers"
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
     },
     {
       "id": "inqg-14gyjvb",
@@ -3286,330 +3620,6 @@
       "fx": 6,
       "source_of_text": "summary",
       "why": "direct circuit open after repeated HTTP 403"
-    },
-    {
-      "id": "grd-p2okod",
-      "source": "grd",
-      "title": "UK bans sale of cigarettes and other tobacco products to anyone born after 2008",
-      "summary": "<p>Health leaders and politicians hail landmark law designed to create country’s first smoke-free generation</p><p>The UK has permanently banned the sale or supply of cigarettes to anyone born after…",
-      "byline": "Andrew Gregory Health editor",
-      "section": "Smoking",
-      "published": "2027-01-01T05:00:10.000Z",
-      "firstSeen": "2027-01-01T05:31:08.311Z",
-      "url": "https://www.theguardian.com/society/2027/jan/01/uk-new-smoking-tobacco-ban-sales-anyone-born-after-2008",
-      "image": {
-        "src": "https://i.guim.co.uk/img/media/c03d132e8ab9b1ec9f0165ccbcbc49fb9858ccf8/695_0_3542_2832/master/3542.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=f46fab0e61f1d18b29667c8578675fbb",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "The UK has permanently banned the sale or supply of cigarettes to anyone born after 2008 in a landmark moment for public health, becoming only the second country in the world to launch a generational ban on tobacco sales."
-        },
-        {
-          "type": "p",
-          "text": "On Friday, it became illegal to sell cigarettes and other tobacco products, herbal smoking products and cigarette papers to anyone born on or after 1 January 2009. The move, approved by parliament last April, aims to create the nation’s first “smoke-free generation”."
-        },
-        {
-          "type": "p",
-          "text": "Doctors, health leaders and charities described the law coming into force as a major milestone that would spare millions of people from addiction, disease and avoidable death in the decades to come."
-        },
-        {
-          "type": "p",
-          "text": "Five million people aged 18 or over still smoke in the UK – about 10% of adults. Smoking is responsible for about 75,000 deaths every year, making it the leading preventable cause of death, disability and ill health."
-        },
-        {
-          "type": "p",
-          "text": "Smoking also costs the UK tens of billions of pounds annually, including through lost productivity and healthcare costs, and exacerbates health inequalities."
-        },
-        {
-          "type": "p",
-          "text": "“Smoking has been the greatest preventable health disaster short of war over the last 150 years,” said Prof Sir Chris Whitty, the chief medical officer for England. “Lives have been cut short, and a massive epidemic of bad pregnancy outcomes, multiple cancers, heart disease, stroke, lung disease and dementia have occurred due to wealthy companies addicting young people."
-        },
-        {
-          "type": "p",
-          "text": "“The majority of young people who start smoking later wish they had never started and want to stop but have had their choice taken away by nicotine addiction. Today marks the start of a smoke-free generation, who will therefore later be free of the major health harms of smoking.”"
-        },
-        {
-          "type": "p",
-          "text": "The ban applies in shops and online from Friday, with breaches resulting in fines of up to £2,500."
-        },
-        {
-          "type": "p",
-          "text": "In practice, the measure means the age for buying tobacco products will rise over time as the targeted demographic group grows older. The law will apply in England, Scotland, Wales and Northern Ireland."
-        },
-        {
-          "type": "p",
-          "text": "The health secretary, Yvette Cooper, said: “Smoking has claimed millions of lives in our country and left millions more addicted. Today marks a historic milestone in transforming the health of future generations."
-        },
-        {
-          "type": "p",
-          "text": "“Ending the sale of tobacco to anyone born after the end of 2008 means stopping addiction before it starts for a new generation – something which has had broad support across the country and cross-party support in parliament.”"
-        },
-        {
-          "type": "p",
-          "text": "after newsletter promotion"
-        },
-        {
-          "type": "p",
-          "text": "The world’s first generational ban on tobacco came into effect in the Maldives in 2025."
-        },
-        {
-          "type": "p",
-          "text": "Michelle Mitchell, the chief executive of Cancer Research UK, said the UK ban meant that 14 million children would instantly be protected from tobacco harm."
-        },
-        {
-          "type": "p",
-          "text": "“Today is historic, and a major milestone in our mission to beat cancer. This landmark law will prevent future generations from ever starting to smoke, helping to spare our children from a lifetime of addiction and ill health and setting the UK on a healthier path,” Mitchell said."
-        }
-      ],
-      "truncated": false,
-      "fx": 6,
-      "source_of_text": "page"
-    },
-    {
-      "id": "grd-1jzuyo",
-      "source": "grd",
-      "title": "Steady growth or rough landing? What City and Wall Street analysts are predicting for 2027",
-      "summary": "<p>The consensus is optimistic, but some believe a belligerent White House and uncertainty over AI could mean a painful crash for the global economy</p><p>The coming year will bring steady global…",
-      "byline": "Graeme Wearden",
-      "section": "Global economy",
-      "published": "2027-01-01T05:00:10.000Z",
-      "firstSeen": "2027-01-01T05:31:08.452Z",
-      "url": "https://www.theguardian.com/business/2027/jan/01/city-of-london-wall-street-analysts-predictions-2027-markets-global-economy",
-      "image": {
-        "src": "https://i.guim.co.uk/img/media/28732781f6416fa360bf4dacf929d2aedc06ce50/436_0_6134_4908/master/6134.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=e761fe937f13686e827a5437b11d5314",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "The coming year will bring steady global growth, disinflation and a soft landing for the AI boom in the US. As the global economy remains relatively resilient, central banks will raise interest rates further and stock markets will climb as corporate profits rise."
-        },
-        {
-          "type": "p",
-          "text": "This is the consensus view from financial experts. But it may not be that simple. After all, as Charles-Henry Monchau, the chief investment officer of Syz Group, points out: “A year ago, few forecasters had the strait of Hormuz closing in their scenarios.”"
-        },
-        {
-          "type": "p",
-          "text": "Here’s what top analysts in the City of London and Wall Street have to say about 2027:"
-        },
-        {
-          "type": "h",
-          "text": "The growth outlook"
-        },
-        {
-          "type": "p",
-          "text": "Many economists are predicting we will see a solid global economic expansion in 2027, although probably a slowdown compared with 2026."
-        },
-        {
-          "type": "p",
-          "text": "Ben May, the head of global macro at Oxford Economics, argues economies are now better positioned to weather shocks than in the 1970s and 1980s, citing the world economy’s recent resilience to successive crises."
-        },
-        {
-          "type": "p",
-          "text": "UniCredit’s Investment Institute predicts resilient global growth in 2027, in the face of “managed geoeconomic rivalry”, with Europe facing a significant slowdown in its integration process due to the rise of far-right parties."
-        },
-        {
-          "type": "p",
-          "text": "UBS’s base case is for growth to remain solid in 2027 but at a more moderate pace as higher rates increasingly affect activity."
-        },
-        {
-          "type": "p",
-          "text": "Monchaupredicts a dip in growth at the start of 2027 “as high price levels weigh on demand, then to re-accelerate in the second half as energy prices normalise, carried by AI investment and fiscal support outside the US. A moderation of growth and inflation is our base case .”"
-        },
-        {
-          "type": "p",
-          "text": "However, Goldman Sachs has lowered its US economic growth forecast for 2027 – down to 2% from an initial forecast of 2.3%. It cited uncertainty surrounding AI investment and tighter financial conditions."
-        },
-        {
-          "type": "image",
-          "src": "https://i.guim.co.uk/img/media/2f627b09464a12ac5cd10a19a00e35d17e40aba4/0_0_3500_2333/master/3500.jpg?width=445&dpr=1&s=none&crop=none",
-          "caption": "Donald Trump will enter his penultimate year in the White House after the Republicans’ poor showing in the midterms. Photograph: Carlos Barría/Reuters"
-        },
-        {
-          "type": "h",
-          "text": "The end of Trumpism?"
-        },
-        {
-          "type": "p",
-          "text": "2027 is Donald Trump’s penultimate calendar year in the White House. Having lost control of both chambers of Congress after the Republicans’ poor showing in November’s midterm elections, he seems to have entered lame duck territory, at least on domestic affairs."
-        },
-        {
-          "type": "p",
-          "text": "Kathleen Brooks, the research director at XTB, predicts 2027 “will be the beginning of the end of Trumpism, with the Democrats controlling Congress and laying out their agenda ahead of the 2028 presidential elections”."
-        },
-        {
-          "type": "p",
-          "text": "Even so, Trump’s ability to shape foreign policy will probably remain a key driver of global economics. His airstrikes on Cuba and a rise in the oil price on the final day of 2026, prompted by reports that he is weighing up a fresh US assault on Iran, are a case in point."
-        },
-        {
-          "type": "p",
-          "text": "Carsten Brzeski, the global head of macro at ING, says the key question is whether Trump becomes a conventional “lame duck” president, or an altogether less predictable “angry duck”."
-        },
-        {
-          "type": "p",
-          "text": "Brzeski says: “Early statements from Trump and senior Republicans immediately after the midterm results suggested his final two years in office could be conciliatory. The appointment of Stephen Miller as White House chief of staff, however, points in a more confrontational direction.”"
-        },
-        {
-          "type": "h",
-          "text": "S&P 500 and global markets"
-        },
-        {
-          "type": "p",
-          "text": "Wall Street banks are, as usual, optimistic about the prospects for stock markets in the year ahead, but some jitters emerged towards the end of 2026."
-        },
-        {
-          "type": "p",
-          "text": "All the big investment banks are predicting the S&P 500 index of US-listed stocks will end 2027 higher than it started, with an average gain of about 15% – to 8,400 points – forecast."
-        },
-        {
-          "type": "p",
-          "text": "That looks pretty upbeat given recent losses have pulled the S&P 500 down to about 7,300 points by late December, away from October’s record high of 7,844 points."
-        },
-        {
-          "type": "p",
-          "text": "Tom Stevenson, the investment director at Fidelity International, suggests market strategists could be looking at 2027 through rose-tinted glasses “in the face of slowing earnings, potentially less AI investment and rising interest rates”."
-        },
-        {
-          "type": "p",
-          "text": "Deutsche Bank has the highest prediction at 9,000 points, which would be a jump of almost 25%."
-        },
-        {
-          "type": "p",
-          "text": "JP Morgan initially predicted the S&P 500 would end 2027 at 8,200 points, but has cut that forecast by 500 points after markets were rattled by a surprisingly hawkish US Federal Reserve."
-        },
-        {
-          "type": "p",
-          "text": "The consultancy firm Capital Economics has a gloomier take – it predicts the S&P 500 will sink to 6,500 points by the end of 2027."
-        },
-        {
-          "type": "image",
-          "src": "https://i.guim.co.uk/img/media/aa200c01fe952f79c219cafd9b1c79cfde58ce2b/0_0_7852_5235/master/7852.jpg?width=445&dpr=1&s=none&crop=none",
-          "caption": "The FTSE 100 reached a series of record highs in 2026, and some analysts expect further gains in 2027. Photograph: Thomas Krych/ZUMA Press Wire/Shutterstock"
-        },
-        {
-          "type": "h",
-          "text": "How will the UK and the FTSE 100 fare?"
-        },
-        {
-          "type": "p",
-          "text": "The past year was a decent, if volatile, year for the London stock market, during which the FTSE 100 share index hit several record highs."
-        },
-        {
-          "type": "p",
-          "text": "The broker AJ Bell predicts the Footsie could hit new peaks in 2027, and end the year at 11,600 points. That would represent a gain of about 6%."
-        },
-        {
-          "type": "p",
-          "text": "Morgan Stanley forecasts UK GDP growth slowing temporarily at the turn of the year, as the household savings rate ticks up amid high rates and high inflation."
-        },
-        {
-          "type": "p",
-          "text": "However, Fitch Ratings fears that rising inflation, higher utility bills and borrowing costs will squeeze UK consumers in 2027, slowing consumer spending growth to about 1%."
-        },
-        {
-          "type": "p",
-          "text": "after newsletter promotion"
-        },
-        {
-          "type": "p",
-          "text": "And then there is the political uncertainty, with speculation that Andy Burnham could call an early general election."
-        },
-        {
-          "type": "p",
-          "text": "Analysts at the Dutch bank ABN Amro think Burnham could call a snap election in 2027 if Labour keeps polling well, “opening the door to radical policy shifts – even rejoining the EU”."
-        },
-        {
-          "type": "h",
-          "text": "Central banks"
-        },
-        {
-          "type": "p",
-          "text": "There is a split between the markets and economists over how hawkish central banks will be next year."
-        },
-        {
-          "type": "p",
-          "text": "The money markets predict the Bank of England will raise UK interest rates twice in 2027 – but some City experts suggest this is unlikely. The markets are also anticipating two increases from the Fed during the year."
-        },
-        {
-          "type": "p",
-          "text": "Mike Riddell, the portfolio manager of the Fidelity Strategic Bond Fund, says markets are overestimating the likelihood of further rate rises."
-        },
-        {
-          "type": "p",
-          "text": "Neil Shearing, the group chief economist at Capital Economics, suspects global growth could be slowing by the end of 2027, prompting central banks to start cutting interest rates again – a possibility he says markets are underestimating."
-        },
-        {
-          "type": "image",
-          "src": "https://i.guim.co.uk/img/media/18e15c037cace1b02491fbe6db4b706131a6900f/0_0_3840_2160/master/3840.jpg?width=445&dpr=1&s=none&crop=none",
-          "caption": "Spending by the world’s biggest technology companies is expected to continue rising in 2027, albeit at a slower pace. Photograph: Andrey Semenov/Getty Images"
-        },
-        {
-          "type": "h",
-          "text": "Will the AI bubble burst?"
-        },
-        {
-          "type": "p",
-          "text": "AI investment growth is expected to slow in 2027, even as the hyperscalers pour more money in."
-        },
-        {
-          "type": "p",
-          "text": "Morningstar analysts predict Alphabet, Microsoft, Amazon, Meta, SpaceX and Oraclewill cumulatively spend $1.2tn on capital expenditure in 2027, up from $900bn in 2026."
-        },
-        {
-          "type": "p",
-          "text": "Deutsche Bank polled more than 400 market participants, and found their second largest fear is that tech valuations plunge as AI enthusiasm wanes. The top worry is of a significant cyber-attack, or a breakthrough that undermines digital security."
-        },
-        {
-          "type": "p",
-          "text": "The investment bank Jefferies, however, predicts that disruption – rather than a bursting bubble – will be the main theme for 2027 as AI becomes more powerful and adoption becomes more widespread."
-        },
-        {
-          "type": "p",
-          "text": "Syz Group believes the focus of AI is changing from who builds it to who pays for it. “The technology is in phase two of three, but its financing is in its final stage: after profits and debt, the giants are now selling shares,” Monchau says."
-        },
-        {
-          "type": "p",
-          "text": "Lazard expects AI to remain one of the busiest areas for deal-making in 2027, while MUFG, Japan’s largest financial group, predicts a more challenging year for AI as stock market volatility and regulation fears could slow its rollout."
-        },
-        {
-          "type": "image",
-          "src": "https://i.guim.co.uk/img/media/d61fdd81090c720e245c50503d599ae82ef1c846/0_0_3663_2443/master/3663.jpg?width=445&dpr=1&s=none&crop=none",
-          "caption": "Further disruption to oil supplies from the Middle East is among the geopolitical risks identified by forecasters for 2027. Photograph: Anadolu/Getty Images"
-        },
-        {
-          "type": "h",
-          "text": "What could go wrong in 2027?"
-        },
-        {
-          "type": "p",
-          "text": "FrontierView, which is part of Oxford Economics, suggests 2027 could be disrupted by several potential threats, such as a heightened US-China trade war, social unrest if an exceptionally strong El Niño drives up food prices, or a Japanese fiscal crisis. It also cites the possibility of US military ground intervention in Iran, which could drive up oil prices and tip the global economy into a mild recession."
-        },
-        {
-          "type": "p",
-          "text": "France could be another source of instability if 2027’s presidential election results in parliamentary deadlock, making it even harder for Paris to address economic challenges."
-        },
-        {
-          "type": "p",
-          "text": "Dario Perkins of TS Lombard suggests the current consensus of steady GDP growth, falling inflation and solid market returns will look “pretty silly” if the AI boom turns into an AI bust in 2027."
-        },
-        {
-          "type": "p",
-          "text": "Perkins argues the path to a soft landing – where the air comes out of the AI bubble relatively painlessly – is virtually closed. Either a crash is coming soon, or the economy will overheat, forcing central bankers to tighten policy."
-        },
-        {
-          "type": "p",
-          "text": "He adds: “Once again, the consensus is huddled around the most vanilla outlook imaginable: a world of mean reversion, soft landings, gradual disinflation and punchy cross-asset returns."
-        },
-        {
-          "type": "p",
-          "text": "“We find this scenario fanciful. Either the AI boom is going to die of natural causes in 2027 or – more likely – central banks will eventually have to murder it. A soft landing is already beyond reach.”"
-        }
-      ],
-      "truncated": false,
-      "fx": 6,
-      "source_of_text": "page"
     },
     {
       "id": "rap-1qe6k8b",
@@ -5461,82 +5471,6 @@
       "fx": 6,
       "source_of_text": "summary",
       "why": "headline only by design — this outlet blocks article pages"
-    },
-    {
-      "id": "grd-1b3b014",
-      "source": "grd",
-      "title": "Jarman Impey’s speedboat death to be examined by Victoria police’s marine investigation unit",
-      "summary": "<ul><li><p>Hawthorn star, 31, died this week after speedboat capsized on the Murray River</p></li><li><p><strong>Warning:</strong> <em>This article contains references to an Indigenous Australian who…",
-      "byline": "Achol Arok",
-      "section": "AFL",
-      "published": "2027-01-01T02:26:31.000Z",
-      "firstSeen": "2027-01-01T03:01:09.696Z",
-      "url": "https://www.theguardian.com/sport/2027/jan/01/jarman-impey-speedboat-death-examined-victoria-police-marine-investigation-unit-ntwnfb",
-      "image": {
-        "src": "https://i.guim.co.uk/img/media/0321b3f44d951e27eb37d1247ae96eab4fe52e3f/731_0_4192_3353/master/4192.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=707052d74e109b61b504d501c486940b",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "Victoria police’s marine investigation unit will lead the inquiry examining the death of AFL player Jarman Impey in a boating incident on the Murray River after Christmas."
-        },
-        {
-          "type": "p",
-          "text": "The investigation will examine the circumstances leading up to his death, a police spokesperson said on Friday."
-        },
-        {
-          "type": "p",
-          "text": "“The decision of the primacy of the investigation has been made by the Victorian and New South Wales coroners,” Victoria police said."
-        },
-        {
-          "type": "p",
-          "text": "Emergency services were called to the river at Torrumbarry, in Victoria’s far north, on Monday evening after reports four men had fallen into the water after a speedboat capsized."
-        },
-        {
-          "type": "p",
-          "text": "He is survived by his wife, Annabelle, and son, Zion. Three of the men, two in their 50s and one in his 20s, who had fallen into the water were brought to shore and treated by paramedics."
-        },
-        {
-          "type": "p",
-          "text": "Police said the fourth man, the Hawthorn star, failed to resurface near the NSW-Victoria border towns of Echuca and Moama."
-        },
-        {
-          "type": "p",
-          "text": "The 31-year-old’s body was found by a search and rescue team on Tuesday morning."
-        },
-        {
-          "type": "p",
-          "text": "On the field, Impey was a footballer you could set your watch to, Jonathan Horn wrote in Guardian Australia on Wednesday. He ran to the right spots and made the right decisions."
-        },
-        {
-          "type": "p",
-          "text": "Hawthorn’s coach, Sam Mitchell, said: “You can’t replace Jarman Impey. I’m not talking about football – it’s irrelevant. He’s a great man.”"
-        },
-        {
-          "type": "p",
-          "text": "Impey was a motorboating and classic car enthusiast with his own YouTube channel dedicated to his passions."
-        },
-        {
-          "type": "p",
-          "text": "He once told the AFL Players’ Association his hobby was “fast things”."
-        },
-        {
-          "type": "p",
-          "text": "“Growing up in the country environment where we had boats, cars and bikes, we were always outdoors doing things,” he said in a Q&A session five years ago."
-        },
-        {
-          "type": "p",
-          "text": "In mid-December, Impey posted multiple videos on his Facebook page showing him in his speedboat named Mortician. He is survived by Annabelle and Zion."
-        },
-        {
-          "type": "p",
-          "text": "– Additional reporting by Australian Associated Press"
-        }
-      ],
-      "truncated": false,
-      "fx": 6,
-      "source_of_text": "page"
     },
     {
       "id": "rap-1eederr",
@@ -9798,7 +9732,7 @@
       "byline": "dsanchez",
       "section": "Latest Global Nation Stories",
       "published": "2026-12-31T16:22:14.000Z",
-      "firstSeen": "2026-12-31T08:31:08.744Z",
+      "firstSeen": "2027-01-01T08:31:13.134Z",
       "url": "https://globalnation.inquirer.net/354303/trump-signs-bill-banning-chinese-car-sales-in-us-for-15-years-lawmakers",
       "image": {
         "src": "https://globalnation.inquirer.net/files/2026/12/trump-cuba-30dec2026-scaled.jpg",
@@ -9940,6 +9874,31 @@
       "source_of_text": "page"
     },
     {
+      "id": "mb-15oumwk",
+      "source": "mb",
+      "title": "2027: Beyond promises, toward a better Philippines",
+      "summary": "As 2027 begins, the Philippines needs more than renewed optimism, ambitious promises, and familiar declarations of a brighter future. It needs a fundamental change in mindset, priorities, leadership,…",
+      "byline": "",
+      "section": "",
+      "published": "2026-12-31T16:05:00.000Z",
+      "firstSeen": "2026-12-31T16:31:18.909Z",
+      "url": "https://mb.com.ph/article/10950377/opinion/2027-beyond-promises-toward-a-better-philippines",
+      "image": {
+        "src": "https://mb.com.ph/manilabulletin/uploads/images/2026/12/31/157458.webp",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "As 2027 begins, the Philippines needs more than renewed optimism, ambitious promises, and familiar declarations of a brighter future. It needs a fundamental change in mindset, priorities, leadership, and action. What is crucial here is no longer simply what Filipinos hope the new year will bring, but what the government, the private sector, and every citizen are prepared to do to make meaningful progress possible. Hope, after all, cannot substitute for responsibility. Neither can economic potential compensate for weak governance, misplaced priorities, corruption, or a persistent reluctance to put the national interest above personal gain. The challenge is substantial. The World Bank's December 2026 Philippines Economic Update projects economic growth of 4.6 percent in 2027, following an estimated slowdown to 2.5 percent in 2026. Although recovery is anticipated, the figures underscore an important reality: growth must translate into better livelihoods, productive employment, affordable necessities, and opportunities that reach ordinary Filipinos—not merely stronger economic indicators. For the government, it must treat 2027 as a year of measurable accountability. Public office must be a public trust, not a privilege or an avenue for political patronage and self-enrichment. Officials must prioritize competent leadership, transparent procurement, responsible spending, reliable infrastructure, accessible healthcare, quality education, agricultural modernization, and policies that encourage investment and generate decent jobs. Anti-corruption efforts must move beyond investigations and rhetoric toward impartial enforcement, institutional reform, and consequences for wrongdoing. What must stop? Wasteful expenditures, politically motivated projects, bureaucratic obstruction, selective accountability, and policies that reward connections rather than competence. Public funds must serve the public, and government performance must be measured by improvements in people’s lives. The private sector, meanwhile, must recognize that profitability and nation-building need not be competing objectives. Businesses should invest in innovation, technology, workforce development, sustainable operations, and local industries. They must create decent-paying jobs, uphold workers’ rights, practice fair competition, pay taxes responsibly, and support Filipino enterprises, particularly micro, small, and medium-sized businesses. Corporate success should not be measured exclusively by shareholder returns. It should also reflect the value created for employees, communities, consumers, and the broader economy. Exploitative labor practices, tax evasion, monopolistic behavior, environmental negligence, and short-term profiteering undermine the very society on which businesses depend. But national transformation cannot rest on government and corporations alone. Every Filipino has a stake and a responsibility in shaping the country’s future. Citizens must become more discerning voters, responsible taxpayers, productive workers, ethical entrepreneurs, and engaged members of their communities. We must reject vote-buying, misinformation, disinformation, political intolerance, and the normalization of dishonesty. We must demand accountability without abandoning personal accountability ourselves. We must support local businesses, respect public property, protect the environment, value education, and contribute our skills, time, and resources wherever they can make a difference. Equally important, we must abandon the mentality that individual contributions are insignificant. Collective progress begins when people choose cooperation over indifference, integrity over convenience, and shared purpose over self-interest. What should 2027 not become? Another year of recycled promises, political spectacle, corporate rhetoric, and public resignation. What should it become? A year in which commitments translate into results, opportunities become accessible, institutions earn public trust, and economic growth creates tangible improvements in everyday life. The Philippines does not need another year of promises. It needs leaders who deliver, businesses that contribute, and citizens who take responsibility for the country's future. Ultimately, nation-building is neither the government's exclusive responsibility nor the private sector’s corporate agenda. It is a collective undertaking. Real change will happen when those entrusted with power exercise it responsibly, those with resources use them productively, and those who seek a better country actively help build one. May 2027 be remembered not for what we promised, but for what we accomplished. The Philippines deserves more than another year of hope. It deserves a year of courage, integrity, meaningful opportunities, and decisive action. The time for change is now—and it must begin with all of us."
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "direct circuit open after repeated HTTP 403"
+    },
+    {
       "id": "mb-15m7a02",
       "source": "mb",
       "title": "Having a ‘new year’ mindset every day",
@@ -10032,56 +9991,6 @@
         {
           "type": "p",
           "text": "AVANT GARDENER Happy New Year! 2026 was pretty rough for a lot of people, me included. We’re coming in from a holiday season that felt more subdued than usual, a feat considering how difficult it is to dampen the Filipino party spirit. And so it is (unfortunately) natural that many of us enter 2027 with caution, wary of what fresh hell the new year may bring. I’m really talking to myself when I say this, but we should not let the grief of the past year dampen our ability to experience joy. I’ve been thinking about how a lot of life involves grief in some form. The most recognized one is the pain of losing a loved one to the grim reaper, but there are other forms as well. There is the grief of a relationship that has ended. This doesn’t have to be romantic. It could be a friendship, familial, or even a version of yourself that you have to let go of. Unlike physical death, which usually involves a form of community ritualized mourning, we are expected to bear our private griefs by ourselves. Oftentimes, we may not even know that we are grieving, or that we are allowed to feel bad at all. Current society tends to assign moral weight to emotions, with positive emotions being “good” and negative emotions being “bad. This should not be the case. Emotions by themselves are neutral; an evolutionary development designed, for the most part, to protect us. Paying attention to a select few while ignoring others can be a recipe for poor mental health. This is easier said than done. Society tends to reward folks who “carry their emotions well,” meaning they don’t let their feelings get in the way of what is expected of them on a normal day. Unfortunately, the only way to move past an uncomfortable emotion is to feel our way through it, even when these emotions are messy. It is also important not to wallow in our grief, as it can be very easy and comfortable to let it take over our lives. No matter where we are in life, we have to allow ourselves to make room for joy and hope, even if both seem like foreign concepts. We have to imagine a life beyond the one we have now, one where things work in our favor and where we are safe and loved. It’s important to be flexible about this, as the universe has a weird sense of humor and, like in fairy tales that involve wishes, we may get what they want in the most unexpected way. But this is just the beginning. We have to work towards that nebulous, unimaginable brighter future. This requires blind trust, but also a loose strategy that can be completed slowly. It requires being brave enough to step into the unknown, to leave the shield and comfort grief bestows and to walk raw and ragged into a harsh and unforgiving world. Paradoxically, it is just as difficult to continually remind ourselves that we don’t have to do this alone, that there are always allies who are willing to help and are rooting for our success. It is important to identify these safe harbors where we can rest until we can continue. And while this piece has been a meditation on personal grief, it’s something that I feel may apply to the Philippines. I’ve always felt that the country has, even before I was born, been wallowing in grief. We as a nation seem to be held back by collective traumas that inform the majority of our decisions. This isn’t to discount the very real structural problems holding us back but to add weight to them. For example, how is it that we pay one of the highest taxes in the region yet have one of the worst public infrastructure and safety nets? Why do we keep calling ourselves an agricultural nation yet heavily rely on imports? What do the decisions that led to these realities mean when we look at them through the lens of a nation that is continually living in scarcity mode? Unfortunately, I do not have a neat answer on how to move forward. I feel that it may require letting go of a perfect solution, but also to allow for the grace of making mistakes, as long as we pick ourselves up and move collectively towards a Philippines where Filipino citizens truly come first. One with strong social safety nets, food justice, universal healthcare, and robust job markets and public institutions, infrastructure, and transportation. And so, as we enter the new year a little bit scared, may we remember to leave room for unexpected joy and abundance. Here’s wishing that your 2027 will be brighter, and may it be the beginning of a better Philippines for everyone."
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "direct circuit open after repeated HTTP 403"
-    },
-    {
-      "id": "mb-15oumwk",
-      "source": "mb",
-      "title": "2027: Beyond promises, toward a better Philippines",
-      "summary": "As 2027 begins, the Philippines needs more than renewed optimism, ambitious promises, and familiar declarations of a brighter future. It needs a fundamental change in mindset, priorities, leadership,…",
-      "byline": "",
-      "section": "",
-      "published": "2026-12-31T16:05:00.000Z",
-      "firstSeen": "2026-12-31T16:31:18.909Z",
-      "url": "https://mb.com.ph/article/10950377/opinion/2027-beyond-promises-toward-a-better-philippines",
-      "image": {
-        "src": "https://mb.com.ph/manilabulletin/uploads/images/2026/12/31/157458.webp",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "As 2027 begins, the Philippines needs more than renewed optimism, ambitious promises, and familiar declarations of a brighter future. It needs a fundamental change in mindset, priorities, leadership, and action. What is crucial here is no longer simply what Filipinos hope the new year will bring, but what the government, the private sector, and every citizen are prepared to do to make meaningful progress possible. Hope, after all, cannot substitute for responsibility. Neither can economic potential compensate for weak governance, misplaced priorities, corruption, or a persistent reluctance to put the national interest above personal gain. The challenge is substantial. The World Bank's December 2026 Philippines Economic Update projects economic growth of 4.6 percent in 2027, following an estimated slowdown to 2.5 percent in 2026. Although recovery is anticipated, the figures underscore an important reality: growth must translate into better livelihoods, productive employment, affordable necessities, and opportunities that reach ordinary Filipinos—not merely stronger economic indicators. For the government, it must treat 2027 as a year of measurable accountability. Public office must be a public trust, not a privilege or an avenue for political patronage and self-enrichment. Officials must prioritize competent leadership, transparent procurement, responsible spending, reliable infrastructure, accessible healthcare, quality education, agricultural modernization, and policies that encourage investment and generate decent jobs. Anti-corruption efforts must move beyond investigations and rhetoric toward impartial enforcement, institutional reform, and consequences for wrongdoing. What must stop? Wasteful expenditures, politically motivated projects, bureaucratic obstruction, selective accountability, and policies that reward connections rather than competence. Public funds must serve the public, and government performance must be measured by improvements in people’s lives. The private sector, meanwhile, must recognize that profitability and nation-building need not be competing objectives. Businesses should invest in innovation, technology, workforce development, sustainable operations, and local industries. They must create decent-paying jobs, uphold workers’ rights, practice fair competition, pay taxes responsibly, and support Filipino enterprises, particularly micro, small, and medium-sized businesses. Corporate success should not be measured exclusively by shareholder returns. It should also reflect the value created for employees, communities, consumers, and the broader economy. Exploitative labor practices, tax evasion, monopolistic behavior, environmental negligence, and short-term profiteering undermine the very society on which businesses depend. But national transformation cannot rest on government and corporations alone. Every Filipino has a stake and a responsibility in shaping the country’s future. Citizens must become more discerning voters, responsible taxpayers, productive workers, ethical entrepreneurs, and engaged members of their communities. We must reject vote-buying, misinformation, disinformation, political intolerance, and the normalization of dishonesty. We must demand accountability without abandoning personal accountability ourselves. We must support local businesses, respect public property, protect the environment, value education, and contribute our skills, time, and resources wherever they can make a difference. Equally important, we must abandon the mentality that individual contributions are insignificant. Collective progress begins when people choose cooperation over indifference, integrity over convenience, and shared purpose over self-interest. What should 2027 not become? Another year of recycled promises, political spectacle, corporate rhetoric, and public resignation. What should it become? A year in which commitments translate into results, opportunities become accessible, institutions earn public trust, and economic growth creates tangible improvements in everyday life. The Philippines does not need another year of promises. It needs leaders who deliver, businesses that contribute, and citizens who take responsibility for the country's future. Ultimately, nation-building is neither the government's exclusive responsibility nor the private sector’s corporate agenda. It is a collective undertaking. Real change will happen when those entrusted with power exercise it responsibly, those with resources use them productively, and those who seek a better country actively help build one. May 2027 be remembered not for what we promised, but for what we accomplished. The Philippines deserves more than another year of hope. It deserves a year of courage, integrity, meaningful opportunities, and decisive action. The time for change is now—and it must begin with all of us."
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "direct circuit open after repeated HTTP 403"
-    },
-    {
-      "id": "mb-1yj11k1",
-      "source": "mb",
-      "title": "What 2026 really measured",
-      "summary": "Happy New Year, everyone! Cheers, Virginia—we’ve survived the tumultuous old year. As the saying goes, the New Year gives us a fresh start. Before we turn the page on 2027 any further, let’s take a…",
-      "byline": "",
-      "section": "",
-      "published": "2026-12-31T16:01:00.000Z",
-      "firstSeen": "2026-12-31T16:31:20.734Z",
-      "url": "https://mb.com.ph/article/10950375/business/banking-finance/what-2026-really-measured",
-      "image": {
-        "src": "https://mb.com.ph/manilabulletin/uploads/images/2026/12/31/157407.webp",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "Happy New Year, everyone! Cheers, Virginia—we’ve survived the tumultuous old year. As the saying goes, the New Year gives us a fresh start. Before we turn the page on 2027 any further, let’s take a step back, take a breath, and gain some perspective on the defining moments of 2026. Looking back at the past year through the eyes of five prominent and seasoned figures in the Philippine business, banking, and hospitality sectors, 2026’s brightest moments were less about conquering markets and more about clarity—knowing what to streamline, what to cherish, and who truly stands beside you during difficult times. I asked them what actually defined their 2026, and an altogether different picture emerged. I received five different definitions of grace, ranging from a hard-nosed balance-sheet reset to a wake-up call and priceless bonding moments. In the hallowed halls of the Bangko Sentral ng Pilipinas (BSP), Deputy Governor for the Regional Operations and Advocacy Sector Berna Romulo-Puyat shared that the metrics of what went right for her in 2026 went well beyond QR codes and inflation targets. For DG Berna, the highlight of the year happened at Rogers Stadium in Toronto alongside her daughter, Maia. Watching BTS live was unforgettable, not simply for the spectacle, but for the rare, unhurried bonding time with a daughter who now lives in Canada. “More than the concert itself, what made it special was spending time with her. It’s something my daughter Maia and I enjoy together,” she recounted with a tone that showed just how priceless that moment was, especially now that her two children are all grown up and have lives of their own. No, Virginia, DG Berna is no empty nester; she has several fur babies to welcome her home and love her unconditionally. Still, she relishes the family reunions and “really appreciates the time I get to spend with them.” And by the way, DG Berna is a full-fledged BTS fangirl, drawn to the group’s unvarnished honesty, resilience, self-love, and the stories behind their songs. “They talk about mental health, self-love, and overcoming difficulties. Despite their phenomenal success, they have remained humble and grounded. I also love the genuine friendship among the seven members.” Individually, DG Berna adores Suga, whom she describes as “very real, straightforward, and unpretentious. I admire his intelligence, his dry sense of humor, and how openly he talks about his struggles through his music.” I’m not sure if this is still a secret, Virginia, but if you visit DG Berna in her office on the fifth floor of the BSP’s five-story building, the first thing that greets you upon entering is a Suga standee. Meanwhile, for veteran hospitality executive Pat Puyat-Palanca, 2026 was a year of parallel leaps. After 25 rewarding years with IHG (InterContinental Hotels Group), she decided to step out of her comfort zone to join Megaworld Hotels & Resorts as Group Director of Business Development, embracing the hospitality industry from an owner’s perspective. Simultaneously, she and her husband watched their daughter graduate from ESADE in Barcelona and land a role with Ernst & Young in Luxembourg before even finishing her degree. Mother and daughter were each writing brand-new chapters at the exact same time—a convergence of professional reinvention and maternal pride. In an industry often obsessed with rapid footprint expansion, the defining win for Adrian Funtelar, founder, president, and CEO of Iloilo-based BPO firm IXL Solutions Philippines, came from consolidation. Bringing IXL’s operations under a single roof enhanced efficiency and pushed the company past the 20-percent net profit after tax mark—a milestone that had eluded them for years. Salud! If 2026 was a balance-sheet triumph for Prexy Adrian, it was the fulfillment of a half-century promise for former BSP Monetary Board Member (MBM) Atty. Jun de Zuñiga. On May 23, 1976, he and his bride were married while Typhoon Didang was raging. The couple navigated the flooded streets of Metro Manila in a rented diesel jeepney while a brownout darkened the church, and only a fifth of their guests made it through the storm. Back then, though it was a “beautiful and memorable wedding,” the former MBM vowed and prayed that their 50th wedding anniversary would take place under calmer skies. And last May 23, that wish came true—a golden milestone celebrated in clear weather and surrounded by loved ones, proving that endurance turns even the stormiest beginnings into lasting grace. Indeed, ’twas a promise fulfilled! Perhaps the most disarming reflection of the year comes from Roland Avante, President and CEO of Philippine Business Bank (PBB). Asked for the best thing that happened to him in 2026, his answer defied conventional wisdom: learning that he was sick. For a chief executive accustomed to steering a major thrift bank through volatile markets, illness stripped away illusions of control and brought profound spiritual clarity. Describing himself as spiritual rather than religious, the PBB prexy found peace in surrendering to the Lord and was deeply moved by the outpouring of love and prayers from friends. In vulnerability, he discovered the true depth of his support system. All things considered, these five stories offer a fitting benediction for 2026. Profit margins matter, and career milestones are worth celebrating. Yet these reflections remind us that the richest dividends of any year are found in health, faith, kept promises, and the people walking beside us into whatever comes next. Talk back to me at sionil731@gmail.com."
         }
       ],
       "truncated": true,
@@ -10384,81 +10293,6 @@
       "truncated": false,
       "fx": 6,
       "source_of_text": "page"
-    },
-    {
-      "id": "mb-13o631a",
-      "source": "mb",
-      "title": "Philippine digital banks expand rapidly, but profits remain elusive—BSP",
-      "summary": "While the digital banking industry has rapidly grown in scale, the Bangko Sentral ng Pilipinas’ (BSP) assessment showed that none of the six early players has yet established a business model that…",
-      "byline": "",
-      "section": "",
-      "published": "2026-12-31T16:00:00.000Z",
-      "firstSeen": "2026-12-31T16:31:21.799Z",
-      "url": "https://mb.com.ph/article/10950372/business/banking-finance/philippine-digital-banks-expand-rapidly-but-profits-remain-elusivebsp",
-      "image": {
-        "src": "https://mb.com.ph/manilabulletin/uploads/images/2026/12/31/157377.webp",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "While the digital banking industry has rapidly grown in scale, the Bangko Sentral ng Pilipinas’ (BSP) assessment showed that none of the six early players has yet established a business model that combines high growth with high profitability. Authors of a recent BSP discussion paper wrote that digital lenders in the domestic banking system are still evolving toward maturity. Digital banks “[remain] in a transitional stage, with the business models still evolving, as no model yet combines high deposit and loan growth with high profitability,” the BSP said. Based on the paper, transaction-led and credit-led digital banks posted faster-than-average growth in deposits and loans but continued to incur highly negative returns, suggesting that both prioritized expanding their customer bases and scale over profitability. Meanwhile, the remittance-focused bank maintained modest but stable profits despite negative deposit and loan growth. Additionally, the lender with an integrated ecosystem recorded faster loan growth and nearly broke even, while the retail lending-focused and bank-backed ecosystem models posted below-average growth and remained unprofitable. Robust expansion across the sector has come with negative profitability, implying that brisk growth has “not yet translated into sustainable financial returns.” While the nascent industry still incurs negative returns on assets (ROA) and equity (ROE), one particular lender stood out as the only digital bank to report positive returns. “This may reflect its longer operating history as a former savings bank that successfully transitioned into a digital bank,” the BSP said. Data as of mid-2026 showed that digital banks are expanding far faster than the broader Philippine banking system, but steep funding costs and elevated bad loans continue to pressure earnings. As of end-June last year, deposits amassed by digital banks grew by nearly a quarter, while loan growth stood at 18 percent, outstripping the entire banking industry’s growth rates of 2.3 percent and 3.9 percent, respectively. Still, digital banks posted negative returns of 3.1 percent on assets and 28.8 percent on equity, trailing the entire industry’s positive returns of 1.4 percent and 11.6 percent, respectively. Higher funding costs and credit risks have weighed on digital banks’ profitability. Their funding costs averaged 4.2 percent, more than double the banking industry’s two percent, while their nonperforming loan (NPL) ratio stood at 6.2 percent, nearly twice the system-wide rate of 3.3 percent. Despite their weaker profitability, digital banks maintained stronger financial buffers, with a capital adequacy ratio (CAR) of 16.1 percent and a liquidity ratio of 61.9 percent. Both were higher than the banking system’s averages of 15 percent and 47.9 percent, respectively. Seven digital banks are currently operating in the Philippines, namely GoTyme Bank, Maya Bank, Overseas Filipino (OF) Bank, UnionDigital Bank, UNObank, Tonik Digital Bank, and MariBank, which officially shifted from a rural to a digital banking license last July."
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "direct circuit open after repeated HTTP 403"
-    },
-    {
-      "id": "mb-r64qo5",
-      "source": "mb",
-      "title": "Marcos gov’t taps LGUs to revive infra spending to 5% of GDP",
-      "summary": "Department of Budget and Management (DBM) Secretary Kim Robert De Leon said the Marcos Jr. administration plans to ramp up infrastructure spending to reach the benchmark of five percent of gross…",
-      "byline": "",
-      "section": "",
-      "published": "2026-12-31T16:00:00.000Z",
-      "firstSeen": "2026-12-31T16:31:22.625Z",
-      "url": "https://mb.com.ph/article/10950374/business/banking-finance/marcos-govt-taps-lgus-to-revive-infra-spending-to-5-of-gdp",
-      "image": {
-        "src": "https://mb.com.ph/manilabulletin/uploads/images/2026/12/31/157450.webp",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "Department of Budget and Management (DBM) Secretary Kim Robert De Leon said the Marcos Jr. administration plans to ramp up infrastructure spending to reach the benchmark of five percent of gross domestic product (GDP) for developing economies. Speaking to reporters in a recent interview, De Leon said the government seeks to achieve the five-percent share of economic output not through the national government (NG) alone, but hand in hand with local government units (LGUs). While the DBM chief admitted that the fiscal front is under significant pressure, he said the government is sticking to its long-term goal. “We have a lot of pressure on fiscal space, but we remain mindful of the need to sustain long-term infrastructure spending,” De Leon said. The Cabinet-level interagency Development Budget Coordination Committee (DBCC), which the DBM chairs, had lowered its infrastructure spending projection for 2027, even as the government seeks to revive flood control funding. Budget documents showed that the government has reduced its infrastructure spending program for 2027 to ₱1.34 trillion from the previously projected ₱1.69 trillion, following a similar downward revision of the 2026 allocation to ₱1.27 trillion from ₱1.56 trillion. As nominal GDP is projected to exceed ₱30 trillion in 2026 and reach ₱33.23 trillion in 2027, infrastructure spending is expected to account for 4.2 percent of economic output in 2026 and four percent in 2027, down from the previously projected 5.1 percent for both years. De Leon noted that the prolonged war in the Middle East and the resulting spike in prices affected not only the Department of Public Works and Highways (DPWH) but also LGUs, contributing to the decline in infrastructure spending. “LGUs were also unable to fully spend and utilize their development funds, which may have weighed on infrastructure spending as a share of GDP,” De Leon said. Infrastructure spending stayed in the red for more than a year until it returned to positive growth in September 2026, thanks to higher payments for road projects that underwent validation. Infrastructure spending rose to ₱77.2 billion in October 2026 from ₱65.9 billion a year ago, as payments for completed road projects boosted monthly outlays, extending the recovery that began last September. De Leon said the government seeks to lift infrastructure spending to five percent of GDP by working with LGUs to prioritize long-term development projects. For one, the current administration is urging LGUs to allocate more than the legally required minimum of 20 percent of their annual national tax allotment (NTA) to development projects. “While the NG will continue to improve its infrastructure program, the direction is to complete ongoing projects rather than leave them unfinished,” De Leon said. “We will also harness the potential of LGUs in contributing to the infrastructure spending target.”"
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "direct circuit open after repeated HTTP 403"
-    },
-    {
-      "id": "mb-8f2ppb",
-      "source": "mb",
-      "title": "IMF: BSP prepares bank failure rules after reviewing 5 ‘too-big-to-fail’ lenders",
-      "summary": "The Washington-based International Monetary Fund (IMF) said the Bangko Sentral ng Pilipinas (BSP) has completed an assessment of five too-big-to-fail banks, with the central bank now drafting…",
-      "byline": "",
-      "section": "",
-      "published": "2026-12-31T16:00:00.000Z",
-      "firstSeen": "2026-12-31T16:31:21.808Z",
-      "url": "https://mb.com.ph/article/10950373/business/banking-finance/imf-bsp-prepares-bank-failure-rules-after-reviewing-5-too-big-to-fail-lenders",
-      "image": {
-        "src": "https://mb.com.ph/manilabulletin/uploads/images/2026/12/31/157422.webp",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "The Washington-based International Monetary Fund (IMF) said the Bangko Sentral ng Pilipinas (BSP) has completed an assessment of five too-big-to-fail banks, with the central bank now drafting guidelines for resolvability assessments and resolution planning. A recent update from the IMF indicates that the BSP has concluded its thematic review of five domestic systemically important banks (D-SIBs), which evaluated the major banks’ ability to manage potential financial distress by identifying their preparedness, capabilities, and possible hurdles ahead of the gradual rollout of resolution planning. According to the IMF, the BSP is targeting the issuance of the circular by mid-2028 to establish rules for banks’ management of potential failures, preparation of resolution plans, and removal of obstacles to their orderly resolution. Implementation will begin once the relevant rules and guidelines are issued, in coordination with state-run deposit insurer Philippine Deposit Insurance Corp. (PDIC) and other concerned authorities. Besides drafting resolvability guidelines for major lenders, the BSP is also reinforcing its tools to detect and address emerging banking weaknesses before they escalate. Specifically, the BSP is improving its supervisory rules to allow earlier and more appropriate intervention in troubled banks, while refining the criteria for determining when a bank is no longer viable and must undergo resolution. Further, the BSP is developing its bank resolution framework and related policies, particularly for handling bank mergers, closures, and takeovers. “The BSP is also developing the bank resolution framework and supporting policies and capabilities, while strengthening coordination with the PDIC and other relevant authorities, including arrangements for expedited resolution-related mergers, consolidations, and acquisitions (MCAs) and BSP-PDIC coordination on financial assistance, closure, and takeover of banks,” the IMF said. Despite recommendations to designate PDIC as a resolution authority, the IMF noted that the existing institutional arrangement remains unchanged. “No change has been made to the current institutional arrangement,” the IMF said. “Following the 2022 amendment of the PDIC Charter, resolution powers were centralized with the BSP, with the Monetary Board (MB) exercising the relevant resolution authority.” While resolution authority is consolidated at the BSP, authorities are working to refine interagency collaboration and pursue targeted statutory updates. Some of the efforts the BSP has made to deepen cooperation with PDIC include timely information sharing and coordinated action when banks confront financial difficulties. The BSP is also providing input on proposed changes to PDIC’s charter to strengthen the country’s bank resolution system. Alongside potential charter refinements, the BSP is also working with other regulators to expand resolution options beyond liquidation and speed up rescue deals for troubled systemic lenders. “A key initiative is the BSP’s coordination with the Philippine Competition Commission (PCC) to develop arrangements for expedited resolution-related MCAs involving distressed systemically significant banks, including early consultation, information sharing, expedited review, and coordinated processing,” the IMF said. “Coordination is also being pursued with the PDIC, Securities and Exchange Commission (SEC), Philippine Stock Exchange (PSE), and, for government-related transactions, the Governance Commission for GOCCs (GCG) to support timely and orderly resolution,” it added, referring to efforts to ensure such transactions proceed smoothly across regulatory jurisdictions."
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "direct circuit open after repeated HTTP 403"
     },
     {
       "id": "grd-9w7mr7",
@@ -15632,115 +15466,6 @@
       "why": "headline only by design — this outlet blocks article pages"
     },
     {
-      "id": "rap-1ebfwx3",
-      "source": "rap",
-      "title": "After weeks of speculation, NSA identifies vulnerable cryptographic algorithms",
-      "summary": "NSA warns of vulnerable cryptographic algorithms amid AI advancements, urging organizations to upgrade to stronger encryption methods to safeguard digital data",
-      "byline": "Reuters",
-      "section": "Technology",
-      "published": "2026-12-31T09:09:54.000Z",
-      "firstSeen": "2026-12-31T09:31:07.793Z",
-      "url": "https://www.rappler.com/technology/nsa-identifies-vulnerable-cryptographic-algorithms/",
-      "image": {
-        "src": "https://www.rappler.com/tachyon/2026/12/google-encryption-reuters-dec-8-scaled.jpg",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "NSA. The US National Security Agency (NSA) logo and binary code are seen in this illustration taken December 3, 2026"
-        },
-        {
-          "type": "p",
-          "text": "Dado Ruvic/Reuters"
-        },
-        {
-          "type": "p",
-          "text": "NSA warns of vulnerable cryptographic algorithms amid AI advancements, urging organizations to upgrade to stronger encryption methods to safeguard digital data"
-        },
-        {
-          "type": "list",
-          "ordered": false,
-          "items": [
-            "The NSA has publicly identified cryptographic algorithms vulnerable to AI-assisted discoveries, urging organizations to transition to more secure encryption methods.",
-            "Among the vulnerable algorithms is P-256, widely used for encrypting internet traffic, alongside older algorithms like DSA, which are considered particularly at risk."
-          ]
-        },
-        {
-          "type": "p",
-          "text": "This is AI-generated. Read the article for full context. Report any errors."
-        },
-        {
-          "type": "p",
-          "text": "WASHINGTON, US – The US National Security Agency on Wednesday publicly identified the cryptographic algorithms it saw as vulnerable to new AI-assisted discoveries, urging organizations to quickly ditch them in favor of newer and more robust forms of encryption."
-        },
-        {
-          "type": "p",
-          "text": "The explicit identification of vulnerable algorithms follows a more cryptic announcement made on December 2 in which the NSA said AI companies had discovered a “significant threat” to ​encryption, without identifying which algorithms were at risk. That announcement — followed by an urgent call from leading American tech organizations to move to more advanced forms of encryption “as soon as possible” — drew widespread concern."
-        },
-        {
-          "type": "p",
-          "text": "Cryptographic algorithms make the digital economy possible by protecting users’ data and authenticating servers and devices as they exchange information across the internet. The algorithms secure everything from instant messages to credit card numbers, and they are used widely in the physical world too, verifying biometric passports at borders and travel cards at fare gates."
-        },
-        {
-          "type": "p",
-          "text": "Among the algorithms identified in the NSA’s statement was a family of algorithms based on elliptic curve cryptography, which harnesses the mathematical properties of elliptic curves to protect data from eavesdroppers."
-        },
-        {
-          "type": "p",
-          "text": "The agency singled out algorithms based on P-256, a specific curve and an associated set of parameters that are used, among other things, to encrypt the traffic between internet users and many of the websites they visit. Also identified were older, deprecated algorithms such as DSA, or nonstandard and little-used algorithms like those that drew on pairing-based elliptic curve cryptography."
-        },
-        {
-          "type": "p",
-          "text": "The inclusion of P-256 is the most meaningful given its widespread use across the web. Its inclusion will also come as little surprise to cryptographers, who have been speculating ever since the NSA’s announcement that algorithms based on P-256 were weaker than previously thought."
-        },
-        {
-          "type": "p",
-          "text": "The same week that the NSA made its first announcement, Alphabet-owned Google and Mozilla said they were moving away from P-256-derived algorithms."
-        },
-        {
-          "type": "image",
-          "src": "https://www.rappler.com/tachyon/2026/12/google-encryption-reuters-dec-8-scaled.jpg?fit=449%2C449",
-          "caption": "Google Chrome races towards next-gen security amid Anthropic’s findings"
-        },
-        {
-          "type": "p",
-          "text": "The NSA’s new announcement was not a sign that the threat to encryption had escalated since December 2, a senior administration official told reporters on Wednesday."
-        },
-        {
-          "type": "p",
-          "text": "“This is giving amplifying information to the original statement that was put out,” the official said, noting that while major tech companies had already pledged to accelerate their moves toward more resilient forms of encryption, less well-resourced organizations might need a more explicit road map to tackle the upgrade."
-        },
-        {
-          "type": "p",
-          "text": "“Giving them more specific information probably would help those entities prioritize their work,” he said."
-        },
-        {
-          "type": "p",
-          "text": "Although the official line is that the threat to encryption is not “immediate and widespread,” the precise meaning of that statement has not been publicly detailed. The NSA identified deprecated algorithms like DSA as particularly vulnerable, but the senior official — who was one of several officials who briefed journalists via telephone ahead of the announcement on condition of anonymity — did not address a question about whether US adversaries had been observed cracking one or more of the algorithms."
-        },
-        {
-          "type": "p",
-          "text": "Anxiety over the ability of AI to find new holes in encryption remains high. Major US AI companies — Google, Anthropic and OpenAI — have clamped down on their users’ ability to carry out advanced cryptographic research following the NSA’s announcement earlier this month. The NSA itself is weighing whether to require security clearances for sensitive AI-assisted codebreaking work and send any significant discoveries to the agency for vetting, Reuters has previously reported."
-        },
-        {
-          "type": "p",
-          "text": "Despite the restrictions, several researchers have recently found and refined ways to undermine the security of P-256-based encryption. And while their discoveries — including one announced this week — fall far short of a practical attack on that particular algorithm, Bart Preneel, a professor at KU Leuven in ​Belgium, said they showed that codebreaking advances were accelerating."
-        },
-        {
-          "type": "p",
-          "text": "“This represents substantial progress in a short time,” he said. – Rappler.com"
-        },
-        {
-          "type": "h",
-          "text": "Break The Fake Movement"
-        }
-      ],
-      "truncated": false,
-      "fx": 6,
-      "source_of_text": "page"
-    },
-    {
       "id": "gma-1lx6kco",
       "source": "gma",
       "title": "Cardinal Advincula calls on Filipinos to welcome 2027 with gratitude",
@@ -16786,6 +16511,28 @@
       "source_of_text": "page"
     },
     {
+      "id": "abs-rh3r69",
+      "source": "abs",
+      "title": "Beyond the Scalpel: Inside Beauty's Growing Fascination with Nonsurgical Aesthetics",
+      "summary": "For increasingly discerning beauty consumers, the trend in treatments is radiant skin, refreshed looks, and results that complement one's natural appearance.",
+      "byline": "",
+      "section": "",
+      "published": "2026-12-31T07:53:10.000Z",
+      "firstSeen": "2027-01-01T08:31:04.212Z",
+      "url": "https://www.abs-cbn.com/beauty/2026/12/30/lemon-bottle-gala-2026-nonsurgical-beauty-treatments-0900",
+      "image": null,
+      "blocks": [
+        {
+          "type": "p",
+          "text": "For increasingly discerning beauty consumers, the trend in treatments is radiant skin, refreshed looks, and results that complement one's natural appearance."
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "headline only by design — this outlet blocks article pages"
+    },
+    {
       "id": "dw-1l2xxj",
       "source": "dw",
       "title": "New Year's Eve live: World ushers in 2027",
@@ -16882,6 +16629,50 @@
       "truncated": false,
       "fx": 6,
       "source_of_text": "page"
+    },
+    {
+      "id": "abs-7ty1wc",
+      "source": "abs",
+      "title": "'Kanyong kawayan' promoted as safer alternative to firecrackers",
+      "summary": "The local government of Infanta, Quezon is promoting bamboo cannons, or \"kanyong kawayan,\" as an alternative to dangerous firecrackers for New Year celebrations.",
+      "byline": "",
+      "section": "",
+      "published": "2026-12-31T07:36:23.000Z",
+      "firstSeen": "2027-01-01T08:31:06.144Z",
+      "url": "https://www.abs-cbn.com/lifestyle/people-culture-events/2026/12/31/-kanyong-kawayan-promoted-as-safer-alternative-to-firecrackers-1536",
+      "image": null,
+      "blocks": [
+        {
+          "type": "p",
+          "text": "The local government of Infanta, Quezon is promoting bamboo cannons, or \"kanyong kawayan,\" as an alternative to dangerous firecrackers for New Year celebrations."
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "headline only by design — this outlet blocks article pages"
+    },
+    {
+      "id": "abs-tb4s3k",
+      "source": "abs",
+      "title": "IN PHOTOS: Pinoys observe Feast of Jesus Nazareno — on Roblox",
+      "summary": "Roblox Filipino Catholics opened its virtual observance of the Feast of Jesus Nazareno with the Virtual Pabihis, or dressing of the image, and a Virtual Thanksgiving Procession, ahead of the main…",
+      "byline": "",
+      "section": "",
+      "published": "2026-12-31T07:31:42.000Z",
+      "firstSeen": "2027-01-01T08:31:07.806Z",
+      "url": "https://www.abs-cbn.com/news/nation/2026/12/31/in-photos-pinoys-observe-feast-of-jesus-nazareno-on-roblox-1531",
+      "image": null,
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Roblox Filipino Catholics opened its virtual observance of the Feast of Jesus Nazareno with the Virtual Pabihis, or dressing of the image, and a Virtual Thanksgiving Procession, ahead of the main procession on January 9, 2027."
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "headline only by design — this outlet blocks article pages"
     },
     {
       "id": "gma-1m07fsv",
@@ -20629,7 +20420,7 @@
       "byline": "",
       "section": "",
       "published": "2026-12-30T15:49:09.000Z",
-      "firstSeen": "2027-01-01T08:01:07.354Z",
+      "firstSeen": "2027-01-01T08:31:09.606Z",
       "url": "https://www.abs-cbn.com/1756",
       "image": null,
       "blocks": [],
@@ -20646,7 +20437,7 @@
       "byline": "",
       "section": "",
       "published": "2026-12-30T15:45:56.000Z",
-      "firstSeen": "2027-01-01T08:01:07.374Z",
+      "firstSeen": "2027-01-01T08:31:11.363Z",
       "url": "https://www.abs-cbn.com/1802",
       "image": null,
       "blocks": [],
@@ -20663,7 +20454,7 @@
       "byline": "",
       "section": "",
       "published": "2026-12-30T15:45:14.000Z",
-      "firstSeen": "2027-01-01T08:01:10.942Z",
+      "firstSeen": "2027-01-01T08:31:11.368Z",
       "url": "https://www.abs-cbn.com/1751",
       "image": null,
       "blocks": [],
@@ -20923,28 +20714,6 @@
         {
           "type": "p",
           "text": "Sara Duterte claims she is still the Philippine Vice President, weeks after she was convicted and ousted by the Senate impeachment court. Despite being permanently barred from holding public office, she believes divine intervention can allow her to still join the 2028 presidential race."
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "headline only by design — this outlet blocks article pages"
-    },
-    {
-      "id": "abs-1ao40ts",
-      "source": "abs",
-      "title": "ANC: Marcos leads 130th Rizal Day rites amid rumors over his health",
-      "summary": "Philippine President Marcos Jr. makes a public appearance after Malacañang dismissed rumours he was incapacitated by a stroke. The President led a ceremony in Manila, commemorating the martyrdom of…",
-      "byline": "",
-      "section": "",
-      "published": "2026-12-30T14:24:21.000Z",
-      "firstSeen": "2026-12-31T15:01:22.036Z",
-      "url": "https://www.abs-cbn.com/news/nation/2026/12/30/anc-marcos-leads-130th-rizal-day-rites-amid-rumors-over-his-health-2224",
-      "image": null,
-      "blocks": [
-        {
-          "type": "p",
-          "text": "Philippine President Marcos Jr. makes a public appearance after Malacañang dismissed rumours he was incapacitated by a stroke. The President led a ceremony in Manila, commemorating the martyrdom of national hero Jose Rizal."
         }
       ],
       "truncated": true,
