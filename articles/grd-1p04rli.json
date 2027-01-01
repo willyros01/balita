@@ -15,11 +15,62 @@
   "blocks": [
     {
       "type": "p",
-      "text": "<p>Hackers accessed 4,300 Australian and New Zealand customers’ details, as sleepwear brand Peter Alexander also notifies customers of website breach</p><ul><li><p>Get our <a href=\"https://www.theguardian.com/email-newsletters?CMP=cvau_sfl\">breaking news email</a>, <a href=\"https://app.adjust.com/w4u7jx3\">free app</a> or <a href=\"https://www.theguardian.com/australia-news/series/full-story?CMP=cvau_sfl\">daily news podcast</a></p></li></ul><p>Chemist Warehouse has revealed that about 4,300 customers in Australia and New Zealand have had their <a href=\"https://www.theguardian.com/technology/2026/dec/31/woolworths-announces-1bn-in-lost-sales-from-cyber-attacks\">personal information illegally accessed</a> in a data breach.</p><p>In a statement to Guardian Australia, a spokesperson said the attack affected “a small subset of Chemist Warehouse’s online records”. Those records contained data about “potentially fraudulent declined online payment attempts”, customer personal information, and “the last four digits and expiry dates of the credit cards used in the declined payments”.</p> <a href=\"https://www.theguardian.com/technology/2027/jan/01/chemist-warehouse-says-customer-data-stolen-in-cyber-attack-as-it-shuts-down-website\">Continue reading...</a>"
+      "text": "Chemist Warehouse has revealed that about 4,300 customers in Australia and New Zealand have had their personal information illegally accessed in a data breach."
+    },
+    {
+      "type": "p",
+      "text": "In a statement to Guardian Australia, a spokesperson said the attack affected “a small subset of Chemist Warehouse’s online records”. Those records contained data about “potentially fraudulent declined online payment attempts”, customer personal information, and “the last four digits and expiry dates of the credit cards used in the declined payments”."
+    },
+    {
+      "type": "p",
+      "text": "The company said “each of those customers will be personally contacted” and confirmed that “no personal health information [was] accessed”."
+    },
+    {
+      "type": "p",
+      "text": "Chemist Warehouse said its website has since been “taken offline while we complete work to enhance our security measures” and will “remain unavailable until further notice”."
+    },
+    {
+      "type": "p",
+      "text": "Australia’s largest tyre retailer, mycar, also said it has identified a customer data breach on 23 December."
+    },
+    {
+      "type": "p",
+      "text": "In a statement, the company said it identified “a cybersecurity incident involving unauthorised access to a limited part of our website and booking platform”."
+    },
+    {
+      "type": "p",
+      "text": "“Information that may have been accessed was limited to some customer names, contact details and partial payment card information. No full payment card numbers were accessed as this is not stored on our website,” mycar said."
+    },
+    {
+      "type": "p",
+      "text": "The company said it “immediately took the website offline as a precaution and the incident has since been contained”. It added that all affected customers have been contacted directly."
+    },
+    {
+      "type": "p",
+      "text": "Sleepwear brand Peter Alexander is also among the recent companies to notify customers of a cyber-attack, after identifying “unauthorised third party access to our systems containing personal information”."
+    },
+    {
+      "type": "p",
+      "text": "In a statement, it said the breach affected customers in Australia and New Zealand, who have been alerted “directly via email”."
+    },
+    {
+      "type": "p",
+      "text": "after newsletter promotion"
+    },
+    {
+      "type": "p",
+      "text": "The company said it believes the accessed information includes first names, email addresses and, where customers provided them, last names and mobile phone numbers."
+    },
+    {
+      "type": "p",
+      "text": "Peter Alexander said that after becoming aware of the attack, it “took steps to lock down our systems, investigate what happened and address the issue”."
+    },
+    {
+      "type": "p",
+      "text": "The company said it is working with “cybersecurity experts to confirm the full extent of the incident” and has notified the relevant regulators in Australia and New Zealand."
     }
   ],
-  "truncated": true,
+  "truncated": false,
   "fx": 6,
-  "source_of_text": "summary",
-  "why": "direct circuit open after repeated HTTP 403"
+  "source_of_text": "page"
 }
