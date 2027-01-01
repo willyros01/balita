@@ -1,6 +1,6 @@
 {
   "version": "0.17.20",
-  "updated": "2027-01-01T12:01:34.286Z",
+  "updated": "2027-01-01T12:31:27.018Z",
   "sources": [
     {
       "id": "inq",
@@ -59,7 +59,7 @@
       "summary": "TAIPEI, Taiwan — Taiwan&#8217;s President Lai Ching-te called for peace with China and preservation of the status quo on Friday in his annual New Year&#8217;s address, even as China&#8217;s President…",
       "byline": "dsanchez",
       "section": "Asia",
-      "published": "2027-01-01T12:01:14.746Z",
+      "published": "2027-01-01T12:31:10.742Z",
       "firstSeen": "2027-01-01T07:01:24.073Z",
       "url": "https://globalnation.inquirer.net/354394/taiwans-lai-calls-for-peace-with-china-as-xi-urges-reunification",
       "image": {
@@ -84,7 +84,7 @@
       "summary": "BEIJING — China vowed Friday to retaliate after Washington banned the sale of Chinese vehicles in the United States, denouncing the move as &#8220;vile.&#8221; President Donald Trump signed the…",
       "byline": "dsanchez",
       "section": "Latest Global Nation Stories",
-      "published": "2027-01-01T12:01:13.347Z",
+      "published": "2027-01-01T12:31:08.983Z",
       "firstSeen": "2027-01-01T07:31:06.285Z",
       "url": "https://globalnation.inquirer.net/354403/beijing-vows-countermeasures-after-us-bans-chinese-car-sales",
       "image": {
@@ -109,7 +109,7 @@
       "summary": "HAVANA — Cuban Deputy Foreign Minister Carlos Fernández de Cossío on Thursday said “there’s the possibility of a structured, serious and responsible dialogue,” days after U.S. President Donald Trump…",
       "byline": "dsanchez",
       "section": "Americas",
-      "published": "2027-01-01T12:01:12.768Z",
+      "published": "2027-01-01T12:31:07.100Z",
       "firstSeen": "2027-01-01T08:01:07.281Z",
       "url": "https://globalnation.inquirer.net/354406/cuba-signals-potential-for-dialogue-after-us-strikes",
       "image": {
@@ -134,7 +134,7 @@
       "summary": "ROME — Pope Leo XIV opened the new year on Friday by calling for peace and salvation for a world dominated by the “worship of power” and thirst for technological progress. Leo presided over Mass in…",
       "byline": "dsanchez",
       "section": "Latest Global Nation Stories",
-      "published": "2027-01-01T12:01:12.673Z",
+      "published": "2027-01-01T12:31:05.398Z",
       "firstSeen": "2027-01-01T11:31:25.197Z",
       "url": "https://globalnation.inquirer.net/354416/pope-urges-peace-salvation-in-world-ruled-by-worship-of-power",
       "image": {
@@ -150,7 +150,371 @@
       "truncated": true,
       "fx": 6,
       "source_of_text": "summary",
-      "why": "doorway HTTP 403; direct HTTP 403"
+      "why": "doorway circuit open after repeated HTTP 403; direct HTTP 403"
+    },
+    {
+      "id": "inqg-1w8351d",
+      "source": "inqg",
+      "title": "Storm Éric slams France, snarling holiday travel with wind, rain, snow",
+      "summary": "PARIS — Storm Éric swept into France on Friday, disrupting New Year’s Day travel as forecasters warned of strong winds, heavy rain and snow, prompting train traffic suspension in western and northern…",
+      "byline": "ggaviola",
+      "section": "Europe",
+      "published": "2027-01-01T12:31:05.318Z",
+      "firstSeen": "2027-01-01T12:31:05.318Z",
+      "url": "https://globalnation.inquirer.net/354420/storm-eric-slams-france-snarling-holiday-travel-with-wind-rain-snow",
+      "image": {
+        "src": "https://globalnation.inquirer.net/files/2027/01/AP26365461886783-scaled.jpg",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "PARIS — Storm Éric swept into France on Friday, disrupting New Year’s Day travel as forecasters warned of strong winds, heavy rain and snow, prompting train traffic suspension in western and northern parts of the country. France’s national weather service, Météo-France, issued weather alerts for about two-thirds of the country. It forecast gusts of up"
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
+    },
+    {
+      "id": "abs-aqpbvt",
+      "source": "abs",
+      "title": "TV PATROL: Ilang tsuper dismayado sa natigil na P12/L diesel discount",
+      "summary": "Masama ang pasok ng bagong taon para sa ilang jeepney drivers matapos maputol ang P12 per liter discount program sa diesel.",
+      "byline": "",
+      "section": "",
+      "published": "2027-01-01T12:29:19.000Z",
+      "firstSeen": "2027-01-01T12:31:05.318Z",
+      "url": "https://www.abs-cbn.com/news/business/2027/1/1/tv-patrol-ilang-tsuper-dismayado-sa-natigil-na-p12-l-diesel-discount-2029",
+      "image": null,
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Masama ang pasok ng bagong taon para sa ilang jeepney drivers matapos maputol ang P12 per liter discount program sa diesel."
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "headline only by design — this outlet blocks article pages"
+    },
+    {
+      "id": "abs-1n83rr1",
+      "source": "abs",
+      "title": "TV PATROL: Mga turista dagsa sa Benguet para salubungin ang bagong taon",
+      "summary": "Masayang sinalubong ng mga taga-Sagada, Mountain Province ang bagong taon.",
+      "byline": "",
+      "section": "",
+      "published": "2027-01-01T12:25:39.000Z",
+      "firstSeen": "2027-01-01T12:31:05.398Z",
+      "url": "https://www.abs-cbn.com/news/regions/2027/1/1/tv-patrol-mga-turista-dagsa-sa-benguet-para-salubungin-ang-bagong-taon-2025",
+      "image": null,
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Masayang sinalubong ng mga taga-Sagada, Mountain Province ang bagong taon."
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "headline only by design — this outlet blocks article pages"
+    },
+    {
+      "id": "inq-1lg4o1f",
+      "source": "inq",
+      "title": "Duterte ICC trial: Additional lawyers tapped for 2 witnesses",
+      "summary": "MANILA, Philippines — Under tribunal rules that provide security for those who testify and to protect them against self-incrimination, two lawyers have been assigned to separately assist two…",
+      "byline": "jbaguia",
+      "section": "",
+      "published": "2027-01-01T12:23:07.000Z",
+      "firstSeen": "2027-01-01T12:31:05.318Z",
+      "url": "https://cebudailynews.inquirer.net/799045/duterte-icc-trial-additional-lawyers-tapped-for-2-witnesses",
+      "image": {
+        "src": "https://cebudailynews.inquirer.net/files/2027/01/Thierry-Granturco-Nicolas-Pereyra-01January2027.jpg-620x382.jpg",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "MANILA, Philippines — Under tribunal rules that provide security for those who testify and to protect them against self-incrimination, two lawyers have been assigned to separately assist two prosecution witnesses who are expected to testify against former President Rodrigo Duterte before the International Criminal Court (ICC)."
+        },
+        {
+          "type": "p",
+          "text": "In separate filings dated Dec. 2, the ICC Registry, the administrative arm of the court, told Trial Chamber (TC) III that it appointed French-Belgian lawyer Thierry Granturco and Uruguayan lawyer Nicolas Pereyra as legal advisers, respectively, to witnesses identified as “P-0001” and “P-0026.”"
+        },
+        {
+          "type": "p",
+          "text": "According to the registry, Granturco and Pereyra would be given access to information related to the case against Duterte, including statements and transcripts of interviews of both witnesses “via a secure channel in order to maintain confidentiality at all times.”"
+        },
+        {
+          "type": "p",
+          "text": "Duterte has been on trial in The Hague, the Netherlands, since Nov. 30 on charges of crimes against humanity for allegedly masterminding a policy that triggered thousands of killings in the name of his war on drugs."
+        },
+        {
+          "type": "h",
+          "text": "Credentials"
+        },
+        {
+          "type": "p",
+          "text": "Granturco, who is a member of the bar in Paris and Brussels, has practiced law in various fields, such as sports, government, international companies and nongovernmental organizations. He previously served as a European Commission expert.Pereyra is a trial lawyer who also worked in cases before the Kosovo Specialist Chambers in The Hague. According to Granturco’s LinkedIn profile, his professional career focuses on advising governments, international organizations, and corporations on legal and regulatory matters."
+        },
+        {
+          "type": "p",
+          "text": "He obtained his master’s degree in business law from Université Jean Moulin Lyon 3 in 1990, another in European law from Université Nancy 2 in 1991, and a third in psychology from the Université Lumière Lyon 2 in 1992."
+        },
+        {
+          "type": "p",
+          "text": "He has a doctorate in Political Sciences from the Université Paris I – La Sorbonne, plus one in international relations from the Centre d’Etudes Diplomatiques et Stratégiques in Paris."
+        },
+        {
+          "type": "p",
+          "text": "He also holds the rank of major in the French army reserve and has served as a lawyer at the ICC since 2018."
+        },
+        {
+          "type": "p",
+          "text": "He was mayor of Villers-sur-Mer, France, from 2020 but resigned in March 2024 amid allegations of workplace harassment. He was convicted in the first instance for psychological harassment of an elected official and a municipal employee in 2024. An appeal trial is scheduled for March 31, 2027."
+        },
+        {
+          "type": "p",
+          "text": "Pereyra’s LinkedIn profile says that he is a partner at Leiva & Pereyra Abogados and has served as a trial lawyer at the Kosovo Specialist Chambers since 2022."
+        },
+        {
+          "type": "p",
+          "text": "He specializes in medical liability, criminal law, and state liability and has extensive experience in administrative law."
+        },
+        {
+          "type": "p",
+          "text": "Pereyra holds a master’s degree in economic criminal law from Universidad de Montevideo. He obtained his Doctor of Law degree, specializing in economic criminal law, from Universidad Católica del Uruguay “Dámaso Antonio Larrañaga” in 2006."
+        },
+        {
+          "type": "p",
+          "text": "In 2019, Pereyra became the first Uruguayan lawyer to join the ICC, where he has since served as a trial lawyer and a member of the List of Counsel."
+        },
+        {
+          "type": "h",
+          "text": "Witness protection"
+        },
+        {
+          "type": "p",
+          "text": "The appointment of legal advisers for the two witnesses is allowed under the Rome Statute, the treaty that established the ICC and its guiding framework, as well as the ICC Rules of Procedure and Evidence."
+        },
+        {
+          "type": "p",
+          "text": "Article 68 of the Rome Statute provides for the protection of the victims and witnesses and their participation in the proceedings."
+        },
+        {
+          "type": "p",
+          "text": "Rule 21 of the ICC Rules of Procedure and Evidence provides for the assignment of legal assistance in cases, while Rule 74 assures that witnesses are protected against self-incrimination during proceedings."
+        },
+        {
+          "type": "p",
+          "text": "At present, there is no request from the prosecution or any related document that describes the kind of evidence P-0001 and P-0026 hold against Duterte."
+        },
+        {
+          "type": "p",
+          "text": "However, a filing by the prosecution on Oct. 12 showed that the evidence associated with another witness, tagged as “P-1357,” could boost the testimonies of two “viva voce” witnesses identified as P-0001 and P-0026. A viva voce witness is one who testifies in open court and present evidence."
+        },
+        {
+          "type": "h",
+          "text": "Privy to DDS modus"
+        },
+        {
+          "type": "p",
+          "text": "The filing referred to P-1357 as a “she.” The female witness was noted to have proof of the modus operandi of the Davao Death Squad (DDS) and the alleged backing Duterte gave to the killings that targeted suspected criminals."
+        },
+        {
+          "type": "p",
+          "text": "Her testimony could bolster the evidence expected to be given by P-0001 and P-0026."
+        },
+        {
+          "type": "p",
+          "text": "Five prosecution witnesses, namely journalist and Nobel Peace Prize laureate Maria Ressa, ex-United Nations Special Rapporteur Philip Alston, University of the Philippines professor Sol Iglesias, and photojournalists Raffy Lerma and Vincent Go, had already testified in Duterte’s trial."
+        },
+        {
+          "type": "p",
+          "text": "The trial of the former president will resume on Jan. 12, but with shorter hours and fewer days per week in consideration of Duterte’s condition."
+        },
+        {
+          "type": "p",
+          "text": "TC III adjusted the schedule of the hearings, which would run for just four days a week, not five days as held previously, with a break every Wednesday, unless revised again by the court. The daily sessions were halved to just two, with each session lasting one and a half hours."
+        },
+        {
+          "type": "h",
+          "text": "Sticking to schedule"
+        },
+        {
+          "type": "p",
+          "text": "The trial chamber, however, rejected the defense request to adjust the dates of the proceedings for the “evidentiary blocks,” or segments of trial dedicated to the presentation of witness or evidence."
+        },
+        {
+          "type": "p",
+          "text": "The first one for 2027 was retained for more than five weeks from Jan. 12 to Feb. 19. This will be followed by another evidentiary block from Feb. 1 to March 4, and the next set of sessions from April 5 to April 30. The chamber has yet to rule on the subsequent trial days."
+        },
+        {
+          "type": "p",
+          "text": "The chamber said that this was in consideration of the request of the defense, which cited a supposed “decline” in the 81-year-old’s condition. —With a report from Inquirer Research"
+        }
+      ],
+      "truncated": false,
+      "fx": 6,
+      "source_of_text": "page"
+    },
+    {
+      "id": "abs-1kttdt",
+      "source": "abs",
+      "title": "TV PATROL: Mga deboto dagsa sa Quiapo ngayong unang Biyernes ng 2027",
+      "summary": "Puno ng mga deboto ang Minor Basilica and National Shrine of Jesus Nazareno sa Quiapo, Maynila nitong Biyernes, unang araw ng taong 2027.",
+      "byline": "",
+      "section": "",
+      "published": "2027-01-01T12:19:39.000Z",
+      "firstSeen": "2027-01-01T12:31:07.489Z",
+      "url": "https://www.abs-cbn.com/news/nation/2027/1/1/tv-patrol-mga-deboto-dagsa-sa-quiapo-ngayong-unang-biyernes-ng-2027-2019",
+      "image": null,
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Puno ng mga deboto ang Minor Basilica and National Shrine of Jesus Nazareno sa Quiapo, Maynila nitong Biyernes, unang araw ng taong 2027."
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "headline only by design — this outlet blocks article pages"
+    },
+    {
+      "id": "bbc-1tinapo",
+      "source": "bbc",
+      "title": "'A flood of emotions' - One year on from deadly Swiss ski resort fire",
+      "summary": "Survivors and bereaved families gather in Crans-Montana, a year after a blaze which killed 41 people during new year celebrations.",
+      "byline": "",
+      "section": "",
+      "published": "2027-01-01T12:16:53.000Z",
+      "firstSeen": "2027-01-01T12:31:05.420Z",
+      "url": "https://www.bbc.co.uk/news/videos/cmlyygv2xp23o?at_medium=RSS&at_campaign=rss",
+      "image": {
+        "src": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a858/live/5d376420-05d9-11f2-83aa-1be806eb3ef7.jpg",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Survivors and bereaved families have gathered in the Swiss ski resort Crans-Montana, a year after a fatal blaze in a bar during new year celebrations."
+        },
+        {
+          "type": "p",
+          "text": "Forty one young people lost their lives, and at least 100 suffered injuries, many were badly burned."
+        },
+        {
+          "type": "p",
+          "text": "People stood in the snow in silent remembrance of the dead and injured in front of the bar at 1.26am, the time the fire broke out."
+        },
+        {
+          "type": "p",
+          "text": "The vigil was followed by a memorial event later in the day, attended by Switzerland's new president, Ignazio Cassis."
+        }
+      ],
+      "truncated": false,
+      "fx": 6,
+      "source_of_text": "page"
+    },
+    {
+      "id": "abs-boxqxr",
+      "source": "abs",
+      "title": "TV Patrol: Pasig Mega Market nasunog",
+      "summary": "Trahedya ang sumalubong sa mga nagtitinda sa Pasig Mega Market ngayong unang araw ng taon sa pagsiklab ng sunog sa palengke pasado alas dos ng madaling araw...",
+      "byline": "",
+      "section": "",
+      "published": "2027-01-01T12:14:24.000Z",
+      "firstSeen": "2027-01-01T12:31:08.998Z",
+      "url": "https://www.abs-cbn.com/news/nation/2027/1/1/tv-patrol-pasig-mega-market-nasunog-2014",
+      "image": null,
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Trahedya ang sumalubong sa mga nagtitinda sa Pasig Mega Market ngayong unang araw ng taon sa pagsiklab ng sunog sa palengke pasado alas dos ng madaling araw..."
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "headline only by design — this outlet blocks article pages"
+    },
+    {
+      "id": "inq-xnzh10",
+      "source": "inq",
+      "title": "Iga Swiatek eyes 'childhood dream' career Grand Slam in Australia",
+      "summary": "BRISBANE–Iga Swiatek says it is her &#8220;childhood dream&#8221; to win a career Grand Slam, but the Polish star is not putting pressure on herself ahead of this month&#8217;s Australian Open. The…",
+      "byline": "",
+      "section": "",
+      "published": "2027-01-01T12:12:29.000Z",
+      "firstSeen": "2027-01-01T12:31:05.398Z",
+      "url": "https://sports.inquirer.net/713409/iga-swiatek-eyes-childhood-dream-career-grand-slam-in-australia",
+      "image": {
+        "src": "https://sports.inquirer.net/files/2027/01/AP26360401350918-620x413.jpg",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "BRISBANE–Iga Swiatek says it is her &#8220;childhood dream&#8221; to win a career Grand Slam, but the Polish star is not putting pressure on herself ahead of this month&#8217;s Australian Open. The 25-year-old has won six tennis majors &#8212; four French Opens, the US Open and Wimbledon &#8212; but victory on the hardcourts of Melbourne Park has so far eluded her. READ: Iga Swiatek splits with coach after early Miami Open exit The former world number one has struggled at the season-opening Grand Slam in the eight times she has played, with semi-finals in 2022 and 2025 her best results so far. [&hellip;]... Keep on reading: Iga Swiatek eyes 'childhood dream' career Grand Slam in Australia"
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
+    },
+    {
+      "id": "inq-1kz8yvw",
+      "source": "inq",
+      "title": "NBA: Wembanyama makes Spurs history in win over Hornets",
+      "summary": "WASHINGTON–Victor Wembanyama closed out 2026 in dazzling style on Thursday, scoring 31 points in a record-breaking performance to lead the San Antonio Spurs to a 115-93 NBA victory over the Charlotte…",
+      "byline": "",
+      "section": "",
+      "published": "2027-01-01T12:07:43.000Z",
+      "firstSeen": "2027-01-01T12:31:06.487Z",
+      "url": "https://sports.inquirer.net/713405/nba-wembanyama-makes-spurs-history-in-win-over-hornets",
+      "image": {
+        "src": "https://sports.inquirer.net/files/2027/01/AP27001019834569-620x414.jpg",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "WASHINGTON–Victor Wembanyama closed out 2026 in dazzling style on Thursday, scoring 31 points in a record-breaking performance to lead the San Antonio Spurs to a 115-93 NBA victory over the Charlotte Hornets. French superstar Wembanyama added 14 rebounds and four blocked shots, and San Antonio notched their seventh straight victory to push their league-best record to 30-6. Wembanyama was devastating at the rim, throwing down half a dozen dunks. That included a two-handed jam over Tidjane Salaun that Wemby followed with a point and stare at his sprawled compatriot. READ: NBA: Wembanyama lets his numbers do the talking in MVP race [&hellip;]... Keep on reading: NBA: Wembanyama makes Spurs history in win over Hornets"
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
+    },
+    {
+      "id": "grd-173nfwn",
+      "source": "grd",
+      "title": "US school group that educates children using AI prepares to open London branch",
+      "summary": "<p>Alpha School in US dispenses with traditional teachers and uses screen-based learning with staff ‘guides’</p><p>A US private school group that replaces teachers with motivational “guides” and…",
+      "byline": "Richard Adams and Ena Saracevic",
+      "section": "Schools",
+      "published": "2027-01-01T12:00:19.000Z",
+      "firstSeen": "2027-01-01T12:31:05.443Z",
+      "url": "https://www.theguardian.com/education/2027/jan/01/us-alpha-school-group-ai-london",
+      "image": {
+        "src": "https://i.guim.co.uk/img/media/457439fd3342fac20dc0b800cae82ff0a0733388/1397_0_5397_4320/master/5397.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=d6f71364ce65e46efa9e7ae7bf86d0a3",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "<p>Alpha School in US dispenses with traditional teachers and uses screen-based learning with staff ‘guides’</p><p>A US private school group that replaces teachers with motivational “guides” and boasts of educating children at double speed using AI-powered apps is preparing to open a London branch in 2027.</p><p>Alpha School, which relies on screen-based learning while charging US students up to £55,000 a year, has been wining and dining groups of prospective parents at upmarket London restaurants, while embarking on a hiring spree to staff its operation.</p> <a href=\"https://www.theguardian.com/education/2027/jan/01/us-alpha-school-group-ai-london\">Continue reading...</a>"
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "direct circuit open after repeated HTTP 403"
     },
     {
       "id": "rap-9uqtro",
@@ -228,6 +592,230 @@
       "truncated": false,
       "fx": 6,
       "source_of_text": "feed"
+    },
+    {
+      "id": "dw-s26obj",
+      "source": "dw",
+      "title": "Can Japan break China's grip on rare earths?",
+      "summary": "With Beijing taking a hard line on Tokyo over territorial and security issues, Japan is taking steps to develop its own rare earths supply chain for domestic industry.",
+      "byline": "Julian Ryall",
+      "section": "",
+      "published": "2027-01-01T12:00:00.000Z",
+      "firstSeen": "2027-01-01T12:31:05.397Z",
+      "url": "https://www.dw.com/en/can-japan-break-china-s-grip-on-rare-earths/a-80330758?maca=en-rss-en-all-1573-rdf",
+      "image": {
+        "src": "https://static.dw.com/image/73142834_6.jpg",
+        "caption": "China accounts for around 70% of global rare earth mining, according to the US Geological Survey [FILE: October 27, 2010]Image: Xinhua/imago images"
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Japan is stepping up plans to develop a rare earth supply chain in response to China's tightening of export controls on minerals that are critical to Japanese industry."
+        },
+        {
+          "type": "p",
+          "text": "The Japanese government approved 20.5 billion yen (€119.3 million, $125.8 million) on December 25 for fiscal 2027 to extract rare earth elements from seabed deposits off Minamitorishima, some 1,950 kilometers (1,211 miles) southeast of Tokyo. The minerals would then be refined on the remote Pacific island."
+        },
+        {
+          "type": "p",
+          "text": "That spending is in addition to the 370 billion yen already earmarked for the next five years as Japan aims to begin commercial production as early as 2031 and wean the nation off Chinese imports."
+        },
+        {
+          "type": "p",
+          "text": "Tokyo's decision came just two days after China fined two Japanese companies for allegedly circumventing regulations to export large amounts of gallium, a metal primarily used in semiconductors, electronics, telecommunications and advanced military equipment."
+        },
+        {
+          "type": "p",
+          "text": "Tensions between the two East Asian powers escalated in November 2025 when Japanese Prime Minister Sanae Takaichi said in parliament that a Chinese attack on Taiwan could amount to a \"survival-threatening situation,\" potentially requiring Japan to deploy its forces in self-defense."
+        },
+        {
+          "type": "p",
+          "text": "Beijing claims the self-governing island is part of China and insists it will be \"reunited\" with the mainland, by force if necessary."
+        },
+        {
+          "type": "h",
+          "text": "China ramps up pressure on Japan"
+        },
+        {
+          "type": "p",
+          "text": "China reacted furiously and demanded that Takaichi retract her statement. When that was not forthcoming, Beijing began ramping up diplomatic and economic pressure on Tokyo, instructing Chinese travelers not to visit Japan, banning imports of Japanese seafood and canceling cultural events."
+        },
+        {
+          "type": "p",
+          "text": "Beijing's most powerful card, however, was its global dominance in the extraction and refining of rare earths."
+        },
+        {
+          "type": "p",
+          "text": "\"China announced earlier this year that they were banning exports to Japan of dual-use items so I think we can see this as Beijing testing which approach will cause Japanese companies the most hurt,\" said William Yang, a Taiwan-based analyst for the International Crisis Group."
+        },
+        {
+          "type": "p",
+          "text": "\"This reflects Beijing's increasing willingness to weaponize their dominance over specific sectors, over certain other countries to coerce and impose pressure,\" he told DW."
+        },
+        {
+          "type": "p",
+          "text": "Stephen Nagy, a professor of international relations at Tokyo's International Christian University, said the fining of two Japanese firms is designed as another warning."
+        },
+        {
+          "type": "p",
+          "text": "\"They are sending a message that they can escalate the situation and that can bring more pain to corporate Japan in the hope that companies will then complain to the Japanese government and apply pressure that way,\" he said."
+        },
+        {
+          "type": "h",
+          "text": "Seabed deposits in the Pacific"
+        },
+        {
+          "type": "p",
+          "text": "Deposits of sediment containing rare earths were first confirmed off Minamitorishima, the most easterly island in the Japanese archipelago, in 2012."
+        },
+        {
+          "type": "p",
+          "text": "A 2018 study published in the journal Scientific Reports estimated that seabed deposits near Minamitorishima contain more than 16 million tons of rare earth oxides."
+        },
+        {
+          "type": "p",
+          "text": "The research vessel Chikyu, operated by the Japan Agency for Marine-Earth Science and Technology, recovered 55 tons of sediment from a depth of 5,700 meters in February 2026."
+        },
+        {
+          "type": "p",
+          "text": "The Japanese government confirmed in July 2026 that the samples contained significant amounts of yttrium, used in semiconductors, LEDs and aerospace ceramics, and gadolinium, critical to the construction of nuclear reactors and MRI contrast agents."
+        },
+        {
+          "type": "p",
+          "text": "According to the government's new timetable, full-scale test mining is due to commence in February 2027, with an aim to recover 385 tons a day."
+        },
+        {
+          "type": "p",
+          "text": "Tokyo is considering building a dedicated deep-sea mining vessel and using Minamitorishima as a base for the refining."
+        },
+        {
+          "type": "h",
+          "text": "Reducing reliance on China"
+        },
+        {
+          "type": "p",
+          "text": "\"Japan has been one of the fastest to take measures to reduce its reliance on China in the rare earths sector,\" said Yang. \"Japan is clearly trying to set up its own refining capacity to give it control of the supply chain from start to finish and allow it to build up the stockpiles that its industry requires.\""
+        },
+        {
+          "type": "p",
+          "text": "Nagy suggests that while the Chinese are at present able to exert pressure on rival nations, they may have pushed too far when it comes to rare earths."
+        },
+        {
+          "type": "p",
+          "text": "\"The Chinese clearly saw that this was a pressure point that they could easily use, but I think that has backfired to some degree,\" he said. \"All of a sudden, governments around the world are investing heavily in extracting and refining rare earths to basically cut China out of the equation."
+        },
+        {
+          "type": "p",
+          "text": "\"And this is a really interesting situation because once those countries have developed rare earth independence, China has no more ways to apply pressure,\" he added."
+        },
+        {
+          "type": "h",
+          "text": "How to dismantle China's stranglehold on raw materials?"
+        }
+      ],
+      "truncated": false,
+      "fx": 6,
+      "source_of_text": "page"
+    },
+    {
+      "id": "inq-1hd6zhc",
+      "source": "inq",
+      "title": "Senior arrested in QC for firing gun on New Year’s Eve",
+      "summary": "MANILA, Philippines — A 61-year-old man from Barangay Nagkaisang Nayon in Novaliches, Quezon City, has been arrested by police officers after he indiscriminately fired a gun on New Year’s Eve.…",
+      "byline": "",
+      "section": "",
+      "published": "2027-01-01T11:58:43.000Z",
+      "firstSeen": "2027-01-01T12:31:07.508Z",
+      "url": "https://newsinfo.inquirer.net/2366293/senior-arrested-in-qc-for-firing-gun-on-new-years-eve",
+      "image": {
+        "src": "https://newsinfo.inquirer.net/files/2022/09/Quezon-City-300x171.jpg",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "MANILA, Philippines — A 61-year-old man from Barangay Nagkaisang Nayon in Novaliches, Quezon City, has been arrested by police officers after he indiscriminately fired a gun on New Year’s Eve. Reports from the Quezon City Police District (QCPD) on Friday showed that police officers from the Novaliches Police Station arrested a man identified as “Noli” for firing a gun several times on Thursday. According to the QCPD, the Novaliches Police Station received complaints from people from the same neighborhood as the suspect about several popping sounds that afternoon, and another gunshot-like sound by 8 p.m. The complainant then told officers that he [&hellip;]... Keep on reading: Senior arrested in QC for firing gun on New Year’s Eve"
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
+    },
+    {
+      "id": "grd-1oeb4qf",
+      "source": "grd",
+      "title": "Darts player’s amputated toe, pickled in vodka for 27 years, sells for £5,000",
+      "summary": "<p>Former champion Bobby George had kept toe in jar behind his home bar since it was removed because of genetic deformity</p><p>They say that one person’s trash is another one’s treasure. And in the…",
+      "byline": "Josh Halliday North of England editor",
+      "section": "North of England",
+      "published": "2027-01-01T11:58:39.000Z",
+      "firstSeen": "2027-01-01T12:31:07.500Z",
+      "url": "https://www.theguardian.com/uk-news/2027/jan/01/darts-players-amputated-toe-pickled-in-vodka-for-27-years-sells-for-5000",
+      "image": {
+        "src": "https://i.guim.co.uk/img/media/7d06a5f70c4294a230c7f4917ae80ecff3bb5b99/148_0_1958_1566/master/1958.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=a30c77fd57d74351d5b3e8e8d85bedb9",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "<p>Former champion Bobby George had kept toe in jar behind his home bar since it was removed because of genetic deformity</p><p>They say that one person’s trash is another one’s treasure. And in the world of sporting memorabilia, it seems, that includes an amputated toe.</p><p>Aaron Devitt, an insurance executive, has become the proud owner of the darts player Bobby George’s pickled appendage after paying £5,000 for it at auction. The toe, which was removed in 1999 because of a genetic deformity, has been preserved in vodka and kept behind George’s home bar for 27 years.</p> <a href=\"https://www.theguardian.com/uk-news/2027/jan/01/darts-players-amputated-toe-pickled-in-vodka-for-27-years-sells-for-5000\">Continue reading...</a>"
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "direct circuit open after repeated HTTP 403"
+    },
+    {
+      "id": "grd-cprkhp",
+      "source": "grd",
+      "title": "Deep snow hampers rescue efforts at avalanche-hit Kashmir village",
+      "summary": "<p>At least 65 people have been ⁠killed by avalanche that ​buried Gund Gul Sheikh in Indian-administered Kashmir</p><p>Deep snow and freezing temperatures are hampering rescue efforts in ⁠a <a…",
+      "byline": "Reuters",
+      "section": "Avalanches",
+      "published": "2027-01-01T11:52:54.000Z",
+      "firstSeen": "2027-01-01T12:31:05.384Z",
+      "url": "https://www.theguardian.com/world/2027/jan/01/rescue-efforts-avalanche-gund-gul-sheikh-kashmir",
+      "image": {
+        "src": "https://i.guim.co.uk/img/media/aa8b0d33b3dc6fa4a65e2c086095cb8b7e157f6d/72_0_815_652/master/815.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=3e33686dcbe08102d15faa74e48b3d27",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "<p>At least 65 people have been ⁠killed by avalanche that ​buried Gund Gul Sheikh in Indian-administered Kashmir</p><p>Deep snow and freezing temperatures are hampering rescue efforts in ⁠a <a href=\"https://www.theguardian.com/world/2026/dec/31/people-dead-in-kashmir-avalanche-gg-sheikh-heaviest-snowfall-in-decades\">remote avalanche-hit village</a> in Indian-administered Kashmir, an army official has said.</p><p>At least 65 people have been ⁠killed by the avalanche that ​buried Gund Gul Sheikh village in the Gurez valley in the Himalayas, the federal minister, Jitendra Singh, said on Thursday. The disaster was reported three days after it occurred when survivors managed to reach a network signal and call ⁠for help.</p> <a href=\"https://www.theguardian.com/world/2027/jan/01/rescue-efforts-avalanche-gund-gul-sheikh-kashmir\">Continue reading...</a>"
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "direct circuit open after repeated HTTP 403"
+    },
+    {
+      "id": "bbc-1ugxciz",
+      "source": "bbc",
+      "title": "In pictures: World rings in new year with spectacular celebrations",
+      "summary": "People around the world ushered in 2027 with a riot of colour - see some of the best pictures.",
+      "byline": "",
+      "section": "",
+      "published": "2027-01-01T11:47:07.000Z",
+      "firstSeen": "2027-01-01T12:31:05.384Z",
+      "url": "https://www.bbc.co.uk/news/articles/crgjj845g0ewo?at_medium=RSS&at_campaign=rss",
+      "image": {
+        "src": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e674/live/332ccd50-05cf-11f2-857b-116d6e26972c.jpg",
+        "caption": ""
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "text": "People around the world ushered in 2027 with a riot of colour - see some of the best pictures."
+        }
+      ],
+      "truncated": true,
+      "fx": 6,
+      "source_of_text": "summary",
+      "why": "direct returned no extractable article text"
     },
     {
       "id": "dw-30x2dj",
@@ -601,7 +1189,7 @@
       "truncated": true,
       "fx": 6,
       "source_of_text": "summary",
-      "why": "doorway HTTP 403; direct HTTP 403"
+      "why": "doorway circuit open after repeated HTTP 403; direct HTTP 403"
     },
     {
       "id": "grd-mb377r",
@@ -937,7 +1525,7 @@
       "truncated": true,
       "fx": 6,
       "source_of_text": "summary",
-      "why": "doorway HTTP 403; direct HTTP 403"
+      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
     },
     {
       "id": "mb-uil6ty",
@@ -1517,126 +2105,6 @@
         {
           "type": "p",
           "text": "If you’re having trouble using the form, click here. Read terms of service here and privacy policy here."
-        }
-      ],
-      "truncated": false,
-      "fx": 6,
-      "source_of_text": "page"
-    },
-    {
-      "id": "grd-19ffjs3",
-      "source": "grd",
-      "title": "‘It’s been brilliant for Wells’: How Hot Fuzz reinvented England’s smallest city",
-      "summary": "<p>As the comedy celebrates its 20th anniversary, film tourism is booming, and new generations of fanatics are visiting</p><p>Tour guide and <a…",
-      "byline": "Steven Morris",
-      "section": "Somerset",
-      "published": "2027-01-01T10:00:17.000Z",
-      "firstSeen": "2027-01-01T10:31:05.941Z",
-      "url": "https://www.theguardian.com/uk-news/2027/jan/01/how-hot-fuzz-reinvented-englands-smallest-city-wells",
-      "image": {
-        "src": "https://i.guim.co.uk/img/media/be83d79b095051072e72deb9091ecb4fcd226736/333_0_3333_2668/master/3333.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=f2f029e9590045ad1f4f77145db9d859",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "Tour guide and Hot Fuzz expert Siobhan Goodwin was pointing out key spots in St Cuthbert’s churchyard, the setting for the cult action comedy film’s blood-soaked fete scene."
-        },
-        {
-          "type": "p",
-          "text": "“The rifle range was over there and the splat the rat game took place about here,” Goodwin said. “And this is where the local newspaper reporter Tim Messenger was squished [by a church pinnacle pushed off the roof by a hooded figure]."
-        },
-        {
-          "type": "p",
-          "text": "For almost two decades, Goodwin has shown a growing band of Hot Fuzz devotees around the city of Wells in Somerset, which stands in for the fictional English West Country village of Sandford in the Edgar Wright movie."
-        },
-        {
-          "type": "p",
-          "text": "She is likely to have a very busy year as the film, starring Simon Pegg, Nick Frost and a host of other beloved British comedy and character actors, is celebrating its 20th anniversary in 2027."
-        },
-        {
-          "type": "image",
-          "src": "https://i.guim.co.uk/img/media/eb5ae5d499e9d1b97f6b20fb1460ae2036976785/0_0_3504_2319/master/3504.jpg?width=445&dpr=1&s=none&crop=none",
-          "caption": "Simon Pegg, left, and Nick Frost in Hot Fuzz. Photograph: Working Title/Sportsphoto/Allstar"
-        },
-        {
-          "type": "p",
-          "text": "There is a string of events to mark the moment in Wells, including a running race in homage to the film’s fun run plotline, an exhibition of Hot Fuzz photos and memorabilia and – of course – a fete at St Cuthbert’s."
-        },
-        {
-          "type": "p",
-          "text": "Twenty miles up the road in Bristol, the Old Vic theatre is hosting Hot Fuzz events as part of its ever popular Slapstick festival. It is also celebrating 2027 milestones for two other great British comedies – 40 years of Withnail and I and 50 years of Abigail’s Party."
-        },
-        {
-          "type": "p",
-          "text": "When she began the Hot Fuzz tour 17 years ago, Goodwin’s customers were mainly “blokes in their 20s”. Now they are often families with two or three generations who love the film. “Nobody had any idea how big it would be,” said Goodwin. “The film has stood the test of time and attracts a cult following.”"
-        },
-        {
-          "type": "p",
-          "text": "People travel from across the globe to follow in the footsteps of Pegg’s ruthlessly-efficient cop Nicholas Angel who is forced to transfer to apparently sleepy Sandford and finds himself investigating a series of comically gruesome murders."
-        },
-        {
-          "type": "p",
-          "text": "She remembers a Japanese woman who didn’t speak a word of English. “We had to do it all via Google Translate.” And a man from the US who had seen the film more than 200 times. “He didn’t crack a smile – it was a serious business for him.”"
-        },
-        {
-          "type": "p",
-          "text": "Goodwin took the Guardian on the tour, starting off at the Crown pub and hotel, another important backdrop. The pub has a Hot Fuzz nook that includes a mocked-up front page of the fictional local newspaper the Sandford Citizen that Messenger worked for and a “wanted” poster featuring a swan – one of the most famous scenes includes an unsuccessful attempt by the police officers played by Pegg and Frost to capture an “escaped” waterbird."
-        },
-        {
-          "type": "image",
-          "src": "https://i.guim.co.uk/img/media/aa1b3741a80a23f1ddaa82f65bad7afd07f35752/0_0_4000_2668/master/4000.jpg?width=445&dpr=1&s=none&crop=none",
-          "caption": "The Crown pub window features a wanted sign for a swan, a reference to one of the most famous scenes from the film. Photograph: Sam Frost/The Guardian"
-        },
-        {
-          "type": "p",
-          "text": "Wells – England’s smallest city – feels almost as tight-knit as Sandford and it is difficult to walk around the place without bumping into someone who had something to do with the film."
-        },
-        {
-          "type": "p",
-          "text": "Lesley and Terry Ricketts, who were in the pub when the Guardian popped in, both featured as extras. “Great fun,” said Lesley. “And Olivia Colman [who plays PC Doris Thatcher] was lovely.” Both knew Wright, who grew up in Wells, before he came back to make the film. “I taught him to drive,” Terry said."
-        },
-        {
-          "type": "p",
-          "text": "Just outside the pub, Goodwin pointed out the spot where the Pegg and Frost’s characters parked up and ate Cornettos. A real-life police community support officer walked by and confirmed that visiting Hot Fuzz fans regularly quoted lines from the film to him. “No luck catching them swans, then?” was a common one."
-        },
-        {
-          "type": "image",
-          "src": "https://i.guim.co.uk/img/media/85d7f78184f6a6018be72d43560c569ac4787b10/0_0_4000_2668/master/4000.jpg?width=445&dpr=1&s=none&crop=none",
-          "caption": "Len Sweales, the former crier of Wells, says the film has been a ‘boost for the economy’. Photograph: Sam Frost/The Guardian"
-        },
-        {
-          "type": "p",
-          "text": "Len Sweales, who was town crier in Wells for 25 years and is now a freeman of the place, stopped to chat. He didn’t appear in the film itself but was proud to make it into the DVD extras."
-        },
-        {
-          "type": "p",
-          "text": "“It’s been brilliant for the city, a boost for the economy,” Sweales said. “We’ve had everything from Hot Fuzz beer to Hot Fuzz weddings.” He said people did not ask about the city’s extraordinary cathedral. “They ask about Hot Fuzz – where a murder or chase took place.”"
-        },
-        {
-          "type": "p",
-          "text": "Since Hot Fuzz, the makers of many other films and television shows from Masters of the Universe to Wolf Hall have headed to the area to film. Somerset council now has an arm – Screen Somerset – to help and encourage creators to work there."
-        },
-        {
-          "type": "p",
-          "text": "Mike Rigby, lead member, economic development, planning and assets on Somerset council, said the economic benefit to Wells was incalculable. “Hot Fuzz remains one of my favourite films of all time; God knows how many times I have watched it,” he said. “Somerset council has built on this success with the creation of the Screen Somerset film office, which last year added over £6m to the Somerset economy.”"
-        },
-        {
-          "type": "image",
-          "src": "https://i.guim.co.uk/img/media/57ba01ab9d9f5815f0b4260ec3662c56776da46f/0_0_4000_2668/master/4000.jpg?width=445&dpr=1&s=none&crop=none",
-          "caption": "‘No luck catching them swans then?’ Based on the success of Hot Fuzz, Somerset council now has an arm encouraging film creators to work there. Photograph: Sam Frost/The Guardian"
-        },
-        {
-          "type": "p",
-          "text": "The author and broadcaster Matthew Sweet, who will speak to Wright about his career at the Bristol Old Vic, described Hot Fuzz as a “proper classic”. He said: “I think it tells some profound truths about the British way of life – villages are sinister, the authorities are deeply incompetent but sometimes get things right by fluke. I adore it.”"
-        },
-        {
-          "type": "p",
-          "text": "Broadcaster Samira Ahmed, who is hosting a Q&A after a sold-out anniversary screening at the theatre, said she felt Wright’s vision of England drew on a tradition going back to the Ealing comedies and British horror films. “Like The Beatles with A Hard Day’s Night, Edgar Wright’s Hot Fuzz is a film which takes delight in self mockery, yet glows with a pride at what we do so well.”"
-        },
-        {
-          "type": "p",
-          "text": "Back at St Cuthbert’s, Hot Fuzz fans, Ellie and Luka from Cardiff, were peering up at the church roof having made the pilgrimage to Wells. They were only eight when the film came out but caught up with it and love it. “It’s the funniest – brilliant jokes, great twists, said Luka. “We never tire of watching it – or quoting the lines.”"
         }
       ],
       "truncated": false,
@@ -2409,31 +2877,6 @@
       "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
     },
     {
-      "id": "inq-ryuk5g",
-      "source": "inq",
-      "title": "84 fireworks-related injuries logged in Ilocos region",
-      "summary": "CALASIAO, Pangasinan— Firecracker-related injuries in the Ilocos region increased by 6.3 percent during the New Year revelry, with 84 cases recorded as of 8 p.m. on December 31, compared to 79 cases…",
-      "byline": "",
-      "section": "",
-      "published": "2027-01-01T09:21:37.000Z",
-      "firstSeen": "2027-01-01T09:31:04.155Z",
-      "url": "https://newsinfo.inquirer.net/2366232/84-fireworks-related-injuries-logged-in-ilocos-region",
-      "image": {
-        "src": "https://newsinfo.inquirer.net/files/2026/11/Ilocos-Region-MAP-09082022-620x352.jpeg",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "CALASIAO, Pangasinan— Firecracker-related injuries in the Ilocos region increased by 6.3 percent during the New Year revelry, with 84 cases recorded as of 8 p.m. on December 31, compared to 79 cases during the same period in 2025. The Ilocos Center for Health Development (Ilocos CHD) reported that 63 or 75 percent of the victims were aged 19 years old and below, with children and teenagers accounting for the majority of those who suffered burn injuries. The 5-Star firecracker caused the most injuries, with 18 cases, followed by kwitis (skyrockets) with 14 and 11 boga (improvised cannons). Of the 84 cases, [&hellip;]... Keep on reading: 84 fireworks-related injuries logged in Ilocos region"
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
-    },
-    {
       "id": "mb-kb3spc",
       "source": "mb",
       "title": "Amok knifed dead in drinking session brawl in Quezon",
@@ -2629,31 +3072,6 @@
       "why": "direct circuit open after repeated HTTP 403"
     },
     {
-      "id": "inq-2rg7pr",
-      "source": "inq",
-      "title": "37 fireworks -related injuries reported in Bicol region from Dec. 24-31",
-      "summary": "LEGAZPI CITY &#8211; Thirty seven persons were reported injured by fireworks during the Christmas holiday celebrations in the Bicol region from December 24 to December 31, including two who underwent…",
-      "byline": "",
-      "section": "",
-      "published": "2027-01-01T09:13:58.000Z",
-      "firstSeen": "2027-01-01T09:31:04.258Z",
-      "url": "https://newsinfo.inquirer.net/2366223/37-fireworks-related-injuries-reported-in-bicol-region-from-dec-24-31",
-      "image": {
-        "src": "https://newsinfo.inquirer.net/files/2022/09/BICOL-REGION-MAP-09082022-300x171.jpeg",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "LEGAZPI CITY &#8211; Thirty seven persons were reported injured by fireworks during the Christmas holiday celebrations in the Bicol region from December 24 to December 31, including two who underwent hand amputations, according to the Department of Health (DOH). Albay recorded the most injuries with 22, followed by Naga City with eight, Camarines Sur with four and Camarines Norte with three, data from the DOH &#8211; Bicol Regional Epidemiology and Surveillance Unit showed. Most of the victims sustained blast and burn injuries to their hands, feet, buttocks, knees and eyes. The firecracker Five-star caused most of the reported injuries. Other incidents [&hellip;]... Keep on reading: 37 fireworks -related injuries reported in Bicol region from Dec. 24-31"
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
-    },
-    {
       "id": "abs-12r9by7",
       "source": "abs",
       "title": "Unang takeoff at landing ng mga eroplano sa NAIA ngayong 2027",
@@ -2674,107 +3092,6 @@
       "fx": 6,
       "source_of_text": "summary",
       "why": "headline only by design — this outlet blocks article pages"
-    },
-    {
-      "id": "inq-3qi18b",
-      "source": "inq",
-      "title": "'Sign of grace': Cebu family spared as stray bullet pierces roof on New Year’s Day",
-      "summary": "CEBU CITY, Philippines — A married couple from Barangay Pit-os, Cebu City, shared their experience with CDN Digital on Friday, Jan. 1, 2027, recounting how their son alerted them to a hole in their…",
-      "byline": "nnasol",
-      "section": "",
-      "published": "2027-01-01T09:04:54.000Z",
-      "firstSeen": "2027-01-01T09:31:04.954Z",
-      "url": "https://cebudailynews.inquirer.net/799000/sign-of-grace-cebu-family-spared-as-stray-bullet-pierces-roof-on-new-years-day",
-      "image": {
-        "src": "https://cebudailynews.inquirer.net/files/2027/01/93081435-a739-44a0-9285-1ca0e40acb48-1-620x571.jpeg",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "CEBU CITY, Philippines — A married couple from Barangay Pit-os, Cebu City, shared their experience with CDN Digital on Friday, Jan. 1, 2027, recounting how their son alerted them to a hole in their roof, which they later discovered was caused by a stray bullet."
-        },
-        {
-          "type": "p",
-          "text": "In an interview with CDN Digital, the couple, who are in their 30s, said that between 1 p.m. and 2 p.m. on New Year’s Day, their son asked them to go upstairs and check a hole in the roof."
-        },
-        {
-          "type": "p",
-          "text": "The mother, “Rosie” (not her real name), initially thought her son was mistaken or imagining things — until she saw the hole herself, with harsh daylight streaming through."
-        },
-        {
-          "type": "p",
-          "text": "She immediately called her husband, “Bryan” (not his real name), who first suspected a kwitis (a type of rocket firework) before realizing their roof was thick enough to deflect it."
-        },
-        {
-          "type": "p",
-          "text": "He turned on the light, searched the floor, and found a bullet that had melted the surface of their flooring."
-        },
-        {
-          "type": "p",
-          "text": "Rosie said she began shaking after realizing what it was."
-        },
-        {
-          "type": "p",
-          "text": "“Naka-imagine na ko og daghang what-ifs sa akong huna-huna,” she said. “Unsaon nalang mi ato kung natug mi, kay dapit man gyod siya sa kwarto sa akong anak babaye.”"
-        },
-        {
-          "type": "p",
-          "text": "(I started thinking of so many what-ifs. What would have happened to us if we had been sleeping, since it was right next to my daughter’s bedroom?)"
-        },
-        {
-          "type": "p",
-          "text": "“Wala gyod ko mag-expect og bala. Kinsa may magdahom sa kanang hitaboa kami maka-experience.”"
-        },
-        {
-          "type": "p",
-          "text": "(I never expected a bullet. Who could have thought we would experience something like that?)"
-        },
-        {
-          "type": "h",
-          "text": "Still a sign of grace"
-        },
-        {
-          "type": "p",
-          "text": "Despite the scare, Rosie looked at the incident as a sign of grace because it could have been worse. She noted that they fortunately did not stay home long during the New Year’s celebrations, instead visiting a relative’s house for a party."
-        },
-        {
-          "type": "p",
-          "text": "By contrast, she recalled, they had spent much of the previous New Year’s celebration upstairs near the terrace watching fireworks."
-        },
-        {
-          "type": "p",
-          "text": "For now, the parents are trying to stay composed, though remaining unsure whether to call the police, as they do not want their two grade-school children to be further affected by the trauma."
-        }
-      ],
-      "truncated": false,
-      "fx": 6,
-      "source_of_text": "page"
-    },
-    {
-      "id": "inq-r8lysp",
-      "source": "inq",
-      "title": "Three kids injured by firecrackers in Quezon",
-      "summary": "LUCENA CITY – Five persons, including three children, were injured by firecrackers in separate incidents in Quezon during the New Year celebrations, the police reported Friday. Two men, aged 26 and…",
-      "byline": "",
-      "section": "",
-      "published": "2027-01-01T09:03:36.000Z",
-      "firstSeen": "2027-01-01T09:31:06.088Z",
-      "url": "https://newsinfo.inquirer.net/2366216/three-kids-injured-by-firecrackers-in-quezon",
-      "image": {
-        "src": "https://newsinfo.inquirer.net/files/2026/10/Copy-Quezon-Province-map-filephoto-091122-620x352.jpg",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "LUCENA CITY – Five persons, including three children, were injured by firecrackers in separate incidents in Quezon during the New Year celebrations, the police reported Friday. Two men, aged 26 and 20, were celebrating the New Year with their respective relatives in two barangays in Sariaya town before midnight when a Roman candle and a whistle bomb went off, injuring both of them, the Quezon Police Provincial Office said. The two victims were rushed to a local hospital. Hospital personnel later reported the incidents to the police. In neighboring Candelaria town, three boys were playing with firecrackers locally known as &#8220;Kingkong&#8221; [&hellip;]... Keep on reading: Three kids injured by firecrackers in Quezon"
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
     },
     {
       "id": "cbc-1290g5g",
@@ -3094,135 +3411,6 @@
       "fx": 6,
       "source_of_text": "summary",
       "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
-    },
-    {
-      "id": "grd-1rjddls",
-      "source": "grd",
-      "title": "‘The gay family doesn’t matter’: how conception technicality stripped non-birth mother of her rights",
-      "summary": "<p>Ruling she has no legal ties to her children as they were not conceived via artificial insemination sets ‘dangerous’ precedent, warns parent known as M2</p><p>A woman who was stripped of her…",
-      "byline": "Emine Sinmaz",
-      "section": "LGBTQ+ rights",
-      "published": "2027-01-01T09:00:17.000Z",
-      "firstSeen": "2027-01-01T09:31:04.289Z",
-      "url": "https://www.theguardian.com/world/2027/jan/01/non-biological-mother-stripped-parental-rights-dangerous-precedent",
-      "image": {
-        "src": "https://i.guim.co.uk/img/media/c0a1235418cec56a3e43dc7e1d33d185d52c666b/578_0_4396_3517/master/4396.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=aba68b43576a9ff524d48adbeb5a2aa3",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "A woman who was stripped of her parental rights after a judge found that her wife had conceived their children through sexual intercourse with a male colleague rather than artificial insemination has said the ruling sets a “dangerous” precedent."
-        },
-        {
-          "type": "p",
-          "text": "The woman, referred to as M2 in a family court judgment, is now hoping to take the case to the European court of human rights (ECHR). She has described the ruling as a shocking injustice that raises concerns for non-biological parents in same-sex relationships."
-        },
-        {
-          "type": "p",
-          "text": "She said: “It basically says that non-gestational mothers’ rights can just be removed at the drop of a hat.”"
-        },
-        {
-          "type": "p",
-          "text": "The woman was married to the children’s birth mother, referred to as M1, and the couple raised two children, while a third was born after the breakdown of their relationship."
-        },
-        {
-          "type": "p",
-          "text": "A judge ruled in 2025 that M2 had no legal relationship with any of the children because they were conceived through sexual intercourse rather than artificial insemination (AI)."
-        },
-        {
-          "type": "p",
-          "text": "The case began with a relationship that had lasted more than a decade. The two women met in about 2010 and entered into a civil partnership in 2014. Shortly after, they started trying for a family using intrauterine insemination and IVF. But neither treatment was successful and the couple considered using a sperm donor."
-        },
-        {
-          "type": "p",
-          "text": "In 2018, the couple converted their civil partnership into a marriage and M1 became pregnant with the first child. She gave birth to a second child in 2021. M2 was registered on the birth certificates of both children."
-        },
-        {
-          "type": "image",
-          "src": "https://i.guim.co.uk/img/media/282881d804622ee2ef2bdd21d04b35348b8f08c3/0_0_6000_4000/master/6000.jpg?width=445&dpr=1&s=none&crop=none",
-          "caption": "The couple started trying for a family using IVF, but the treatment was unsuccessful and their children were ultimately conceived through sexual intercourse. Photograph: Antonio Marquez lanza/Getty"
-        },
-        {
-          "type": "p",
-          "text": "M2 said she believed the children were conceived through artificial insemination using sperm from M1’s colleague and close friend, referred to as F."
-        },
-        {
-          "type": "p",
-          "text": "But a dispute over the children’s legal parentage arose after M1 issued divorce proceedings in 2024. M1 said she had lied about the oldest child’s conception because she was worried about how M2 would react if she told her she had been having an affair with F."
-        },
-        {
-          "type": "p",
-          "text": "Judge George, a deputy high court judge sitting in the family court at Guildford, said M2 could not be recognised as the children’s legal parent under the Human Fertilisation and Embryology Act 2008 (HFEA), which allows the wives or civil partners of women who give birth via assisted conception to be recognised as the child’s other legal parent."
-        },
-        {
-          "type": "p",
-          "text": "The judge ruled that M2 should be removed from the birth certificates of the two older children and declined her application to be named on the birth certificate of the youngest child, which listed M1 and F. DNA testing showed F to be the biological father of all three children."
-        },
-        {
-          "type": "p",
-          "text": "In a February 2025 judgment, George found M1 and F “had sexual intercourse on multiple occasions which on the balance of probabilities would have covered the conception windows for all three children”. As M2 could not prove they were conceived by AI, the provisions of HFEA “are not engaged”, she added, meaning “F will be the children’s legal father”."
-        },
-        {
-          "type": "p",
-          "text": "M2 described the decision as devastating and argued the existing law places the burden on non-gestational mothers to prove that artificial insemination took place."
-        },
-        {
-          "type": "p",
-          "text": "The case sets an “extremely dangerous” precedent, M2 added. “There’s so many, hundreds, of couples now, two women, who don’t go down the IVF route because it doesn’t work, it’s not successful, they don’t want the chemicals in their body, and the cost. So they are getting sperm donors on the internet and whatever, most of them are using AI, they’re using syringes."
-        },
-        {
-          "type": "p",
-          "text": "“At any time in the future, the birth mother and sperm donor, could change their story and say, ‘Oh, actually, we had sex’, provide no evidence that they did, and the non-gestational mother’s rights are gone."
-        },
-        {
-          "type": "p",
-          "text": "“You’re saying the gay family doesn’t matter. That the marriage between the two women makes no difference to the legal rights of the children. I think that is woefully wrong.”"
-        },
-        {
-          "type": "p",
-          "text": "The court found that M2 had failed to prove that AI had ever taken place and that she had “fabricated evidence” about the method of conception."
-        },
-        {
-          "type": "p",
-          "text": "The judge said: “The consequences of this judgment are far reaching for all parties and they will need time to consider it. M2 must be clear that she has no legal relationship with any of the children as a result of this decision and any questions about any child arrangements order are for another day.”"
-        },
-        {
-          "type": "p",
-          "text": "M2’s subsequent attempts to overturn the decision failed. In August, the judge returned to determine the children’s future arrangements. The second judgment painted a picture of continuing hostility between the adults, with M2 refusing to accept the court’s findings and maintaining that F should have no parental role."
-        },
-        {
-          "type": "p",
-          "text": "F, who already had parental responsibility for the youngest child, was granted it for the two older children, while M2 was refused parental responsibility for all three."
-        },
-        {
-          "type": "p",
-          "text": "The judge ruled that the children should live with M1 and that M2 should have contact with the older two. George said: “Sadly, for M2 she has no biological nor legal status although she is and has been a very important psychological parent to the children who know no different and are certainly not concerned with legal status."
-        },
-        {
-          "type": "p",
-          "text": "“I have determined that she does not have PR [parental responsibility] for either of them. However, she remains an important person in their lives having been their mummy for all of their lives.”"
-        },
-        {
-          "type": "p",
-          "text": "The judge said M2 should have no contact with the youngest child, whom she had never met."
-        },
-        {
-          "type": "p",
-          "text": "The judge said: “I accept that M1 and F have practised a very harmful deception on M2 and on the children, however they are the children’s biological and legal parents and the evidence before this court is that M1 is able to provide the children with good enough care."
-        },
-        {
-          "type": "p",
-          "text": "“While M2 may also be able to provide the children with good enough physical care, I am not at all satisfied that she will be able to meet the children’s emotional needs. First, she does not accept that F is the children’s legal father. She seeks to remove him from the children’s birth certificates and there is a wealth of evidence that she will pursue this until she is successful either at the ECHR or by changing the law.”"
-        },
-        {
-          "type": "p",
-          "text": "M2 has now decided to speak out as she waits to hear if her application to the ECHR is admissible. “I’m devastated about not living with my children,” she said."
-        }
-      ],
-      "truncated": false,
-      "fx": 6,
-      "source_of_text": "page"
     },
     {
       "id": "cbc-ajlgwv",
@@ -10756,7 +10944,7 @@
       "byline": "dsanchez",
       "section": "Latest Global Nation Stories",
       "published": "2026-12-31T20:06:00.000Z",
-      "firstSeen": "2026-12-31T12:11:19.536Z",
+      "firstSeen": "2027-01-01T12:31:16.238Z",
       "url": "https://globalnation.inquirer.net/354313/trump-mulling-new-attacks-on-iran",
       "image": {
         "src": "https://globalnation.inquirer.net/files/2026/12/AFP__20261231__E3PK6R4__v3__HighRes__IranUsIsraelWar.jpg",
@@ -14175,31 +14363,6 @@
       "why": "headline only by design — this outlet blocks article pages"
     },
     {
-      "id": "inqg-2gxahd",
-      "source": "inqg",
-      "title": "Magnitude 6.0 earthquake strikes off Indonesia’s Java island",
-      "summary": "TULUNGAGUNG, Indonesia — A strong earthquake struck off Indonesia’s East Java coast on Thursday, damaging buildings but no casualties have been reported, the local disaster agency said. The US…",
-      "byline": "Dona Policar",
-      "section": "Asia",
-      "published": "2026-12-31T13:10:30.000Z",
-      "firstSeen": "2027-01-01T05:31:10.260Z",
-      "url": "https://globalnation.inquirer.net/354292/magnitude-6-0-earthquake-strikes-off-indonesias-java-island",
-      "image": {
-        "src": "https://globalnation.inquirer.net/files/2026/11/earthquake-stock-05022025.jpg",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "TULUNGAGUNG, Indonesia — A strong earthquake struck off Indonesia’s East Java coast on Thursday, damaging buildings but no casualties have been reported, the local disaster agency said. The US Geological Survey initially reported a magnitude of 6.1 before revising it down to 6.0 at a depth of 67 kilometres. “I was sitting in the living"
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "doorway circuit open after repeated HTTP 403; direct circuit open after repeated HTTP 403"
-    },
-    {
       "id": "abs-j9hebd",
       "source": "abs",
       "title": "Iran 'loaded, locked' as Trump reportedly mulls new strikes",
@@ -15192,28 +15355,6 @@
         {
           "type": "p",
           "text": "Wonderful weather ang pa-welcome sa 2027 kaya talagang ma-eenjoy ang fireworks display mamayang hatinggabi."
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "headline only by design — this outlet blocks article pages"
-    },
-    {
-      "id": "abs-8jfrkv",
-      "source": "abs",
-      "title": "'Dune' opens in China despite Dalai Lama controversy",
-      "summary": "\"Dune: Part Three\" opened in Chinese cinemas on Thursday, avoiding a ban in the major entertainment market after a controversy involving the Dalai Lama led to the premiere being cancelled.",
-      "byline": "",
-      "section": "",
-      "published": "2026-12-31T12:03:38.000Z",
-      "firstSeen": "2026-12-31T12:11:19.536Z",
-      "url": "https://www.abs-cbn.com/entertainment/showbiz/movies-series/2026/12/31/dune-opens-in-china-despite-dalai-lama-controversy-2003",
-      "image": null,
-      "blocks": [
-        {
-          "type": "p",
-          "text": "\"Dune: Part Three\" opened in Chinese cinemas on Thursday, avoiding a ban in the major entertainment market after a controversy involving the Dalai Lama led to the premiere being cancelled."
         }
       ],
       "truncated": true,
@@ -16653,42 +16794,6 @@
       "fx": 6,
       "source_of_text": "summary",
       "why": "headline only by design — this outlet blocks article pages"
-    },
-    {
-      "id": "dw-1x1xzdh",
-      "source": "dw",
-      "title": "India news: Dozens dead after avalanche buries Kashmir village",
-      "summary": "More than 60 people have died after an avalanche buried a village in Kashmir's Gurez Valley, a government minister said. Heavy snowfall has disrupted rescue operations and stranded people across the…",
-      "byline": "Shakeel Sobhan",
-      "section": "",
-      "published": "2026-12-31T09:38:00.000Z",
-      "firstSeen": "2027-01-01T05:31:04.726Z",
-      "url": "https://www.dw.com/en/india-news-dozens-dead-after-avalanche-buries-kashmir-village/live-80323748?maca=en-rss-en-all-1573-rdf",
-      "image": {
-        "src": "https://static.dw.com/image/80324238_6.jpg",
-        "caption": "Heavy snowfall has resulted in several deaths in Kashmir over the past week, while also leaving hundreds of tourists and residents strandedImage: Sajad Hameed/NurPhoto/picture alliance"
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "December 31, 2026"
-        },
-        {
-          "type": "h",
-          "text": "Thanks for reading!"
-        },
-        {
-          "type": "p",
-          "text": "And on this last day of the year, amid the sad news of the avalanche, I am leaving you with this haiku:"
-        },
-        {
-          "type": "p",
-          "text": "That's all for this year, Tomorrow, we meet again — New year, joy and light."
-        }
-      ],
-      "truncated": false,
-      "fx": 6,
-      "source_of_text": "page"
     },
     {
       "id": "abs-1nvoxfz",
@@ -19136,94 +19241,6 @@
       "why": "headline only by design — this outlet blocks article pages"
     },
     {
-      "id": "abs-ga62qn",
-      "source": "abs",
-      "title": "BINI Maloi shares blessings with kids in Christmas charity",
-      "summary": "BINI member Maloi Ricalde continues to shine light for underprivileged children through her annual Christmas charity.",
-      "byline": "",
-      "section": "",
-      "published": "2026-12-31T01:00:02.000Z",
-      "firstSeen": "2027-01-01T01:31:23.678Z",
-      "url": "https://www.abs-cbn.com/entertainment/showbiz/celebrities/2026/12/31/bini-maloi-shares-blessings-with-kids-in-christmas-charity-0900",
-      "image": null,
-      "blocks": [
-        {
-          "type": "p",
-          "text": "BINI member Maloi Ricalde continues to shine light for underprivileged children through her annual Christmas charity."
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "headline only by design — this outlet blocks article pages"
-    },
-    {
-      "id": "abs-1vptapp",
-      "source": "abs",
-      "title": "18 boga nakumpiska sa mga kabataan sa Tumana, Marikina",
-      "summary": "Labing-walong improvised na boga ang nakumpiska ng mga tauhan ng Barangay Tumana sa Marikina City noong Miyerkules ng gabi, Disyembre 30, kung saan hindi bababa sa 10 ang nahuli sa operasyon.",
-      "byline": "",
-      "section": "",
-      "published": "2026-12-31T00:54:49.000Z",
-      "firstSeen": "2027-01-01T01:01:25.220Z",
-      "url": "https://www.abs-cbn.com/news/nation/2026/12/31/18-boga-nakumpiska-sa-mga-kabataan-sa-tumana-marikina-0810",
-      "image": null,
-      "blocks": [
-        {
-          "type": "p",
-          "text": "Labing-walong improvised na boga ang nakumpiska ng mga tauhan ng Barangay Tumana sa Marikina City noong Miyerkules ng gabi, Disyembre 30, kung saan hindi bababa sa 10 ang nahuli sa operasyon."
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "headline only by design — this outlet blocks article pages"
-    },
-    {
-      "id": "abs-87xsu4",
-      "source": "abs",
-      "title": "From Dolly Parton to Ali Khamenei, the notable deaths of 2026",
-      "summary": "It was the year we lost Dolly Parton and David Hockney, Clint Eastwood and Gloria Steinem.",
-      "byline": "",
-      "section": "",
-      "published": "2026-12-31T00:48:13.000Z",
-      "firstSeen": "2027-01-01T01:31:27.091Z",
-      "url": "https://www.abs-cbn.com/news/world/2026/12/31/from-dolly-parton-to-ali-khamenei-the-notable-deaths-of-2026-0848",
-      "image": null,
-      "blocks": [
-        {
-          "type": "p",
-          "text": "It was the year we lost Dolly Parton and David Hockney, Clint Eastwood and Gloria Steinem."
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "headline only by design — this outlet blocks article pages"
-    },
-    {
-      "id": "abs-9dwkpq",
-      "source": "abs",
-      "title": "Warm, mostly dry New Year’s Eve expected as Easterlies continue to dominate PH",
-      "summary": "Warm, humid, and mostly dry weather will persist across the country as the Easterlies continue to dominate the Philippines on New Year’s Eve, according to PAGASA.",
-      "byline": "",
-      "section": "",
-      "published": "2026-12-31T00:13:36.000Z",
-      "firstSeen": "2027-01-01T01:01:27.754Z",
-      "url": "https://www.abs-cbn.com/news/weather-traffic/2026/12/31/warm-mostly-dry-new-year-s-eve-expected-as-easterlies-continue-to-dominate-ph-0813",
-      "image": null,
-      "blocks": [
-        {
-          "type": "p",
-          "text": "Warm, humid, and mostly dry weather will persist across the country as the Easterlies continue to dominate the Philippines on New Year’s Eve, according to PAGASA."
-        }
-      ],
-      "truncated": true,
-      "fx": 6,
-      "source_of_text": "summary",
-      "why": "headline only by design — this outlet blocks article pages"
-    },
-    {
       "id": "dw-ax5c5y",
       "source": "dw",
       "title": "'Germany sticks together,' says Merz in New Year's address",
@@ -21030,70 +21047,6 @@
         {
           "type": "p",
           "text": "A day earlier, 19 people died and more than a dozen were injured in two separate crowd crushes in Calabar, in southern Nigeria."
-        }
-      ],
-      "truncated": false,
-      "fx": 6,
-      "source_of_text": "page"
-    },
-    {
-      "id": "bbc-1k82nuc",
-      "source": "bbc",
-      "title": "Resident investigated after eight killed in German building collapse",
-      "summary": "A seven-year-old girl was among those killed. Police say they are investigating footage that appears to show a glow in the building before the incident.",
-      "byline": "Florence Freeman",
-      "section": "",
-      "published": "2026-12-30T11:30:30.000Z",
-      "firstSeen": "2026-12-30T12:01:17.109Z",
-      "url": "https://www.bbc.co.uk/news/articles/cxvggedm53j8o?at_medium=RSS&at_campaign=rss",
-      "image": {
-        "src": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a385/live/abb62910-0430-11f2-867a-3f6d23f2a099.jpg",
-        "caption": ""
-      },
-      "blocks": [
-        {
-          "type": "p",
-          "text": "German police are investigating whether a resident caused an explosion that led to the collapse of a building in the western city of Leverkusen, killing eight people including a seven-year-old girl."
-        },
-        {
-          "type": "p",
-          "text": "A 56-year-old man is suspected of causing the blast and was among four people rescued alive from the rubble. He remains in hospital with serious injuries."
-        },
-        {
-          "type": "p",
-          "text": "Police said the exact cause of the explosion and a possible motive remained unclear, but investigators were examining footage."
-        },
-        {
-          "type": "p",
-          "text": "\"In addition, investigators are currently reviewing video footage that reportedly shows the glow of a fire inside the building shortly before the collapse,\" a police statement said."
-        },
-        {
-          "type": "p",
-          "text": "The building collapsed at around 03:30 local time (02:30 GMT) on Monday, with emergency services recovering the bodies of a 46-year-old woman and a 44-year-old man who lived there later that day."
-        },
-        {
-          "type": "p",
-          "text": "Rescue teams continued searching the rubble throughout Tuesday and into Wednesday morning, recovering more bodies including three men aged 29, 54 and 67, a 56-year-old woman and a seven-year-old girl, according to German news agency dpa."
-        },
-        {
-          "type": "p",
-          "text": "The body of the last person reported missing was recovered on Wednesday morning, bringing the confirmed death toll to eight."
-        },
-        {
-          "type": "p",
-          "text": "As part of their investigation, police say they have also searched the suspect's car and are examining electronic devices recovered from the rubble, including mobile phones and a tablet believed to belong to him."
-        },
-        {
-          "type": "p",
-          "text": "Meanwhile operations are continuing at the site."
-        },
-        {
-          "type": "p",
-          "text": "\"We still have voids, so the work will continue,\" a fire department spokesperson said."
-        },
-        {
-          "type": "p",
-          "text": "Leverkusen's mayor, Stefan Hebbel, has ordered flags on official buildings to be flown at half-mast following the deaths."
         }
       ],
       "truncated": false,
